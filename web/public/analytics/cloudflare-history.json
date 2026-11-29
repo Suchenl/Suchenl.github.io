@@ -4,46 +4,46 @@
   "timezone": "Asia/Shanghai",
   "accumulateSince": "2026-08-13T00:00:00+08:00",
   "accumulateSinceLabel": "2026-08-13",
-  "updatedAt": "2026-11-22T21:23:32.114Z",
+  "updatedAt": "2026-11-29T22:20:38.730Z",
   "site": {
-    "pageviews": 1347,
-    "visits": 456
+    "pageviews": 1438,
+    "visits": 493
   },
   "paths": {
     "/": {
-      "pageviews": 472,
-      "visits": 359
+      "pageviews": 514,
+      "visits": 389
     },
     "/publications": {
-      "pageviews": 113,
+      "pageviews": 124,
       "visits": 13
     },
     "/publications/": {
-      "pageviews": 113,
+      "pageviews": 124,
       "visits": 13
     },
     "/analytics": {
-      "pageviews": 28,
+      "pageviews": 31,
       "visits": 3
     },
     "/analytics/": {
-      "pageviews": 28,
+      "pageviews": 31,
       "visits": 3
     },
     "/work": {
-      "pageviews": 76,
-      "visits": 9
+      "pageviews": 85,
+      "visits": 10
     },
     "/work/": {
-      "pageviews": 76,
-      "visits": 9
+      "pageviews": 85,
+      "visits": 10
     },
     "/projects": {
-      "pageviews": 54,
+      "pageviews": 56,
       "visits": 3
     },
     "/projects/": {
-      "pageviews": 54,
+      "pageviews": 56,
       "visits": 3
     },
     "/expertise": {
@@ -55,20 +55,20 @@
       "visits": 2
     },
     "/blog/why-flow-matching-works": {
-      "pageviews": 14,
-      "visits": 2
+      "pageviews": 15,
+      "visits": 3
     },
     "/blog/why-flow-matching-works/": {
-      "pageviews": 14,
-      "visits": 2
+      "pageviews": 15,
+      "visits": 3
     },
     "/blog": {
-      "pageviews": 58,
-      "visits": 3
+      "pageviews": 66,
+      "visits": 5
     },
     "/blog/": {
-      "pageviews": 58,
-      "visits": 3
+      "pageviews": 66,
+      "visits": 5
     },
     "/blog/memory-centric-robot-system": {
       "pageviews": 2,
@@ -135,20 +135,20 @@
       "visits": 0
     },
     "/research/research/action-sampling-frequency-bias": {
-      "pageviews": 11,
-      "visits": 4
+      "pageviews": 12,
+      "visits": 5
     },
     "/research/research/action-sampling-frequency-bias/": {
-      "pageviews": 11,
-      "visits": 4
+      "pageviews": 12,
+      "visits": 5
     },
     "/research/topics/llm-agent-training/reviews/sft-rl-co-training": {
-      "pageviews": 8,
-      "visits": 3
+      "pageviews": 10,
+      "visits": 5
     },
     "/research/topics/llm-agent-training/reviews/sft-rl-co-training/": {
-      "pageviews": 8,
-      "visits": 3
+      "pageviews": 10,
+      "visits": 5
     },
     "/research/topics/pretraining/reviews/pretraining-engineering-roadmap": {
       "pageviews": 7,
@@ -351,19 +351,19 @@
       "visits": 1
     },
     "/knowledge": {
-      "pageviews": 50,
+      "pageviews": 55,
       "visits": 1
     },
     "/knowledge/": {
-      "pageviews": 50,
+      "pageviews": 55,
       "visits": 1
     },
     "/outputs": {
-      "pageviews": 16,
+      "pageviews": 23,
       "visits": 0
     },
     "/outputs/": {
-      "pageviews": 16,
+      "pageviews": 23,
       "visits": 0
     },
     "/research/topics/pretraining": {
@@ -1803,6 +1803,102 @@
           "visits": 1
         },
         "/blog/": {
+          "pageviews": 1,
+          "visits": 1
+        }
+      }
+    },
+    {
+      "id": "20261129",
+      "fetchedAt": "2026-11-29T22:20:38.728Z",
+      "since": "2026-11-22T16:00:00Z",
+      "until": "2026-11-29T16:00:00Z",
+      "site": {
+        "pageviews": 91,
+        "visits": 37
+      },
+      "paths": {
+        "/": {
+          "pageviews": 42,
+          "visits": 30
+        },
+        "/publications": {
+          "pageviews": 11,
+          "visits": 0
+        },
+        "/publications/": {
+          "pageviews": 11,
+          "visits": 0
+        },
+        "/work": {
+          "pageviews": 9,
+          "visits": 1
+        },
+        "/work/": {
+          "pageviews": 9,
+          "visits": 1
+        },
+        "/blog": {
+          "pageviews": 8,
+          "visits": 2
+        },
+        "/blog/": {
+          "pageviews": 8,
+          "visits": 2
+        },
+        "/outputs": {
+          "pageviews": 7,
+          "visits": 0
+        },
+        "/outputs/": {
+          "pageviews": 7,
+          "visits": 0
+        },
+        "/knowledge": {
+          "pageviews": 5,
+          "visits": 0
+        },
+        "/knowledge/": {
+          "pageviews": 5,
+          "visits": 0
+        },
+        "/analytics": {
+          "pageviews": 3,
+          "visits": 0
+        },
+        "/analytics/": {
+          "pageviews": 3,
+          "visits": 0
+        },
+        "/projects": {
+          "pageviews": 2,
+          "visits": 0
+        },
+        "/projects/": {
+          "pageviews": 2,
+          "visits": 0
+        },
+        "/research/topics/llm-agent-training/reviews/sft-rl-co-training": {
+          "pageviews": 2,
+          "visits": 2
+        },
+        "/research/topics/llm-agent-training/reviews/sft-rl-co-training/": {
+          "pageviews": 2,
+          "visits": 2
+        },
+        "/research/research/action-sampling-frequency-bias": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/research/action-sampling-frequency-bias/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/blog/why-flow-matching-works": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/blog/why-flow-matching-works/": {
           "pageviews": 1,
           "visits": 1
         }
