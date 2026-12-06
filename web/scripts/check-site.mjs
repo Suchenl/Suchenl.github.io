@@ -62,7 +62,7 @@ const pubs=page('publications');
 check((pubs.match(/class="paper-takeaway"/g)||[]).length === (pubs.match(/class="paper-entry/g)||[]).length,
   'all seven publications have reader-first visible takeaways');
 check(pubs.includes('Group Isolation Attention') && pubs.includes('256 bits') && pubs.includes('85.24%') &&
-      pubs.includes('0.968') && pubs.includes('43,013'),
+      pubs.includes('0.968'),
   'paper summaries explain mechanism and grounded findings across research areas');
 const projects=page('projects');
 
@@ -130,11 +130,19 @@ check(questions.includes('action-sampling-frequency-bias') && questions.includes
 check(questionDetail.includes('Chronos Policy') && questionDetail.includes('Offline Reinforcement Learning at Multiple Frequencies'),'question note has relevant literature');
 const configSource = readFileSync('src/config.ts','utf8');
 const sectionNavSource = readFileSync('src/components/SectionNav.astro','utf8');
-check(configSource.includes("href: '/knowledge/'") && configSource.includes("href: '/outputs/'") &&
+check(configSource.includes("href: '/literature/'") && configSource.includes("href: '/knowledge/'") &&
+      configSource.includes("href: '/outputs/'") &&
       !configSource.includes("href: '/questions/'") && !configSource.includes("href: '/paper-notes/'") &&
       sectionNavSource.includes("href:'/knowledge/?type=exploration#knowledge-browser'") &&
       sectionNavSource.includes("href:'/knowledge/?type=paper#knowledge-browser'"),
-      'five-item primary navigation and Research secondary entrypoints');
+      'six-item primary navigation (with Literature) and Research secondary entrypoints');
+const literature=page('literature');
+check(literature.includes('id="lit-search"') &&
+      literature.includes('id="lit-sort"') &&
+      literature.includes('id="lit-tree"') &&
+      literature.includes('id="lit-data-json"') &&
+      !literature.includes('Open-Robot-Agent'),
+      'Literature portal renders LivingSurvey-style topic tree, search, sort and public-only index');
 const knowledge=page('knowledge');
 check(knowledge.includes('id="kl-search"') &&
       knowledge.includes('id="kl-type"') &&

@@ -56,6 +56,7 @@ export const FEATURES = {
 
 export const NAV: { zh: string; en: string; href: string }[] = [
   { zh: '首页', en: 'Home', href: '/' },
+  { zh: '文献库', en: 'Literature', href: '/literature/' },
   { zh: '知识', en: 'Knowledge', href: '/knowledge/' },
   { zh: '产出', en: 'Outputs', href: '/outputs/' },
   { zh: '博客', en: 'Blog', href: '/blog/' },

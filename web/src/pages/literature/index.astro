@@ -1,0 +1,628 @@
+---
+import Base from '../../layouts/Base.astro';
+import literatureIndex from '../../data/literature/index.json';
+import '../../styles/literature.css';
+
+interface Paper {
+  id: string;
+  arxiv_id?: string;
+  doi?: string | null;
+  title: string;
+  authors?: string[];
+  affiliations?: string[];
+  published?: string;
+  venue?: string;
+  categories?: string[];
+  abstract?: string;
+  abstract_zh?: string;
+  tldr_zh?: string;
+  why_zh?: string;
+  abs_url?: string;
+  pdf_url?: string;
+  github_repo?: string | null;
+  github_stars?: number;
+  hf_repo?: string | null;
+  hf_likes?: number;
+  openreview_url?: string | null;
+  openreview_average?: number | null;
+  citation_count?: number;
+  citations_per_year?: number;
+  importance_score?: number;
+  tags?: string[];
+  note_href?: string | null;
+}
+
+const topicModules = import.meta.glob('../../data/literature/topics/*/*.json', { eager: true });
+
+interface LoadedPaper extends Paper {
+  _domain: string;
+  _topic: string;
+  _topicZh: string;
+  _topicEn: string;
+}
+
+const allPapers: LoadedPaper[] = [];
+const dedupIds = new Set<string>();
+let withCodeCount = 0;
+let withVenueCount = 0;
+
+for (const dom of literatureIndex.domains) {
+  for (const topic of dom.topics) {
+    const key = `../../data/literature/topics/${dom.id}/${topic.id}.json`;
+    const mod = topicModules[key] as { default?: Paper[] } | undefined;
+    const list: Paper[] = Array.isArray(mod?.default) ? mod.default : [];
+    for (const p of list) {
+      allPapers.push({
+        ...p,
+        _domain: dom.id,
+        _topic: topic.id,
+        _topicZh: topic.title_zh,
+        _topicEn: topic.title_en,
+      });
+      const dk = (p.doi || p.arxiv_id || p.title || '').toLowerCase();
+      if (!dedupIds.has(dk)) {
+        dedupIds.add(dk);
+        if (p.github_repo) withCodeCount++;
+        if (p.venue) withVenueCount++;
+      }
+    }
+  }
+}
+
+const totalTopics = literatureIndex.domains.reduce((acc, d) => acc + d.topics.length, 0);
+const totalUniquePapers = dedupIds.size;
+
+const payload = {
+  index: literatureIndex,
+  papers: allPapers,
+};
+const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
+---
+
+<Base
+  title="文献库"
+  description="跨领域公开论文雷达与文献索引：按研究主题浏览，支持热度排序、顶会/开源/OpenReview 筛选、中英摘要与一键复制 BibTeX。"
+>
+  <div class="lit-page" id="lit-page">
+    <header class="lit-hero">
+      <div class="lit-eyebrow">
+        <span class="lit-eyebrow-dot"></span>
+        <span>LITERATURE RADAR / LIVING INDEX</span>
+      </div>
+      <h1>
+        <span data-l="zh">文献库</span>
+        <span data-l="en">Literature Library</span>
+      </h1>
+      <p class="lit-lead">
+        <span data-l="zh">
+          按研究方向持续精选、值得反复回看的核心论文索引。宁缺毋滥，聚焦高价值工作、热度信号与 BibTeX 复用；深度精读笔记与专题体系见「<a href="/knowledge/">知识库</a>」。
+        </span>
+        <span data-l="en">
+          A curated living index of high-signal papers across research topics, with CIS heat ranking, venue/code/OpenReview badges, and one-click BibTeX. For deep paper notes and structured guides, visit <a href="/knowledge/">Knowledge</a>.
+        </span>
+      </p>
+      <div class="lit-hero-stats">
+        <span><strong>{literatureIndex.domains.length}</strong><span data-l="zh">领域</span><span data-l="en">domains</span></span>
+        <i class="lit-stat-sep" aria-hidden="true"></i>
+        <span><strong>{totalTopics}</strong><span data-l="zh">主题</span><span data-l="en">topics</span></span>
+        <i class="lit-stat-sep" aria-hidden="true"></i>
+        <span><strong>{totalUniquePapers}</strong><span data-l="zh">篇论文</span><span data-l="en">papers</span></span>
+        <i class="lit-stat-sep" aria-hidden="true"></i>
+        <span><strong>{withCodeCount}</strong><span data-l="zh">含开源代码</span><span data-l="en">with code</span></span>
+        <i class="lit-stat-sep" aria-hidden="true"></i>
+        <span><strong>{withVenueCount}</strong><span data-l="zh">已标注顶会/期刊</span><span data-l="en">venue-tagged</span></span>
+        {literatureIndex.updated_at && (
+          <>
+            <i class="lit-stat-sep" aria-hidden="true"></i>
+            <span><span data-l="zh">更新于 </span><span data-l="en">Updated </span>{literatureIndex.updated_at}</span>
+          </>
+        )}
+      </div>
+    </header>
+
+    <section class="lit-workspace" aria-label="文献浏览器">
+      <div class="lit-shell">
+        <aside class="lit-sidebar" aria-label="研究主题导航">
+          <div class="lit-sidebar-head">
+            <span><span data-l="zh">主题目录</span><span data-l="en">Topics</span></span>
+            <small>{totalTopics} TOPICS</small>
+          </div>
+          <div class="lit-tree" id="lit-tree">
+            <button type="button" class="lit-tree-all is-active" data-lit-scope="all">
+              <span><span data-l="zh">全部文献</span><span data-l="en">All Papers</span></span>
+              <span class="lit-count-pill">{totalUniquePapers}</span>
+            </button>
+
+            {literatureIndex.domains.map((dom) => {
+              const domCount = dom.topics.reduce((s, t) => s + t.paper_count, 0);
+              return (
+                <details class="lit-domain-group" open>
+                  <summary>
+                    <span class="lit-chevron" aria-hidden="true">›</span>
+                    <span class="lit-domain-name">
+                      <span data-l="zh">{dom.name_zh}</span>
+                      <span data-l="en">{dom.name_en}</span>
+                    </span>
+                    <span class="lit-count-pill">{domCount}</span>
+                  </summary>
+                  <div class="lit-topic-list">
+                    {dom.topics.map((t) => (
+                      <button
+                        type="button"
+                        class="lit-topic-btn"
+                        data-lit-scope={`topic:${dom.id}/${t.id}`}
+                      >
+                        <span class="lit-topic-btn-title">
+                          <span data-l="zh">{t.title_zh}</span>
+                          <span data-l="en">{t.title_en}</span>
+                        </span>
+                        <span class="lit-count-pill">{t.paper_count}</span>
+                      </button>
+                    ))}
+                  </div>
+                </details>
+              );
+            })}
+          </div>
+
+          <div class="lit-sidebar-foot">
+            <span data-l="zh">这里只收录公开论文元信息与检索索引，便于跨项目复用。想看结构化精读笔记与推导：</span>
+            <span data-l="en">Public metadata index for cross-project reuse. For structured deep dives:</span>
+            <a href="/knowledge/"><span data-l="zh">前往知识库 →</span><span data-l="en">Open Knowledge Library →</span></a>
+          </div>
+        </aside>
+
+        <div class="lit-main">
+          <div class="lit-topic-banner" id="lit-topic-banner" hidden>
+            <div class="lit-topic-banner-top">
+              <h2 id="lit-banner-title"></h2>
+              <span class="lit-summary-meta" id="lit-banner-updated"></span>
+            </div>
+            <p id="lit-banner-desc"></p>
+            <div class="lit-heat-strip" id="lit-banner-heat" hidden></div>
+          </div>
+
+          <div class="lit-toolbar">
+            <label class="lit-search">
+              <span aria-hidden="true">⌕</span>
+              <input
+                id="lit-search"
+                type="search"
+                placeholder="搜索标题、作者、机构、顶会、摘要或 arXiv ID..."
+                aria-label="搜索文献"
+              />
+              <kbd>/</kbd>
+            </label>
+
+            <label class="lit-select-wrap">
+              <span><span data-l="zh">排序</span><span data-l="en">Sort</span></span>
+              <select id="lit-sort" aria-label="排序方式">
+                <option value="cis">综合热度 (CIS)</option>
+                <option value="date">最新发表</option>
+                <option value="citations">引用数</option>
+                <option value="velocity">引用速度 (/yr)</option>
+                <option value="stars">GitHub Stars</option>
+                <option value="openreview">OpenReview 评分</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="lit-filters">
+            <div class="lit-chips" role="group" aria-label="快捷筛选">
+              <button type="button" class="lit-chip" data-lit-filter="venue">
+                <span data-l="zh">仅顶会/期刊</span><span data-l="en">Venue</span>
+              </button>
+              <button type="button" class="lit-chip" data-lit-filter="code">
+                <span data-l="zh">有代码</span><span data-l="en">Code</span>
+              </button>
+              <button type="button" class="lit-chip" data-lit-filter="openreview">
+                <span>OpenReview</span>
+              </button>
+              <button type="button" class="lit-chip" data-lit-filter="note">
+                <span data-l="zh">有精读笔记</span><span data-l="en">Deep Note</span>
+              </button>
+              <button type="button" class="lit-chip is-active" id="lit-abs-lang-btn">
+                <span data-l="zh">摘要：优先中文</span><span data-l="en">Abstract: ZH first</span>
+              </button>
+            </div>
+            <span class="lit-summary-meta" id="lit-count-label"></span>
+          </div>
+
+          <div class="lit-list" id="lit-list" aria-live="polite"></div>
+
+          <div class="lit-empty" id="lit-empty" hidden>
+            <p id="lit-empty-msg"><span data-l="zh">没有匹配的文献，试试放宽筛选条件或清空关键词。</span><span data-l="en">No papers match your current filters.</span></p>
+          </div>
+
+          <div class="lit-more-wrap" id="lit-more-wrap" hidden>
+            <button type="button" class="lit-more-btn" id="lit-more-btn">
+              <span data-l="zh">加载更多</span><span data-l="en">Load more</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Slide-over Paper Detail Drawer -->
+  <div class="lit-drawer-backdrop" id="lit-drawer-backdrop" hidden>
+    <aside class="lit-drawer" role="dialog" aria-modal="true" aria-labelledby="lit-drawer-title">
+      <div class="lit-drawer-head">
+        <span id="lit-drawer-kicker">PAPER DETAIL</span>
+        <button type="button" class="lit-drawer-close" id="lit-drawer-close">Esc · 关闭</button>
+      </div>
+      <div class="lit-drawer-body" id="lit-drawer-body"></div>
+    </aside>
+  </div>
+
+  <script id="lit-data-json" type="application/json" set:html={safePayloadJson}></script>
+
+  <script is:inline>
+    (function () {
+      const raw = document.getElementById('lit-data-json')?.textContent || '{}';
+      const data = JSON.parse(raw);
+      const indexData = data.index || { domains: [] };
+      const allPapers = Array.isArray(data.papers) ? data.papers : [];
+
+      const topicMap = new Map();
+      for (const d of indexData.domains || []) {
+        for (const t of d.topics || []) {
+          topicMap.set(`topic:${d.id}/${t.id}`, { ...t, domainZh: d.name_zh, domainEn: d.name_en });
+        }
+      }
+
+      const PAGE_SIZE = 24;
+      const state = {
+        scope: 'all',
+        query: '',
+        sort: 'cis',
+        filters: { venue: false, code: false, openreview: false, note: false },
+        preferZhAbs: true,
+        limit: PAGE_SIZE,
+      };
+
+      const elTree = document.getElementById('lit-tree');
+      const elSearch = document.getElementById('lit-search');
+      const elSort = document.getElementById('lit-sort');
+      const elList = document.getElementById('lit-list');
+      const elEmpty = document.getElementById('lit-empty');
+      const elMoreWrap = document.getElementById('lit-more-wrap');
+      const elMoreBtn = document.getElementById('lit-more-btn');
+      const elCountLabel = document.getElementById('lit-count-label');
+      const elBanner = document.getElementById('lit-topic-banner');
+      const elBannerTitle = document.getElementById('lit-banner-title');
+      const elBannerDesc = document.getElementById('lit-banner-desc');
+      const elBannerUpdated = document.getElementById('lit-banner-updated');
+      const elBannerHeat = document.getElementById('lit-banner-heat');
+      const elAbsLangBtn = document.getElementById('lit-abs-lang-btn');
+      const elBackdrop = document.getElementById('lit-drawer-backdrop');
+      const elDrawerBody = document.getElementById('lit-drawer-body');
+      const elDrawerClose = document.getElementById('lit-drawer-close');
+      const elDrawerKicker = document.getElementById('lit-drawer-kicker');
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function makeBibtex(p) {
+        const firstAuthor = (p.authors && p.authors[0]) ? p.authors[0].split(/\s+/).pop().toLowerCase().replace(/[^a-z0-9]/g, '') : 'paper';
+        const year = (p.published || '').slice(0, 4) || '2026';
+        const firstWord = (p.title || 'work').split(/[^A-Za-z0-9]+/).find(Boolean)?.toLowerCase() || 'work';
+        const key = `${firstAuthor}${year}${firstWord}`;
+        const authors = (p.authors || []).join(' and ');
+        const lines = [
+          `@article{${key},`,
+          `  title={${p.title || ''}},`,
+          `  author={${authors}},`,
+          `  year={${year}},`,
+        ];
+        if (p.venue) lines.push(`  journal={${p.venue}},`);
+        else if (p.arxiv_id) lines.push(`  journal={arXiv preprint arXiv:${p.arxiv_id}},`);
+        if (p.arxiv_id) lines.push(`  eprint={${p.arxiv_id}},`);
+        if (p.doi) lines.push(`  doi={${p.doi}},`);
+        if (p.abs_url) lines.push(`  url={${p.abs_url}},`);
+        lines.push('}');
+        return lines.join('\n');
+      }
+
+      function getFiltered() {
+        let items = allPapers;
+        if (state.scope.startsWith('topic:')) {
+          const target = state.scope.slice(6);
+          items = items.filter((p) => `${p._domain}/${p._topic}` === target);
+        } else {
+          // Deduplicate when viewing All Papers
+          const seen = new Set();
+          items = items.filter((p) => {
+            const k = (p.doi || p.arxiv_id || p.title || '').toLowerCase();
+            if (seen.has(k)) return false;
+            seen.add(k);
+            return true;
+          });
+        }
+
+        if (state.filters.venue) items = items.filter((p) => Boolean(p.venue));
+        if (state.filters.code) items = items.filter((p) => Boolean(p.github_repo));
+        if (state.filters.openreview) items = items.filter((p) => Boolean(p.openreview_url || p.openreview_average != null));
+        if (state.filters.note) items = items.filter((p) => Boolean(p.note_href));
+
+        const q = state.query.trim().toLowerCase();
+        if (q) {
+          const terms = q.split(/\s+/).filter(Boolean);
+          items = items.filter((p) => {
+            const hay = [
+              p.title, p.arxiv_id, p.venue, p.abstract, p.abstract_zh, p.tldr_zh,
+              (p.authors || []).join(' '), (p.affiliations || []).join(' '),
+              (p.tags || []).join(' '), p._topicZh, p._topicEn,
+            ].join(' ').toLowerCase();
+            return terms.every((t) => hay.includes(t));
+          });
+        }
+
+        const sorted = items.slice();
+        sorted.sort((a, b) => {
+          if (state.sort === 'date') return (b.published || '').localeCompare(a.published || '');
+          if (state.sort === 'citations') return (b.citation_count || 0) - (a.citation_count || 0);
+          if (state.sort === 'velocity') return (b.citations_per_year || 0) - (a.citations_per_year || 0);
+          if (state.sort === 'stars') return (b.github_stars || 0) - (a.github_stars || 0);
+          if (state.sort === 'openreview') return (b.openreview_average ?? -1) - (a.openreview_average ?? -1);
+          return (b.importance_score || 0) - (a.importance_score || 0) || (b.published || '').localeCompare(a.published || '');
+        });
+        return sorted;
+      }
+
+      function renderBanner() {
+        if (!state.scope.startsWith('topic:')) {
+          elBanner.hidden = true;
+          return;
+        }
+        const meta = topicMap.get(state.scope);
+        if (!meta) {
+          elBanner.hidden = true;
+          return;
+        }
+        const isEn = document.documentElement.getAttribute('data-lang') === 'en';
+        elBanner.hidden = false;
+        elBannerTitle.textContent = isEn ? meta.title_en : meta.title_zh;
+        elBannerDesc.textContent = (isEn ? meta.desc_en : meta.desc_zh) || meta.desc_zh || meta.desc_en || '';
+        elBannerUpdated.textContent = meta.updated_at ? `Updated ${meta.updated_at}` : '';
+        if (meta.heat && meta.heat.heat_level_zh) {
+          elBannerHeat.hidden = false;
+          elBannerHeat.innerHTML =
+            `<span class="lit-badge lit-badge-cis-hot">🔥 ${esc(isEn ? meta.heat.heat_level_en : meta.heat.heat_level_zh)}</span>` +
+            `<span class="lit-badge lit-badge-date">3m: ${esc(meta.heat.last_3m)}</span>` +
+            `<span class="lit-badge lit-badge-date">6m: ${esc(meta.heat.last_6m)} (${esc(meta.heat.growth_6m_ratio)}x)</span>` +
+            `<span class="lit-badge lit-badge-date">12m: ${esc(meta.heat.last_12m)}</span>`;
+        } else {
+          elBannerHeat.hidden = true;
+        }
+      }
+
+      let currentItems = [];
+
+      function renderList() {
+        renderBanner();
+        currentItems = getFiltered();
+        const visible = currentItems.slice(0, state.limit);
+        elCountLabel.textContent = `${currentItems.length} 篇`;
+        elEmpty.hidden = currentItems.length > 0;
+        const emptyMsg = document.getElementById('lit-empty-msg');
+        if (emptyMsg) {
+          emptyMsg.innerHTML = allPapers.length === 0
+            ? '<span data-l="zh">精选文献库已就绪，将随日常研究逐批收录真正值得反复回看的代表工作。也可以先浏览「<a href="/knowledge/">知识库</a>」里的精读笔记。</span><span data-l="en">Curated literature library is ready. High-signal papers will be added selectively over time. Meanwhile, explore <a href="/knowledge/">Knowledge</a>.</span>'
+            : '<span data-l="zh">没有匹配的文献，试试放宽筛选条件或清空关键词。</span><span data-l="en">No papers match your current filters.</span>';
+        }
+        elMoreWrap.hidden = currentItems.length <= state.limit;
+
+        elList.innerHTML = visible.map((p, idx) => {
+          const cis = Number(p.importance_score || 0);
+          const cisClass = cis >= 5.0 ? 'lit-badge-cis-hot' : 'lit-badge-cis';
+          const authors = (p.authors || []).slice(0, 5).join(', ') + ((p.authors || []).length > 5 ? ' et al.' : '');
+          const affs = (p.affiliations || []).slice(0, 2).join(' · ');
+          const whyText = p.why_zh || p.tldr_zh || '';
+          const absText = state.preferZhAbs
+            ? (p.abstract_zh || p.abstract || '')
+            : (p.abstract || p.abstract_zh || '');
+
+          const badges = [];
+          if (p.published) badges.push(`<span class="lit-badge lit-badge-date">${esc(p.published)}</span>`);
+          if (p.venue) badges.push(`<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>`);
+          if (cis > 0) badges.push(`<span class="lit-badge ${cisClass}">CIS ${cis.toFixed(2)}</span>`);
+          if (p.citation_count > 0) {
+            const vel = p.citations_per_year > 0 ? ` · ${p.citations_per_year}/yr` : '';
+            badges.push(`<span class="lit-badge lit-badge-cite">Cite ${p.citation_count}${vel}</span>`);
+          }
+          if (p.github_stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${p.github_stars}</span>`);
+          else if (p.github_repo) badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
+          if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
+          if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
+
+          const links = [];
+          links.push(`<button type="button" class="lit-act-btn lit-act-primary" data-open-idx="${idx}">详情与 BibTeX</button>`);
+          if (p.abs_url) links.push(`<a class="lit-act-link" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv ↗</a>`);
+          if (p.pdf_url) links.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
+          if (p.github_repo) links.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub ↗</a>`);
+          if (p.openreview_url) links.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
+          links.push(`<button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button>`);
+
+          return `<article class="lit-card">
+            <div class="lit-card-meta">${badges.join('')}</div>
+            <h3 class="lit-card-title"><button type="button" data-open-idx="${idx}">${esc(p.title)}</button></h3>
+            <p class="lit-card-authors">${esc(authors)}${affs ? ` · <span class="lit-card-aff">${esc(affs)}</span>` : ''}</p>
+            ${whyText ? `<div class="lit-card-why">${esc(whyText)}</div>` : ''}
+            ${absText ? `<p class="lit-card-abs">${esc(absText)}</p>` : ''}
+            <div class="lit-card-actions">${links.join('')}</div>
+          </article>`;
+        }).join('');
+      }
+
+      function openDrawer(p) {
+        const bib = makeBibtex(p);
+        elDrawerKicker.textContent = p.arxiv_id ? `ARXIV:${p.arxiv_id}` : (p.doi || 'PAPER DETAIL');
+        const extLinks = [];
+        if (p.abs_url) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv / 页面 ↗</a>`);
+        if (p.pdf_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
+        if (p.github_repo) extLinks.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub (${esc(p.github_repo)}) ↗</a>`);
+        if (p.openreview_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
+        if (p.note_href) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.note_href)}">阅读站内精读笔记 →</a>`);
+
+        elDrawerBody.innerHTML = `
+          <h2 id="lit-drawer-title">${esc(p.title)}</h2>
+          <div class="lit-card-meta">
+            ${p.published ? `<span class="lit-badge lit-badge-date">${esc(p.published)}</span>` : ''}
+            ${p.venue ? `<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>` : ''}
+            <span class="lit-badge lit-badge-date">${esc(p._topicZh)}</span>
+          </div>
+          <div class="lit-drawer-grid">
+            <div class="lit-metric-box"><small>CIS 热度</small><strong>${Number(p.importance_score || 0).toFixed(2)}</strong></div>
+            <div class="lit-metric-box"><small>引用 (年均)</small><strong>${p.citation_count || 0}${p.citations_per_year ? ` (${p.citations_per_year}/y)` : ''}</strong></div>
+            <div class="lit-metric-box"><small>GitHub Stars</small><strong>${p.github_stars > 0 ? '★ ' + p.github_stars : '—'}</strong></div>
+            <div class="lit-metric-box"><small>OpenReview</small><strong>${p.openreview_average != null ? Number(p.openreview_average).toFixed(2) : '—'}</strong></div>
+          </div>
+          <div class="lit-card-actions">${extLinks.join('')}</div>
+          <div class="lit-drawer-sec">
+            <h3>作者与机构</h3>
+            <p>${esc((p.authors || []).join(', ') || '—')}${p.affiliations && p.affiliations.length ? `<br/><strong>机构：</strong>${esc(p.affiliations.join(' · '))}` : ''}</p>
+          </div>
+          ${p.why_zh ? `<div class="lit-drawer-sec"><h3>为什么值得看</h3><p>${esc(p.why_zh)}</p></div>` : ''}
+          ${p.tldr_zh ? `<div class="lit-drawer-sec"><h3>一句话要点</h3><p>${esc(p.tldr_zh)}</p></div>` : ''}
+          ${p.abstract_zh ? `<div class="lit-drawer-sec"><h3>中文摘要</h3><p>${esc(p.abstract_zh)}</p></div>` : ''}
+          ${p.abstract ? `<div class="lit-drawer-sec"><h3>Abstract</h3><p>${esc(p.abstract)}</p></div>` : ''}
+          <div class="lit-drawer-sec">
+            <h3>BibTeX <button type="button" class="lit-act-btn" id="lit-drawer-copy-bib" style="margin-left:auto">复制</button></h3>
+            <pre class="lit-bib-pre"><code>${esc(bib)}</code></pre>
+          </div>
+        `;
+        elBackdrop.hidden = false;
+        document.body.style.overflow = 'hidden';
+
+        document.getElementById('lit-drawer-copy-bib')?.addEventListener('click', (e) => {
+          navigator.clipboard?.writeText(bib);
+          e.target.textContent = '已复制 ✓';
+          setTimeout(() => { e.target.textContent = '复制'; }, 1500);
+        });
+      }
+
+      function closeDrawer() {
+        elBackdrop.hidden = true;
+        document.body.style.overflow = '';
+      }
+
+      function syncUrl() {
+        const u = new URL(window.location.href);
+        if (state.scope !== 'all') u.searchParams.set('scope', state.scope);
+        else u.searchParams.delete('scope');
+        if (state.query) u.searchParams.set('q', state.query);
+        else u.searchParams.delete('q');
+        if (state.sort !== 'cis') u.searchParams.set('sort', state.sort);
+        else u.searchParams.delete('sort');
+        history.replaceState(null, '', u.toString());
+      }
+
+      // Restore URL params
+      const initParams = new URLSearchParams(window.location.search);
+      if (initParams.get('scope') && (initParams.get('scope') === 'all' || topicMap.has(initParams.get('scope')))) {
+        state.scope = initParams.get('scope');
+      }
+      if (initParams.get('q')) {
+        state.query = initParams.get('q');
+        elSearch.value = state.query;
+      }
+      if (initParams.get('sort')) {
+        state.sort = initParams.get('sort');
+        elSort.value = state.sort;
+      }
+
+      function updateActiveScopeBtn() {
+        elTree.querySelectorAll('[data-lit-scope]').forEach((btn) => {
+          btn.classList.toggle('is-active', btn.getAttribute('data-lit-scope') === state.scope);
+        });
+      }
+
+      elTree.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-lit-scope]');
+        if (!btn) return;
+        state.scope = btn.getAttribute('data-lit-scope');
+        state.limit = PAGE_SIZE;
+        updateActiveScopeBtn();
+        syncUrl();
+        renderList();
+      });
+
+      elSearch.addEventListener('input', () => {
+        state.query = elSearch.value;
+        state.limit = PAGE_SIZE;
+        syncUrl();
+        renderList();
+      });
+
+      elSort.addEventListener('change', () => {
+        state.sort = elSort.value;
+        syncUrl();
+        renderList();
+      });
+
+      document.querySelectorAll('[data-lit-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const k = btn.getAttribute('data-lit-filter');
+          state.filters[k] = !state.filters[k];
+          btn.classList.toggle('is-active', state.filters[k]);
+          state.limit = PAGE_SIZE;
+          renderList();
+        });
+      });
+
+      elAbsLangBtn.addEventListener('click', () => {
+        state.preferZhAbs = !state.preferZhAbs;
+        elAbsLangBtn.classList.toggle('is-active', state.preferZhAbs);
+        elAbsLangBtn.innerHTML = state.preferZhAbs
+          ? '<span data-l="zh">摘要：优先中文</span><span data-l="en">Abstract: ZH first</span>'
+          : '<span data-l="zh">摘要：English</span><span data-l="en">Abstract: English</span>';
+        renderList();
+      });
+
+      elMoreBtn.addEventListener('click', () => {
+        state.limit += PAGE_SIZE;
+        renderList();
+      });
+
+      elList.addEventListener('click', (e) => {
+        const openBtn = e.target.closest('[data-open-idx]');
+        if (openBtn) {
+          const p = currentItems[Number(openBtn.getAttribute('data-open-idx'))];
+          if (p) openDrawer(p);
+          return;
+        }
+        const bibBtn = e.target.closest('[data-copy-bib]');
+        if (bibBtn) {
+          const p = currentItems[Number(bibBtn.getAttribute('data-copy-bib'))];
+          if (p) {
+            navigator.clipboard?.writeText(makeBibtex(p));
+            bibBtn.textContent = '已复制 ✓';
+            setTimeout(() => { bibBtn.textContent = '复制 BibTeX'; }, 1500);
+          }
+        }
+      });
+
+      elDrawerClose.addEventListener('click', closeDrawer);
+      elBackdrop.addEventListener('click', (e) => {
+        if (e.target === elBackdrop) closeDrawer();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !elBackdrop.hidden) closeDrawer();
+        if (e.key === '/' && document.activeElement !== elSearch && elBackdrop.hidden) {
+          e.preventDefault();
+          elSearch.focus();
+        }
+      });
+
+      updateActiveScopeBtn();
+      renderList();
+    })();
+  </script>
+</Base>
