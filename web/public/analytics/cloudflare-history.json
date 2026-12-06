@@ -4,47 +4,47 @@
   "timezone": "Asia/Shanghai",
   "accumulateSince": "2026-08-13T00:00:00+08:00",
   "accumulateSinceLabel": "2026-08-13",
-  "updatedAt": "2026-11-29T22:20:38.730Z",
+  "updatedAt": "2026-12-06T22:31:20.497Z",
   "site": {
-    "pageviews": 1438,
-    "visits": 493
+    "pageviews": 1541,
+    "visits": 542
   },
   "paths": {
     "/": {
-      "pageviews": 514,
-      "visits": 389
+      "pageviews": 568,
+      "visits": 429
     },
     "/publications": {
-      "pageviews": 124,
+      "pageviews": 126,
       "visits": 13
     },
     "/publications/": {
-      "pageviews": 124,
+      "pageviews": 126,
       "visits": 13
     },
     "/analytics": {
-      "pageviews": 31,
+      "pageviews": 32,
       "visits": 3
     },
     "/analytics/": {
-      "pageviews": 31,
+      "pageviews": 32,
       "visits": 3
     },
     "/work": {
-      "pageviews": 85,
+      "pageviews": 92,
       "visits": 10
     },
     "/work/": {
-      "pageviews": 85,
+      "pageviews": 92,
       "visits": 10
     },
     "/projects": {
-      "pageviews": 56,
-      "visits": 3
+      "pageviews": 57,
+      "visits": 4
     },
     "/projects/": {
-      "pageviews": 56,
-      "visits": 3
+      "pageviews": 57,
+      "visits": 4
     },
     "/expertise": {
       "pageviews": 32,
@@ -63,11 +63,11 @@
       "visits": 3
     },
     "/blog": {
-      "pageviews": 66,
+      "pageviews": 71,
       "visits": 5
     },
     "/blog/": {
-      "pageviews": 66,
+      "pageviews": 71,
       "visits": 5
     },
     "/blog/memory-centric-robot-system": {
@@ -87,11 +87,11 @@
       "visits": 1
     },
     "/blog/iclr-2027-submissions": {
-      "pageviews": 9,
+      "pageviews": 10,
       "visits": 1
     },
     "/blog/iclr-2027-submissions/": {
-      "pageviews": 9,
+      "pageviews": 10,
       "visits": 1
     },
     "/research": {
@@ -119,12 +119,12 @@
       "visits": 14
     },
     "/research/research/how-models-learn-adaptive-reasoning": {
-      "pageviews": 15,
-      "visits": 0
+      "pageviews": 16,
+      "visits": 1
     },
     "/research/research/how-models-learn-adaptive-reasoning/": {
-      "pageviews": 15,
-      "visits": 0
+      "pageviews": 16,
+      "visits": 1
     },
     "/about": {
       "pageviews": 12,
@@ -151,11 +151,11 @@
       "visits": 5
     },
     "/research/topics/pretraining/reviews/pretraining-engineering-roadmap": {
-      "pageviews": 7,
+      "pageviews": 8,
       "visits": 1
     },
     "/research/topics/pretraining/reviews/pretraining-engineering-roadmap/": {
-      "pageviews": 7,
+      "pageviews": 8,
       "visits": 1
     },
     "/research/research/do-tokenizers-preserve-numerical-continuity": {
@@ -191,12 +191,12 @@
       "visits": 3
     },
     "/research/compare": {
-      "pageviews": 3,
-      "visits": 0
+      "pageviews": 4,
+      "visits": 1
     },
     "/research/compare/": {
-      "pageviews": 3,
-      "visits": 0
+      "pageviews": 4,
+      "visits": 1
     },
     "/research/research/robot-trajectory-reward": {
       "pageviews": 3,
@@ -327,12 +327,12 @@
       "visits": 4
     },
     "/research/research/opd-forward-reverse-kl-qa": {
-      "pageviews": 3,
-      "visits": 2
+      "pageviews": 6,
+      "visits": 3
     },
     "/research/research/opd-forward-reverse-kl-qa/": {
-      "pageviews": 3,
-      "visits": 2
+      "pageviews": 6,
+      "visits": 3
     },
     "/blog/why-i-study-robotics": {
       "pageviews": 3,
@@ -351,27 +351,27 @@
       "visits": 1
     },
     "/knowledge": {
-      "pageviews": 55,
+      "pageviews": 70,
       "visits": 1
     },
     "/knowledge/": {
-      "pageviews": 55,
+      "pageviews": 70,
       "visits": 1
     },
     "/outputs": {
-      "pageviews": 23,
-      "visits": 0
+      "pageviews": 29,
+      "visits": 1
     },
     "/outputs/": {
-      "pageviews": 23,
-      "visits": 0
+      "pageviews": 29,
+      "visits": 1
     },
     "/research/topics/pretraining": {
-      "pageviews": 2,
+      "pageviews": 3,
       "visits": 0
     },
     "/research/topics/pretraining/": {
-      "pageviews": 2,
+      "pageviews": 3,
       "visits": 0
     },
     "/research/papers/2026/foveavla": {
@@ -403,6 +403,22 @@
       "visits": 1
     },
     "/research/topics/text-retrieval/reviews/lexical-bm25/": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/literature": {
+      "pageviews": 3,
+      "visits": 3
+    },
+    "/literature/": {
+      "pageviews": 3,
+      "visits": 3
+    },
+    "/research/topics/llm-agent-training": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/topics/llm-agent-training/": {
       "pageviews": 1,
       "visits": 1
     }
@@ -1901,6 +1917,142 @@
         "/blog/why-flow-matching-works/": {
           "pageviews": 1,
           "visits": 1
+        }
+      }
+    },
+    {
+      "id": "20261206",
+      "fetchedAt": "2026-12-06T22:31:20.496Z",
+      "since": "2026-11-29T16:00:00Z",
+      "until": "2026-12-06T16:00:00Z",
+      "site": {
+        "pageviews": 103,
+        "visits": 49
+      },
+      "paths": {
+        "/": {
+          "pageviews": 54,
+          "visits": 40
+        },
+        "/knowledge": {
+          "pageviews": 15,
+          "visits": 0
+        },
+        "/knowledge/": {
+          "pageviews": 15,
+          "visits": 0
+        },
+        "/work": {
+          "pageviews": 7,
+          "visits": 0
+        },
+        "/work/": {
+          "pageviews": 7,
+          "visits": 0
+        },
+        "/outputs": {
+          "pageviews": 6,
+          "visits": 1
+        },
+        "/outputs/": {
+          "pageviews": 6,
+          "visits": 1
+        },
+        "/blog": {
+          "pageviews": 5,
+          "visits": 0
+        },
+        "/blog/": {
+          "pageviews": 5,
+          "visits": 0
+        },
+        "/research/research/opd-forward-reverse-kl-qa": {
+          "pageviews": 3,
+          "visits": 1
+        },
+        "/research/research/opd-forward-reverse-kl-qa/": {
+          "pageviews": 3,
+          "visits": 1
+        },
+        "/literature": {
+          "pageviews": 3,
+          "visits": 3
+        },
+        "/literature/": {
+          "pageviews": 3,
+          "visits": 3
+        },
+        "/publications": {
+          "pageviews": 2,
+          "visits": 0
+        },
+        "/publications/": {
+          "pageviews": 2,
+          "visits": 0
+        },
+        "/projects": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/projects/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/topics/llm-agent-training": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/topics/llm-agent-training/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/research/how-models-learn-adaptive-reasoning": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/research/how-models-learn-adaptive-reasoning/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/blog/iclr-2027-submissions": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/blog/iclr-2027-submissions/": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/research/compare": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/compare/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/research/topics/pretraining": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/research/topics/pretraining/": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/research/topics/pretraining/reviews/pretraining-engineering-roadmap": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/research/topics/pretraining/reviews/pretraining-engineering-roadmap/": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/analytics": {
+          "pageviews": 1,
+          "visits": 0
+        },
+        "/analytics/": {
+          "pageviews": 1,
+          "visits": 0
         }
       }
     }
