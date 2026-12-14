@@ -5,24 +5,24 @@
   "accumulateSince": "2026-08-13T00:00:00+08:00",
   "accumulateSinceLabel": "2026-08-13",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T22:31:20.497Z",
-  "snapshotCount": 17,
+  "updatedAt": "2026-12-14T05:58:24.769Z",
+  "snapshotCount": 18,
   "site": {
-    "pageviews": 1541,
-    "visits": 542
+    "pageviews": 1611,
+    "visits": 586
   },
   "paths": {
     "/": {
-      "pageviews": 568,
-      "visits": 429
+      "pageviews": 605,
+      "visits": 462
     },
     "/publications": {
-      "pageviews": 126,
-      "visits": 13
+      "pageviews": 130,
+      "visits": 15
     },
     "/publications/": {
-      "pageviews": 126,
-      "visits": 13
+      "pageviews": 130,
+      "visits": 15
     },
     "/analytics": {
       "pageviews": 32,
@@ -33,12 +33,12 @@
       "visits": 3
     },
     "/work": {
-      "pageviews": 92,
-      "visits": 10
+      "pageviews": 93,
+      "visits": 11
     },
     "/work/": {
-      "pageviews": 92,
-      "visits": 10
+      "pageviews": 93,
+      "visits": 11
     },
     "/projects": {
       "pageviews": 57,
@@ -65,12 +65,12 @@
       "visits": 3
     },
     "/blog": {
-      "pageviews": 71,
-      "visits": 5
+      "pageviews": 72,
+      "visits": 6
     },
     "/blog/": {
-      "pageviews": 71,
-      "visits": 5
+      "pageviews": 72,
+      "visits": 6
     },
     "/blog/memory-centric-robot-system": {
       "pageviews": 2,
@@ -89,20 +89,20 @@
       "visits": 1
     },
     "/blog/iclr-2027-submissions": {
-      "pageviews": 10,
-      "visits": 1
+      "pageviews": 11,
+      "visits": 2
     },
     "/blog/iclr-2027-submissions/": {
-      "pageviews": 10,
-      "visits": 1
+      "pageviews": 11,
+      "visits": 2
     },
     "/research": {
-      "pageviews": 197,
-      "visits": 4
+      "pageviews": 198,
+      "visits": 5
     },
     "/research/": {
-      "pageviews": 197,
-      "visits": 4
+      "pageviews": 198,
+      "visits": 5
     },
     "/questions": {
       "pageviews": 44,
@@ -137,12 +137,12 @@
       "visits": 0
     },
     "/research/research/action-sampling-frequency-bias": {
-      "pageviews": 12,
-      "visits": 5
+      "pageviews": 13,
+      "visits": 6
     },
     "/research/research/action-sampling-frequency-bias/": {
-      "pageviews": 12,
-      "visits": 5
+      "pageviews": 13,
+      "visits": 6
     },
     "/research/topics/llm-agent-training/reviews/sft-rl-co-training": {
       "pageviews": 10,
@@ -161,11 +161,11 @@
       "visits": 1
     },
     "/research/research/do-tokenizers-preserve-numerical-continuity": {
-      "pageviews": 9,
+      "pageviews": 19,
       "visits": 0
     },
     "/research/research/do-tokenizers-preserve-numerical-continuity/": {
-      "pageviews": 9,
+      "pageviews": 19,
       "visits": 0
     },
     "/research/glossary/core": {
@@ -313,12 +313,12 @@
       "visits": 12
     },
     "/paper-notes": {
-      "pageviews": 8,
-      "visits": 0
+      "pageviews": 9,
+      "visits": 1
     },
     "/paper-notes/": {
-      "pageviews": 8,
-      "visits": 0
+      "pageviews": 9,
+      "visits": 1
     },
     "/research/papers/2023/rlpd": {
       "pageviews": 5,
@@ -329,12 +329,12 @@
       "visits": 4
     },
     "/research/research/opd-forward-reverse-kl-qa": {
-      "pageviews": 6,
-      "visits": 3
+      "pageviews": 8,
+      "visits": 5
     },
     "/research/research/opd-forward-reverse-kl-qa/": {
-      "pageviews": 6,
-      "visits": 3
+      "pageviews": 8,
+      "visits": 5
     },
     "/blog/why-i-study-robotics": {
       "pageviews": 3,
@@ -353,12 +353,12 @@
       "visits": 1
     },
     "/knowledge": {
-      "pageviews": 70,
-      "visits": 1
+      "pageviews": 76,
+      "visits": 2
     },
     "/knowledge/": {
-      "pageviews": 70,
-      "visits": 1
+      "pageviews": 76,
+      "visits": 2
     },
     "/outputs": {
       "pageviews": 29,
@@ -409,11 +409,11 @@
       "visits": 1
     },
     "/literature": {
-      "pageviews": 3,
+      "pageviews": 5,
       "visits": 3
     },
     "/literature/": {
-      "pageviews": 3,
+      "pageviews": 5,
       "visits": 3
     },
     "/research/topics/llm-agent-training": {
@@ -423,6 +423,14 @@
     "/research/topics/llm-agent-training/": {
       "pageviews": 1,
       "visits": 1
+    },
+    "/research/papers/2025/qwen3-vl": {
+      "pageviews": 3,
+      "visits": 0
+    },
+    "/research/papers/2025/qwen3-vl/": {
+      "pageviews": 3,
+      "visits": 0
     }
   },
   "historyUrl": "/analytics/cloudflare-history.json"
