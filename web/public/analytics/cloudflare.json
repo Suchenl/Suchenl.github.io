@@ -5,48 +5,48 @@
   "accumulateSince": "2026-08-13T00:00:00+08:00",
   "accumulateSinceLabel": "2026-08-13",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-14T05:58:24.769Z",
-  "snapshotCount": 18,
+  "updatedAt": "2026-12-20T19:41:24.047Z",
+  "snapshotCount": 19,
   "site": {
-    "pageviews": 1611,
-    "visits": 586
+    "pageviews": 1731,
+    "visits": 680
   },
   "paths": {
     "/": {
-      "pageviews": 605,
-      "visits": 462
+      "pageviews": 633,
+      "visits": 483
     },
     "/publications": {
-      "pageviews": 130,
-      "visits": 15
+      "pageviews": 135,
+      "visits": 18
     },
     "/publications/": {
-      "pageviews": 130,
-      "visits": 15
+      "pageviews": 135,
+      "visits": 18
     },
     "/analytics": {
-      "pageviews": 32,
+      "pageviews": 33,
       "visits": 3
     },
     "/analytics/": {
-      "pageviews": 32,
+      "pageviews": 33,
       "visits": 3
     },
     "/work": {
-      "pageviews": 93,
-      "visits": 11
+      "pageviews": 99,
+      "visits": 15
     },
     "/work/": {
-      "pageviews": 93,
-      "visits": 11
+      "pageviews": 99,
+      "visits": 15
     },
     "/projects": {
-      "pageviews": 57,
-      "visits": 4
+      "pageviews": 59,
+      "visits": 6
     },
     "/projects/": {
-      "pageviews": 57,
-      "visits": 4
+      "pageviews": 59,
+      "visits": 6
     },
     "/expertise": {
       "pageviews": 32,
@@ -65,12 +65,12 @@
       "visits": 3
     },
     "/blog": {
-      "pageviews": 72,
-      "visits": 6
+      "pageviews": 74,
+      "visits": 8
     },
     "/blog/": {
-      "pageviews": 72,
-      "visits": 6
+      "pageviews": 74,
+      "visits": 8
     },
     "/blog/memory-centric-robot-system": {
       "pageviews": 2,
@@ -89,28 +89,28 @@
       "visits": 1
     },
     "/blog/iclr-2027-submissions": {
-      "pageviews": 11,
-      "visits": 2
+      "pageviews": 17,
+      "visits": 8
     },
     "/blog/iclr-2027-submissions/": {
-      "pageviews": 11,
-      "visits": 2
+      "pageviews": 17,
+      "visits": 8
     },
     "/research": {
-      "pageviews": 198,
-      "visits": 5
+      "pageviews": 202,
+      "visits": 9
     },
     "/research/": {
-      "pageviews": 198,
-      "visits": 5
+      "pageviews": 202,
+      "visits": 9
     },
     "/questions": {
-      "pageviews": 44,
-      "visits": 2
+      "pageviews": 46,
+      "visits": 4
     },
     "/questions/": {
-      "pageviews": 44,
-      "visits": 2
+      "pageviews": 46,
+      "visits": 4
     },
     "/research/papers/2026/supermimic": {
       "pageviews": 26,
@@ -137,12 +137,12 @@
       "visits": 0
     },
     "/research/research/action-sampling-frequency-bias": {
-      "pageviews": 13,
-      "visits": 6
+      "pageviews": 16,
+      "visits": 8
     },
     "/research/research/action-sampling-frequency-bias/": {
-      "pageviews": 13,
-      "visits": 6
+      "pageviews": 16,
+      "visits": 8
     },
     "/research/topics/llm-agent-training/reviews/sft-rl-co-training": {
       "pageviews": 10,
@@ -161,12 +161,12 @@
       "visits": 1
     },
     "/research/research/do-tokenizers-preserve-numerical-continuity": {
-      "pageviews": 19,
-      "visits": 0
+      "pageviews": 20,
+      "visits": 1
     },
     "/research/research/do-tokenizers-preserve-numerical-continuity/": {
-      "pageviews": 19,
-      "visits": 0
+      "pageviews": 20,
+      "visits": 1
     },
     "/research/glossary/core": {
       "pageviews": 6,
@@ -177,12 +177,12 @@
       "visits": 0
     },
     "/research/topics/agent-reasoning/reviews/cot-tool-use-and-thinking-scheduling": {
-      "pageviews": 5,
-      "visits": 2
+      "pageviews": 6,
+      "visits": 3
     },
     "/research/topics/agent-reasoning/reviews/cot-tool-use-and-thinking-scheduling/": {
-      "pageviews": 5,
-      "visits": 2
+      "pageviews": 6,
+      "visits": 3
     },
     "/blog/can-coding-agents-be-deployable-robot-agents": {
       "pageviews": 7,
@@ -209,12 +209,12 @@
       "visits": 0
     },
     "/research/papers/2026/mimo-mopd2": {
-      "pageviews": 3,
-      "visits": 1
+      "pageviews": 8,
+      "visits": 6
     },
     "/research/papers/2026/mimo-mopd2/": {
-      "pageviews": 3,
-      "visits": 1
+      "pageviews": 8,
+      "visits": 6
     },
     "/research/paths/agent-post-training": {
       "pageviews": 3,
@@ -233,12 +233,12 @@
       "visits": 0
     },
     "/research/papers/2025/deepseek-r1": {
-      "pageviews": 2,
-      "visits": 0
+      "pageviews": 5,
+      "visits": 3
     },
     "/research/papers/2025/deepseek-r1/": {
-      "pageviews": 2,
-      "visits": 0
+      "pageviews": 5,
+      "visits": 3
     },
     "/research/research/how-agent-reasoning-tools-and-state-work": {
       "pageviews": 5,
@@ -265,12 +265,12 @@
       "visits": 0
     },
     "/research/papers/2026/agenttune": {
-      "pageviews": 2,
-      "visits": 0
+      "pageviews": 5,
+      "visits": 3
     },
     "/research/papers/2026/agenttune/": {
-      "pageviews": 2,
-      "visits": 0
+      "pageviews": 5,
+      "visits": 3
     },
     "/research/topics/llm-agent-training/reviews/evidence-map": {
       "pageviews": 1,
@@ -289,12 +289,12 @@
       "visits": 0
     },
     "/research/papers/2026/dypo": {
-      "pageviews": 1,
-      "visits": 0
+      "pageviews": 2,
+      "visits": 1
     },
     "/research/papers/2026/dypo/": {
-      "pageviews": 1,
-      "visits": 0
+      "pageviews": 2,
+      "visits": 1
     },
     "/research/papers/2026/echo-memory": {
       "pageviews": 2,
@@ -305,12 +305,12 @@
       "visits": 0
     },
     "/research/papers/2024/hil-serl": {
-      "pageviews": 14,
-      "visits": 12
+      "pageviews": 15,
+      "visits": 13
     },
     "/research/papers/2024/hil-serl/": {
-      "pageviews": 14,
-      "visits": 12
+      "pageviews": 15,
+      "visits": 13
     },
     "/paper-notes": {
       "pageviews": 9,
@@ -321,12 +321,12 @@
       "visits": 1
     },
     "/research/papers/2023/rlpd": {
-      "pageviews": 5,
-      "visits": 4
+      "pageviews": 7,
+      "visits": 6
     },
     "/research/papers/2023/rlpd/": {
-      "pageviews": 5,
-      "visits": 4
+      "pageviews": 7,
+      "visits": 6
     },
     "/research/research/opd-forward-reverse-kl-qa": {
       "pageviews": 8,
@@ -353,20 +353,20 @@
       "visits": 1
     },
     "/knowledge": {
-      "pageviews": 76,
-      "visits": 2
+      "pageviews": 96,
+      "visits": 13
     },
     "/knowledge/": {
-      "pageviews": 76,
-      "visits": 2
+      "pageviews": 96,
+      "visits": 13
     },
     "/outputs": {
-      "pageviews": 29,
-      "visits": 1
+      "pageviews": 35,
+      "visits": 5
     },
     "/outputs/": {
-      "pageviews": 29,
-      "visits": 1
+      "pageviews": 35,
+      "visits": 5
     },
     "/research/topics/pretraining": {
       "pageviews": 3,
@@ -409,12 +409,12 @@
       "visits": 1
     },
     "/literature": {
-      "pageviews": 5,
-      "visits": 3
+      "pageviews": 8,
+      "visits": 4
     },
     "/literature/": {
-      "pageviews": 5,
-      "visits": 3
+      "pageviews": 8,
+      "visits": 4
     },
     "/research/topics/llm-agent-training": {
       "pageviews": 1,
@@ -431,6 +431,78 @@
     "/research/papers/2025/qwen3-vl/": {
       "pageviews": 3,
       "visits": 0
+    },
+    "/research/topics/depth-perception/reviews/monocular-depth": {
+      "pageviews": 3,
+      "visits": 3
+    },
+    "/research/topics/depth-perception/reviews/monocular-depth/": {
+      "pageviews": 3,
+      "visits": 3
+    },
+    "/research/topics/depth-perception/reviews/depth-acquisition-taxonomy": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/topics/depth-perception/reviews/depth-acquisition-taxonomy/": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/research/how-general-agents-unify-discrete-language-and-continuous-numerical-prediction": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/research/how-general-agents-unify-discrete-language-and-continuous-numerical-prediction/": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/papers/2025/dapo": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/papers/2025/dapo/": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/topics/text-retrieval/reviews/neural-retrieval": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/topics/text-retrieval/reviews/neural-retrieval/": {
+      "pageviews": 2,
+      "visits": 2
+    },
+    "/research/papers/2026/unirl-hunyuan": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2026/unirl-hunyuan/": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2025/qwen3": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2025/qwen3/": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2026/relift": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2026/relift/": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2026/autotool": {
+      "pageviews": 1,
+      "visits": 1
+    },
+    "/research/papers/2026/autotool/": {
+      "pageviews": 1,
+      "visits": 1
     }
   },
   "historyUrl": "/analytics/cloudflare-history.json"
