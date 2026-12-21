@@ -3,8 +3,12 @@ import Base from '../../layouts/Base.astro';
 import SectionNav from '../../components/SectionNav.astro';
 import Bi from '../../components/Bi.astro';
 import Stars from '../../components/Stars.astro';
+import CitationMetrics from '../../components/CitationMetrics.astro';
 import { PUB_GROUPS } from '../../data';
 import { SITE, AUTHOR } from '../../config';
+import { loadCitationSnapshot, matchPaperCitation } from '../../lib/citations';
+
+const citationSnapshot = loadCitationSnapshot();
 
 ---
 
@@ -33,11 +37,14 @@ import { SITE, AUTHOR } from '../../config';
   <p class="page-intro">
     <Bi zh="按研究领域分组。* 表示共同一作。" en="Grouped by research area. * indicates equal contribution." />
   </p>
+  <CitationMetrics snapshot={citationSnapshot} variant="card" />
 
   {PUB_GROUPS.map((group) => (
     <section class="pub-group" aria-label={group.zh}>
       <h2><span data-l="zh">{group.zh}</span><span data-l="en">{group.en}</span></h2>
-      {group.papers.map((paper) => (
+      {group.papers.map((paper) => {
+        const paperCite = matchPaperCitation(paper.titleEn, citationSnapshot);
+        return (
         <article class:list={['paper-entry', 'card', !paper.image && 'paper-no-image']}>
           {paper.image && (
             <div class="paper-image">
@@ -62,7 +69,26 @@ import { SITE, AUTHOR } from '../../config';
             </div>
           )}
           <div class="paper-information">
-            <div class="paper-venue">{paper.venue}</div>
+            <div class="paper-venue-row">
+              <span class="paper-venue">{paper.venue}</span>
+              {paperCite && paperCite.citations > 0 && (
+                paperCite.url ? (
+                  <a class="paper-cite-badge" href={paperCite.url} target="_blank" rel="noopener noreferrer">
+                    <Bi zh={`引用 ${paperCite.citations}`} en={`${paperCite.citations} citations`} />
+                    {typeof paperCite.delta === 'number' && paperCite.delta > 0 && (
+                      <span class="paper-cite-delta">+{paperCite.delta}</span>
+                    )}
+                  </a>
+                ) : (
+                  <span class="paper-cite-badge">
+                    <Bi zh={`引用 ${paperCite.citations}`} en={`${paperCite.citations} citations`} />
+                    {typeof paperCite.delta === 'number' && paperCite.delta > 0 && (
+                      <span class="paper-cite-delta">+{paperCite.delta}</span>
+                    )}
+                  </span>
+                )
+              )}
+            </div>
             <h3>
               <a href={paper.url} target="_blank" rel="noopener noreferrer">
                 <span data-l="zh">{paper.titleZh}</span>
@@ -124,7 +150,8 @@ import { SITE, AUTHOR } from '../../config';
             </div>
           </details>
         </article>
-      ))}
+        );
+      })}
     </section>
   ))}
   <dialog class="image-viewer" aria-label="论文图片大图预览">
@@ -173,7 +200,11 @@ import { SITE, AUTHOR } from '../../config';
   .image-viewer-close {position:absolute;top:4px;right:8px;width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:white;font-size:26px;line-height:1;cursor:pointer;}
   .paper-information {min-width:0;}
   .paper-no-image .paper-information {grid-column:1/-1;}
-  .paper-venue {color:var(--fg-muted);font-size:.74rem;font-weight:760;margin-bottom:.38rem;}
+  .paper-venue-row {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin-bottom:.38rem;}
+  .paper-venue {color:var(--fg-muted);font-size:.74rem;font-weight:760;}
+  .paper-cite-badge {display:inline-flex;align-items:center;gap:.3rem;padding:.08rem .5rem;border:1px solid var(--border);border-radius:999px;background:var(--surface-2);color:var(--fg-muted);font-size:.72rem;font-weight:680;line-height:1.45;font-variant-numeric:tabular-nums;}
+  a.paper-cite-badge:hover {border-color:var(--accent);color:var(--accent-ink);text-decoration:none;}
+  .paper-cite-delta {color:var(--accent-ink);font-weight:760;}
   .paper-information h3 {font-size:1rem;line-height:1.55;margin:0 0 .35rem;overflow-wrap:anywhere;}
   .paper-information h3 a {color:var(--fg);text-decoration:none;}
   .paper-information h3 a:hover {color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;}

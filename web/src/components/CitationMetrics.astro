@@ -1,0 +1,233 @@
+---
+import Bi from './Bi.astro';
+import { AUTHOR } from '../config';
+import {
+  buildSparklinePath,
+  formatSnapshotDate,
+  providerLabel,
+  type CitationSnapshot,
+} from '../lib/citations';
+
+interface Props {
+  snapshot: CitationSnapshot | null;
+  variant?: 'pill' | 'card';
+}
+
+const { snapshot, variant = 'card' } = Astro.props;
+const total = snapshot?.metrics?.citations;
+const hIndex = snapshot?.metrics?.hIndex;
+const i10Index = snapshot?.metrics?.i10Index;
+const delta = snapshot?.period?.citationDelta;
+const updatedAt = snapshot ? formatSnapshotDate(snapshot) : null;
+const sourceInfo = snapshot ? providerLabel(snapshot.source?.provider) : null;
+const profileUrl = snapshot?.source?.profileUrl || AUTHOR.links.googlescholar;
+const sparkPath = snapshot ? buildSparklinePath(snapshot.trend) : null;
+---
+
+{snapshot && typeof total === 'number' && variant === 'pill' && (
+  <a class="cite-pill" href="/publications/" aria-label={`Citations: ${total}`}>
+    <span class="cite-pill-dot" aria-hidden="true"></span>
+    <span class="cite-pill-item">
+      <Bi zh="总引用" en="Citations" />
+      <strong>{total.toLocaleString('en-US')}</strong>
+      {typeof delta === 'number' && delta > 0 && (
+        <span class="cite-delta">+{delta}</span>
+      )}
+    </span>
+    {typeof hIndex === 'number' && (
+      <>
+        <span class="cite-sep" aria-hidden="true">·</span>
+        <span class="cite-pill-item">
+          <span>h-index</span>
+          <strong>{hIndex}</strong>
+        </span>
+      </>
+    )}
+  </a>
+)}
+
+{snapshot && typeof total === 'number' && variant === 'card' && (
+  <aside class="cite-bar card" aria-label="引用统计 / Citation metrics">
+    <div class="cite-stats">
+      <div class="cite-stat">
+        <span class="cite-label"><Bi zh="总引用" en="Citations" /></span>
+        <span class="cite-value-row">
+          <strong class="cite-value">{total.toLocaleString('en-US')}</strong>
+          {typeof delta === 'number' && delta > 0 && (
+            <span class="cite-delta" title="本周期新增 / Recent period delta">+{delta}</span>
+          )}
+        </span>
+      </div>
+      {typeof hIndex === 'number' && (
+        <div class="cite-stat">
+          <span class="cite-label">h-index</span>
+          <strong class="cite-value">{hIndex}</strong>
+        </div>
+      )}
+      {typeof i10Index === 'number' && (
+        <div class="cite-stat">
+          <span class="cite-label">i10-index</span>
+          <strong class="cite-value">{i10Index}</strong>
+        </div>
+      )}
+    </div>
+
+    <div class="cite-meta">
+      {sparkPath && (
+        <svg
+          class="cite-spark"
+          viewBox="0 0 112 28"
+          width="112"
+          height="28"
+          role="img"
+          aria-label="引用趋势 / Citation trend"
+        >
+          <path d={sparkPath} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      )}
+      <div class="cite-meta-text">
+        <a href={profileUrl} target="_blank" rel="noopener noreferrer">
+          {sourceInfo && <Bi zh={sourceInfo.zh} en={sourceInfo.en} />} ↗
+        </a>
+        {updatedAt && (
+          <span class="cite-updated">
+            <Bi zh={`更新于 ${updatedAt}`} en={`Updated ${updatedAt}`} />
+          </span>
+        )}
+      </div>
+    </div>
+  </aside>
+)}
+
+<style>
+  .cite-pill {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0 0 1rem;
+    padding: 0.32rem 0.78rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--fg-muted);
+    font-size: 0.82rem;
+    line-height: 1.4;
+    transition: border-color 0.14s ease, color 0.14s ease;
+  }
+  .cite-pill:hover {
+    border-color: var(--accent);
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .cite-pill-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  .cite-pill-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .cite-pill-item strong {
+    color: var(--fg);
+    font-weight: 760;
+    font-variant-numeric: tabular-nums;
+  }
+  .cite-sep {
+    opacity: 0.45;
+  }
+
+  .cite-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    margin: 0 0 1.6rem;
+    padding: 0.95rem 1.25rem;
+  }
+  .cite-stats {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem 1.8rem;
+  }
+  .cite-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.12rem;
+  }
+  .cite-label {
+    font-size: 0.74rem;
+    font-weight: 680;
+    color: var(--fg-muted);
+    letter-spacing: 0.02em;
+  }
+  .cite-value-row {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.45rem;
+  }
+  .cite-value {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    font-weight: 780;
+    color: var(--fg);
+    font-variant-numeric: tabular-nums;
+  }
+  .cite-delta {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.08rem 0.42rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    font-size: 0.74rem;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+  }
+  .cite-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-left: auto;
+  }
+  .cite-spark {
+    color: var(--accent);
+    opacity: 0.9;
+    flex-shrink: 0;
+  }
+  .cite-meta-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.12rem;
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+  .cite-meta-text a {
+    font-weight: 700;
+    color: var(--accent-ink);
+  }
+  .cite-updated {
+    color: var(--fg-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 640px) {
+    .cite-bar {
+      padding: 0.85rem 1rem;
+    }
+    .cite-meta {
+      margin-left: 0;
+      width: 100%;
+      justify-content: space-between;
+    }
+    .cite-meta-text {
+      align-items: flex-start;
+    }
+  }
+</style>
