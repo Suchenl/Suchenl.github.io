@@ -1,13 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Bi from '../components/Bi.astro';
-import CitationMetrics from '../components/CitationMetrics.astro';
 import { AUTHOR, SITE } from '../config';
 import { NEWS, PUB_GROUPS } from '../data';
-import { loadCitationSnapshot } from '../lib/citations';
 import { getPublicQuestions } from '../lib/public-questions';
-
-const citationSnapshot = loadCitationSnapshot();
 
 const interests = [
   { zh: '生成式 AI（AIGC）', en: 'Generative AI (AIGC)' },
@@ -73,7 +69,6 @@ const socials = [
         <span data-l="zh">📍 {AUTHOR.affiliationZh} · {AUTHOR.locationZh}</span>
         <span data-l="en">📍 {AUTHOR.affiliation} · {AUTHOR.location}</span>
       </p>
-      <CitationMetrics snapshot={citationSnapshot} variant="pill" />
       <div class="cta-row">
         <a class="btn btn-primary" href={`mailto:${AUTHOR.email}`}>
           <Bi zh="✉ 联系我" en="✉ Get in touch" />
