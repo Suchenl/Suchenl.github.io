@@ -1,0 +1,152 @@
+{
+  "schema": "citation.snapshot",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T07:36:37.386Z",
+  "generator": {
+    "name": "CiteBeat",
+    "version": "0.5.0"
+  },
+  "source": {
+    "provider": "combined",
+    "authorId": "x63XNe0AAAAJ|2371084980",
+    "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
+    "fetchedAt": "2026-12-21T07:36:37.378Z",
+    "sources": [
+      "scholar",
+      "semanticscholar"
+    ],
+    "authorIds": {
+      "scholar": "x63XNe0AAAAJ",
+      "semanticscholar": "2371084980"
+    },
+    "profileUrls": {
+      "scholar": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
+      "semanticscholar": "https://www.semanticscholar.org/author/2371084980"
+    }
+  },
+  "metrics": {
+    "citations": 131,
+    "hIndex": 6,
+    "i10Index": 4,
+    "paperCount": 14,
+    "breakdown": {
+      "scholar": 126,
+      "semanticscholar": 39,
+      "shared": 0,
+      "scholarOnly": 83,
+      "semanticscholarOnly": 1,
+      "complete": false
+    }
+  },
+  "period": {
+    "mode": "manual",
+    "startedAt": "2026-12-21T07:36:37.378Z",
+    "citationDelta": 0
+  },
+  "papers": [
+    {
+      "id": "g:x63XNe0AAAAJ:2osOgNQ5qMEC",
+      "title": "DAFFNet: A dual attention feature fusion network for classification of white blood cells",
+      "citations": 28,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A2osOgNQ5qMEC"
+    },
+    {
+      "id": "g:x63XNe0AAAAJ:Tyk-4Ss8FVUC",
+      "title": "Combining hyperspectral imaging techniques with deep learning to aid in early pathological diagnosis of melanoma",
+      "citations": 28,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3ATyk-4Ss8FVUC"
+    },
+    {
+      "id": "g:x63XNe0AAAAJ:qjMakFHDy7sC",
+      "title": "Accurate classification of glomerular diseases by hyperspectral imaging and transformer",
+      "citations": 26,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AqjMakFHDy7sC"
+    },
+    {
+      "id": "s:ab01015c810d7e019d8060aba937980fa9a74c59",
+      "title": "TAG-WM: tamper-aware generative image watermarking via diffusion inversion sensitivity",
+      "citations": 26,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A9yKSN-GCB0IC"
+    },
+    {
+      "id": "s:9d9d209a6bdcd8d45411aa37fb4723e0ead0e24b",
+      "title": "Lamic: Layout-aware multi-image composition via scalability of multimodal diffusion transformer",
+      "citations": 9,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3Ad1gkVwhDpl0C"
+    },
+    {
+      "id": "s:196692f765356fc09b5c7ca1199e953056c623ba",
+      "title": "More memory, better videos? a controlled study of visual memory in long-video generation",
+      "citations": 6,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AIjCSPb-OGe4C"
+    },
+    {
+      "id": "s:b2fee3512cd21c80e4503b16bbf1359a95cc88df",
+      "title": "LiveAct: Towards real-time multi-agent world models with heterogeneous action interfaces",
+      "citations": 6,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AUeHWp8X0CEIC"
+    },
+    {
+      "id": "s:2b57e1982fbe3e995f0edb6ad38820b3164bd0c5",
+      "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://www.semanticscholar.org/paper/2b57e1982fbe3e995f0edb6ad38820b3164bd0c5"
+    },
+    {
+      "id": "s:b8922e7f34a645e41389d5978d5c30a31d9f84fa",
+      "title": "MorphTwin: Enriching Deformable Material Responses from Videos for Morphable and Interactive Physical Twins",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AzYLM7Y9cAGgC"
+    },
+    {
+      "id": "s:10015d0d678c315d3055aff0c0a7a2e12b19db13",
+      "title": "One Policy, Many Styles: Where to Aggregate Preferences for Steerable Humanoid Control?",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://www.semanticscholar.org/paper/10015d0d678c315d3055aff0c0a7a2e12b19db13"
+    },
+    {
+      "id": "s:bef62aa4240932c0d4df9b6c3ea41d15e0648a14",
+      "title": "MTVS-Few: Prototype Alignment with Multi-View Semantic Information for Few-Shot Learning",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://www.semanticscholar.org/paper/bef62aa4240932c0d4df9b6c3ea41d15e0648a14"
+    },
+    {
+      "id": "s:daa3b2bb0eaafb197741fe0c1ce04f1bee5b38d7",
+      "title": "FireFair: Equity-Adjusted Multi-Agent Triage for Wildfire Ignition Forecasting",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://www.semanticscholar.org/paper/daa3b2bb0eaafb197741fe0c1ce04f1bee5b38d7"
+    },
+    {
+      "id": "s:dc4b6e0a69c855caf22fc7fbb869370bbc618d79",
+      "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AY0pCki6q_DkC"
+    },
+    {
+      "id": "s:e7ec17a09d2117ce0f77690bf276d3be3585bc47",
+      "title": "Flow of Truth: Proactive Temporal Forensics for Image-to-Video Generation",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3Au-x6o8ySG0sC"
+    }
+  ],
+  "trend": [
+    {
+      "at": "2026-12-21T07:36:37.378Z",
+      "citations": 131
+    }
+  ]
+}
