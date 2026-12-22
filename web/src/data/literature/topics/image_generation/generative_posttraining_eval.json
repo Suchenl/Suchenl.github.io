@@ -1,0 +1,516 @@
+[
+  {
+    "id": "2505.05470",
+    "arxiv_id": "2505.05470",
+    "doi": "10.48550/arXiv.2505.05470",
+    "title": "Flow-GRPO: Training Flow Matching Models via Online RL",
+    "authors": [
+      "Jie Liu",
+      "Gongye Liu",
+      "Jiajun Liang",
+      "Yangguang Li",
+      "Jiaheng Liu",
+      "Xintao Wang",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Wanli Ouyang"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Hong Kong University of Science and Technology",
+      "Kuaishou (China)",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "published": "2025-05-08",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We propose Flow-GRPO, the first method to integrate online policy gradient reinforcement learning (RL) into flow matching models. Our approach uses two key strategies: (1) an ODE-to-SDE conversion that transforms a deterministic Ordinary Differential Equation (ODE) into an equivalent Stochastic Differential Equation (SDE) that matches the original model's marginal distribution at all timesteps, enabling statistical sampling for RL exploration; and (2) a Denoising Reduction strategy that reduces training denoising steps while retaining the original number of inference steps, significantly improving sampling efficiency without sacrificing performance. Empirically, Flow-GRPO is effective across multiple text-to-image tasks. For compositional generation, RL-tuned SD3.5-M generates nearly perfect object counts, spatial relations, and fine-grained attributes, increasing GenEval accuracy from $63\\%$ to $95\\%$. In visual text rendering, accuracy improves from $59\\%$ to $92\\%$, greatly enhancing text generation. Flow-GRPO also achieves substantial gains in human preference alignment. Notably, very little reward hacking occurred, meaning rewards did not increase at the cost of appreciable image quality or diversity degradation.",
+    "abstract_zh": "我们提出 Flow-GRPO，这是首个将在线策略梯度强化学习（RL）融入流匹配（Flow Matching）模型的方法。我们的方法采用两项关键策略：（1）ODE-to-SDE 转换，将确定性常微分方程（ODE）转化为在所有时间步均匹配原始模型边际分布的等价随机微分方程（SDE），从而为 RL 探索提供统计采样能力；（2）去噪缩减（Denoising Reduction）策略，在保留原始推理步数的同时减少训练去噪步数，显著提升采样效率而不牺牲性能。实验表明，Flow-GRPO 在多项文本到图像生成任务上均有效。在组合生成任务中，经 RL 微调的 SD3.5-M 几乎完美地生成目标数量、空间关系和细粒度属性，GenEval 准确率从 63% 提升至 95%。在视觉文本渲染中，准确率从 59% 提升至 92%，大幅增强了文本生成能力。Flow-GRPO 在人类偏好对齐方面也取得了显著提升。值得注意的是，几乎未出现奖励黑客（reward hacking）现象，即奖励的提升并未以图像质量或多样性的明显退化为代价。",
+    "tldr_zh": "提出Flow-GRPO，利用ODE-to-SDE转换和去噪缩减策略，首次将在线策略梯度RL融入流匹配模型，GenEval准确率从63%升至95%。",
+    "why_zh": "适合关注扩散/流匹配模型与RL对齐的研究者；ODE-to-SDE转换思路可迁移至其他确定性生成模型的探索采样，去噪缩减策略对训练效率优化有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2505.05470",
+    "pdf_url": "https://arxiv.org/pdf/2505.05470",
+    "github_repo": "yifan123/flow_grpo",
+    "github_stars": 2623,
+    "hf_repo": "jieliu/SD3.5M-FlowGRPO-Text",
+    "hf_likes": 88,
+    "hf_downloads": 337,
+    "openreview_url": "https://openreview.net/forum?id=oCBKGw5HNf",
+    "openreview_average": null,
+    "citation_count": 985,
+    "citations_per_year": 606.7,
+    "recent_citations": 985,
+    "influential_citations": 223,
+    "counts_by_year": {
+      "2025": 86,
+      "2026": 899
+    },
+    "momentum": null,
+    "importance_score": 6.44,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.75,
+      "github_star": 6.81,
+      "huggingface_downloads": 3.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.28
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.13918",
+    "arxiv_id": "2501.13918",
+    "doi": "10.48550/arXiv.2501.13918",
+    "title": "Improving Video Generation with Human Feedback",
+    "authors": [
+      "Jie Liu",
+      "Gongye Liu",
+      "Jiajun Liang",
+      "Ziyang Yuan",
+      "Xiaokun Liu",
+      "Mingwu Zheng",
+      "Xiele Wu",
+      "Qiulin Wang",
+      "Menghan Xia",
+      "Xintao Wang",
+      "Xiaohong Liu",
+      "Fei Yang"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Hong Kong University of Science and Technology",
+      "Kuaishou (China)",
+      "Huazhong University of Science and Technology"
+    ],
+    "published": "2025-01-23",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Video generation has achieved significant advances through rectified flow techniques, but issues like unsmooth motion and misalignment between videos and prompts persist. In this work, we develop a systematic pipeline that harnesses human feedback to mitigate these problems and refine the video generation model. Specifically, we begin by constructing a large-scale human preference dataset focused on modern video generation models, incorporating pairwise annotations across multi-dimensions. We then introduce VideoReward, a multi-dimensional video reward model, and examine how annotations and various design choices impact its rewarding efficacy. From a unified reinforcement learning perspective aimed at maximizing reward with KL regularization, we introduce three alignment algorithms for flow-based models. These include two training-time strategies: direct preference optimization for flow (Flow-DPO) and reward weighted regression for flow (Flow-RWR), and an inference-time technique, Flow-NRG, which applies reward guidance directly to noisy videos. Experimental results indicate that VideoReward significantly outperforms existing reward models, and Flow-DPO demonstrates superior performance compared to both Flow-RWR and supervised fine-tuning methods. Additionally, Flow-NRG lets users assign custom weights to multiple objectives during inference, meeting personalized video quality needs.",
+    "abstract_zh": "视频生成通过rectified flow技术已取得显著进展，但运动不流畅以及视频与提示词之间的不对齐等问题仍然存在。本文开发了一套系统性流程，利用人类反馈来缓解上述问题并优化视频生成模型。具体而言，我们首先构建了一个面向现代视频生成模型的大规模人类偏好数据集，涵盖多维度的成对标注。随后，我们提出VideoReward——一个多维度视频奖励模型，并探讨了标注方式及各类设计选择对其奖励效能的影响。从统一的强化学习视角出发（以KL正则化约束下的奖励最大化为目标），我们为基于flow的模型提出了三种对齐算法，包括两种训练时策略：面向flow的直接偏好优化（Flow-DPO）和面向flow的奖励加权回归（Flow-RWR），以及一种推理时技术Flow-NRG，该技术将奖励引导直接施加于噪声视频。实验结果表明，VideoReward显著优于现有奖励模型，Flow-DPO相较于Flow-RWR和监督微调方法展现出更优性能。此外，Flow-NRG允许用户在推理阶段为多个目标分配自定义权重，从而满足个性化的视频质量需求。",
+    "tldr_zh": "本文构建多维度人类偏好数据集并提出VideoReward奖励模型，结合Flow-DPO、Flow-RWR与Flow-NRG三种对齐算法，利用人类反馈提升基于rectified flow的视频生成质量。",
+    "why_zh": "适合关注视频生成对齐与强化学习微调的研究者。其多维度偏好数据构建流程、VideoReward设计消融及三种flow对齐算法的对比实验，可为flow-based生成模型的RLHF实践提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2501.13918",
+    "pdf_url": "https://arxiv.org/pdf/2501.13918",
+    "github_repo": "KwaiVGI/VideoAlign",
+    "github_stars": 536,
+    "hf_repo": "KlingTeam/VideoGen-RewardBench",
+    "hf_likes": 53,
+    "hf_downloads": 6784,
+    "openreview_url": "https://openreview.net/forum?id=nHkg4yc7SP",
+    "openreview_average": null,
+    "citation_count": 418,
+    "citations_per_year": 218.7,
+    "recent_citations": 418,
+    "influential_citations": 72,
+    "counts_by_year": {
+      "2025": 58,
+      "2026": 360
+    },
+    "momentum": null,
+    "importance_score": 6.11,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.03,
+      "github_star": 5.44,
+      "huggingface_downloads": 5.15,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 5.5
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.03789",
+    "arxiv_id": "2508.03789",
+    "doi": "10.1109/ICCV51701.2025.01400",
+    "title": "HPSv3: Towards Wide-Spectrum Human Preference Score",
+    "authors": [
+      "Yuhang Ma",
+      "Yunhao Shui",
+      "Xiaoshi Wu",
+      "Keqiang Sun",
+      "Hongsheng Li"
+    ],
+    "affiliations": [
+      "King's College London",
+      "Chinese University of Hong Kong",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Centre for Perceptual and Interactive Intelligence"
+    ],
+    "published": "2025-08-05",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Evaluating text-to-image generation models requires alignment with human perception, yet existing human-centric metrics are constrained by limited data coverage, suboptimal feature extraction, and inefficient loss functions. To address these challenges, we introduce Human Preference Score v3 (HPSv3). (1) We release HPDv3, the first wide-spectrum human preference dataset integrating 1.08M text-image pairs and 1.17M annotated pairwise comparisons from state-of-the-art generative models and low to high-quality real-world images. (2) We introduce a VLM-based preference model trained using an uncertainty-aware ranking loss for fine-grained ranking. Besides, we propose Chain-of-Human-Preference (CoHP), an iterative image refinement method that enhances quality without extra data, using HPSv3 to select the best image at each step. Extensive experiments demonstrate that HPSv3 serves as a robust metric for wide-spectrum image evaluation, and CoHP offers an efficient and human-aligned approach to improve image generation quality. The code and dataset are available at the HPSv3 Homepage.",
+    "abstract_zh": "评估文生图生成模型需要与人类感知对齐，然而现有以人为中心的指标受限于数据覆盖有限、特征提取次优以及损失函数低效等问题。为应对这些挑战，我们提出了人类偏好分数v3（HPSv3）。（1）我们发布了HPDv3，这是首个宽谱人类偏好数据集，整合了108万图文对和117万标注成对比较数据，涵盖最先进生成模型及从低质量到高质量的真实世界图像。（2）我们引入了基于视觉语言模型（VLM）的偏好模型，采用不确定性感知排序损失进行细粒度排序。此外，我们提出了人类偏好链（Chain-of-Human-Preference, CoHP），一种迭代式图像精化方法，无需额外数据即可提升质量，利用HPSv3在每一步选择最佳图像。大量实验表明，HPSv3可作为宽谱图像评估的鲁棒指标，CoHP则提供了一种高效且与人类偏好对齐的图像生成质量提升途径。代码和数据集可在HPSv3主页获取。",
+    "tldr_zh": "提出HPSv3宽谱人类偏好评估指标及HPDv3数据集，并设计CoHP迭代精化方法，利用VLM偏好模型与不确定性感知排序损失实现细粒度排序与图像质量提升。",
+    "why_zh": "适合关注文生图评估与人类偏好对齐的研究者。HPDv3数据集的规模与质量覆盖范围具有参考价值，不确定性感知排序损失及CoHP迭代精化策略可为图像质量优化提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2508.03789",
+    "pdf_url": "https://arxiv.org/pdf/2508.03789",
+    "github_repo": "MizzenAI/HPSv3",
+    "github_stars": 379,
+    "hf_repo": "MizzenAI/HPDv3",
+    "hf_likes": 22,
+    "hf_downloads": 2682,
+    "openreview_url": "https://openreview.net/forum?id=MoB3r8UnsX",
+    "openreview_average": null,
+    "citation_count": 372,
+    "citations_per_year": 269.6,
+    "recent_citations": 372,
+    "influential_citations": 65,
+    "counts_by_year": {
+      "2025": 18,
+      "2026": 354
+    },
+    "momentum": null,
+    "importance_score": 5.96,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.94,
+      "github_star": 5.14,
+      "huggingface_downloads": 4.61,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 5.4
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.07818",
+    "arxiv_id": "2505.07818",
+    "doi": "10.48550/arXiv.2505.07818",
+    "title": "DanceGRPO: Unleashing GRPO on Visual Generation",
+    "authors": [
+      "Zeyue Xue",
+      "Jie Wu",
+      "Yu Gao",
+      "Fangyuan Kong",
+      "Lingting Zhu",
+      "Mengzhao Chen",
+      "Zhiheng Liu",
+      "Wei Liu",
+      "Qiushan Guo",
+      "Weilin Huang",
+      "Ping Luo"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "University of Hong Kong"
+    ],
+    "published": "2025-05-12",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advances in generative AI have revolutionized visual content creation, yet aligning model outputs with human preferences remains a critical challenge. While Reinforcement Learning (RL) has emerged as a promising approach for fine-tuning generative models, existing methods like DDPO and DPOK face fundamental limitations - particularly their inability to maintain stable optimization when scaling to large and diverse prompt sets, severely restricting their practical utility. This paper presents DanceGRPO, a framework that addresses these limitations through an innovative adaptation of Group Relative Policy Optimization (GRPO) for visual generation tasks. Our key insight is that GRPO's inherent stability mechanisms uniquely position it to overcome the optimization challenges that plague prior RL-based approaches on visual generation. DanceGRPO establishes several significant advances: First, it demonstrates consistent and stable policy optimization across multiple modern generative paradigms, including both diffusion models and rectified flows. Second, it maintains robust performance when scaling to complex, real-world scenarios encompassing three key tasks and four foundation models. Third, it shows remarkable versatility in optimizing for diverse human preferences as captured by five distinct reward models assessing image/video aesthetics, text-image alignment, video motion quality, and binary feedback. Our comprehensive experiments reveal that DanceGRPO outperforms baseline methods by up to 181\\% across multiple established benchmarks, including HPS-v2.1, CLIP Score, VideoAlign, and GenEval. Our results establish DanceGRPO as a robust and versatile solution for scaling Reinforcement Learning from Human Feedback (RLHF) tasks in visual generation, offering new insights into harmonizing reinforcement learning and visual synthesis.",
+    "abstract_zh": "生成式AI的最新进展彻底改变了视觉内容创作，但使模型输出与人类偏好对齐仍是一项关键挑战。尽管强化学习（RL）已成为微调生成模型的一种有前景的方法，但现有方法如DDPO和DPOK面临根本性局限——尤其是在扩展到大规模、多样化提示集时无法维持稳定的优化，严重限制了其实际效用。本文提出DanceGRPO，该框架通过将组相对策略优化（GRPO）创新性地适配于视觉生成任务来应对上述局限。我们的核心洞见在于，GRPO固有的稳定性机制使其能够独特地克服先前基于RL的视觉生成方法所面临的优化难题。DanceGRPO实现了多项重要进展：第一，它在多种现代生成范式（包括扩散模型和整流流）上展示了持续且稳定的策略优化；第二，在扩展到涵盖三项关键任务和四个基础模型的复杂真实场景时，仍保持稳健性能；第三，在针对五种不同奖励模型所捕获的多样化人类偏好进行优化时展现出显著的通用性，这些奖励模型分别评估图像/视频美学、图文对齐、视频运动质量和二元反馈。我们的全面实验表明，DanceGRPO在HPS-v2.1、CLIP Score、VideoAlign和GenEval等多个已建立基准上，相比基线方法最高提升181%。我们的结果确立了DanceGRPO作为视觉生成中扩展人类反馈强化学习（RLHF）任务的稳健且通用解决方案，为强化学习与视觉合成的融合提供了新的见解。",
+    "tldr_zh": "将GRPO适配于视觉生成任务，在扩散模型与整流流上实现稳定RLHF优化，多基准最高提升181%。",
+    "why_zh": "适合关注RLHF在视觉生成中落地的研究者，可借鉴GRPO稳定性机制设计多任务、多奖励模型的统一优化框架。",
+    "abs_url": "https://arxiv.org/abs/2505.07818",
+    "pdf_url": "https://arxiv.org/pdf/2505.07818",
+    "github_repo": "XueZeyue/DanceGRPO",
+    "github_stars": 1663,
+    "hf_repo": "VincentNi/robotwin-blocks-ranking-rgb-rollouts",
+    "hf_likes": 33,
+    "hf_downloads": 188,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 602,
+    "citations_per_year": 373.3,
+    "recent_citations": 602,
+    "influential_citations": 89,
+    "counts_by_year": {
+      "2025": 75,
+      "2026": 527
+    },
+    "momentum": null,
+    "importance_score": 5.57,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.34,
+      "github_star": 6.41,
+      "huggingface_downloads": 3.06,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 5.83
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.10446",
+    "arxiv_id": "2505.10446",
+    "doi": "10.48550/arXiv.2505.10446",
+    "title": "Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models",
+    "authors": [
+      "Zemin Huang",
+      "Zhiyang Chen",
+      "Zijun Wang",
+      "Tiancheng Li",
+      "Guo-Jun Qi"
+    ],
+    "affiliations": [
+      "Westlake University",
+      "South China University of Technology",
+      "Futurewei Technologies (United States)"
+    ],
+    "published": "2025-05-15",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "We introduce the Diffusion Chain of Lateral Thought (DCoLT), a reasoning framework for diffusion language models. DCoLT treats each intermediate step in the reverse diffusion process as a latent \"thinking\" action and optimizes the entire reasoning trajectory to maximize the reward on the correctness of the final answer with outcome-based Reinforcement Learning (RL). Unlike traditional Chain-of-Thought (CoT) methods that follow a causal, linear thinking process, DCoLT allows bidirectional, non-linear reasoning with no strict rule on grammatical correctness amid its intermediate steps of thought. We implement DCoLT on two representative Diffusion Language Models (DLMs). First, we choose SEDD as a representative continuous-time discrete diffusion model, where its concrete score derives a probabilistic policy to maximize the RL reward over the entire sequence of intermediate diffusion steps. We further consider the discrete-time masked diffusion language model -- LLaDA, and find that the order to predict and unmask tokens plays an essential role to optimize its RL action resulting from the ranking-based Unmasking Policy Module (UPM) defined by the Plackett-Luce model. Experiments on both math and code generation tasks show that using only public data and 16 H800 GPUs, DCoLT-reinforced DLMs outperform other DLMs trained by SFT or RL or even both. Notably, DCoLT-reinforced LLaDA boosts its reasoning accuracy by +9.8%, +5.7%, +11.4%, +19.5% on GSM8K, MATH, MBPP, and HumanEval.",
+    "abstract_zh": "我们提出 Diffusion Chain of Lateral Thought（DCoLT），一种面向扩散语言模型的推理框架。DCoLT 将反向扩散过程中的每个中间步骤视为潜在的“思考”动作，并使用基于结果的强化学习（RL）优化整个推理轨迹，以最大化最终答案正确性的奖励。与遵循因果、线性思维过程的传统思维链（CoT）方法不同，DCoLT 允许双向、非线性推理，且其中间思考步骤不要求严格的语法正确性。我们在两个代表性扩散语言模型（DLM）上实现 DCoLT。首先，我们选择 SEDD 作为代表性连续时间离散扩散模型，其具体分数（concrete score）导出概率策略，以在整个中间扩散步骤序列上最大化 RL 奖励。我们进一步考虑离散时间掩码扩散语言模型 LLaDA，并发现预测和去掩码 token 的顺序对于优化其由 Plackett-Luce 模型定义的基于排序的去掩码策略模块（UPM）所产生的 RL 动作至关重要。在数学和代码生成任务上的实验表明，仅使用公开数据和 16 块 H800 GPU，经 DCoLT 强化的 DLM 优于通过 SFT 或 RL 或二者兼用训练的其他 DLM。值得注意的是，经 DCoLT 强化的 LLaDA 在 GSM8K、MATH、MBPP 和 HumanEval 上的推理准确率分别提升 +9.8%、+5.7%、+11.4%、+19.5%。",
+    "tldr_zh": "提出DCoLT，将扩散反向步骤视为潜在思考动作并用结果强化学习优化轨迹，在数学和代码任务上提升扩散语言模型推理准确率。",
+    "why_zh": "适合关注扩散语言模型推理与强化学习的研究者阅读；其将反向扩散步骤建模为可优化思考动作，并讨论SEDD与LLaDA中的策略设计，可为非自回归推理轨迹优化提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2505.10446",
+    "pdf_url": "https://arxiv.org/pdf/2505.10446",
+    "github_repo": "maple-research-lab/LLaDOU",
+    "github_stars": 84,
+    "hf_repo": "maple-research-lab/LLaDOU-v0-Math",
+    "hf_likes": 0,
+    "hf_downloads": 17,
+    "openreview_url": "https://openreview.net/forum?id=aDTcN3yZGE",
+    "openreview_average": null,
+    "citation_count": 83,
+    "citations_per_year": 51.7,
+    "recent_citations": 83,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 15,
+      "2026": 68
+    },
+    "momentum": null,
+    "importance_score": 4.97,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.69,
+      "github_star": 3.84,
+      "huggingface_downloads": 1.69,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 4.04
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.14167",
+    "arxiv_id": "2412.14167",
+    "doi": "10.1109/CVPR52734.2025.00750",
+    "title": "VideoDPO: Omni-Preference Alignment for Video Diffusion Generation",
+    "authors": [
+      "Runtao Liu",
+      "Haoyu Wu",
+      "Zheng Ziqiang",
+      "Chen Wei",
+      "Yingqing He",
+      "Renjie Pi",
+      "Qifeng Chen"
+    ],
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "Renmin University of China",
+      "Johns Hopkins University"
+    ],
+    "published": "2024-12-18",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Recent progress in generative diffusion models has greatly advanced text-to-video generation. While text-to-video models trained on large-scale, diverse datasets can produce varied outputs, these generations often deviate from user preferences, highlighting the need for preference alignment on pre-trained models. Although Direct Preference Optimization (DPO) has demonstrated significant improvements in language and image generation, we pioneer its adaptation to video diffusion models and propose a VideoDPO pipeline by making several key adjustments. Unlike previous image alignment methods that focus solely on either (i) visual quality or (ii) semantic alignment between text and videos, we comprehensively consider both dimensions and construct a preference score accordingly, which we term the OmniScore. We design a pipeline to automatically collect preference pair data based on the proposed OmniScore and discover that re-weighting these pairs based on the score significantly impacts overall preference alignment. Our experiments demonstrate substantial improvements in both visual quality and semantic alignment, ensuring that no preference aspect is neglected. Code and data will be shared at https://videodpo.github.io/.",
+    "abstract_zh": "近期生成式扩散模型的进展极大地推动了文本到视频生成的发展。尽管在大规模、多样化数据集上训练的文本到视频模型能够生成多样化的输出，但这些生成结果往往偏离用户偏好，凸显了在预训练模型上进行偏好对齐的必要性。尽管直接偏好优化（DPO）已在语言和图像生成中展现出显著改进，我们率先将其适配至视频扩散模型，并通过若干关键调整提出了VideoDPO流程。与以往仅关注（i）视觉质量或（ii）文本与视频间语义对齐的图像对齐方法不同，我们综合考虑这两个维度并据此构建偏好分数，将其命名为OmniScore。我们设计了一套基于所提OmniScore自动收集偏好对数据的流程，并发现基于该分数对这些偏好对进行重新加权会显著影响整体偏好对齐效果。实验表明，该方法在视觉质量和语义对齐两方面均取得了实质性提升，确保不忽略任何偏好维度。代码与数据将在 https://videodpo.github.io/ 公开。",
+    "tldr_zh": "提出VideoDPO，将DPO首次适配至视频扩散模型，通过OmniScore综合视觉质量与语义对齐构建偏好分数，实现全面偏好对齐。",
+    "why_zh": "适合关注视频生成质量优化与偏好对齐的研究者；其OmniScore设计与偏好对重加权策略可为多模态扩散模型的对齐训练提供可迁移思路。",
+    "abs_url": "https://arxiv.org/abs/2412.14167",
+    "pdf_url": "https://arxiv.org/pdf/2412.14167",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Rapidata/text-2-video-human-preferences-seedance-1-pro",
+    "hf_likes": 1,
+    "hf_downloads": 3806,
+    "openreview_url": "https://openreview.net/forum?id=DO6ubMbqeH",
+    "openreview_average": null,
+    "citation_count": 166,
+    "citations_per_year": 82.6,
+    "recent_citations": 166,
+    "influential_citations": 19,
+    "counts_by_year": {
+      "2025": 45,
+      "2026": 121
+    },
+    "momentum": null,
+    "importance_score": 4.93,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.27,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.81,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 4.66
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.08063",
+    "arxiv_id": "2605.08063",
+    "doi": "10.48550/arXiv.2605.08063",
+    "title": "Flow-OPD: On-Policy Distillation for Flow Matching Models",
+    "authors": [
+      "Zhen Fang",
+      "Wenxuan Huang",
+      "Yu Zeng",
+      "Yiming Zhao",
+      "Shuang Chen",
+      "Kaituo Feng",
+      "Yunlong Lin",
+      "Lin Chen",
+      "Zehui Chen",
+      "Shaosheng Cao",
+      "Feng Zhao"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "University of California, Los Angeles",
+      "Chinese University of Hong Kong",
+      "Xiaohongshu (Little Red Book) (China)"
+    ],
+    "published": "2026-05-08",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Existing Flow Matching (FM) text-to-image models suffer from two critical bottlenecks under multi-task alignment: the reward sparsity induced by scalar-valued rewards, and the gradient interference arising from jointly optimizing heterogeneous objectives, which together give rise to a 'seesaw effect' of competing metrics and pervasive reward hacking. Inspired by the success of On-Policy Distillation (OPD) in the large language model community, we propose Flow-OPD, the first unified post-training framework that integrates on-policy distillation into Flow Matching models. Flow-OPD adopts a two-stage alignment strategy: it first cultivates domain-specialized teacher models via single-reward GRPO fine-tuning, allowing each expert to reach its performance ceiling in isolation; it then establishes a robust initial policy through a Flow-based Cold-Start scheme and seamlessly consolidates heterogeneous expertise into a single student via a three-step orchestration of on-policy sampling, task-routing labeling, and dense trajectory-level supervision. We further introduce Manifold Anchor Regularization (MAR), which leverages a task-agnostic teacher to provide full-data supervision that anchors generation to a high-quality manifold, effectively mitigating the aesthetic degradation commonly observed in purely RL-driven alignment. Built upon Stable Diffusion 3.5 Medium, Flow-OPD raises the GenEval score from 63 to 92 and the OCR accuracy from 59 to 94, yielding an overall improvement of roughly 10 points over vanilla GRPO, while preserving image fidelity and human-preference alignment and exhibiting an emergent 'teacher-surpassing' effect. These results establish Flow-OPD as a scalable alignment paradigm for building generalist text-to-image models. The codes and weights will be released in: https://github.com/CostaliyA/Flow-OPD .",
+    "abstract_zh": "现有 Flow Matching（FM）文生图模型在多任务对齐下存在两个关键瓶颈：标量奖励导致的奖励稀疏性，以及联合优化异构目标引发的梯度干扰；二者共同造成竞争指标间的“跷跷板效应”和普遍存在的奖励黑客。受大语言模型社区中 On-Policy Distillation（OPD）成功的启发，我们提出 Flow-OPD，这是首个将在线策略蒸馏集成到 Flow Matching 模型中的统一后训练框架。Flow-OPD 采用两阶段对齐策略：首先通过单奖励 GRPO 微调培养领域专用教师模型，使每个专家在孤立条件下达到其性能上限；随后通过基于 Flow 的冷启动方案建立稳健的初始策略，并通过在线策略采样、任务路由标注和密集轨迹级监督的三步编排，将异构专家能力无缝整合到单一学生模型中。我们进一步引入 Manifold Anchor Regularization（MAR），利用任务无关教师提供全数据监督，将生成锚定到高质量流形，从而有效缓解纯 RL 驱动对齐中常见的美学退化。基于 Stable Diffusion 3.5 Medium，Flow-OPD 将 GenEval 分数从 63 提升至 92，将 OCR 准确率从 59 提升至 94，相较原始 GRPO 总体提升约 10 分，同时保持图像保真度和人类偏好对齐，并展现出新兴的“教师超越”效应。这些结果确立了 Flow-OPD 作为构建通用文生图模型的可扩展对齐范式。代码和权重将在以下地址发布：https://github.com/CostaliyA/Flow-OPD 。",
+    "tldr_zh": "提出Flow-OPD，将在线策略蒸馏用于Flow Matching多任务对齐，以两阶段专家整合和流形锚定正则缓解跷跷板效应与奖励黑客，显著提升GenEval和OCR指标。",
+    "why_zh": "适合关注文生图多任务对齐、RL后训练与蒸馏的研究者阅读；其两阶段教师-学生整合、任务路由标注和MAR设计，可为缓解奖励稀疏、梯度干扰及美学退化提供可借鉴方案。",
+    "abs_url": "https://arxiv.org/abs/2605.08063",
+    "pdf_url": "https://arxiv.org/pdf/2605.08063",
+    "github_repo": "CostaliyA/Flow-OPD",
+    "github_stars": 315,
+    "hf_repo": "CostaliyA/Flow-OPD",
+    "hf_likes": 62,
+    "hf_downloads": 32,
+    "openreview_url": "https://openreview.net/forum?id=Zh2CiN2hxc",
+    "openreview_average": null,
+    "citation_count": 80,
+    "citations_per_year": 128.2,
+    "recent_citations": 80,
+    "influential_citations": 19,
+    "counts_by_year": {
+      "2026": 80
+    },
+    "momentum": null,
+    "importance_score": 4.58,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.66,
+      "github_star": 4.98,
+      "huggingface_downloads": 2.42,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 4.01
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.00425",
+    "arxiv_id": "2512.00425",
+    "doi": "10.48550/arXiv.2512.00425",
+    "title": "What about gravity in video generation? Post-Training Newton's Laws with Verifiable Rewards",
+    "authors": [
+      "Minh-Quan Le",
+      "Yuanzhi Zhu",
+      "Vicky Kalogeiton",
+      "Dimitris Samaras"
+    ],
+    "affiliations": [
+      "Stony Brook University",
+      "Centre National de la Recherche Scientifique",
+      "École Polytechnique",
+      "Laboratoire d'Informatique de l'École Polytechnique"
+    ],
+    "published": "2025-11-29",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent video diffusion models can synthesize visually compelling clips, yet often violate basic physical laws-objects float, accelerations drift, and collisions behave inconsistently-revealing a persistent gap between visual realism and physical realism. We propose $\\texttt{NewtonRewards}$, the first physics-grounded post-training framework for video generation based on $\\textit{verifiable rewards}$. Instead of relying on human or VLM feedback, $\\texttt{NewtonRewards}$ extracts $\\textit{measurable proxies}$ from generated videos using frozen utility models: optical flow serves as a proxy for velocity, while high-level appearance features serve as a proxy for mass. These proxies enable explicit enforcement of Newtonian structure through two complementary rewards: a Newtonian kinematic constraint enforcing constant-acceleration dynamics, and a mass conservation reward preventing trivial, degenerate solutions. We evaluate $\\texttt{NewtonRewards}$ on five Newtonian Motion Primitives (free fall, horizontal/parabolic throw, and ramp sliding down/up) using our newly constructed large-scale benchmark, $\\texttt{NewtonBench-60K}$. Across all primitives in visual and physics metrics, $\\texttt{NewtonRewards}$ consistently improves physical plausibility, motion smoothness, and temporal coherence over prior post-training methods. It further maintains strong performance under out-of-distribution shifts in height, speed, and friction. Our results show that physics-grounded verifiable rewards offer a scalable path toward physics-aware video generation.",
+    "abstract_zh": "近期视频扩散模型能够合成视觉逼真的片段，却常常违反基本物理定律——物体悬浮、加速度漂移、碰撞行为不一致——揭示了视觉真实感与物理真实感之间的持续鸿沟。我们提出 NewtonRewards，这是首个基于可验证奖励（verifiable rewards）的视频生成物理约束后训练框架。NewtonRewards 不依赖人工或视觉语言模型反馈，而是利用冻结的效用模型从生成视频中提取可测量代理量：光流作为速度的代理，高层外观特征作为质量的代理。这些代理量通过两个互补奖励显式地施加牛顿力学结构：一个牛顿运动学约束强制恒定加速度动力学，一个质量守恒奖励防止平凡退化解。我们在五个牛顿运动基元（自由落体、水平/抛物线抛射、斜面下滑/上滑）上，使用新构建的大规模基准 NewtonBench-60K 对 NewtonRewards 进行评估。在所有运动基元的视觉与物理指标上，NewtonRewards 相较于先前后训练方法均一致地提升了物理合理性、运动平滑度和时序一致性。此外，在高度、速度和摩擦力的分布外偏移下，该方法仍保持强劲性能。我们的结果表明，基于物理的可验证奖励为物理感知视频生成提供了一条可扩展的路径。",
+    "tldr_zh": "提出NewtonRewards，利用光流与外观特征作为可测量代理量，通过可验证奖励在视频生成后训练中显式施加牛顿力学约束，显著提升物理合理性。",
+    "why_zh": "适合关注视频生成物理一致性与后训练方法的研究者；其可验证奖励设计思路（代理量提取＋物理约束）可迁移至其他物理感知生成任务，NewtonBench-60K亦为可复用的评测资源。",
+    "abs_url": "https://arxiv.org/abs/2512.00425",
+    "pdf_url": "https://arxiv.org/pdf/2512.00425",
+    "github_repo": "cvlab-stonybrook/NewtonRewards",
+    "github_stars": 17,
+    "hf_repo": null,
+    "hf_likes": 51,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=CvIbQVmzvd",
+    "openreview_average": null,
+    "citation_count": 39,
+    "citations_per_year": 36.7,
+    "recent_citations": 39,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 38
+    },
+    "momentum": null,
+    "importance_score": 3.97,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.08,
+      "github_star": 2.5,
+      "huggingface_downloads": 2.31,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 3.36
+    },
+    "tags": [
+      "Generative Post-Training & Alignment"
+    ],
+    "note_href": null
+  }
+]

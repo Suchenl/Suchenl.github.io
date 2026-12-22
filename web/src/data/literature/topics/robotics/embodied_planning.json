@@ -1,0 +1,404 @@
+[
+  {
+    "id": "2010.03768",
+    "arxiv_id": "2010.03768",
+    "doi": "10.48550/arXiv.2010.03768",
+    "title": "ALFWorld: Aligning Text and Embodied Environments for Interactive Learning",
+    "authors": [
+      "Mohit Shridhar",
+      "Xingdi Yuan",
+      "Marc-Alexandre Côté",
+      "Yonatan Bisk",
+      "Adam Trischler",
+      "Matthew Hausknecht"
+    ],
+    "affiliations": [
+      "University of Washington",
+      "Microsoft Research Montréal (Canada)",
+      "Microsoft (United States)",
+      "Carnegie Mellon University"
+    ],
+    "published": "2020-10-08",
+    "venue": "ICLR 2021",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "Given a simple request like Put a washed apple in the kitchen fridge, humans can reason in purely abstract terms by imagining action sequences and scoring their likelihood of success, prototypicality, and efficiency, all without moving a muscle. Once we see the kitchen in question, we can update our abstract plans to fit the scene. Embodied agents require the same abilities, but existing work does not yet provide the infrastructure necessary for both reasoning abstractly and executing concretely. We address this limitation by introducing ALFWorld, a simulator that enables agents to learn abstract, text based policies in TextWorld (Côté et al., 2018) and then execute goals from the ALFRED benchmark (Shridhar et al., 2020) in a rich visual environment. ALFWorld enables the creation of a new BUTLER agent whose abstract knowledge, learned in TextWorld, corresponds directly to concrete, visually grounded actions. In turn, as we demonstrate empirically, this fosters better agent generalization than training only in the visually grounded environment. BUTLER's simple, modular design factors the problem to allow researchers to focus on models for improving every piece of the pipeline (language understanding, planning, navigation, and visual scene understanding).",
+    "abstract_zh": "给定一个像“把洗好的苹果放进厨房冰箱”这样的简单请求，人类可以完全在抽象层面进行推理，通过想象动作序列并评估其成功可能性、典型性和效率，而无需移动身体。一旦看到所涉及的厨房，我们就能更新抽象计划以适应场景。具身智能体也需要同样的能力，但现有工作尚未提供同时支持抽象推理和具体执行所需的基础设施。我们通过引入 ALFWorld 来解决这一局限：这是一个模拟器，使智能体能够在 TextWorld（Côté et al., 2018）中学习抽象的、基于文本的策略，然后在丰富的视觉环境中执行来自 ALFRED 基准（Shridhar et al., 2020）的目标。ALFWorld 能够创建一种新的 BUTLER 智能体，其在 TextWorld 中学到的抽象知识直接对应于具体的、视觉落地的动作。反过来，正如我们通过实验所展示的，与仅在视觉落地环境中训练相比，这促进了更好的智能体泛化。BUTLER 简单、模块化的设计对问题进行了分解，使研究人员能够专注于改进流程中每一部分的模型（语言理解、规划、导航和视觉场景理解）。",
+    "tldr_zh": "提出 ALFWorld 模拟器，让智能体在 TextWorld 学习抽象文本策略并在 ALFRED 视觉环境执行，提升泛化。",
+    "why_zh": "适合具身智能、语言规划与视觉导航研究者阅读；其文本到视觉环境的对齐思路及模块化 BUTLER 设计，可为跨环境策略迁移和泛化研究提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2010.03768",
+    "pdf_url": "https://arxiv.org/pdf/2010.03768",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "emrekuruu/alfworld-harbor",
+    "hf_likes": 0,
+    "hf_downloads": 6307,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1796,
+    "citations_per_year": 289.5,
+    "recent_citations": 1509,
+    "influential_citations": 390,
+    "counts_by_year": {
+      "2021": 22,
+      "2022": 30,
+      "2023": 69,
+      "2024": 166,
+      "2025": 307,
+      "2026": 1202
+    },
+    "momentum": 4.28,
+    "importance_score": 5.78,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.25,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.11,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 6.67
+    },
+    "tags": [
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.11409",
+    "arxiv_id": "2505.11409",
+    "doi": "10.48550/arXiv.2505.11409",
+    "title": "Visual Planning: Let's Think Only with Images",
+    "authors": [
+      "Yi Xu",
+      "Chengzu Li",
+      "Han Zhou",
+      "Xingchen Wan",
+      "Caiqi Zhang",
+      "Anna Korhonen",
+      "Ivan Vulić"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "Google (United States)"
+    ],
+    "published": "2025-05-16",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in Large Language Models (LLMs) and their multimodal extensions (MLLMs) have substantially enhanced machine reasoning across diverse tasks. However, these models predominantly rely on pure text as the medium for both expressing and structuring reasoning, even when visual information is present. In this work, we argue that language may not always be the most natural or effective modality for reasoning, particularly in tasks involving spatial and geometrical information. Motivated by this, we propose a new paradigm, Visual Planning, which enables planning through purely visual representations for these \"vision-first\" tasks, as a supplementary channel to language-based reasoning. In this paradigm, planning is executed via sequences of images that encode step-by-step inference in the visual domain, akin to how humans sketch or visualize future actions. We introduce a novel reinforcement learning framework, Visual Planning via Reinforcement Learning (VPRL), empowered by GRPO for post-training large vision models, leading to substantial improvements in planning in a selection of representative visual navigation tasks, FrozenLake, Maze, and MiniBehavior. Our visual planning paradigm outperforms all other planning variants that conduct reasoning in the text-only space. Our results establish Visual Planning as a viable and promising supplement to language-based reasoning, opening new avenues for tasks that benefit from intuitive, image-based inference.",
+    "abstract_zh": "近期，大语言模型（LLMs）及其多模态扩展（MLLMs）的进展显著增强了机器在多种任务中的推理能力。然而，即使存在视觉信息，这些模型仍主要依赖纯文本作为表达和结构化推理的媒介。在本工作中，我们认为语言未必始终是推理最自然或最有效的模态，尤其是在涉及空间和几何信息的任务中。受此启发，我们提出一种新范式——视觉规划（Visual Planning），针对这些“视觉优先”任务，通过纯视觉表征进行规划，作为基于语言推理的补充通道。在该范式中，规划通过图像序列执行，这些图像在视觉域中编码逐步推理，类似于人类勾勒或想象未来动作的方式。我们提出一种新颖的强化学习框架——基于强化学习的视觉规划（Visual Planning via Reinforcement Learning, VPRL），由 GRPO 赋能，用于对大型视觉模型进行后训练，从而在一组代表性视觉导航任务 FrozenLake、Maze 和 MiniBehavior 中显著提升规划能力。我们的视觉规划范式优于所有其他在纯文本空间中进行推理的规划变体。我们的结果确立了视觉规划作为基于语言推理的一种可行且有前景的补充，为受益于直观、基于图像的推理的任务开辟了新途径。",
+    "tldr_zh": "提出纯视觉表征的视觉规划范式及 VPRL 强化学习框架，在 FrozenLake、Maze、MiniBehavior 上优于纯文本推理规划。",
+    "why_zh": "适合关注多模态推理、视觉导航与强化学习后训练的研究者阅读；其价值在于将图像序列作为规划媒介，并提供 VPRL/GRPO 的可借鉴框架，但结论限于文中三类视觉导航任务。",
+    "abs_url": "https://arxiv.org/abs/2505.11409",
+    "pdf_url": "https://arxiv.org/pdf/2505.11409",
+    "github_repo": "yix8/VisualPlanning",
+    "github_stars": 383,
+    "hf_repo": null,
+    "hf_likes": 59,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=wsnse46kRO",
+    "openreview_average": null,
+    "citation_count": 119,
+    "citations_per_year": 74.3,
+    "recent_citations": 119,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 18,
+      "2026": 101
+    },
+    "momentum": null,
+    "importance_score": 5.54,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 3.99,
+      "github_star": 5.15,
+      "huggingface_downloads": 2.39,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.62,
+      "velocity": 4.36
+    },
+    "tags": [
+      "Oral",
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2207.05608",
+    "arxiv_id": "2207.05608",
+    "doi": "10.48550/arXiv.2207.05608",
+    "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+    "authors": [
+      "Wenlong Huang",
+      "Fei Xia",
+      "Ted Xiao",
+      "Harris Chan",
+      "Jacky Liang",
+      "Pete Florence",
+      "Andy Zeng",
+      "Jonathan Tompson",
+      "Igor Mordatch",
+      "Yevgen Chebotar",
+      "Pierre Sermanet",
+      "Noah Brown"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2022-07-12",
+    "venue": "CoRL 2022",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Recent works have shown how the reasoning capabilities of Large Language Models (LLMs) can be applied to domains beyond natural language processing, such as planning and interaction for robots. These embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. LLMs planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. In this work, we investigate to what extent LLMs used in such embodied contexts can reason over sources of feedback provided through natural language, without any additional training. We propose that by leveraging environment feedback, LLMs are able to form an inner monologue that allows them to more richly process and plan in robotic control scenarios. We investigate a variety of sources of feedback, such as success detection, scene description, and human interaction. We find that closed-loop language feedback significantly improves high-level instruction completion on three domains, including simulated and real table top rearrangement tasks and long-horizon mobile manipulation tasks in a kitchen environment in the real world.",
+    "abstract_zh": "近期研究表明，大型语言模型（LLM）的推理能力可应用于自然语言处理之外的领域，例如机器人规划与交互。这些具身问题要求智能体理解世界的诸多语义层面：可用技能集合、这些技能如何影响世界，以及世界变化如何映射回语言。LLM在具身环境中进行规划时，不仅需要考虑执行哪些技能，还需要考虑如何以及何时执行——这些答案会随着智能体自身的选择而随时间变化。在本工作中，我们研究了在此类具身情境下使用的LLM能够在无需任何额外训练的情况下，对通过自然语言提供的反馈来源进行多大程度的推理。我们提出，通过利用环境反馈，LLM能够形成一种内心独白，使其在机器人控制场景中更丰富地处理和规划。我们研究了多种反馈来源，例如成功检测、场景描述和人类交互。我们发现，闭环语言反馈显著提升了三个领域中的高层指令完成情况，包括模拟和真实桌面重排任务，以及真实世界厨房环境中的长时程移动操作任务。",
+    "tldr_zh": "提出Inner Monologue，利用环境反馈形成语言内心独白，使LLM无需额外训练即可闭环规划，显著提升机器人高层指令完成率。",
+    "why_zh": "适合关注LLM机器人规划与具身推理的研究者阅读；文章系统比较成功检测、场景描述和人类交互等反馈来源，可借鉴其闭环语言反馈设计与多域实验评估。",
+    "abs_url": "https://arxiv.org/abs/2207.05608",
+    "pdf_url": "https://arxiv.org/pdf/2207.05608",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "GloriaaaM/LLM-Agent-Harness-Survey",
+    "hf_likes": 0,
+    "hf_downloads": 539,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2143,
+    "citations_per_year": 482.0,
+    "recent_citations": 1477,
+    "influential_citations": 80,
+    "counts_by_year": {
+      "2020": 1,
+      "2022": 8,
+      "2023": 219,
+      "2024": 436,
+      "2025": 496,
+      "2026": 981
+    },
+    "momentum": 2.99,
+    "importance_score": 5.24,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.39,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.67,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.66,
+      "velocity": 6.65
+    },
+    "tags": [
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2310.10625",
+    "arxiv_id": "2310.10625",
+    "doi": "10.48550/arXiv.2310.10625",
+    "title": "Video Language Planning",
+    "authors": [
+      "Yilun Du",
+      "Mengjiao Yang",
+      "Pete Florence",
+      "Fei Xia",
+      "Ayzaan Wahid",
+      "Brian Ichter",
+      "Pierre Sermanet",
+      "Tianhe Yu",
+      "Pieter Abbeel",
+      "Joshua B. Tenenbaum",
+      "Leslie Kaelbling",
+      "Andy Zeng"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "Massachusetts Institute of Technology",
+      "University of California, Berkeley"
+    ],
+    "published": "2023-10-16",
+    "venue": "ICLR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "We are interested in enabling visual planning for complex long-horizon tasks in the space of generated videos and language, leveraging recent advances in large generative models pretrained on Internet-scale data. To this end, we present video language planning (VLP), an algorithm that consists of a tree search procedure, where we train (i) vision-language models to serve as both policies and value functions, and (ii) text-to-video models as dynamics models. VLP takes as input a long-horizon task instruction and current image observation, and outputs a long video plan that provides detailed multimodal (video and language) specifications that describe how to complete the final task. VLP scales with increasing computation budget where more computation time results in improved video plans, and is able to synthesize long-horizon video plans across different robotics domains: from multi-object rearrangement, to multi-camera bi-arm dexterous manipulation. Generated video plans can be translated into real robot actions via goal-conditioned policies, conditioned on each intermediate frame of the generated video. Experiments show that VLP substantially improves long-horizon task success rates compared to prior methods on both simulated and real robots (across 3 hardware platforms).",
+    "abstract_zh": "我们致力于在生成视频与语言的空间中，为复杂长时程任务实现视觉规划，利用在大规模互联网数据上预训练的大型生成模型的最新进展。为此，我们提出视频语言规划（Video Language Planning, VLP），该算法包含一个树搜索过程，其中我们训练（i）视觉-语言模型同时充当策略函数和价值函数，以及（ii）文本到视频模型充当动力学模型。VLP以长时程任务指令和当前图像观测作为输入，输出一个长视频规划，提供描述如何完成最终任务的详细多模态（视频和语言）规范。VLP随计算预算的增加而扩展，更多计算时间带来更优的视频规划，并能在不同机器人领域合成跨领域的长时程视频规划：从多物体重排到多相机双臂灵巧操作。生成的视频规划可通过目标条件策略转化为真实机器人动作，该策略以生成视频的每个中间帧为条件。实验表明，在仿真和真实机器人（跨3个硬件平台）上，VLP相比先前方法显著提升了长时程任务成功率。",
+    "tldr_zh": "提出VLP算法，将视觉-语言模型作为策略与价值函数、文本到视频模型作为动力学模型，通过树搜索生成多模态长时程视频规划，显著提升机器人长时程任务成功率。",
+    "why_zh": "适合关注机器人长时程规划与生成模型结合的研究者。其将VLM同时用作策略/价值函数、T2V模型用作动力学模型的树搜索框架，以及视频规划到真实动作的转化流程，对多模态规划与具身智能方向具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2310.10625",
+    "pdf_url": "https://arxiv.org/pdf/2310.10625",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 10,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 187,
+    "citations_per_year": 58.7,
+    "recent_citations": 158,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 26,
+      "2025": 79,
+      "2026": 79
+    },
+    "momentum": 5.0,
+    "importance_score": 4.6,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.37,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 4.62
+    },
+    "tags": [
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2305.10171",
+    "arxiv_id": "2305.10171",
+    "doi": "10.48550/arXiv.2305.10171",
+    "title": "Goal-Conditioned Supervised Learning with Sub-Goal Prediction",
+    "authors": [
+      "Tom Jurgenson",
+      "Aviv Tamar"
+    ],
+    "affiliations": [
+      "Technion – Israel Institute of Technology"
+    ],
+    "published": "2023-05-17",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Recently, a simple yet effective algorithm -- goal-conditioned supervised-learning (GCSL) -- was proposed to tackle goal-conditioned reinforcement-learning. GCSL is based on the principle of hindsight learning: by observing states visited in previously executed trajectories and treating them as attained goals, GCSL learns the corresponding actions via supervised learning. However, GCSL only learns a goal-conditioned policy, discarding other information in the process. Our insight is that the same hindsight principle can be used to learn to predict goal-conditioned sub-goals from the same trajectory. Based on this idea, we propose Trajectory Iterative Learner (TraIL), an extension of GCSL that further exploits the information in a trajectory, and uses it for learning to predict both actions and sub-goals. We investigate the settings in which TraIL can make better use of the data, and discover that for several popular problem settings, replacing real goals in GCSL with predicted TraIL sub-goals allows the agent to reach a greater set of goal states using the exact same data as GCSL, thereby improving its overall performance.",
+    "abstract_zh": "近期，一种简洁而有效的算法——目标条件监督学习（GCSL）——被提出用于解决目标条件强化学习问题。GCSL基于事后学习（hindsight learning）原则：通过观察先前执行轨迹中访问过的状态并将其视为已实现的目标，GCSL通过监督学习来学习相应的动作。然而，GCSL仅学习一个目标条件策略，在此过程中丢弃了其他信息。我们的洞察是，同样的事后原则可用于从同一轨迹中学习预测目标条件的子目标。基于这一思想，我们提出了轨迹迭代学习器（TraIL），它是GCSL的扩展，进一步利用轨迹中的信息，并将其用于同时学习预测动作和子目标。我们研究了TraIL能够更好利用数据的场景，并发现对于若干常见的问题设置，用TraIL预测的子目标替代GCSL中的真实目标，可以使智能体在完全相同的数据下到达更大范围的目标状态，从而提升其整体性能。",
+    "tldr_zh": "提出TraIL，在GCSL的事后学习框架中同时预测动作与子目标，用预测子目标替代真实目标以扩大可达状态范围并提升性能。",
+    "why_zh": "适合关注目标条件强化学习与离线策略学习的研究者；其将事后学习原则从动作预测扩展到子目标预测的思路，可为轨迹数据的高效利用提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2305.10171",
+    "pdf_url": "https://arxiv.org/pdf/2305.10171",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4,
+    "citations_per_year": 1.1,
+    "recent_citations": 1,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 3,
+      "2026": 1
+    },
+    "momentum": 0.0,
+    "importance_score": 2.42,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.22626",
+    "arxiv_id": "2512.22626",
+    "doi": "10.48550/arXiv.2512.22626",
+    "title": "Envision: Embodied Visual Planning via Goal-Imagery Video Diffusion",
+    "authors": [
+      "Yuming Gu",
+      "Yizhi Wang",
+      "Yining Hong",
+      "Yipeng Gao",
+      "Hao Jiang",
+      "Angtian Wang",
+      "Bo Liu",
+      "Nathaniel S. Dennler",
+      "Zhengfei Kuang",
+      "Hao Li",
+      "Gordon Wetzstein",
+      "Chongyang Ma"
+    ],
+    "affiliations": [
+      "University of Southern California",
+      "ByteDance (China)",
+      "Stanford University",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-12-27",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Embodied visual planning aims to enable manipulation tasks by imagining how a scene evolves toward a desired goal and using the imagined trajectories to guide actions. Video diffusion models, through their image-to-video generation capability, provide a promising foundation for such visual imagination. However, existing approaches are largely forward predictive, generating trajectories conditioned on the initial observation without explicit goal modeling, thus often leading to spatial drift and goal misalignment. To address these challenges, we propose Envision, a diffusion-based framework that performs visual planning for embodied agents. By explicitly constraining the generation with a goal image, our method enforces physical plausibility and goal consistency throughout the generated trajectory. Specifically, Envision operates in two stages. First, a Goal Imagery Model identifies task-relevant regions, performs region-aware cross attention between the scene and the instruction, and synthesizes a coherent goal image that captures the desired outcome. Then, an Env-Goal Video Model, built upon a first-and-last-frame-conditioned video diffusion model (FL2V), interpolates between the initial observation and the goal image, producing smooth and physically plausible video trajectories that connect the start and goal states. Experiments on object manipulation and image editing benchmarks demonstrate that Envision achieves superior goal alignment, spatial consistency, and object preservation compared to baselines. The resulting visual plans can directly support downstream robotic planning and control, providing reliable guidance for embodied agents.",
+    "abstract_zh": "具身视觉规划旨在通过想象场景如何向期望目标演化，并利用想象出的轨迹指导动作，从而完成操作任务。视频扩散模型凭借其图像到视频生成能力，为这种视觉想象提供了有前景的基础。然而，现有方法大多是前向预测式的，即仅以初始观测为条件生成轨迹，而没有显式的目标建模，因此常常导致空间漂移和目标错位。为解决这些挑战，我们提出 Envision，一个面向具身智能体的基于扩散的视觉规划框架。通过用目标图像对生成过程进行显式约束，我们的方法在整个生成轨迹中强化物理合理性和目标一致性。具体而言，Envision 分为两个阶段。首先，目标意象模型（Goal Imagery Model）识别任务相关区域，在场景与指令之间执行区域感知的交叉注意力，并合成一幅能够捕捉期望结果的一致目标图像。然后，环境-目标视频模型（Env-Goal Video Model）构建于首尾帧条件视频扩散模型（FL2V）之上，在初始观测与目标图像之间进行插值，生成连接起始状态和目标状态的平滑且物理合理的视频轨迹。在物体操作和图像编辑基准上的实验表明，与基线相比，Envision 实现了更优的目标对齐、空间一致性和物体保持能力。由此得到的视觉规划可直接支持下游机器人规划与控制，为具身智能体提供可靠指导。",
+    "tldr_zh": "提出Envision，以目标图像约束两阶段视频扩散规划，先合成目标图再插值生成轨迹，提升目标对齐与空间一致性。",
+    "why_zh": "适合具身智能、机器人规划与视频扩散研究者阅读。其目标图像约束和首尾帧插值思路可借鉴，用于缓解前向预测的漂移与目标错位，并衔接下游控制。",
+    "abs_url": "https://arxiv.org/abs/2512.22626",
+    "pdf_url": "https://arxiv.org/pdf/2512.22626",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1,
+    "citations_per_year": 1.0,
+    "recent_citations": 1,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 1
+    },
+    "momentum": null,
+    "importance_score": 2.29,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Embodied Reasoning & Planning"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,429 @@
+[
+  {
+    "id": "2501.14195",
+    "arxiv_id": "2501.14195",
+    "doi": "10.48550/arXiv.2501.14195",
+    "title": "VideoShield: Regulating Diffusion-based Video Generation Models via Watermarking",
+    "authors": [
+      "Runyi Hu",
+      "Jie Zhang",
+      "Yiming Li",
+      "Jiwei Li",
+      "Qing Guo",
+      "Han Qiu",
+      "Tianwei Zhang"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "Agency for Science, Technology and Research",
+      "Zhejiang University",
+      "Tsinghua University"
+    ],
+    "published": "2025-01-24",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Artificial Intelligence Generated Content (AIGC) has advanced significantly, particularly with the development of video generation models such as text-to-video (T2V) models and image-to-video (I2V) models. However, like other AIGC types, video generation requires robust content control. A common approach is to embed watermarks, but most research has focused on images, with limited attention given to videos. Traditional methods, which embed watermarks frame-by-frame in a post-processing manner, often degrade video quality. In this paper, we propose VideoShield, a novel watermarking framework specifically designed for popular diffusion-based video generation models. Unlike post-processing methods, VideoShield embeds watermarks directly during video generation, eliminating the need for additional training. To ensure video integrity, we introduce a tamper localization feature that can detect changes both temporally (across frames) and spatially (within individual frames). Our method maps watermark bits to template bits, which are then used to generate watermarked noise during the denoising process. Using DDIM Inversion, we can reverse the video to its original watermarked noise, enabling straightforward watermark extraction. Additionally, template bits allow precise detection for potential temporal and spatial modification. Extensive experiments across various video models (both T2V and I2V models) demonstrate that our method effectively extracts watermarks and detects tamper without compromising video quality. Furthermore, we show that this approach is applicable to image generation models, enabling tamper detection in generated images as well. Codes and models are available at https://github.com/hurunyi/VideoShield.",
+    "abstract_zh": "人工智能生成内容（AIGC）已取得显著进展，尤其是文本到视频（T2V）和图像到视频（I2V）等视频生成模型的发展。然而，与其他AIGC类型一样，视频生成需要稳健的内容控制。一种常见方法是嵌入水印，但大多数研究集中于图像，对视频的关注有限。传统方法以逐帧后处理的方式嵌入水印，往往会降低视频质量。本文提出VideoShield，一种专为流行的基于扩散的视频生成模型设计的新型水印框架。与后处理方法不同，VideoShield在视频生成过程中直接嵌入水印，无需额外训练。为确保视频完整性，我们引入了篡改定位功能，能够检测时间维度（跨帧）和空间维度（单帧内）的变化。我们的方法将水印比特映射为模板比特，进而在去噪过程中生成含水印的噪声。利用DDIM Inversion，可将视频还原至原始含水印噪声，从而实现直接的水印提取。此外，模板比特支持对潜在时间和空间修改的精确检测。在多种视频模型（包括T2V和I2V模型）上的大量实验表明，该方法能有效提取水印并检测篡改，同时不损害视频质量。此外，我们证明该方法同样适用于图像生成模型，可实现生成图像的篡改检测。代码和模型已开源。",
+    "tldr_zh": "VideoShield在扩散视频生成模型的去噪过程中直接嵌入水印，通过DDIM Inversion实现免训练的水印提取与时空篡改定位。",
+    "why_zh": "适合关注AIGC内容溯源与视频完整性验证的研究者；其将水印嵌入与去噪过程耦合、利用DDIM Inversion提取的设计思路，可为免训练水印方案提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2501.14195",
+    "pdf_url": "https://arxiv.org/pdf/2501.14195",
+    "github_repo": "hurunyi/VideoShield",
+    "github_stars": 59,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=uzz3qAYy0D",
+    "openreview_average": null,
+    "citation_count": 51,
+    "citations_per_year": 26.7,
+    "recent_citations": 51,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 10,
+      "2026": 41
+    },
+    "momentum": null,
+    "importance_score": 4.56,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.29,
+      "github_star": 3.54,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.55,
+      "velocity": 3.6
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_tip.2023.3251737",
+    "arxiv_id": "",
+    "doi": "10.1109/tip.2023.3251737",
+    "title": "DVMark: A Deep Multiscale Framework for Video Watermarking",
+    "authors": [
+      "Xiyang Luo",
+      "Yinxiao Li",
+      "Huiwen Chang",
+      "Ce Liu",
+      "Peyman Milanfar",
+      "Feng Yang"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2023-03-28",
+    "venue": "TIP 2023",
+    "categories": [],
+    "abstract": "Video watermarking embeds a message into a cover video in an imperceptible manner, which can be retrieved even if the video undergoes certain modifications or distortions. Traditional watermarking methods are often manually designed for particular types of distortions and thus cannot simultaneously handle a broad spectrum of distortions. To this end, we propose a robust deep learning-based solution for video watermarking that is end-to-end trainable. Our model consists of a novel multiscale design where the watermarks are distributed across multiple spatial-temporal scales. Extensive evaluations on a wide variety of distortions show that our method outperforms traditional video watermarking methods as well as deep image watermarking models by a large margin. We further demonstrate the practicality of our method on a realistic video-editing application.",
+    "abstract_zh": "视频水印以不可感知的方式将信息嵌入载体视频，即使视频经历某些修改或失真仍可被提取。传统水印方法通常针对特定类型的失真进行人工设计，因此无法同时应对广泛的失真类型。为此，我们提出了一种基于深度学习的鲁棒视频水印方案，支持端到端训练。我们的模型采用新颖的多尺度设计，将水印分布在多个时空尺度上。在多种失真上的广泛评估表明，我们的方法大幅优于传统视频水印方法以及深度图像水印模型。我们进一步在真实的视频编辑应用中验证了该方法的实用性。",
+    "tldr_zh": "提出DVMark，一种端到端可训练的多尺度深度视频水印框架，将水印分布于多个时空尺度，在广泛失真下显著优于传统及深度图像水印方法。",
+    "why_zh": "适合关注视频内容保护与鲁棒水印的研究者；其多尺度时空分布设计思路可借鉴于其他多媒体嵌入任务，端到端训练范式也便于与现有视频处理管线集成。",
+    "abs_url": "https://doi.org/10.1109/tip.2023.3251737",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 124,
+    "citations_per_year": 33.2,
+    "recent_citations": 93,
+    "influential_citations": 14,
+    "counts_by_year": {
+      "2022": 4,
+      "2023": 14,
+      "2024": 29,
+      "2025": 37,
+      "2026": 56
+    },
+    "momentum": 2.36,
+    "importance_score": 4.3,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.03,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 4.14
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1909.01285",
+    "arxiv_id": "1909.01285",
+    "doi": "10.48550/arXiv.1909.01285",
+    "title": "Robust Invisible Video Watermarking with Attention",
+    "authors": [
+      "Kevin Alex Zhang",
+      "Lei Xu",
+      "Alfredo Cuesta-Infante",
+      "Kalyan Veeramachaneni"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Universidad Rey Juan Carlos"
+    ],
+    "published": "2019-09-03",
+    "venue": "",
+    "categories": [
+      "cs.MM",
+      "cs.CV"
+    ],
+    "abstract": "The goal of video watermarking is to embed a message within a video file in a way such that it minimally impacts the viewing experience but can be recovered even if the video is redistributed and modified, allowing media producers to assert ownership over their content. This paper presents RivaGAN, a novel architecture for robust video watermarking which features a custom attention-based mechanism for embedding arbitrary data as well as two independent adversarial networks which critique the video quality and optimize for robustness. Using this technique, we are able to achieve state-of-the-art results in deep learning-based video watermarking and produce watermarked videos which have minimal visual distortion and are robust against common video processing operations.",
+    "abstract_zh": "视频水印的目标是在视频文件中嵌入消息，使其对观看体验的影响最小化，同时即使视频被重新分发和修改也能被恢复，从而使媒体制作者能够对其内容主张所有权。本文提出RivaGAN，一种新颖的鲁棒视频水印架构，其特点包括：一种基于自定义注意力机制的任意数据嵌入方法，以及两个独立的对抗网络，分别用于评估视频质量和优化鲁棒性。利用该技术，我们在基于深度学习的视频水印领域取得了最先进的结果，所生成的水印视频视觉失真极小，且对常见视频处理操作具有良好的鲁棒性。",
+    "tldr_zh": "提出RivaGAN架构，结合自定义注意力机制与双对抗网络，实现视觉失真极小且对常见视频处理操作鲁棒的不可见视频水印。",
+    "why_zh": "适合从事视频内容保护、数字版权管理及对抗网络设计的研究者。其将注意力机制引入水印嵌入、以双对抗网络分别约束质量与鲁棒性的思路，可为多目标优化的不可见水印系统设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/1909.01285",
+    "pdf_url": "https://arxiv.org/pdf/1909.01285",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=OdVo0C24T4",
+    "openreview_average": null,
+    "citation_count": 339,
+    "citations_per_year": 46.4,
+    "recent_citations": 246,
+    "influential_citations": 39,
+    "counts_by_year": {
+      "2020": 2,
+      "2021": 5,
+      "2022": 9,
+      "2023": 25,
+      "2024": 52,
+      "2025": 86,
+      "2026": 160
+    },
+    "momentum": 4.62,
+    "importance_score": 4.08,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 5.02
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_3581783.3612270",
+    "arxiv_id": "",
+    "doi": "10.1145/3581783.3612270",
+    "title": "A Novel Deep Video Watermarking Framework with Enhanced Robustness to H.264/AVC Compression",
+    "authors": [
+      "Yulin Zhang",
+      "Jiangqun Ni",
+      "Wenkang Su",
+      "Xin Liao"
+    ],
+    "affiliations": [
+      "Sun Yat-sen University",
+      "Peng Cheng Laboratory",
+      "Guangzhou University",
+      "Hunan University"
+    ],
+    "published": "2023-10-26",
+    "venue": "ACM MM 2023",
+    "categories": [],
+    "abstract": "The recent success of deep image watermarking has demonstrated the potential of deep learning for watermarking, which has drawn increasing attention to deep video watermarking with the objective to improve its robustness and perceptual quality. Compared to images, video watermarking is much more challenging due to the rich structures of video data and the diversity of attacks in video transmission pipeline. The existing deep video watermarking schemes are far from satisfactory in dealing with temporal attacks, e.g., frame averaging, frame dropping and transcoding. To this end, a novel deep framework for Robustness Enhanced Video watermarking (REVMark) is proposed in this paper, aiming at improving the overall robustness, especially in dealing with H.264/AVC compression, while maintaining good visual quality. REVMark has an encoder/decoder structure with a pre-processing block (TAsBlock) to effectively extract the temporal-associated features on aligned frames. To ensure the end-to-end robust training, a distortion layer is integrated into the REVMark to resemble various attacks in real-world scenarios, among which, a new differentiable simulator of video compression, namely DiffH264, is developed to approximately simulate the process of H.264/AVC compression. In addition, the mask loss is incorporated to guide the encoder to embed the watermark in the human-imperceptible regions, thus improving the perceptual quality of the watermarked video. Experimental results demonstrate that the proposed scheme can outperform other SOTA methods while achieving 10X faster inference.",
+    "abstract_zh": "深度图像水印的最新成功展示了深度学习在水印领域的潜力，这促使人们日益关注深度视频水印，旨在提升其鲁棒性和感知质量。与图像相比，视频水印由于视频数据的丰富结构以及视频传输管线中攻击的多样性而更具挑战性。现有的深度视频水印方案在处理时域攻击（如帧平均、帧丢弃和转码）方面远不能令人满意。为此，本文提出了一种新颖的鲁棒性增强视频水印（REVMark）深度框架，旨在提升整体鲁棒性，尤其是应对H.264/AVC压缩的能力，同时保持良好的视觉质量。REVMark采用编码器/解码器结构，并包含一个预处理模块（TAsBlock），用于在帧对齐条件下有效提取时域关联特征。为确保端到端的鲁棒训练，REVMark中集成了一个失真层以模拟真实场景中的各类攻击，其中开发了一种新的可微分视频压缩模拟器DiffH264，用于近似模拟H.264/AVC压缩过程。此外，引入掩码损失以引导编码器将水印嵌入人眼不可感知的区域，从而提升水印视频的感知质量。实验结果表明，所提方案在取得10倍推理加速的同时，性能优于其他SOTA方法。",
+    "tldr_zh": "提出REVMark框架，利用可微分H.264/AVC压缩模拟器DiffH264与时域特征模块TAsBlock，增强视频水印鲁棒性并实现10倍推理加速。",
+    "why_zh": "适合关注视频水印鲁棒性与可微分压缩建模的研究者。其DiffH264可微模拟器设计思路可迁移至其他视频编解码鲁棒性训练场景，TAsBlock的时域对齐特征提取亦有参考价值。",
+    "abs_url": "https://doi.org/10.1145/3581783.3612270",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3581783.3612270",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 55,
+    "citations_per_year": 17.4,
+    "recent_citations": 49,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2024": 10,
+      "2025": 14,
+      "2026": 35
+    },
+    "momentum": 1.4,
+    "importance_score": 4.04,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.36,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.57
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_3664647.3680904",
+    "arxiv_id": "",
+    "doi": "10.1145/3664647.3680904",
+    "title": "V2A-Mark: Versatile Deep Visual-Audio Watermarking for Manipulation Localization and Copyright Protection",
+    "authors": [
+      "Xuanyu Zhang",
+      "Youmin Xu",
+      "Runyi Li",
+      "Jiwen Yu",
+      "Weiqi Li",
+      "Zhipei Xu",
+      "Jian Zhang"
+    ],
+    "affiliations": [
+      "Peking University Shenzhen Graduate School"
+    ],
+    "published": "2024-10-28",
+    "venue": "ACM MM 2024",
+    "categories": [],
+    "abstract": "AI-generated video has revolutionized short video production, film making, and personalized media, making video local editing an essential tool. However, this progress also blurs the line between reality and fiction, posing challenges in multimedia forensics. To solve this urgent issue, V2A-Mark is proposed to address the limitations of current video tampering forensics, such as poor generalizability, singular function, and single modality focus. Combining the fragility of video-into-video steganography with deep robust watermarking, our method can embed invisible visual-audio localization watermarks and copyright watermarks into the original video frames and audio, enabling precise manipulation localization and copyright protection. We also design a temporal alignment and fusion module and degradation prompt learning to enhance the localization accuracy and decoding robustness. Meanwhile, we introduce a sample-level audio localization method and a cross-modal copyright extraction mechanism to couple the information of audio and video frames. The effectiveness of V2A-Mark has been verified on a visual-audio tampering dataset, emphasizing its superiority in localization precision and copyright accuracy, crucial for the sustainable development of video editing in the AIGC video era.",
+    "abstract_zh": "AI生成视频已彻底改变了短视频制作、电影制作和个性化媒体，使视频局部编辑成为不可或缺的工具。然而，这一进步也模糊了真实与虚构的界限，给多媒体取证带来了挑战。为解决这一紧迫问题，本文提出V2A-Mark，以应对当前视频篡改取证中泛化能力差、功能单一和仅关注单一模态等局限。本方法将视频到视频隐写的脆弱性与深度鲁棒水印相结合，在原始视频帧和音频中嵌入不可见的视觉-音频定位水印和版权水印，从而实现精确的篡改定位和版权保护。此外，我们设计了时序对齐与融合模块以及退化提示学习，以提升定位精度和解码鲁棒性。同时，我们引入了样本级音频定位方法和跨模态版权提取机制，以耦合音频与视频帧的信息。V2A-Mark的有效性已在视觉-音频篡改数据集上得到验证，其在定位精度和版权准确率方面的优势，对于AIGC视频时代视频编辑的可持续发展至关重要。",
+    "tldr_zh": "提出V2A-Mark，将视频隐写与深度鲁棒水印结合，在视频帧和音频中嵌入视觉-音频定位与版权水印，实现精确篡改定位与版权保护。",
+    "why_zh": "适合关注多媒体取证、视频篡改检测及跨模态水印的研究者；其时序对齐融合模块与退化提示学习的设计思路，对提升水印鲁棒性具有参考价值。",
+    "abs_url": "https://doi.org/10.1145/3664647.3680904",
+    "pdf_url": "https://arxiv.org/pdf/2404.16824",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 42,
+    "citations_per_year": 19.5,
+    "recent_citations": 39,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 3.97,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 3.36
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_tcsvt.2017.2712162",
+    "arxiv_id": "",
+    "doi": "10.1109/tcsvt.2017.2712162",
+    "title": "An Overview of Digital Video Watermarking",
+    "authors": [
+      "Md. Asikuzzaman",
+      "Mark R. Pickering"
+    ],
+    "affiliations": [
+      "UNSW Sydney",
+      "UNSW Canberra"
+    ],
+    "published": "2017-06-05",
+    "venue": "TCSVT 2017",
+    "categories": [],
+    "abstract": "The illegal distribution of a digital movie is a common and significant threat to the film industry. With the advent of high-speed broadband Internet access, a pirated copy of a digital video can now be easily distributed to a global audience. A possible means of limiting this type of digital theft is digital video watermarking whereby additional information, called a watermark, is embedded in the host video. This watermark can be extracted at the decoder and used to determine whether the video content is watermarked. This paper presents a review of the digital video watermarking techniques in which their applications, challenges, and important properties are discussed, and categorizes them based on the domain in which they embed the watermark. It then provides an overview of a few emerging innovative solutions using watermarks. Protecting a 3D video by watermarking is an emerging area of research. The relevant 3D video watermarking techniques in the literature are classified based on the image-based representations of a 3D video in stereoscopic, depth-image-based rendering, and multi-view video watermarking. We discuss each technique, and then present a survey of the literature. Finally, we provide a summary of this paper and propose some future research directions.",
+    "abstract_zh": "数字电影的非法传播是电影行业面临的普遍且严重的威胁。随着高速宽带互联网的普及，数字视频的盗版副本可以轻易传播至全球受众。限制此类数字盗版的可行手段之一是数字视频水印技术，即将称为水印的附加信息嵌入宿主视频中。该水印可在解码端提取，用于判断视频内容是否含有水印。本文对数字视频水印技术进行了综述，讨论了其应用、挑战及重要属性，并按水印嵌入域对其进行分类，随后概述了几种基于水印的新兴创新方案。通过水印保护三维视频是一个新兴研究领域，文献中相关的三维视频水印技术根据三维视频的基于图像的表示形式，分为立体视频水印、基于深度图像渲染（DIBR）的视频水印和多视角视频水印三类。本文对每种技术进行了讨论，并给出了文献综述。最后，本文对全文进行总结，并提出若干未来研究方向。",
+    "tldr_zh": "本文按嵌入域系统综述了数字视频水印技术，并重点梳理了立体、DIBR和多视角三维视频水印的新兴方案与未来方向。",
+    "why_zh": "适合从事视频版权保护与多媒体安全方向的研究者，可快速掌握水印技术的域分类体系及三维视频水印的研究现状与待解决问题。",
+    "abs_url": "https://doi.org/10.1109/tcsvt.2017.2712162",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 285,
+    "citations_per_year": 29.9,
+    "recent_citations": 71,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2017": 2,
+      "2018": 17,
+      "2019": 32,
+      "2020": 40,
+      "2021": 38,
+      "2022": 36,
+      "2023": 37,
+      "2024": 60,
+      "2025": 39,
+      "2026": 32
+    },
+    "momentum": 1.19,
+    "importance_score": 3.95,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 4.71,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.77,
+      "velocity": 3.9
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_tmm.2016.2589208",
+    "arxiv_id": "",
+    "doi": "10.1109/tmm.2016.2589208",
+    "title": "Robust DT CWT-Based DIBR 3D Video Watermarking Using Chrominance Embedding",
+    "authors": [
+      "Md. Asikuzzaman",
+      "Md. Jahangir Alam",
+      "Andrew J. Lambert",
+      "Mark R. Pickering"
+    ],
+    "affiliations": [
+      "UNSW Sydney",
+      "UNSW Canberra"
+    ],
+    "published": "2016-07-07",
+    "venue": "TMM 2016",
+    "categories": [],
+    "abstract": "The popularity of 3D video is increasing daily due to the availability of low-cost 3D televisions and high-speed Internet access. However, currently the contents of 3D video can be distributed illegally without any protection. For views generated using a depth-image-based rendering technique, not only the left and right views can be distributed as 3D content, but also the center, left, or right views individually as 2D content. As digital video watermarking is a possible way of protecting these views from unauthorized distribution, in this paper, we propose a digital watermarking method for depth-image-based rendered 3D video. In this method, the watermark is embedded in both of the chrominance channels of a YUV representation of the center view using the dual-tree complex wavelet transform. Then, the left and right views are generated from the watermarked center view and depth map using a depth-image based rendering technique. Finally, the watermark can be extracted from the center, left, and right views in a blind fashion without using the original unwatermarked center, left, or right views. This watermark is robust to geometric distortions, such as upscaling, rotation and cropping, downscaling to an arbitrary resolution, and the most common video distortions, including lossy compression and additive noise. Due to the approximate shift invariance characteristic of the dual-tree complex wavelet transform, the technique is robust against distortions in the left and right views generated using depth-image based rendering. The proposed method can also survive baseline distance adjustment and both 2D and 3D camcording.",
+    "abstract_zh": "随着低成本3D电视和高速互联网的普及，3D视频日益流行。然而，目前3D视频内容可在无任何保护的情况下被非法分发。对于采用基于深度图像的渲染（DIBR）技术生成的视图，不仅左右视图可作为3D内容分发，中心、左或右视图也可单独作为2D内容分发。由于数字视频水印是保护这些视图免受未授权分发的一种可行途径，本文提出了一种面向DIBR渲染3D视频的数字水印方法。该方法利用双树复小波变换（DT CWT），将水印嵌入中心视图YUV表示的两个色度通道中；随后，利用DIBR技术从含水印的中心视图和深度图生成左右视图。最终，可在不使用原始未含水印的中心、左或右视图的情况下，以盲检测方式从中心、左、右视图中提取水印。该水印对几何失真（如上采样、旋转、裁剪、任意分辨率下采样）及最常见的视频失真（包括有损压缩和加性噪声）具有鲁棒性。得益于DT CWT的近似平移不变特性，该技术对DIBR生成的左右视图中的失真具有鲁棒性。所提方法还能抵抗基线距离调整以及2D和3D翻拍攻击。",
+    "tldr_zh": "提出一种基于DT CWT色度嵌入的DIBR 3D视频盲水印方法，利用近似平移不变性实现对几何失真、压缩噪声及翻拍攻击的鲁棒保护。",
+    "why_zh": "适合从事3D视频版权保护、DIBR渲染及小波域水印研究的读者。其将水印嵌入中心视图色度通道再经DIBR传播至左右视图的思路，以及DT CWT平移不变性对抗渲染失真的机制，对多视图水印系统设计有直接借鉴价值。",
+    "abs_url": "https://doi.org/10.1109/tmm.2016.2589208",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 82,
+    "citations_per_year": 7.8,
+    "recent_citations": 12,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2017": 6,
+      "2018": 10,
+      "2019": 18,
+      "2020": 8,
+      "2021": 8,
+      "2022": 10,
+      "2023": 6,
+      "2024": 12,
+      "2025": 7,
+      "2026": 5
+    },
+    "momentum": 0.72,
+    "importance_score": 3.41,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.68,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.79,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Video Watermarking & Tamper Localization"
+    ],
+    "note_href": null
+  }
+]

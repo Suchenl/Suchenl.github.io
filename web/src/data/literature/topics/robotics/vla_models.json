@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "2406.09246",
+    "arxiv_id": "2406.09246",
+    "doi": "10.48550/arXiv.2406.09246",
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "authors": [
+      "Moo Jin Kim",
+      "Karl Pertsch",
+      "Siddharth Karamcheti",
+      "Ted Xiao",
+      "Ashwin Balakrishna",
+      "Suraj Nair",
+      "Rafael Rafailov",
+      "Ethan Foster",
+      "Grace Lam",
+      "Pannag Sanketi",
+      "Quan Vuong",
+      "Thomas Kollar"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "University of California, Berkeley",
+      "Toyota Research Institute",
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2024-06-13",
+    "venue": "CoRL 2024",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations. OpenVLA builds on a Llama 2 language model combined with a visual encoder that fuses pretrained features from DINOv2 and SigLIP. As a product of the added data diversity and new model components, OpenVLA demonstrates strong results for generalist manipulation, outperforming closed models such as RT-2-X (55B) by 16.5% in absolute task success rate across 29 tasks and multiple robot embodiments, with 7x fewer parameters. We further show that we can effectively fine-tune OpenVLA for new settings, with especially strong generalization results in multi-task environments involving multiple objects and strong language grounding abilities, and outperform expressive from-scratch imitation learning methods such as Diffusion Policy by 20.4%. We also explore compute efficiency; as a separate contribution, we show that OpenVLA can be fine-tuned on consumer GPUs via modern low-rank adaptation methods and served efficiently via quantization without a hit to downstream success rate. Finally, we release model checkpoints, fine-tuning notebooks, and our PyTorch codebase with built-in support for training VLAs at scale on Open X-Embodiment datasets.",
+    "abstract_zh": "在大规模互联网视觉-语言数据与多样化机器人演示数据上预训练的大型策略模型，有望改变我们教授机器人新技能的方式：无需从零训练新行为，而是通过对视觉-语言-动作（VLA）模型进行微调，即可获得鲁棒且可泛化的视觉运动控制策略。然而，VLA在机器人领域的广泛采用仍面临挑战：1）现有VLA大多为闭源且不对公众开放；2）先前工作未探索针对新任务高效微调VLA的方法，而这正是推广采用的关键环节。为应对上述挑战，我们提出OpenVLA——一个70亿参数的开源VLA模型，在97万条真实世界机器人演示数据上训练。OpenVLA基于Llama 2语言模型，并搭配融合DINOv2与SigLIP预训练特征的视觉编码器。得益于数据多样性的提升与新模型组件的引入，OpenVLA在通用操作任务上表现强劲，在29项任务和多种机器人形态上，以仅1/7的参数量，绝对任务成功率超越RT-2-X（55B参数）达16.5%。我们进一步证明，OpenVLA可有效微调至新场景，在涉及多物体和强语言接地能力的多任务环境中展现出尤为突出的泛化性能，超越Diffusion Policy等从零训练的模仿学习方法达20.4%。此外，我们还探索了计算效率：作为独立贡献，我们表明OpenVLA可通过现代低秩适配（LoRA）方法在消费级GPU上进行微调，并通过量化实现高效推理部署，且下游任务成功率不受影响。最后，我们发布了模型检查点、微调笔记本以及内置Open X-Embodiment数据集大规模VLA训练支持的PyTorch代码库。",
+    "tldr_zh": "提出7B参数开源VLA模型OpenVLA，融合Llama 2与DINOv2/SigLIP视觉编码器，以1/7参数量超越RT-2-X达16.5%，并支持LoRA高效微调与量化部署。",
+    "why_zh": "适合从事机器人操作策略与VLA模型研究的人员；其开源代码、LoRA微调流程及量化部署方案可直接复用，DINOv2+SigLIP视觉融合架构与97万条多源数据配比亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2406.09246",
+    "pdf_url": "https://arxiv.org/pdf/2406.09246",
+    "github_repo": "openvla/openvla",
+    "github_stars": 7437,
+    "hf_repo": "yshedan/datasets",
+    "hf_likes": 46,
+    "hf_downloads": 231182,
+    "openreview_url": "https://openreview.net/forum?id=ZMnD6QZAE6",
+    "openreview_average": null,
+    "citation_count": 6129,
+    "citations_per_year": 2428.0,
+    "recent_citations": 6070,
+    "influential_citations": 673,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 56,
+      "2025": 1094,
+      "2026": 4976
+    },
+    "momentum": 5.0,
+    "importance_score": 7.19,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 7.27,
+      "github_star": 7.71,
+      "huggingface_downloads": 7.21,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.61,
+      "velocity": 7.94
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.16054",
+    "arxiv_id": "2504.16054",
+    "doi": "10.48550/arXiv.2504.16054",
+    "title": "$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization",
+    "authors": [
+      "Physical Intelligence",
+      "Kevin Black",
+      "Noah Brown",
+      "James Darpinian",
+      "Karan Dhabalia",
+      "Danny Driess",
+      "Adnan Esmail",
+      "Michael Equi",
+      "Chelsea Finn",
+      "Niccolo Fusai",
+      "Manuel Y. Galliker",
+      "Dibya Ghosh"
+    ],
+    "affiliations": [],
+    "published": "2025-04-22",
+    "venue": "CoRL 2025",
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "In order for robots to be useful, they must perform practically relevant tasks in the real world, outside of the lab. While vision-language-action (VLA) models have demonstrated impressive results for end-to-end robot control, it remains an open question how far such models can generalize in the wild. We describe $π_{0.5}$, a new model based on $π_{0}$ that uses co-training on heterogeneous tasks to enable broad generalization. $π_{0.5}$\\ uses data from multiple robots, high-level semantic prediction, web data, and other sources to enable broadly generalizable real-world robotic manipulation. Our system uses a combination of co-training and hybrid multi-modal examples that combine image observations, language commands, object detections, semantic subtask prediction, and low-level actions. Our experiments show that this kind of knowledge transfer is essential for effective generalization, and we demonstrate for the first time that an end-to-end learning-enabled robotic system can perform long-horizon and dexterous manipulation skills, such as cleaning a kitchen or bedroom, in entirely new homes.",
+    "abstract_zh": "机器人要真正有用，就必须在实验室之外的真实世界中执行具有实际意义的任务。尽管视觉-语言-动作（VLA）模型在端到端机器人控制方面已展现出令人瞩目的成果，但此类模型在开放环境中的泛化能力仍是一个未解问题。本文提出 π₀.₅，一个基于 π₀ 的新模型，通过在异构任务上进行协同训练（co-training）实现广泛泛化。π₀.₅ 利用来自多种机器人的数据、高层语义预测、网络数据及其他来源的数据，以实现广泛可泛化的真实世界机器人操作。我们的系统结合了协同训练与混合多模态样本，将图像观测、语言指令、目标检测、语义子任务预测和低层动作相结合。实验表明，这种知识迁移对于有效泛化至关重要，我们首次证明了一个端到端学习驱动的机器人系统能够在完全陌生的家庭环境中执行长时序、灵巧的操作技能，例如打扫厨房或卧室。",
+    "tldr_zh": "提出π₀.₅模型，通过异构任务协同训练与混合多模态样本实现VLA模型的开放世界泛化，首次在陌生家庭环境中完成长时序灵巧操作。",
+    "why_zh": "适合关注机器人操作泛化与VLA模型研究的读者；其异构数据协同训练策略及多模态样本设计对构建开放世界机器人系统具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2504.16054",
+    "pdf_url": "https://arxiv.org/pdf/2504.16054",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "lerobot/pi05_libero_finetuned_v044",
+    "hf_likes": 5,
+    "hf_downloads": 49605,
+    "openreview_url": "https://openreview.net/forum?id=vlhoswksBO",
+    "openreview_average": null,
+    "citation_count": 3171,
+    "citations_per_year": 1901.8,
+    "recent_citations": 3169,
+    "influential_citations": 742,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 221,
+      "2026": 2948
+    },
+    "momentum": 5.0,
+    "importance_score": 5.92,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 6.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.31,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.66,
+      "velocity": 7.35
+    },
+    "tags": [
+      "Oral",
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.02029",
+    "arxiv_id": "2507.02029",
+    "doi": "10.48550/arXiv.2507.02029",
+    "title": "RoboBrain 2.0 Technical Report",
+    "authors": [
+      "BAAI RoboBrain Team",
+      "Mingyu Cao",
+      "Huajie Tan",
+      "Yuheng Ji",
+      "Xiansheng Chen",
+      "Minglan Lin",
+      "Zhiyu Li",
+      "Zhou Cao",
+      "Pengwei Wang",
+      "Enshen Zhou",
+      "Yi Han",
+      "Yingbo Tang"
+    ],
+    "affiliations": [],
+    "published": "2025-07-02",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "We introduce RoboBrain 2.0, our latest generation of embodied vision-language foundation models, designed to unify perception, reasoning, and planning for complex embodied tasks in physical environments. It comes in two variants: a lightweight 7B model and a full-scale 32B model, featuring a heterogeneous architecture with a vision encoder and a language model. Despite its compact size, RoboBrain 2.0 achieves strong performance across a wide spectrum of embodied reasoning tasks. On both spatial and temporal benchmarks, the 32B variant achieves leading results, surpassing prior open-source and proprietary models. In particular, it supports key real-world embodied AI capabilities, including spatial understanding (e.g., affordance prediction, spatial referring, trajectory forecasting) and temporal decision-making (e.g., closed-loop interaction, multi-agent long-horizon planning, and scene graph updating). This report details the model architecture, data construction, multi-stage training strategies, infrastructure and practical applications. We hope RoboBrain 2.0 advances embodied AI research and serves as a practical step toward building generalist embodied agents. The code, checkpoint and benchmark are available at https://superrobobrain.github.io.",
+    "abstract_zh": "我们推出RoboBrain 2.0，这是最新一代具身视觉-语言基础模型，旨在统一物理环境中复杂具身任务的感知、推理与规划。该模型包含两个版本：轻量级7B模型和全尺寸32B模型，采用视觉编码器与语言模型相结合的异构架构。尽管模型规模紧凑，RoboBrain 2.0在广泛的具身推理任务上均取得了强劲性能。在空间和时间基准测试上，32B版本均取得了领先结果，超越了此前的开源和闭源模型。具体而言，它支持关键的现实世界具身AI能力，包括空间理解（如可供性预测、空间指代、轨迹预测）和时间决策（如闭环交互、多智能体长程规划和场景图更新）。本报告详细介绍了模型架构、数据构建、多阶段训练策略、基础设施及实际应用。我们希望RoboBrain 2.0能推动具身AI研究的发展，并成为构建通用具身智能体的务实一步。代码、模型权重和基准测试可在 https://superrobobrain.github.io 获取。",
+    "tldr_zh": "RoboBrain 2.0是7B/32B具身视觉-语言基础模型，以异构架构统一感知、推理与规划，在空间和时间具身推理基准上超越现有开源及闭源模型。",
+    "why_zh": "适合关注具身智能、视觉-语言模型及机器人规划的研究者；其异构架构设计、多阶段训练策略及空间/时间能力评估体系具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2507.02029",
+    "pdf_url": "https://arxiv.org/pdf/2507.02029",
+    "github_repo": "FlagOpen/RoboBrain2.0",
+    "github_stars": 1159,
+    "hf_repo": "BAAI/RoboBrain2.0-3B",
+    "hf_likes": 36,
+    "hf_downloads": 268,
+    "openreview_url": "https://openreview.net/forum?id=DGyMYH3ho3",
+    "openreview_average": null,
+    "citation_count": 175,
+    "citations_per_year": 118.8,
+    "recent_citations": 175,
+    "influential_citations": 18,
+    "counts_by_year": {
+      "2025": 34,
+      "2026": 141
+    },
+    "momentum": null,
+    "importance_score": 5.11,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.31,
+      "github_star": 6.1,
+      "huggingface_downloads": 3.27,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 4.71
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": "/research/papers/2025/robobrain2/"
+  },
+  {
+    "id": "2601.14352",
+    "arxiv_id": "2601.14352",
+    "doi": "10.48550/arXiv.2601.14352",
+    "title": "RoboBrain 2.5: Depth in Sight, Time in Mind",
+    "authors": [
+      "Huajie Tan",
+      "Enshen Zhou",
+      "Zhiyu Li",
+      "Yijie Xu",
+      "Yuheng Ji",
+      "Xiansheng Chen",
+      "Cheng Chi",
+      "Pengwei Wang",
+      "Huizhu Jia",
+      "Yulong Ao",
+      "Mingyu Cao",
+      "Sixiang Chen"
+    ],
+    "affiliations": [],
+    "published": "2026-01-20",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "We introduce RoboBrain 2.5, a next-generation embodied AI foundation model that advances general perception, spatial reasoning, and temporal modeling through extensive training on high-quality spatiotemporal supervision. Building upon its predecessor, RoboBrain 2.5 introduces two major capability upgrades. Specifically, it unlocks Precise 3D Spatial Reasoning by shifting from 2D pixel-relative grounding to depth-aware coordinate prediction and absolute metric constraint comprehension, generating complete 3D manipulation traces as ordered keypoint sequences under physical constraints. Complementing this spatial precision, the model establishes Dense Temporal Value Estimation that provides dense, step-aware progress prediction and execution state understanding across varying viewpoints, producing stable feedback signals for downstream learning. Together, these upgrades extend the framework toward more physically grounded and execution-aware embodied intelligence for complex, fine-grained manipulation. The code and checkpoints are available at project website: https://superrobobrain.github.io",
+    "abstract_zh": "我们提出 RoboBrain 2.5，一个新一代具身智能基础模型，通过在高质量时空监督数据上的大规模训练，推进了通用感知、空间推理与时序建模能力。在其前代模型的基础上，RoboBrain 2.5 引入了两项主要能力升级。具体而言，它通过从二维像素相对定位转向深度感知坐标预测与绝对度量约束理解，实现了精确三维空间推理，并在物理约束下生成以有序关键点序列表示的完整三维操作轨迹。与空间精度的提升相配合，该模型建立了稠密时序价值估计机制，提供跨不同视角的稠密、步骤感知的进度预测与执行状态理解，为下游学习生成稳定的反馈信号。上述升级将框架进一步拓展为面向复杂精细操作的、更具物理基础与执行感知能力的具身智能。代码与模型权重可在项目主页获取：https://superrobobrain.github.io",
+    "tldr_zh": "RoboBrain 2.5 通过深度感知坐标预测与稠密时序价值估计两项升级，将具身基础模型从二维定位推进至三维空间推理与执行进度感知。",
+    "why_zh": "适合关注具身智能中三维空间定位与操作进度建模的研究者；其深度感知坐标预测范式及步骤感知时序价值估计方法，可为机器人操作规划与强化学习反馈设计提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2601.14352",
+    "pdf_url": "https://arxiv.org/pdf/2601.14352",
+    "github_repo": "FlagOpen/RoboBrain2.5",
+    "github_stars": 1159,
+    "hf_repo": "BAAI/RoboBrain2.5-4B",
+    "hf_likes": 13,
+    "hf_downloads": 904,
+    "openreview_url": "https://openreview.net/forum?id=yMcEigeMoi",
+    "openreview_average": null,
+    "citation_count": 92,
+    "citations_per_year": 100.0,
+    "recent_citations": 92,
+    "influential_citations": 18,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 90
+    },
+    "momentum": null,
+    "importance_score": 4.96,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.78,
+      "github_star": 6.1,
+      "huggingface_downloads": 3.97,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 4.13
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.15330",
+    "arxiv_id": "2607.15330",
+    "doi": "10.48550/arXiv.2607.15330",
+    "title": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories",
+    "authors": [
+      "Xiaomi Robotics Team",
+      "Jun Guo",
+      "Piaopiao Jin",
+      "Jason Li",
+      "Peiyan Li",
+      "Yingyan Li",
+      "Futeng Liu",
+      "Wanli Peng",
+      "Optimus Qin",
+      "Yifei Su",
+      "Nan Sun",
+      "Qiao Sun"
+    ],
+    "affiliations": [],
+    "published": "2026-07-16",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "We present Xiaomi-Robotics-1, a foundational vision-language-action (VLA) model capable of (1) following diverse language instructions to perform a wide range of mobile manipulation tasks in unseen environments out-of-the-box, and (2) efficiently adapting to novel downstream tasks with minimal fine-tuning data. We propose a two-stage training recipe consisting of pre-training and post-training. During pre-training, we imbue the model with broad and generalizable action-generation capabilities by training on over 100k hours of real-world manipulation trajectories collected via UMI devices. Crucially, we develop a scalable auto-labeling pipeline that annotates trajectory clips with natural languages describing scene state transitions, providing rich and precise conditioning for action learning. During post-training, we aim to align these capabilities with robot embodiments and imperative instructions that humans naturally use to prompt robots. Extensive experiments demonstrate strong scaling behavior. Xiaomi-Robotics-1 consistently improves with increased data scales and model sizes during pre-training. This scaling behavior directly transfers to post-training, where a stronger pre-training model yields better out-of-the-box real-robot performance in unseen environments. Furthermore, Xiaomi-Robotics-1 serves as a strong robot foundation policy that can be efficiently fine-tuned on complex, dexterous tasks with high data efficiency. Across multiple simulation benchmarks, Xiaomi-Robotics-1 outperforms state-of-the-art methods. Notably, it establishes a new state-of-the-art with a 57.4% success rate on RoboCasa365, surpassing the previous best of 46.6%. Furthermore, it achieves an average score of 20.07 on RoboDojo, significantly outperforming the prior state-of-the-art (13.07). Code and model checkpoints will be released. Project page: https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+    "abstract_zh": "我们提出 Xiaomi-Robotics-1，一个基础视觉-语言-动作（VLA）模型，能够（1）在未见环境中开箱即用地遵循多样化语言指令执行广泛的移动操作任务，以及（2）以极少的微调数据高效适配新的下游任务。我们提出由预训练和后训练组成的两阶段训练方案。在预训练阶段，我们通过在超过10万小时由UMI设备采集的真实世界操作轨迹上训练，赋予模型广泛且可泛化的动作生成能力。关键地，我们开发了一个可扩展的自动标注流水线，用描述场景状态转换的自然语言对轨迹片段进行标注，为动作学习提供丰富且精确的条件信息。在后训练阶段，我们旨在将这些能力与机器人本体及人类自然使用的祈使指令对齐。大量实验展示了强大的缩放行为：在预训练阶段，Xiaomi-Robotics-1随数据规模和模型尺寸的增加持续提升；这种缩放行为直接迁移至后训练阶段，更强的预训练模型在未见环境中带来更好的开箱即用真实机器人性能。此外，Xiaomi-Robotics-1作为强大的机器人基础策略，可在复杂灵巧任务上以高数据效率进行高效微调。在多个仿真基准上，Xiaomi-Robotics-1优于最先进方法。值得注意的是，它在RoboCasa365上以57.4%的成功率创下新的最先进记录，超越此前最佳的46.6%；在RoboDojo上取得20.07的平均分，显著优于此前最先进方法（13.07）。代码和模型检查点将公开发布。",
+    "tldr_zh": "提出基于10万小时真实轨迹预训练的两阶段VLA基础模型，在RoboCasa365和RoboDojo上刷新最先进性能。",
+    "why_zh": "适合关注VLA模型规模化训练与机器人基础策略的研究者；其自动标注流水线设计和数据-性能缩放规律对构建大规模操作数据集有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2607.15330",
+    "pdf_url": "https://arxiv.org/pdf/2607.15330",
+    "github_repo": "XiaomiRobotics/Xiaomi-Robotics-1",
+    "github_stars": 782,
+    "hf_repo": "XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
+    "hf_likes": 69,
+    "hf_downloads": 188,
+    "openreview_url": "https://openreview.net/forum?id=CFW8kwJTgt",
+    "openreview_average": null,
+    "citation_count": 133,
+    "citations_per_year": 266.0,
+    "recent_citations": 133,
+    "influential_citations": 28,
+    "counts_by_year": {
+      "2026": 133
+    },
+    "momentum": null,
+    "importance_score": 4.93,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.08,
+      "github_star": 5.76,
+      "huggingface_downloads": 3.06,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.55,
+      "velocity": 4.46
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.01804",
+    "arxiv_id": "2607.01804",
+    "doi": "10.48550/arXiv.2607.01804",
+    "title": "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon",
+    "authors": [
+      "Yi Pan",
+      "Miao Pan",
+      "Qi Lu",
+      "Jiaming Huang",
+      "Man Zhang",
+      "Siteng Huang",
+      "Xin Li",
+      "Jie Zhang",
+      "Yongliang Shen",
+      "Xuhong Zhang",
+      "Wenqi Zhang"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Alibaba DAMO Academy (China)"
+    ],
+    "published": "2026-07-02",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Vision-Language-Action (VLA) foundation models have recently achieved strong progress in embodied intelligence. To reduce policy-call frequency while preserving temporal coherence, most generative policies adopt an action chunk mechanism, executing multiple future actions in an open-loop manner under a fixed action horizon. However, this \"predict-then-blindly-execute\" paradigm sacrifices closed-loop reactivity: in contact-rich physical interactions, even small local perturbations can rapidly amplify within the open-loop blind spot, leading to compounding errors and ultimately task failure. To address this limitation, we propose VLA-Corrector, a lightweight corrective inference framework for action-chunked VLA policies. Without modifying the backbone policy weights, VLA-Corrector introduces a lightweight Latent-space Vision Monitor (LVM) that continuously compares predicted and actual visual feature evolution, enabling online detection of visual dynamics deviations. Once persistent deviation is detected, the system triggers a truncation event, discards the remaining stale actions, and invokes corrective replanning via Online Gradient Guidance (OGG). The detect-and-correct mechanism of VLA-Corrector naturally induces an event-triggered adaptive action horizon: it preserves long-horizon execution when the current chunk remains reliable, and invokes short-horizon corrective replanning when execution begins to drift. In doing so, VLA-Corrector mitigates the trade-off imposed by static horizons between execution robustness and policy-call frequency. It can be integrated into different VLA models without further retraining the VLA backbone, interrupting compounding errors while preserving much of the efficiency benefit of action chunking and substantially improving robustness in long-horizon, contact-rich robotic manipulation tasks.",
+    "abstract_zh": "视觉-语言-动作（VLA）基础模型近期在具身智能领域取得了显著进展。为降低策略调用频率并保持时间连贯性，大多数生成式策略采用动作块机制，在固定动作时域下以开环方式执行多个未来动作。然而，这种“预测后盲目执行”的范式牺牲了闭环反应性：在接触丰富的物理交互中，即使很小的局部扰动也可能在开环盲区内迅速放大，导致误差累积并最终造成任务失败。为解决这一局限，我们提出 VLA-Corrector，一种面向动作块式 VLA 策略的轻量级校正推理框架。VLA-Corrector 不修改主干策略权重，而是引入轻量级潜在空间视觉监控器（LVM），持续比较预测视觉特征演化与实际视觉特征演化，从而在线检测视觉动态偏差。一旦检测到持续偏差，系统便触发截断事件，丢弃剩余的过期动作，并通过在线梯度引导（OGG）发起校正重规划。VLA-Corrector 的检测—校正机制自然形成事件触发的自适应动作时域：当当前动作块仍然可靠时保留长时域执行，当执行开始漂移时发起短时域校正重规划。由此，VLA-Corrector 缓解了静态时域在执行鲁棒性与策略调用频率之间造成的权衡。它可以集成到不同的 VLA 模型中，而无需进一步重新训练 VLA 主干，在中断误差累积的同时保留动作块的大部分效率收益，并显著提升长时域、接触丰富的机器人操作任务中的鲁棒性。",
+    "tldr_zh": "提出VLA-Corrector，用潜在空间视觉监控检测偏差并触发在线梯度引导重规划，实现自适应动作时域，在不重训主干下提升长时域接触操作鲁棒性。",
+    "why_zh": "适合关注VLA推理效率与闭环鲁棒性的研究者阅读；其无需重训主干的检测—校正机制和事件触发自适应时域，可为动作块策略的误差累积与重规划设计提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2607.01804",
+    "pdf_url": "https://arxiv.org/pdf/2607.01804",
+    "github_repo": "ZJU-OmniAI/vla-corrector",
+    "github_stars": 117,
+    "hf_repo": null,
+    "hf_likes": 26,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ro5UbANNbJ",
+    "openreview_average": null,
+    "citation_count": 36,
+    "citations_per_year": 72.0,
+    "recent_citations": 36,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2026": 36
+    },
+    "momentum": null,
+    "importance_score": 4.74,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.01,
+      "github_star": 4.13,
+      "huggingface_downloads": 1.92,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 3.29
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.04161",
+    "arxiv_id": "2604.04161",
+    "doi": "10.1109/CVPR54509.2026.01942",
+    "title": "Adaptive Action Chunking at Inference-time for Vision-Language-Action Models",
+    "authors": [
+      "Yuanchang Liang",
+      "Xiaobo Wang",
+      "Kai Wang",
+      "Shuo Wang",
+      "Xiaojiang Peng",
+      "Haoyu Chen",
+      "David Kim Huat Chua",
+      "Prahlad Vadakkepat"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "Shenzhen University of Advanced Technology",
+      "Mininglamp (China)",
+      "Shenzhen Technology University"
+    ],
+    "published": "2026-04-05",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "In Vision-Language-Action (VLA) models, action chunking (i.e., executing a sequence of actions without intermediate replanning) is a key technique to improve robotic manipulation abilities. However, a large chunk size reduces the model's responsiveness to new information, while a small one increases the likelihood of mode-jumping, jerky behavior resulting from discontinuities between chunks. Therefore, selecting the optimal chunk size is an urgent demand to balance the model's reactivity and consistency. Unfortunately, a dominant trend in current VLA models is an empirical fixed chunk length at inference-time, hindering their superiority and scalability across diverse manipulation tasks. To address this issue, we propose a novel Adaptive Action Chunking (AAC) strategy, which exploits action entropy as the cue to adaptively determine the chunk size based on current predictions. Extensive experiments on a wide range of simulated and real-world robotic manipulation tasks have demonstrated that our approach substantially improves performance over the state-of-the-art alternatives. The videos and source code are publicly available at https://lance-lot.github.io/adaptive-chunking.github.io/.",
+    "abstract_zh": "在视觉-语言-动作（VLA）模型中，动作分块（即在不进行中间重规划的情况下执行一系列动作）是提升机器人操作能力的关键技术。然而，较大的分块尺寸会降低模型对新信息的响应能力，而较小的分块尺寸则增加了模式跳跃（mode-jumping）的可能性，即由分块间不连续性导致的抖动行为。因此，选择最优分块尺寸以平衡模型的响应性与一致性是当前迫切的需求。遗憾的是，当前VLA模型的主流做法是在推理时采用经验性的固定分块长度，这阻碍了其在多样化操作任务中的优越性与可扩展性。为解决这一问题，我们提出了一种新颖的自适应动作分块（Adaptive Action Chunking, AAC）策略，该策略利用动作熵作为线索，根据当前预测自适应地确定分块尺寸。在广泛的仿真和真实世界机器人操作任务上的大量实验表明，我们的方法相较于最先进的替代方案显著提升了性能。视频和源代码已公开于 https://lance-lot.github.io/adaptive-chunking.github.io/。",
+    "tldr_zh": "提出AAC策略，利用动作熵在推理时自适应确定分块尺寸，平衡VLA模型的响应性与一致性，在仿真与真实任务上显著优于现有方法。",
+    "why_zh": "适合关注VLA模型推理效率与操作流畅性的研究者；其以动作熵为信号动态调整分块长度的思路，可为机器人控制中固定超参数的自适应化提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2604.04161",
+    "pdf_url": "https://arxiv.org/pdf/2604.04161",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=87BO0o4n4i",
+    "openreview_average": null,
+    "citation_count": 78,
+    "citations_per_year": 109.2,
+    "recent_citations": 78,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2026": 78
+    },
+    "momentum": null,
+    "importance_score": 4.19,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.64,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.98
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.21445",
+    "arxiv_id": "2602.21445",
+    "doi": "10.1007/978-3-032-37196-6_33",
+    "title": "VLA Knows Its Limits: Adaptive Execution Horizons for Robot Policies",
+    "authors": [
+      "Haoxuan Wang",
+      "Gengyu Zhang",
+      "Yan Yan",
+      "Ramana Rao Kompella",
+      "Gaowen Liu"
+    ],
+    "affiliations": [
+      "Cisco Systems (United States)",
+      "University of Illinois Chicago"
+    ],
+    "published": "2026-02-24",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Action chunking has recently emerged as a standard practice in flow-based Vision-Language-Action (VLA) models. However, the effect and choice of the execution horizon - the number of actions to be executed from each predicted chunk - remains underexplored. In this work, we first show that varying the execution horizon leads to substantial performance deviations, with performance initially improving and then declining as the horizon increases. To uncover the reasons, we analyze the cross- and self-attention weights in flow-based VLAs and reveal two key phenomena: (i) intra-chunk actions attend invariantly to vision-language tokens, limiting adaptability to environmental changes; and (ii) the initial and terminal action tokens serve as stable anchors, forming latent centers around which intermediate actions are organized. Motivated by these insights, we interpret action self-attention weights as a proxy for the model's predictive limit and propose AutoHorizon, the first test-time method that dynamically estimates the execution horizon for each predicted action chunk to adapt to changing perceptual conditions. Across simulated and real-world robotic manipulation tasks, AutoHorizon is performant, incurs negligible computational overhead, and generalizes across diverse tasks and flow-based models.",
+    "abstract_zh": "动作分块（Action Chunking）近期已成为基于流的视觉-语言-动作（VLA）模型中的标准做法。然而，执行视野（execution horizon）——即从每个预测分块中执行的动作数量——的影响与选择仍未得到充分研究。本文首先表明，改变执行视野会导致显著的性能偏差，性能随视野增大先提升后下降。为揭示原因，我们分析了基于流的VLA模型中的交叉注意力与自注意力权重，揭示了两个关键现象：(i) 分块内动作对视觉-语言标记的注意力保持不变，限制了对环境变化的适应能力；(ii) 初始和终止动作标记充当稳定锚点，形成中间动作围绕其组织的潜在中心。基于这些洞察，我们将动作自注意力权重解释为模型预测极限的代理指标，并提出AutoHorizon——首个在测试时动态估计每个预测动作分块执行视野的方法，以适应变化的感知条件。在仿真和真实机器人操作任务中，AutoHorizon性能优异，计算开销可忽略不计，并能泛化到多种任务和基于流的模型。",
+    "tldr_zh": "提出AutoHorizon，利用动作自注意力权重在测试时动态估计执行视野，使VLA机器人策略自适应感知变化。",
+    "why_zh": "适合关注VLA模型推理效率与鲁棒性的机器人学习研究者；其注意力分析视角和免训练的测试时自适应策略可借鉴于其他序列生成任务。",
+    "abs_url": "https://arxiv.org/abs/2602.21445",
+    "pdf_url": "https://arxiv.org/pdf/2602.21445",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 53,
+    "citations_per_year": 64.3,
+    "recent_citations": 53,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 53
+    },
+    "momentum": null,
+    "importance_score": 4.07,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.33,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 3.64
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.17200",
+    "arxiv_id": "2606.17200",
+    "doi": "10.48550/arXiv.2606.17200",
+    "title": "ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining",
+    "authors": [
+      "Hao Li",
+      "Ganlong Zhao",
+      "Yufei Liu",
+      "Haotian Hou",
+      "Guoquan Ye",
+      "Tongyan Fang",
+      "Chunxiao Liu",
+      "Siyuan Huang",
+      "Jianbo Liu",
+      "Xiaogang Wang",
+      "Hongsheng Li"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Shanghai Jiao Tong University",
+      "Tsinghua University"
+    ],
+    "published": "2026-06-15",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Vision-Language-Action (VLA) models benefit from large-scale and diverse embodied data, yet scaling robot trajectory collection is costly and labor-intensive. Recent advances show that large-scale egocentric human videos provide complementary real-world supervision in pretraining. However, joint training on human and robot data remains challenging due to divergences in action spaces, embodiment structures, temporal dynamics, and supervision quality. We introduce ACE-EGO-0, a unified VLA pretraining framework jointly leveraging heterogeneous data sources. To extract large-scale pretraining supervision from egocentric human videos, we build a scalable egocentric video-to-action pipeline that converts raw human videos into robot-format pseudo-action trajectories. To make these labels comparable with robot demonstrations, ACE-EGO-0 uses a unified action representation based on camera-space actions, morphology conditioning, and time-aligned action chunking. To robustly leverage noisy pseudo-action supervision from egocentric human videos, we formulate a reliability-aware training objective with a human auxiliary loss that concentrates supervision on reliable signals. We instantiate ACE-EGO-0 on 4.53K hours of robot and simulation data, together with 1.48K hours of pseudo-action-labeled egocentric human data. Experiments show that incorporating large-scale human supervision under reliability-aware weighting consistently improves both unified joint pretraining and supervised fine-tuning. ACE-EGO-0 achieves state-of-the-art performance on RoboCasa GR1 TableTop and RoboTwin 2.0, while demonstrating strong transfer to real-world bimanual manipulation.",
+    "abstract_zh": "视觉-语言-动作（VLA）模型受益于大规模且多样化的具身数据，但扩展机器人轨迹采集成本高且劳动密集。近期研究表明，大规模第一人称视角人类视频可在预训练中提供互补的真实世界监督信号。然而，由于动作空间、具身结构、时间动态和监督质量方面的差异，人类数据与机器人数据的联合训练仍具挑战性。我们提出ACE-EGO-0，一个联合利用异构数据源的统一VLA预训练框架。为从第一人称视角人类视频中提取大规模预训练监督信号，我们构建了一个可扩展的第一人称视频到动作转换流水线，将原始人类视频转换为机器人格式的伪动作轨迹。为使这些标签与机器人演示具有可比性，ACE-EGO-0采用基于相机空间动作、形态条件化和时间对齐动作分块的统一动作表示。为稳健地利用来自第一人称视角人类视频的噪声伪动作监督信号，我们提出了带有辅助人类损失的可靠性感知训练目标，将监督集中于可靠信号。我们在4.53K小时的机器人和仿真数据以及1.48K小时的伪动作标注第一人称视角人类数据上实例化ACE-EGO-0。实验表明，在可靠性感知加权下引入大规模人类监督信号，能持续提升统一联合预训练和监督微调的性能。ACE-EGO-0在RoboCasa GR1 TableTop和RoboTwin 2.0上取得了最先进性能，同时展现出向真实世界双臂操作任务的强迁移能力。",
+    "tldr_zh": "提出ACE-EGO-0，通过伪动作转换与可靠性感知训练联合人类第一人称视频和机器人数据预训练VLA模型，在RoboCasa和RoboTwin上达到SOTA。",
+    "why_zh": "适合关注VLA预训练数据扩展与跨具身迁移的研究者。其视频到伪动作流水线、统一动作表示设计及可靠性感知加权策略，对缓解机器人数据稀缺问题具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2606.17200",
+    "pdf_url": "https://arxiv.org/pdf/2606.17200",
+    "github_repo": "ACERobotics-VLA/ACE-Ego-0",
+    "github_stars": 60,
+    "hf_repo": null,
+    "hf_likes": 52,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 30,
+    "citations_per_year": 57.7,
+    "recent_citations": 30,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 30
+    },
+    "momentum": null,
+    "importance_score": 4.02,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.86,
+      "github_star": 3.56,
+      "huggingface_downloads": 2.32,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 3.13
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.02965",
+    "arxiv_id": "2604.02965",
+    "doi": "10.1145/3767308.3835299",
+    "title": "Open-Loop Planning, Closed-Loop Verification: Speculative Verification for VLA",
+    "authors": [
+      "Zihua Wang",
+      "Zhitao Lin",
+      "Ruibo Li",
+      "Yu Zhang",
+      "Xu Yang",
+      "Siya Mi",
+      "Xiu-Shen Wei"
+    ],
+    "affiliations": [
+      "Southeast University",
+      "Nanyang Technological University",
+      "Purple Mountain Laboratories"
+    ],
+    "published": "2026-04-03",
+    "venue": "ACM MM 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CL"
+    ],
+    "abstract": "Vision-Language-Action (VLA) models, as large foundation models for embodied control, have shown strong performance in manipulation tasks. However, their performance comes at high inference cost. To improve efficiency, recent methods adopt action chunking, which predicts a sequence of future actions for open-loop execution. Although effective for reducing computation, open-loop execution is sensitive to environmental changes and prone to error accumulation due to the lack of close-loop feedback. To address this limitation, we propose Speculative Verification for VLA Control (SV-VLA), a framework that combines efficient open-loop long-horizon planning with lightweight closed-loop online verification. Specifically, SV-VLA uses a heavy VLA as a low-frequency macro-planner to generate an action chunk together with a planning context, while a lightweight verifier continuously monitors execution based on the latest observations. Conditioned on both the current observation and the planning context, the verifier compares the planned action against a closed-loop reference action and triggers replanning only when necessary. Experiments demonstrate that SV-VLA combines the efficiency of chunked prediction with the robustness of closed-loop control, enabling efficient and reliable VLA-based control in dynamic environments. Code is available: https://github.com/edsad122/SV-VLA.",
+    "abstract_zh": "视觉-语言-动作（VLA）模型作为面向具身控制的大型基础模型，在操作任务中表现出强劲性能。然而，其性能伴随着较高的推理成本。为提升效率，近期方法采用动作分块，即预测未来动作序列并进行开环执行。尽管这能有效减少计算量，但开环执行对环境变化敏感，且因缺乏闭环反馈而容易产生误差累积。为解决这一局限，我们提出面向VLA控制的推测验证（SV-VLA）框架，将高效的开环长时程规划与轻量级闭环在线验证相结合。具体而言，SV-VLA使用重型VLA作为低频宏观规划器，生成动作块及规划上下文，同时由轻量级验证器基于最新观测持续监控执行过程。验证器以当前观测和规划上下文为条件，将规划动作与闭环参考动作进行比较，并仅在必要时触发重规划。实验表明，SV-VLA将分块预测的效率与闭环控制的鲁棒性相结合，从而在动态环境中实现高效且可靠的基于VLA的控制。代码已公开：https://github.com/edsad122/SV-VLA。",
+    "tldr_zh": "提出SV-VLA，用重型VLA低频生成动作块与规划上下文，轻量验证器在线比对闭环参考动作并按需重规划，兼顾效率与鲁棒性。",
+    "why_zh": "适合关注VLA推理效率与闭环控制的研究者阅读；其将低频长时程规划与轻量在线验证结合，可为降低动作分块开环执行风险、设计按需重规划机制提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2604.02965",
+    "pdf_url": "https://arxiv.org/pdf/2604.02965",
+    "github_repo": "edsad122/SV-VLA",
+    "github_stars": 10,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 19.4,
+    "recent_citations": 14,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 3.91,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 2.07,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 2.47
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2609.22966",
+    "arxiv_id": "2609.22966",
+    "doi": "10.48550/arXiv.2609.22966",
+    "title": "Transferring the Intelligence of VLMs to Robotic Control",
+    "authors": [
+      "Meng-Hao Guo",
+      "Zhe-Han Mo",
+      "Jia-Jun Wang",
+      "Yi Zhang",
+      "Kejin Wang",
+      "Yi-Xuan Deng",
+      "Jia-Peng Zhang",
+      "Yongming Rao",
+      "Shi-Min Hu"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Tencent (China)"
+    ],
+    "published": "2026-09-19",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Humans can seamlessly adapt to both physical and digital worlds, suggesting that while a digital-to-real gap exists in embodiment, environment and task, human intelligence itself may transfer across this gap. This naturally raises a fundamental question: can the intelligence of vision-language models (VLMs) similarly generalize from the digital world to the physical world for robotic control? We investigate this question through RoboDawn, a human-intuitive interface that exposes robotic control to an agentic VLM through a compact set of discrete translation, rotation, and gripper commands. Using this interface, the VLM controls a robot in a closed loop: it observes the current visual state, reasons about the next action, executes it, and adapts subsequent decisions to the resulting state. Furthermore, we introduce an in-context learning (ICL) scheme that uses a few demonstrations to ground the VLM in both interface usage and task-solving strategies. Experiments on RoboTwin 2.0 C2R and RoboDojo demonstrate that RoboDawn achieves strong performance without task-specific robot training. In the zero-shot setting, RoboDawn outperforms several strong policies trained on benchmarkspecific robot data, while a single in-context demonstration further yields substantial performance gains and establishes state-of-the-art (SOTA) results. On RoboTwin 2.0 C2R, the success rate increases from 53.2% zero-shot to 73.6% one-shot, exceeding the solid baseline π0.5 (46.0%). Similar gains are observed on RoboDojo, where success rate improves from 35.67% zero-shot to 47.17% one-shot. The same framework also transfers to real-world robots, performing block-in-basket and block stacking on Franka.",
+    "abstract_zh": "人类能够无缝适应物理世界与数字世界，这暗示尽管在具身、环境和任务层面存在数字到现实的差距，人类智能本身或许能够跨越这一差距进行迁移。这自然引出一个根本性问题：视觉语言模型（VLM）的智能能否同样从数字世界泛化到物理世界，用于机器人控制？我们通过 RoboDawn 研究这一问题——一种人类直觉友好的接口，通过一组紧凑的离散平移、旋转和夹爪指令将机器人控制暴露给智能体 VLM。利用该接口，VLM 以闭环方式控制机器人：观察当前视觉状态、推理下一步动作、执行动作，并根据执行后的状态调整后续决策。此外，我们引入一种上下文学习（ICL）方案，利用少量示范将 VLM 锚定于接口使用方式和任务求解策略。在 RoboTwin 2.0 C2R 和 RoboDojo 上的实验表明，RoboDawn 无需任务特定的机器人训练即可取得强劲性能。在零样本设置下，RoboDawn 超越了多种在基准特定机器人数据上训练的强策略，而单次上下文示范进一步带来显著性能提升并达到最先进（SOTA）结果。在 RoboTwin 2.0 C2R 上，成功率从零样本的 53.2% 提升至单样本的 73.6%，超过稳健基线 π0.5（46.0%）。在 RoboDojo 上观察到类似增益，成功率从零样本的 35.67% 提升至单样本的 47.17%。同一框架还可迁移至真实机器人，在 Franka 上完成篮中放块和积木堆叠任务。",
+    "tldr_zh": "提出 RoboDawn 离散指令接口，使 VLM 闭环控制机器人，结合少样本上下文学习在零样本与单样本设置下超越需专用训练的策略。",
+    "why_zh": "适合关注 VLM 具身智能与机器人控制交叉方向的研究者；其离散指令接口设计与少样本 ICL 锚定策略可为免训练机器人控制提供可借鉴范式。",
+    "abs_url": "https://arxiv.org/abs/2609.22966",
+    "pdf_url": "https://arxiv.org/pdf/2609.22966",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 51,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=4JYwAQLsjJ",
+    "openreview_average": null,
+    "citation_count": 47,
+    "citations_per_year": 94.0,
+    "recent_citations": 47,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2026": 47
+    },
+    "momentum": null,
+    "importance_score": 3.65,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.23,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.31,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 3.53
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.04315",
+    "arxiv_id": "2602.04315",
+    "doi": "10.48550/arXiv.2602.04315",
+    "title": "GeneralVLA: Generalizable Vision-Language-Action Models with Knowledge-Guided Trajectory Planning",
+    "authors": [
+      "Guoqing Ma",
+      "Siheng Wang",
+      "Zeyu Zhang",
+      "Shan Yu",
+      "Hao Tang"
+    ],
+    "affiliations": [
+      "Institute of Automation",
+      "Peking University"
+    ],
+    "published": "2026-02-04",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Large foundation models have shown strong open-world generalization to complex problems in vision and language, but similar levels of generalization have yet to be achieved in robotics. One fundamental challenge is that the models exhibit limited zero-shot capability, which hampers their ability to generalize effectively to unseen scenarios. In this work, we propose GeneralVLA (Generalizable Vision-Language-Action Models with Knowledge-Guided Trajectory Planning), a hierarchical vision-language-action (VLA) model that can be more effective in utilizing the generalization of foundation models, enabling zero-shot manipulation and automatically generating data for robotics. In particular, we study a class of hierarchical VLA model where the high-level ASM (Affordance Segmentation Module) is finetuned to perceive image keypoint affordances of the scene; the mid-level 3DAgent carries out task understanding, skill knowledge, and trajectory planning to produce a 3D path indicating the desired robot end-effector trajectory. The intermediate 3D path prediction is then served as guidance to the low-level, 3D-aware control policy capable of precise manipulation. Compared to alternative approaches, our method requires no real-world robotic data collection or human demonstration, making it much more scalable to diverse tasks and viewpoints. Empirically, GeneralVLA successfully generates trajectories for 14 tasks, significantly outperforming state-of-the-art methods such as VoxPoser. The generated demonstrations can train more robust behavior cloning policies than training with human demonstrations or from data generated by VoxPoser, Scaling-up, and Code-As-Policies. We believe GeneralVLA can be the scalable method for both generating data for robotics and solving novel tasks in a zero-shot setting. Code: https://github.com/AIGeeksGroup/GeneralVLA. Website: https://aigeeksgroup.github.io/GeneralVLA.",
+    "abstract_zh": "大型基础模型在视觉与语言领域已展现出对复杂问题的强开放世界泛化能力，但类似水平的泛化在机器人领域尚未实现。一个根本性挑战在于，这些模型的零样本能力有限，制约了其在未见场景中的有效泛化。本文提出GeneralVLA（基于知识引导轨迹规划的泛化视觉-语言-动作模型），一种分层视觉-语言-动作（VLA）模型，能够更有效地利用基础模型的泛化能力，实现零样本操作并自动生成机器人数据。具体而言，我们研究了一类分层VLA模型：高层ASM（可供性分割模块）经微调以感知场景中图像关键点的可供性；中层3DAgent执行任务理解、技能知识与轨迹规划，生成指示期望机器人末端执行器轨迹的3D路径；该中间3D路径预测随后作为引导，输入具备精确操作能力的低层3D感知控制策略。与替代方法相比，本方法无需真实机器人数据采集或人类示教，从而在多样任务与视角上具有更强的可扩展性。实验表明，GeneralVLA成功为14个任务生成轨迹，显著优于VoxPoser等最先进方法。所生成的示教数据可训练出比人类示教或VoxPoser、Scaling-up、Code-As-Policies生成数据所训练的行为克隆策略更鲁棒的控制策略。我们认为GeneralVLA可作为机器人数据生成与零样本新任务求解的可扩展方法。代码：https://github.com/AIGeeksGroup/GeneralVLA。项目主页：https://aigeeksgroup.github.io/GeneralVLA。",
+    "tldr_zh": "GeneralVLA提出分层VLA架构，结合可供性分割与3D轨迹规划实现零样本机器人操作，无需真实数据即可生成14类任务轨迹，显著超越VoxPoser等方法。",
+    "why_zh": "适合关注零样本机器人操作与VLA泛化的研究者；其分层架构及无需真实数据的轨迹生成范式，可为机器人数据自动化与跨任务迁移提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2602.04315",
+    "pdf_url": "https://arxiv.org/pdf/2602.04315",
+    "github_repo": "AIGeeksGroup/GeneralVLA",
+    "github_stars": 11,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=yIhNSAS68l",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 10.2,
+    "recent_citations": 9,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.21,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 2.15,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.55,
+      "velocity": 2.1
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.00182",
+    "arxiv_id": "2603.00182",
+    "doi": "10.48550/arXiv.2603.00182",
+    "title": "Embedding Morphology into Transformers for Cross-Robot Policy Learning",
+    "authors": [
+      "Kei Suzuki",
+      "Jing Liu",
+      "Ye Wang",
+      "Chiori Hori",
+      "Matthew Brand",
+      "Diego Romeres",
+      "Toshiaki Koike-Akino"
+    ],
+    "affiliations": [],
+    "published": "2026-02-26",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "abstract": "Cross-robot policy learning -- training a single policy to perform well across multiple embodiments -- remains a central challenge in robot learning. Transformer-based policies, such as vision-language-action (VLA) models, are typically embodiment-agnostic and must infer kinematic structure purely from observations, which can reduce robustness across embodiments and even limit performance within a single embodiment. We propose an embodiment-aware transformer policy that injects morphology via three mechanisms: (1) kinematic tokens that factorize actions across joints and compress time through per-joint temporal chunking; (2) a topology-aware attention bias that encodes kinematic topology as an inductive bias in self-attention, encouraging message passing along kinematic edges; and (3) joint-attribute conditioning that augments topology with per-joint descriptors to capture semantics beyond connectivity. Across a range of embodiments, this structured integration consistently improves performance over a vanilla pi0.5 VLA baseline, indicating improved robustness both within an embodiment and across embodiments.",
+    "abstract_zh": "跨机器人策略学习——训练单一策略在多种具身形态上均表现良好——仍是机器人学习中的核心挑战。基于 Transformer 的策略（如视觉-语言-动作（VLA）模型）通常与具身形态无关，必须纯粹从观测中推断运动学结构，这可能降低跨具身形态的鲁棒性，甚至限制单一具身形态内的性能。我们提出一种具身形态感知的 Transformer 策略，通过三种机制注入形态信息：（1）运动学 token，将动作按关节分解并通过逐关节时间分块压缩时间维度；（2）拓扑感知注意力偏置，将运动学拓扑编码为自注意力中的归纳偏置，鼓励沿运动学边进行消息传递；（3）关节属性条件化，以逐关节描述符增强拓扑信息，以捕获超越连通性的语义。在多种具身形态上，这种结构化整合相较于原始 pi0.5 VLA 基线一致地提升了性能，表明在单一具身形态内及跨具身形态均改善了鲁棒性。",
+    "tldr_zh": "提出具身形态感知Transformer策略，以运动学token、拓扑注意力偏置和关节属性条件化注入形态信息，跨多种机器人优于pi0.5基线。",
+    "why_zh": "适合关注跨具身形态策略泛化与Transformer架构设计的机器人学习研究者；其将运动学拓扑作为注意力归纳偏置的思路可迁移至其他结构化序列建模任务。",
+    "abs_url": "https://arxiv.org/abs/2603.00182",
+    "pdf_url": "https://arxiv.org/pdf/2603.00182",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=1cn4Nr73LS",
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 18.3,
+    "recent_citations": 15,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 15
+    },
+    "momentum": null,
+    "importance_score": 3.03,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 2.53
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.27549",
+    "arxiv_id": "2607.27549",
+    "doi": "10.1109/ICRA57385.2026.11696852",
+    "title": "Cross-Embodiment Transfer via Behavior-Aligned Representations",
+    "authors": [
+      "Ajay Sridhar",
+      "Jensen Gao",
+      "Jonathan Yang",
+      "Jean Mercat",
+      "Suneel Belkhale",
+      "Dorsa Sadigh"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Toyota Research Institute"
+    ],
+    "published": "2026-07-30",
+    "venue": "ICRA 2026",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Recent progress in large-scale imitation learning for robot manipulation has been driven by leveraging datasets across a wide range of robot embodiments. However, achieving significant cross-embodiment transfer is often still challenging. In this work, we study the role of using behavior-aligned representations (e.g., object bounding boxes, language motions, end-effector traces of robot motion) in vision-language-action (VLA) models to promote cross-embodiment transfer. We hypothesize that by possessing invariances across embodiments while being predictive of robot actions, these representations can help unify large-scale cross-embodiment data to enhance transfer. To assess our hypothesis, we develop a simulation-based benchmark designed to assess transfer with diverse cross-embodiment data to new embodiments. Using this benchmark, we compare different representations and ways of incorporating them. We identify that end-effector traces can be particularly beneficial for transfer, representations are generally more useful with larger prior datasets, and can be used to benefit from action-free data. We also demonstrate that they can enhance sim-to-real cross-embodiment transfer, improving task completion progress of real robot policies pre-trained on simulation data by 28%. We provide videos of our evaluations at our website: https://ajaysridhar.com/barx/.",
+    "abstract_zh": "大规模机器人操作模仿学习的最新进展得益于利用涵盖多种机器人形态的数据集。然而，实现显著的跨形态迁移仍然具有挑战性。本工作研究在视觉-语言-动作（VLA）模型中使用行为对齐表征（如目标边界框、语言化运动描述、机器人运动的末端执行器轨迹）以促进跨形态迁移的作用。我们假设，这些表征在跨形态间具有不变性同时对机器人动作具有预测性，因此有助于统一大规模跨形态数据以增强迁移。为验证该假设，我们开发了一个基于仿真的基准，用于评估利用多样化跨形态数据向新形态迁移的能力。利用该基准，我们比较了不同表征及其融合方式。我们发现末端执行器轨迹对迁移尤为有益，表征在拥有更大规模先验数据集时通常更为有效，且可用于利用无动作标注的数据。我们还证明这些表征能够增强仿真到真实的跨形态迁移，使在仿真数据上预训练的真实机器人策略的任务完成进度提升28%。我们在网站 https://ajaysridhar.com/barx/ 上提供了评估视频。",
+    "tldr_zh": "在VLA模型中引入行为对齐表征（尤其是末端执行器轨迹）以统一跨形态数据，使仿真到真实跨形态迁移的任务完成进度提升28%。",
+    "why_zh": "适合关注机器人跨形态迁移与VLA模型表征设计的研究者；其仿真基准构建思路及末端执行器轨迹作为跨形态不变表征的发现，可为多形态数据融合与无动作标注数据的利用提供参考。",
+    "abs_url": "https://arxiv.org/abs/2607.27549",
+    "pdf_url": "https://arxiv.org/pdf/2607.27549",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=SL5KpNthFu",
+    "openreview_average": null,
+    "citation_count": 4,
+    "citations_per_year": 8.0,
+    "recent_citations": 4,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 4
+    },
+    "momentum": null,
+    "importance_score": 3.0,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 1.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.58,
+      "velocity": 1.47
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.05185",
+    "arxiv_id": "2603.05185",
+    "doi": "10.48550/arXiv.2603.05185",
+    "title": "Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation",
+    "authors": [
+      "Pengfei Yi",
+      "Yingjie Ma",
+      "Wenjiang Xu",
+      "Yanan Hao",
+      "Shuai Gan",
+      "Wanting Li",
+      "Shanlin Zhong"
+    ],
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Automation",
+      "University of Chinese Academy of Sciences"
+    ],
+    "published": "2026-03-05",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Balancing high-level semantic reasoning with low-level reactive control remains a core challenge in visual robotic manipulation. While Vision-Language Models (VLMs) excel at cognitive planning, their inference latency precludes real-time execution. Conversely, fast Vision-Language-Action (VLA) models often lack the semantic depth required for complex, long-horizon tasks. To bridge this gap, we introduce Critic in the Loop, an adaptive hierarchical framework driven by dynamic VLM-Expert scheduling. At its core is a bionic Tri-System architecture comprising a VLM brain for global reasoning, a VLA cerebellum for reactive execution, and a lightweight visual Critic. By continuously monitoring the workspace, the Critic dynamically routes control authority. It sustains rapid closed-loop execution via the VLA for routine subtasks, and adaptively triggers the VLM for replanning upon detecting execution anomalies such as task stagnation or failures. Furthermore, our architecture seamlessly integrates human-inspired rules to intuitively break infinite retry loops. This visually-grounded scheduling minimizes expensive VLM queries, while substantially enhancing system robustness and autonomy in out-of-distribution (OOD) scenarios. Comprehensive experiments on challenging, long-horizon manipulation benchmarks reveal that our approach achieves state-of-the-art performance.",
+    "abstract_zh": "在视觉机器人操作中，平衡高层语义推理与低层反应式控制仍是核心挑战。视觉语言模型（VLM）擅长认知规划，但其推理延迟阻碍了实时执行；而快速的视觉-语言-动作（VLA）模型往往缺乏复杂长时程任务所需的语义深度。为弥合这一差距，我们提出 Critic in the Loop，一种由动态 VLM-Expert 调度驱动的自适应分层框架。其核心为仿生三系统架构，包含负责全局推理的 VLM 大脑、负责反应式执行的 VLA 小脑，以及一个轻量级视觉 Critic。Critic 通过持续监控工作空间动态路由控制权限：对常规子任务维持 VLA 的快速闭环执行，并在检测到执行异常（如任务停滞或失败）时自适应触发 VLM 进行重规划。此外，该架构无缝集成了受人类启发的规则，以直觉性地打破无限重试循环。这种视觉驱动的调度在最小化昂贵 VLM 查询的同时，显著增强了系统在分布外（OOD）场景中的鲁棒性与自主性。在具有挑战性的长时程操作基准上的全面实验表明，该方法达到了最先进的性能。",
+    "tldr_zh": "提出VLM大脑+VLA小脑+视觉Critic的三系统架构，由Critic动态调度控制权限，实现长时程操作中实时性与语义鲁棒性的兼顾，达到SOTA。",
+    "why_zh": "适合关注机器人长时程操作与VLM/VLA协同部署的研究者；其Critic动态路由机制与人类启发式重试规则对降低VLM调用成本、提升OOD鲁棒性具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.05185",
+    "pdf_url": "https://arxiv.org/pdf/2603.05185",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=5DB5KCR2jb",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 15.0,
+    "recent_citations": 12,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 2.96,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 2.34
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.15794",
+    "arxiv_id": "2610.15794",
+    "doi": "10.48550/arXiv.2610.15794",
+    "title": "$Δ$ Flow Matching for Robot Foundation Models",
+    "authors": [
+      "Kuangji Zuo",
+      "Tuo An",
+      "Xinying Guo",
+      "Gen Li",
+      "Mengfei Zhao",
+      "Jiaqi Bai",
+      "Bofan Lyu",
+      "Zhuoyuan Yu",
+      "Jinghan Yang",
+      "Jiayi Li",
+      "Jindou Jia",
+      "Jianfei Yang"
+    ],
+    "affiliations": [
+      "Nanyang Technological University"
+    ],
+    "published": "2026-10-11",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Flow matching is a common generative recipe for robot foundation models. Vision-language-action models (VLAs) generate action chunks, while world-action models (WAMs) additionally generate future visual states. Both start generation from a fixed Gaussian prior, despite temporal continuity between past and future states and actions. This requires costly training and iterative sampling, especially for WAMs with an additional visual branch. We introduce $Δ$-flow, which constructs the source from recent history with mild noise rather than from a fixed Gaussian prior. This moves the source closer to the target, reducing transport to a small residual $Δ$ that can be learned efficiently and enables single-step inference. We integrate $Δ$-flow into the VLA policy $π_{0.5}$ and the WAM policies ImageWAM and Fast-WAM. On LIBERO, ImageWAM reaches 90% success in one epoch rather than six, and Fast-WAM reaches 95% in two epochs rather than eight. With LoRA fine-tuning, $π_{0.5}$ exceeds its baseline's five-epoch performance after one epoch. Single-step inference gives $1.54\\times$, $2.49\\times$, and $4.45\\times$ speedups on $π_{0.5}$, ImageWAM, and Fast-WAM, respectively. It preserves action smoothness, achieving a $4.5\\times$ reduction in action jerk compared with one-step Gaussian sampling. $Δ$-flow reaches state-of-the-art generalization performance on LIBERO-Plus. Action-history sources can be applied to pretrained WAM policies without retraining. Replacing the Gaussian action source at inference largely preserves task success with a single sampling step and can slightly improve it. We further study how action representation and visual information in action learning affect history-to-future prediction in $Δ$-flow. These results show that $Δ$-flow is simple yet effective, improving the efficiency and generalization of robot foundation models.",
+    "abstract_zh": "Flow matching 是机器人基础模型中常见的生成范式。视觉-语言-动作模型（VLA）生成动作块，而世界-动作模型（WAM）还额外生成未来视觉状态。尽管过去与未来的状态和动作之间存在时间连续性，两者均从固定的高斯先验开始生成，这导致训练成本高昂且需要迭代采样，尤其对于包含额外视觉分支的 WAM 而言。本文提出 Δ-flow，利用近期历史加轻微噪声构造源分布，而非使用固定高斯先验。这将源分布拉近目标分布，将传输缩减为可高效学习的小残差 Δ，并实现单步推理。我们将 Δ-flow 集成到 VLA 策略 π_0.5 以及 WAM 策略 ImageWAM 和 Fast-WAM 中。在 LIBERO 基准上，ImageWAM 在 1 个 epoch 内达到 90% 成功率（原需 6 个 epoch），Fast-WAM 在 2 个 epoch 内达到 95%（原需 8 个 epoch）。使用 LoRA 微调时，π_0.5 在 1 个 epoch 后即超越基线 5 个 epoch 的性能。单步推理分别在 π_0.5、ImageWAM 和 Fast-WAM 上实现 1.54×、2.49× 和 4.45× 的加速。同时保持动作平滑性，相比一步高斯采样，动作抖动（jerk）降低 4.5×。Δ-flow 在 LIBERO-Plus 上达到最先进的泛化性能。动作历史源可在不重新训练的情况下应用于预训练的 WAM 策略。在推理阶段替换高斯动作源，以单步采样即可基本保持任务成功率，甚至略有提升。我们进一步研究了动作表示和视觉信息在动作学习中如何影响 Δ-flow 的历史到未来预测。这些结果表明 Δ-flow 简洁而有效，提升了机器人基础模型的效率与泛化能力。",
+    "tldr_zh": "提出Δ-flow，用近期历史加轻微噪声替代固定高斯先验构造源分布，将传输缩减为小残差Δ，实现机器人基础模型单步推理与高效训练。",
+    "why_zh": "适合关注机器人基础模型生成效率与推理速度的研究者；其以历史替代高斯先验的思路简洁通用，可借鉴于其他时序生成任务的源分布设计。",
+    "abs_url": "https://arxiv.org/abs/2610.15794",
+    "pdf_url": "https://arxiv.org/pdf/2610.15794",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=E388QxeWxx",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 2.81,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 2.0
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_75",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Galaxea G0.5 Technical Report",
+    "authors": [
+      "Galaxea Team"
+    ],
+    "affiliations": [
+      "Galaxea"
+    ],
+    "published": "2026-05-19",
+    "venue": "Technical Report 2026",
+    "categories": [],
+    "abstract": "The prevailing recipe for Vision-Language-Action (VLA) models couples a pretrained VLM with a separately trained flow-matching action expert. This makes the VLM a context encoder rather than a decision-maker. Instead, we argue for focusing on the VLM backbone: a unified model with a single set of weights that generates both reasoning and actions within a single autoregressive token stream. We introduce G0.5, a pretrained autoregressive VLA in which a single transformer decoder emits reasoning and action tokens under a single objective. Three components make this tractable at foundation-model scale: a learnable cross-embodiment action tokenizer that maps heterogeneous robot actions into a shared vocabulary; a native chain-of-thought stream interleaving task decomposition, object grounding, and action hints with action tokens; and a visual memory module that injects multisecond history through the vision encoder. Because reasoning and action share a single set of weights, the pretrained VLM's capabilities carry over to physical behavior: the model follows instructions closely, and prompts directly steer action granularity, task horizon, and out-of-distribution scene handling without further training. Pretrained on a large collection of robot datasets together with VQA samples, G0.5 surpasses state-of-the-art models across 7 independent regimes: real-world fine-tuning on R1-Lite/R1-Pro robots (76.7% vs. 53.3% for π0.5 and 24.4% for GR00T-N1.7), the BEHAVIOR-1K Challenge on 50 long-horizon household mobile manipulation tasks using a generalist policy (31.4% vs. 26.3% for π0.5 and 26.1% for the challenge winner), zero-shot DROID (82.5%), a language-following Pick-and-Place benchmark, LIBERO (98.9%), RoboTwin 2.0 (93.3%), and SimplerEnv-Bridge (87.3%).",
+    "abstract_zh": "当前主流的视觉-语言-动作（VLA）模型方案将预训练视觉语言模型（VLM）与单独训练的流匹配（flow-matching）动作专家耦合，使VLM沦为上下文编码器而非决策者。本文主张将重心放在VLM主干上：构建一个拥有单一权重集的统一模型，在单条自回归token流中同时生成推理与动作。我们提出G0.5，一种预训练自回归VLA，由单个Transformer解码器在单一目标下同时输出推理token与动作token。三个组件使该方案在基础模型规模上可行：可学习的跨具身动作分词器，将异构机器人动作映射到共享词表；原生思维链流，将任务分解、目标定位与动作提示与动作token交错排列；以及视觉记忆模块，通过视觉编码器注入多秒历史帧。由于推理与动作共享同一组权重，预训练VLM的能力可迁移至物理行为：模型严格遵循指令，且提示词可直接调控动作粒度、任务时长及分布外场景处理，无需额外训练。G0.5在大规模机器人数据集与VQA样本上预训练，在7个独立评测中超越当前最优模型：R1-Lite/R1-Pro机器人上的真实世界微调（76.7%，对比π0.5的53.3%和GR00T-N1.7的24.4%）、BEHAVIOR-1K挑战赛中50项长时程家庭移动操作任务使用通用策略（31.4%，对比π0.5的26.3%和挑战赛冠军的26.1%）、零样本DROID（82.5%）、语言遵循Pick-and-Place基准、LIBERO（98.9%）、RoboTwin 2.0（93.3%）及SimplerEnv-Bridge（87.3%）。",
+    "tldr_zh": "提出G0.5，以单一自回归Transformer解码器统一生成推理与动作token，通过跨具身动作分词器、原生思维链流和视觉记忆模块实现端到端VLA，在7项基准上全面超越π0.5等SOTA模型。",
+    "why_zh": "适合关注VLA架构设计、自回归动作生成及跨具身泛化的研究者。其将推理与动作统一于单token流的设计思路、跨具身分词器方案及思维链与动作token交错机制，对构建端到端机器人基础模型具有直接参考价值。",
+    "abs_url": "https://opengalaxea.github.io/G05/",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.25,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.64,
+      "velocity": 0.0
+    },
+    "tags": [
+      "VLA & Embodied Foundation Models"
+    ],
+    "note_href": null
+  }
+]

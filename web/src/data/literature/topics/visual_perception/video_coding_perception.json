@@ -1,0 +1,209 @@
+[
+  {
+    "id": "10.1109_tcsvt.2003.815165",
+    "arxiv_id": "",
+    "doi": "10.1109/tcsvt.2003.815165",
+    "title": "Overview of the H.264/AVC video coding standard",
+    "authors": [
+      "Thomas Wiegand",
+      "Gary J. Sullivan",
+      "Gisle Bjøntegaard",
+      "Ajay K. Luthra"
+    ],
+    "affiliations": [
+      "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute",
+      "Microsoft (United States)",
+      "Motorola (United States)"
+    ],
+    "published": "2003-07-01",
+    "venue": "TCSVT 2003",
+    "categories": [],
+    "abstract": "H.264/AVC is newest video coding standard of the ITU-T Video Coding Experts Group and the ISO/IEC Moving Picture Experts Group. The main goals of the H.264/AVC standardization effort have been enhanced compression performance and provision of a \"network-friendly\" video representation addressing \"conversational\" (video telephony) and \"nonconversational\" (storage, broadcast, or streaming) applications. H.264/AVC has achieved a significant improvement in rate-distortion efficiency relative to existing standards. This article provides an overview of the technical features of H.264/AVC, describes profiles and applications for the standard, and outlines the history of the standardization process.",
+    "abstract_zh": "H.264/AVC 是 ITU-T 视频编码专家组和 ISO/IEC 运动图像专家组最新的视频编码标准。H.264/AVC 标准化工作的主要目标是提升压缩性能，并提供“网络友好”的视频表示，以面向“会话式”（视频电话）和“非会话式”（存储、广播或流媒体）应用。与现有标准相比，H.264/AVC 在率失真效率方面取得了显著提升。本文概述 H.264/AVC 的技术特征，介绍该标准的档次（profiles）和应用，并概述标准化过程的历史。",
+    "tldr_zh": "综述H.264/AVC标准的技术特征、档次与应用及标准化历程，并指出其率失真效率显著优于既有标准。",
+    "why_zh": "适合视频编码、多媒体传输与标准制定研究者阅读；可快速把握H.264/AVC的设计目标、网络友好表示、档次划分及应用定位，并了解其标准化脉络。",
+    "abs_url": "https://doi.org/10.1109/tcsvt.2003.815165",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9408,
+    "citations_per_year": 400.7,
+    "recent_citations": 844,
+    "influential_citations": 610,
+    "counts_by_year": {
+      "2012": 359,
+      "2013": 370,
+      "2014": 374,
+      "2015": 426,
+      "2016": 417,
+      "2017": 367,
+      "2018": 365,
+      "2019": 377,
+      "2020": 319,
+      "2021": 274,
+      "2022": 309,
+      "2023": 339,
+      "2024": 362,
+      "2025": 349,
+      "2026": 495
+    },
+    "momentum": 0.97,
+    "importance_score": 4.96,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 7.63,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.87,
+      "velocity": 6.14
+    },
+    "tags": [
+      "Video Coding & Visual Perception"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_tip.2017.2685682",
+    "arxiv_id": "",
+    "doi": "10.1109/tip.2017.2685682",
+    "title": "Enhanced Just Noticeable Difference Model for Images With Pattern Complexity",
+    "authors": [
+      "Jinjian Wu",
+      "Leida Li",
+      "Weisheng Dong",
+      "Guangming Shi",
+      "Weisi Lin",
+      "C.‐C. Jay Kuo"
+    ],
+    "affiliations": [
+      "Xidian University",
+      "China University of Mining and Technology",
+      "Nanyang Technological University",
+      "University of Southern California"
+    ],
+    "published": "2017-03-23",
+    "venue": "TIP 2017",
+    "categories": [],
+    "abstract": "The just noticeable difference (JND) in an image, which reveals the visibility limitation of the human visual system (HVS), is widely used for visual redundancy estimation in signal processing. To determine the JND threshold with the current schemes, the spatial masking effect is estimated as the contrast masking, and this cannot accurately account for the complicated interaction among visual contents. Research on cognitive science indicates that the HVS is highly adapted to extract the repeated patterns for visual content representation. Inspired by this, we formulate the pattern complexity as another factor to determine the total masking effect: the interaction is relatively straightforward with a limited masking effect in a regular pattern, and is complicated with a strong masking effect in an irregular pattern. From the orientation selectivity mechanism in the primary visual cortex, the response of each local receptive field can be considered as a pattern; therefore, in this paper, the orientation that each pixel presents is regarded as the fundamental element of a pattern, and the pattern complexity is calculated as the diversity of the orientation in a local region. Finally, considering both pattern complexity and luminance contrast, a novel spatial masking estimation function is deduced, and an improved JND estimation model is built. Experimental results on comparing with the latest JND models demonstrate the effectiveness of the proposed model, which performs highly consistent with the human perception. The source code of the proposed model is publicly available at http://web.xidian.edu.cn/wjj/en/index.html.",
+    "abstract_zh": "图像中的恰可察觉差异（JND）揭示了人类视觉系统（HVS）的可见性极限，被广泛用于信号处理中的视觉冗余估计。现有方案在确定JND阈值时，将空间掩蔽效应估计为对比度掩蔽，无法准确反映视觉内容之间复杂的交互作用。认知科学研究表明，HVS高度适应于提取重复模式以进行视觉内容表征。受此启发，本文将模式复杂度作为确定总掩蔽效应的另一因素：在规则模式中，交互作用相对简单且掩蔽效应有限；在不规则模式中，交互作用复杂且掩蔽效应较强。基于初级视觉皮层中的方向选择性机制，每个局部感受野的响应可视为一种模式；因此，本文将每个像素所呈现的方向视为模式的基本元素，并将模式复杂度计算为局部区域内方向的多样性。最终，综合考虑模式复杂度和亮度对比度，推导了一种新的空间掩蔽估计函数，并构建了改进的JND估计模型。与最新JND模型的对比实验结果表明了所提模型的有效性，其性能与人类感知高度一致。所提模型的源代码已公开于 http://web.xidian.edu.cn/wjj/en/index.html。",
+    "tldr_zh": "提出融合模式复杂度与亮度对比度的空间掩蔽估计函数，构建改进的JND模型，实验表明其与人类感知高度一致。",
+    "why_zh": "适合从事图像质量评估、视觉冗余编码及JND建模的研究者阅读；其将初级视觉皮层方向选择性机制引入模式复杂度度量的思路，可为空间掩蔽建模提供新视角。",
+    "abs_url": "https://doi.org/10.1109/tip.2017.2685682",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 168,
+    "citations_per_year": 17.2,
+    "recent_citations": 49,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2017": 3,
+      "2018": 12,
+      "2019": 26,
+      "2020": 30,
+      "2021": 17,
+      "2022": 18,
+      "2023": 24,
+      "2024": 24,
+      "2025": 21,
+      "2026": 28
+    },
+    "momentum": 1.09,
+    "importance_score": 4.21,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.28,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.82,
+      "velocity": 3.57
+    },
+    "tags": [
+      "Video Coding & Visual Perception"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1304.7932",
+    "arxiv_id": "1304.7932",
+    "doi": "10.1016/j.jmaa.2012.01.010",
+    "title": "The near shift-invariance of the dual-tree complex wavelet transform revisited",
+    "authors": [
+      "Adriaan Barri",
+      "Ann Dooms",
+      "Peter Schelkens"
+    ],
+    "affiliations": [
+      "Vrije Universiteit Brussel",
+      "iMinds"
+    ],
+    "published": "2013-04-30",
+    "venue": "Journal of Mathematical Analysis and Applications 2012",
+    "categories": [
+      "math.CA",
+      "math.NA"
+    ],
+    "abstract": "The dual-tree complex wavelet transform (DTCWT) is an enhancement of the conventional discrete wavelet transform (DWT) due to a higher degree of shift-invariance and a greater directional selectivity, finding its applications in signal and image processing. This paper presents a quantitative proof of the superiority of the DTCWT over the DWT in case of modulated wavelets.",
+    "abstract_zh": "双树复小波变换（DTCWT）是对传统离散小波变换（DWT）的改进，具有更高的平移不变性和更强的方向选择性，在信号与图像处理中有着广泛应用。本文针对调制小波情形，给出了DTCWT优于DWT的定量证明。",
+    "tldr_zh": "针对调制小波情形，给出了双树复小波变换（DTCWT）在平移不变性上优于离散小波变换（DWT）的定量证明。",
+    "why_zh": "适合从事小波分析、信号与图像处理的研究者阅读，为DTCWT的平移不变性优势提供了严格的定量理论依据，可作为相关算法设计与性能分析的理论参考。",
+    "abs_url": "https://arxiv.org/abs/1304.7932",
+    "pdf_url": "https://arxiv.org/pdf/1304.7932",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 2.3,
+    "recent_citations": 2,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2012": 1,
+      "2013": 4,
+      "2014": 3,
+      "2015": 1,
+      "2016": 3,
+      "2017": 4,
+      "2018": 6,
+      "2019": 2,
+      "2020": 1,
+      "2021": 2,
+      "2022": 3,
+      "2025": 1,
+      "2026": 1
+    },
+    "momentum": 0.37,
+    "importance_score": 2.98,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.93,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Video Coding & Visual Perception"
+    ],
+    "note_href": null
+  }
+]

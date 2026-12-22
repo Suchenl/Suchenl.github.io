@@ -1,0 +1,645 @@
+[
+  {
+    "id": "2312.10035",
+    "arxiv_id": "2312.10035",
+    "doi": "10.1109/CVPR52733.2024.00463",
+    "title": "Point Transformer V3: Simpler, Faster, Stronger",
+    "authors": [
+      "Xiaoyang Wu",
+      "Li Jiang",
+      "Peng-Shuai Wang",
+      "Zhijian Liu",
+      "Xihui Liu",
+      "Yu Qiao",
+      "Wanli Ouyang",
+      "Tong He",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "University of Hong Kong",
+      "Chinese University of Hong Kong, Shenzhen",
+      "Peking University"
+    ],
+    "published": "2023-12-15",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This paper is not motivated to seek innovation within the attention mechanism. Instead, it focuses on overcoming the existing trade-offs between accuracy and efficiency within the context of point cloud processing, leveraging the power of scale. Drawing inspiration from recent advances in 3D large-scale representation learning, we recognize that model performance is more influenced by scale than by intricate design. Therefore, we present Point Transformer V3 (PTv3), which prioritizes simplicity and efficiency over the accuracy of certain mechanisms that are minor to the overall performance after scaling, such as replacing the precise neighbor search by KNN with an efficient serialized neighbor mapping of point clouds organized with specific patterns. This principle enables significant scaling, expanding the receptive field from 16 to 1024 points while remaining efficient (a 3x increase in processing speed and a 10x improvement in memory efficiency compared with its predecessor, PTv2). PTv3 attains state-of-the-art results on over 20 downstream tasks that span both indoor and outdoor scenarios. Further enhanced with multi-dataset joint training, PTv3 pushes these results to a higher level.",
+    "abstract_zh": "本文并非旨在注意力机制内部寻求创新。相反，它聚焦于在点云处理背景下克服现有精度与效率之间的权衡，并借助规模化的力量。受近期3D大规模表示学习进展的启发，我们认识到模型性能受规模的影响大于受复杂设计的影响。因此，我们提出Point Transformer V3（PTv3），它优先考虑简单性和效率，而非某些在规模化后对整体性能影响较小的机制的精度，例如用基于特定模式组织的点云的高效序列化邻域映射替代通过KNN进行的精确邻域搜索。这一原则使显著扩展成为可能，将感受野从16个点扩展到1024个点，同时保持高效（与前一版本PTv2相比，处理速度提升3倍，内存效率提升10倍）。PTv3在涵盖室内和室外场景的20多个下游任务上取得了最先进的结果。通过多数据集联合训练进一步增强，PTv3将这些结果推向更高水平。",
+    "tldr_zh": "提出PTv3，以序列化邻域映射替代KNN精确搜索，优先简单高效并扩展感受野，在20余项点云任务上取得SOTA。",
+    "why_zh": "适合关注点云处理与3D表示学习的研究者阅读。论文展示如何以简单高效的序列化邻域映射替代KNN，在规模化下兼顾精度与效率，并给出多任务与联合训练结果，可借鉴其设计取舍。",
+    "abs_url": "https://arxiv.org/abs/2312.10035",
+    "pdf_url": "https://arxiv.org/pdf/2312.10035",
+    "github_repo": "Pointcept/PointTransformerV3",
+    "github_stars": 2041,
+    "hf_repo": "AutowareFoundation/ptv3",
+    "hf_likes": 21,
+    "hf_downloads": 482,
+    "openreview_url": "https://openreview.net/forum?id=ygikKTXxAJ",
+    "openreview_average": null,
+    "citation_count": 1841,
+    "citations_per_year": 609.6,
+    "recent_citations": 1735,
+    "influential_citations": 186,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 105,
+      "2025": 550,
+      "2026": 1185
+    },
+    "momentum": 5.0,
+    "importance_score": 6.64,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.27,
+      "github_star": 6.59,
+      "huggingface_downloads": 3.61,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.8
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1612.00593",
+    "arxiv_id": "1612.00593",
+    "doi": "10.1109/CVPR.2017.16",
+    "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+    "authors": [
+      "Charles R. Qi",
+      "Hao Su",
+      "Kaichun Mo",
+      "Leonidas J. Guibas"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2016-12-02",
+    "venue": "CVPR 2017",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Point cloud is an important type of geometric data structure. Due to its irregular format, most researchers transform such data to regular 3D voxel grids or collections of images. This, however, renders data unnecessarily voluminous and causes issues. In this paper, we design a novel type of neural network that directly consumes point clouds and well respects the permutation invariance of points in the input. Our network, named PointNet, provides a unified architecture for applications ranging from object classification, part segmentation, to scene semantic parsing. Though simple, PointNet is highly efficient and effective. Empirically, it shows strong performance on par or even better than state of the art. Theoretically, we provide analysis towards understanding of what the network has learnt and why the network is robust with respect to input perturbation and corruption.",
+    "abstract_zh": "点云是一种重要的几何数据结构。由于其非规则格式，大多数研究者将此类数据转换为规则的三维体素网格或图像集合。然而，这会使数据变得不必要地庞大并引发问题。本文设计了一种新型神经网络，能够直接消费点云数据，并充分尊重输入中点的排列不变性。该网络命名为PointNet，为从物体分类、部件分割到场景语义解析等多种应用提供了统一的架构。尽管结构简单，PointNet却具有极高的效率和有效性。在实验上，其性能与最先进方法持平甚至更优。在理论上，我们提供了关于网络学到了什么以及网络为何对输入扰动和损坏具有鲁棒性的分析。",
+    "tldr_zh": "提出PointNet，一种直接处理点云并保证排列不变性的统一神经网络架构，在3D分类与分割任务上达到或超越最先进性能。",
+    "why_zh": "作为点云深度学习的奠基性工作，适合从事3D视觉、点云处理及几何深度学习的研究者阅读，可借鉴其排列不变性设计与统一架构思路。",
+    "abs_url": "https://arxiv.org/abs/1612.00593",
+    "pdf_url": "https://arxiv.org/pdf/1612.00593",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "torch-pointcloud/pointnet.modelnet40.jiawei-ren",
+    "hf_likes": 0,
+    "hf_downloads": 124,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11735,
+    "citations_per_year": 1167.3,
+    "recent_citations": 3317,
+    "influential_citations": 3377,
+    "counts_by_year": {
+      "2017": 37,
+      "2018": 246,
+      "2019": 719,
+      "2020": 860,
+      "2021": 1349,
+      "2022": 1475,
+      "2023": 1819,
+      "2024": 1908,
+      "2025": 1789,
+      "2026": 1528
+    },
+    "momentum": 1.7,
+    "importance_score": 5.96,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.81,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.82,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 7.39
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2210.05666",
+    "arxiv_id": "2210.05666",
+    "doi": "10.48550/arXiv.2210.05666",
+    "title": "Point Transformer V2: Grouped Vector Attention and Partition-based Pooling",
+    "authors": [
+      "Xiaoyang Wu",
+      "Yixing Lao",
+      "Li Jiang",
+      "Xihui Liu",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Intel (United States)"
+    ],
+    "published": "2022-10-11",
+    "venue": "NeurIPS 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "As a pioneering work exploring transformer architecture for 3D point cloud understanding, Point Transformer achieves impressive results on multiple highly competitive benchmarks. In this work, we analyze the limitations of the Point Transformer and propose our powerful and efficient Point Transformer V2 model with novel designs that overcome the limitations of previous work. In particular, we first propose group vector attention, which is more effective than the previous version of vector attention. Inheriting the advantages of both learnable weight encoding and multi-head attention, we present a highly effective implementation of grouped vector attention with a novel grouped weight encoding layer. We also strengthen the position information for attention by an additional position encoding multiplier. Furthermore, we design novel and lightweight partition-based pooling methods which enable better spatial alignment and more efficient sampling. Extensive experiments show that our model achieves better performance than its predecessor and achieves state-of-the-art on several challenging 3D point cloud understanding benchmarks, including 3D point cloud segmentation on ScanNet v2 and S3DIS and 3D point cloud classification on ModelNet40. Our code will be available at https://github.com/Gofinge/PointTransformerV2.",
+    "abstract_zh": "作为探索Transformer架构用于3D点云理解的开创性工作，Point Transformer在多个高度竞争的基准上取得了令人瞩目的结果。本文分析了Point Transformer的局限性，并提出了强大且高效的Point Transformer V2模型，通过新颖设计克服了先前工作的不足。具体而言，我们首先提出分组向量注意力（grouped vector attention），其效果优于先前版本的向量注意力。我们继承了可学习权重编码和多头注意力的双重优势，通过新颖的分组权重编码层实现了高效的分组向量注意力。此外，我们通过额外的位置编码乘数增强了注意力的位置信息。我们还设计了新颖且轻量的基于划分的池化方法（partition-based pooling），实现了更好的空间对齐和更高效的采样。大量实验表明，我们的模型性能优于其前代，并在多个具有挑战性的3D点云理解基准上达到了最先进（state-of-the-art）水平，包括ScanNet v2和S3DIS上的3D点云分割以及ModelNet40上的3D点云分类。代码将在 https://github.com/Gofinge/PointTransformerV2 公开。",
+    "tldr_zh": "提出Point Transformer V2，通过分组向量注意力、位置编码乘数与基于划分的池化方法，在3D点云分割与分类上取得SOTA。",
+    "why_zh": "适合从事3D点云理解与Transformer架构设计的研究者，其分组向量注意力与划分式池化的设计思路可为高效点云网络的构建与优化提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2210.05666",
+    "pdf_url": "https://arxiv.org/pdf/2210.05666",
+    "github_repo": "Gofinge/PointTransformerV2",
+    "github_stars": 448,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1202,
+    "citations_per_year": 286.4,
+    "recent_citations": 907,
+    "influential_citations": 79,
+    "counts_by_year": {
+      "2023": 54,
+      "2024": 240,
+      "2025": 377,
+      "2026": 530
+    },
+    "momentum": 2.56,
+    "importance_score": 5.88,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.91,
+      "github_star": 5.28,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.21
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2007.10985",
+    "arxiv_id": "2007.10985",
+    "doi": "10.48550/arXiv.2007.10985",
+    "title": "PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding",
+    "authors": [
+      "Saining Xie",
+      "Jiatao Gu",
+      "Demi Guo",
+      "Charles R. Qi",
+      "Leonidas J. Guibas",
+      "Or Litany"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "Stanford University"
+    ],
+    "published": "2020-07-21",
+    "venue": "ECCV 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Arguably one of the top success stories of deep learning is transfer learning. The finding that pre-training a network on a rich source set (eg., ImageNet) can help boost performance once fine-tuned on a usually much smaller target set, has been instrumental to many applications in language and vision. Yet, very little is known about its usefulness in 3D point cloud understanding. We see this as an opportunity considering the effort required for annotating data in 3D. In this work, we aim at facilitating research on 3D representation learning. Different from previous works, we focus on high-level scene understanding tasks. To this end, we select a suite of diverse datasets and tasks to measure the effect of unsupervised pre-training on a large source set of 3D scenes. Our findings are extremely encouraging: using a unified triplet of architecture, source dataset, and contrastive loss for pre-training, we achieve improvement over recent best results in segmentation and detection across 6 different benchmarks for indoor and outdoor, real and synthetic datasets -- demonstrating that the learned representation can generalize across domains. Furthermore, the improvement was similar to supervised pre-training, suggesting that future efforts should favor scaling data collection over more detailed annotation. We hope these findings will encourage more research on unsupervised pretext task design for 3D deep learning.",
+    "abstract_zh": "可以说，深度学习最成功的案例之一是迁移学习。在丰富源集（例如 ImageNet）上预训练网络，然后在通常小得多的目标集上微调可提升性能，这一发现对语言和视觉领域的许多应用起到了关键作用。然而，对于其在3D点云理解中的有效性知之甚少。考虑到3D数据标注所需的工作量，我们将其视为一个机会。在这项工作中，我们旨在促进3D表示学习的研究。与先前工作不同，我们关注高层场景理解任务。为此，我们选择了一套多样化的数据集和任务，以衡量在大型3D场景源集上进行无监督预训练的效果。我们的发现非常令人鼓舞：使用统一的架构、源数据集和对比损失三元组进行预训练，我们在室内和室外、真实和合成数据集的6个不同基准上，在分割和检测方面均优于近期最佳结果——表明学习到的表示可以跨域泛化。此外，提升幅度与有监督预训练相似，这表明未来工作应倾向于扩大数据收集规模，而非进行更详细的标注。我们希望这些发现能鼓励更多关于3D深度学习无监督预训练任务设计的研究。",
+    "tldr_zh": "提出PointContrast无监督预训练，以统一架构、源场景数据和对比损失学习3D表示，在6个室内外及合成基准的分割与检测上超越近期最佳结果。",
+    "why_zh": "适合关注3D点云表示学习与迁移学习的研究者阅读。论文系统评估无监督预训练在高层场景理解中的效果，并显示其可跨域泛化、接近有监督预训练，可为预训练任务设计和数据规模化策略提供参考。",
+    "abs_url": "https://arxiv.org/abs/2007.10985",
+    "pdf_url": "https://arxiv.org/pdf/2007.10985",
+    "github_repo": "facebookresearch/PointContrast",
+    "github_stars": 351,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1021,
+    "citations_per_year": 159.0,
+    "recent_citations": 441,
+    "influential_citations": 147,
+    "counts_by_year": {
+      "2020": 4,
+      "2021": 57,
+      "2022": 116,
+      "2023": 186,
+      "2024": 217,
+      "2025": 223,
+      "2026": 218
+    },
+    "momentum": 1.92,
+    "importance_score": 5.76,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 5.78,
+      "github_star": 5.07,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.6,
+      "velocity": 5.55
+    },
+    "tags": [
+      "Spotlight",
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.16429",
+    "arxiv_id": "2503.16429",
+    "doi": "10.1109/CVPR52734.2025.02067",
+    "title": "Sonata: Self-Supervised Learning of Reliable Point Representations",
+    "authors": [
+      "Xiaoyang Wu",
+      "Daniel DeTone",
+      "Duncan Frost",
+      "Tianwei Shen",
+      "Chris Xie",
+      "Nan Yang",
+      "Jakob Engel",
+      "Richard Newcombe",
+      "Hengshuang Zhao",
+      "Julian Straub"
+    ],
+    "affiliations": [
+      "University of Hong Kong"
+    ],
+    "published": "2025-03-20",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In this paper, we question whether we have a reliable self-supervised point cloud model that can be used for diverse 3D tasks via simple linear probing, even with limited data and minimal computation. We find that existing 3D self-supervised learning approaches fall short when evaluated on representation quality through linear probing. We hypothesize that this is due to what we term the \"geometric shortcut\", which causes representations to collapse to low-level spatial features. This challenge is unique to 3D and arises from the sparse nature of point cloud data. We address it through two key strategies: obscuring spatial information and enhancing the reliance on input features, ultimately composing a Sonata of 140k point clouds through self-distillation. Sonata is simple and intuitive, yet its learned representations are strong and reliable: zero-shot visualizations demonstrate semantic grouping, alongside strong spatial reasoning through nearest-neighbor relationships. Sonata demonstrates exceptional parameter and data efficiency, tripling linear probing accuracy (from 21.8% to 72.5%) on ScanNet and nearly doubling performance with only 1% of the data compared to previous approaches. Full fine-tuning further advances SOTA across both 3D indoor and outdoor perception tasks.",
+    "abstract_zh": "在本文中，我们质疑是否已经拥有一个可靠的自监督点云模型，能够通过简单的线性探测用于多样的3D任务，即使在数据有限和计算极少的情况下。我们发现，现有3D自监督学习方法在通过线性探测评估表示质量时表现不足。我们假设这是由于我们称之为“几何捷径”的现象，它导致表示坍缩为低层空间特征。这一挑战是3D特有的，源于点云数据的稀疏性。我们通过两个关键策略解决它：遮蔽空间信息和增强对输入特征的依赖，最终通过自蒸馏在14万个点云上构建了Sonata。Sonata简单直观，但其学习到的表示强大且可靠：零样本可视化展示了语义分组，同时通过最近邻关系展现出强空间推理能力。Sonata表现出卓越的参数和数据效率，在ScanNet上将线性探测准确率提高两倍（从21.8%到72.5%），并且与先前方法相比，仅使用1%的数据就几乎将性能翻倍。完整微调进一步在3D室内和室外感知任务上推进了SOTA。",
+    "tldr_zh": "提出Sonata自监督点云表示学习方法，通过遮蔽空间信息与增强输入特征依赖缓解几何捷径，显著提升线性探测与微调性能。",
+    "why_zh": "适合关注3D自监督学习与点云表示的研究者阅读。论文指出几何捷径问题，并给出简单有效的解决思路，可借鉴其线性探测评估、数据效率分析和室内外任务验证方式。",
+    "abs_url": "https://arxiv.org/abs/2503.16429",
+    "pdf_url": "https://arxiv.org/pdf/2503.16429",
+    "github_repo": "facebookresearch/sonata",
+    "github_stars": 827,
+    "hf_repo": "torch-pointcloud/sonata-lp.scannet20.fair",
+    "hf_likes": 13,
+    "hf_downloads": 159,
+    "openreview_url": "https://openreview.net/forum?id=055TOoFFgw",
+    "openreview_average": null,
+    "citation_count": 238,
+    "citations_per_year": 135.4,
+    "recent_citations": 237,
+    "influential_citations": 43,
+    "counts_by_year": {
+      "2023": 1,
+      "2025": 35,
+      "2026": 202
+    },
+    "momentum": 5.0,
+    "importance_score": 5.75,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.57,
+      "github_star": 5.81,
+      "huggingface_downloads": 2.96,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 4.99
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2012.09164",
+    "arxiv_id": "2012.09164",
+    "doi": "10.1109/ICCV48922.2021.01595",
+    "title": "Point Transformer",
+    "authors": [
+      "Hengshuang Zhao",
+      "Li Jiang",
+      "Jiaya Jia",
+      "Philip Torr",
+      "Vladlen Koltun"
+    ],
+    "affiliations": [
+      "University of Oxford",
+      "University of Hong Kong",
+      "Chinese University of Hong Kong",
+      "Intel (United States)"
+    ],
+    "published": "2020-12-16",
+    "venue": "ICCV 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Self-attention networks have revolutionized natural language processing and are making impressive strides in image analysis tasks such as image classification and object detection. Inspired by this success, we investigate the application of self-attention networks to 3D point cloud processing. We design self-attention layers for point clouds and use these to construct self-attention networks for tasks such as semantic scene segmentation, object part segmentation, and object classification. Our Point Transformer design improves upon prior work across domains and tasks. For example, on the challenging S3DIS dataset for large-scale semantic scene segmentation, the Point Transformer attains an mIoU of 70.4% on Area 5, outperforming the strongest prior model by 3.3 absolute percentage points and crossing the 70% mIoU threshold for the first time.",
+    "abstract_zh": "自注意力网络已彻底改变了自然语言处理，并在图像分类、目标检测等图像分析任务中取得了显著进展。受此启发，我们研究了自注意力网络在三维点云处理中的应用。我们为点云设计了自注意力层，并利用这些层构建自注意力网络，用于语义场景分割、物体部件分割和物体分类等任务。我们的 Point Transformer 设计在多个领域和任务上超越了先前工作。例如，在面向大规模语义场景分割的高难度 S3DIS 数据集上，Point Transformer 在 Area 5 上达到了 70.4% 的 mIoU，比最强先前模型高出 3.3 个绝对百分点，首次突破 70% mIoU 阈值。",
+    "tldr_zh": "为三维点云设计自注意力层并构建 Point Transformer，在语义场景分割等任务上超越先前方法，首次在 S3DIS Area 5 上突破 70% mIoU。",
+    "why_zh": "适合从事三维点云理解与自注意力架构设计的研究者；可借鉴其将自注意力机制适配至无序点云数据的设计思路，以及跨分割、分类任务的统一网络构建方式。",
+    "abs_url": "https://arxiv.org/abs/2012.09164",
+    "pdf_url": "https://arxiv.org/pdf/2012.09164",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "torch-pointcloud/point-transformer.s3dis-area5.open3d",
+    "hf_likes": 1,
+    "hf_downloads": 147,
+    "openreview_url": "https://openreview.net/forum?id=e0kQTW5rnI",
+    "openreview_average": null,
+    "citation_count": 3858,
+    "citations_per_year": 641.4,
+    "recent_citations": 2078,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2021": 76,
+      "2022": 336,
+      "2023": 592,
+      "2024": 775,
+      "2025": 969,
+      "2026": 1109
+    },
+    "momentum": 2.18,
+    "importance_score": 5.72,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.88,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.92,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.96
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.09718",
+    "arxiv_id": "2308.09718",
+    "doi": "10.1109/CVPR52733.2024.01849",
+    "title": "Towards Large-scale 3D Representation Learning with Multi-dataset Point Prompt Training",
+    "authors": [
+      "Xiaoyang Wu",
+      "Zhuotao Tian",
+      "Xin Wen",
+      "Bohao Peng",
+      "Xihui Liu",
+      "Kaicheng Yu",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Chinese University of Hong Kong",
+      "Westlake University",
+      "Alibaba Group (China)"
+    ],
+    "published": "2023-08-18",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The rapid advancement of deep learning models often attributes to their ability to leverage massive training data. In contrast, such privilege has not yet fully benefited 3D deep learning, mainly due to the limited availability of large-scale 3D datasets. Merging multiple available data sources and letting them collaboratively train a single model is a potential solution. However, due to the large domain gap between 3D point cloud datasets, such mixed supervision could adversely affect the model's performance and lead to degenerated performance (i.e., negative transfer) compared to single-dataset training. In view of this challenge, we introduce Point Prompt Training (PPT), a novel framework for multi-dataset synergistic learning in the context of 3D representation learning that supports multiple pre-training paradigms. Based on this framework, we propose Prompt-driven Normalization, which adapts the model to different datasets with domain-specific prompts and Language-guided Categorical Alignment that decently unifies the multiple-dataset label spaces by leveraging the relationship between label text. Extensive experiments verify that PPT can overcome the negative transfer associated with synergistic learning and produce generalizable representations. Notably, it achieves state-of-the-art performance on each dataset using a single weight-shared model with supervised multi-dataset training. Moreover, when served as a pre-training framework, it outperforms other pre-training approaches regarding representation quality and attains remarkable state-of-the-art performance across over ten diverse downstream tasks spanning both indoor and outdoor 3D scenarios.",
+    "abstract_zh": "深度学习模型的快速发展往往归功于其利用海量训练数据的能力。相比之下，3D深度学习尚未充分受益于这一优势，主要原因是大规模3D数据集的可用性有限。合并多个可用数据源并让它们协同训练单个模型是一种潜在解决方案。然而，由于3D点云数据集之间存在较大的域差距，这种混合监督可能对模型性能产生不利影响，导致相比单数据集训练出现性能退化（即负迁移）。针对这一挑战，我们提出了Point Prompt Training（PPT），一种面向3D表征学习的多数据集协同学习新框架，支持多种预训练范式。基于该框架，我们提出了Prompt-driven Normalization，通过域特定提示使模型适应不同数据集；以及Language-guided Categorical Alignment，利用标签文本之间的关系合理统一多数据集标签空间。大量实验验证了PPT能够克服协同学习中的负迁移问题并产生可泛化的表征。值得注意的是，使用单个权重共享模型进行有监督多数据集训练时，它在每个数据集上均达到了最先进性能。此外，作为预训练框架时，它在表征质量方面优于其他预训练方法，并在涵盖室内和室外3D场景的十余个多样化下游任务上取得了显著的最先进性能。",
+    "tldr_zh": "提出PPT框架，利用域特定提示归一化与语言引导类别对齐实现多数据集协同训练3D点云模型，克服负迁移并在十余个下游任务上达到SOTA。",
+    "why_zh": "适合关注3D点云表征学习与多数据集预训练的研究者。PPT的提示驱动归一化和语言引导标签对齐机制为跨域负迁移问题提供了可借鉴的解决思路，实验覆盖室内外十余个任务，参考价值较高。",
+    "abs_url": "https://arxiv.org/abs/2308.09718",
+    "pdf_url": "https://arxiv.org/pdf/2308.09718",
+    "github_repo": "Pointcept/Pointcept",
+    "github_stars": 3346,
+    "hf_repo": "torch-pointcloud/ptv3-ppt.scannet20.pointcept",
+    "hf_likes": 0,
+    "hf_downloads": 100,
+    "openreview_url": "https://openreview.net/forum?id=qBfkoYjI9H",
+    "openreview_average": null,
+    "citation_count": 157,
+    "citations_per_year": 46.9,
+    "recent_citations": 128,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 27,
+      "2025": 54,
+      "2026": 74
+    },
+    "momentum": 3.72,
+    "importance_score": 5.7,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.22,
+      "github_star": 7.02,
+      "huggingface_downloads": 2.69,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 4.43
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2310.06773",
+    "arxiv_id": "2310.06773",
+    "doi": "10.48550/arXiv.2310.06773",
+    "title": "Uni3D: Exploring Unified 3D Representation at Scale",
+    "authors": [
+      "Junsheng Zhou",
+      "Jinsheng Wang",
+      "Baorui Ma",
+      "Yu-Shen Liu",
+      "Tiejun Huang",
+      "Xinlong Wang"
+    ],
+    "affiliations": [
+      "Beijing Academy of Artificial Intelligence",
+      "Tsinghua University",
+      "Peking University"
+    ],
+    "published": "2023-10-10",
+    "venue": "ICLR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "abstract": "Scaling up representations for images or text has been extensively investigated in the past few years and has led to revolutions in learning vision and language. However, scalable representation for 3D objects and scenes is relatively unexplored. In this work, we present Uni3D, a 3D foundation model to explore the unified 3D representation at scale. Uni3D uses a 2D initialized ViT end-to-end pretrained to align the 3D point cloud features with the image-text aligned features. Via the simple architecture and pretext task, Uni3D can leverage abundant 2D pretrained models as initialization and image-text aligned models as the target, unlocking the great potential of 2D models and scaling-up strategies to the 3D world. We efficiently scale up Uni3D to one billion parameters, and set new records on a broad range of 3D tasks, such as zero-shot classification, few-shot classification, open-world understanding and part segmentation. We show that the strong Uni3D representation also enables applications such as 3D painting and retrieval in the wild. We believe that Uni3D provides a new direction for exploring both scaling up and efficiency of the representation in 3D domain.",
+    "abstract_zh": "近年来，图像或文本表示的规模化已被广泛研究，并推动了视觉与语言学习的革命性进展。然而，面向3D物体与场景的可扩展表示研究仍相对匮乏。本文提出Uni3D，一个用于探索大规模统一3D表示的3D基础模型。Uni3D采用2D初始化的ViT，通过端到端预训练将3D点云特征与图文对齐特征进行对齐。凭借简洁的架构与预训练任务设计，Uni3D能够利用丰富的2D预训练模型作为初始化，并以图文对齐模型作为目标，从而将2D模型的强大能力与规模化策略释放到3D领域。我们将Uni3D高效扩展至十亿参数规模，并在零样本分类、少样本分类、开放世界理解及部件分割等一系列3D任务上刷新了记录。我们还表明，强大的Uni3D表示能够支持3D绘画与野外检索等应用。我们相信，Uni3D为3D领域中同时探索表示的规模化与效率提供了新的方向。",
+    "tldr_zh": "Uni3D利用2D预训练ViT端到端对齐3D点云与图文特征，将模型扩展至十亿参数，在多项3D任务上刷新记录。",
+    "why_zh": "适合关注3D基础模型与跨模态表示学习的读者；其以2D预训练模型初始化、图文对齐为目标的简洁范式，可为3D领域规模化训练提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2310.06773",
+    "pdf_url": "https://arxiv.org/pdf/2310.06773",
+    "github_repo": "baaivision/Uni3D",
+    "github_stars": 692,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=wcaE4Dfgt8",
+    "openreview_average": null,
+    "citation_count": 354,
+    "citations_per_year": 110.6,
+    "recent_citations": 305,
+    "influential_citations": 49,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 46,
+      "2025": 110,
+      "2026": 195
+    },
+    "momentum": 4.49,
+    "importance_score": 5.63,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 4.9,
+      "github_star": 5.66,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.61,
+      "velocity": 5.22
+    },
+    "tags": [
+      "Spotlight",
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2303.14191",
+    "arxiv_id": "2303.14191",
+    "doi": "10.1109/CVPR52729.2023.00908",
+    "title": "Masked Scene Contrast: A Scalable Framework for Unsupervised 3D Representation Learning",
+    "authors": [
+      "Xiaoyang Wu",
+      "Xin Wen",
+      "Xihui Liu",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong"
+    ],
+    "published": "2023-03-24",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "As a pioneering work, PointContrast conducts unsupervised 3D representation learning via leveraging contrastive learning over raw RGB-D frames and proves its effectiveness on various downstream tasks. However, the trend of large-scale unsupervised learning in 3D has yet to emerge due to two stumbling blocks: the inefficiency of matching RGB-D frames as contrastive views and the annoying mode collapse phenomenon mentioned in previous works. Turning the two stumbling blocks into empirical stepping stones, we first propose an efficient and effective contrastive learning framework, which generates contrastive views directly on scene-level point clouds by a well-curated data augmentation pipeline and a practical view mixing strategy. Second, we introduce reconstructive learning on the contrastive learning framework with an exquisite design of contrastive cross masks, which targets the reconstruction of point color and surfel normal. Our Masked Scene Contrast (MSC) framework is capable of extracting comprehensive 3D representations more efficiently and effectively. It accelerates the pre-training procedure by at least 3x and still achieves an uncompromised performance compared with previous work. Besides, MSC also enables large-scale 3D pre-training across multiple datasets, which further boosts the performance and achieves state-of-the-art fine-tuning results on several downstream tasks, e.g., 75.5% mIoU on ScanNet semantic segmentation validation set.",
+    "abstract_zh": "PointContrast作为开创性工作，通过在原始RGB-D帧上利用对比学习进行无监督3D表征学习，并证明了其在多种下游任务上的有效性。然而，3D大规模无监督学习的趋势尚未出现，主要受两个障碍制约：将RGB-D帧匹配为对比视图的低效性，以及先前工作中提到的令人困扰的模式坍塌现象。本文将这两个障碍转化为经验性的垫脚石，首先提出了一种高效且有效的对比学习框架，通过精心设计的数据增强流程和实用的视图混合策略，直接在场景级点云上生成对比视图。其次，我们在对比学习框架上引入重建学习，通过精心设计的对比交叉掩码，针对点颜色和面元法线进行重建。我们的Masked Scene Contrast（MSC）框架能够更高效、更有效地提取全面的3D表征。它将预训练过程加速至少3倍，同时仍保持与先前工作相当的性能。此外，MSC还支持跨多个数据集的大规模3D预训练，进一步提升性能，并在多个下游任务上取得了最先进的微调结果，例如在ScanNet语义分割验证集上达到75.5% mIoU。",
+    "tldr_zh": "提出MSC框架，通过场景级点云对比视图生成与对比交叉掩码重建学习，将3D无监督预训练加速至少3倍，并在ScanNet语义分割上达到75.5% mIoU。",
+    "why_zh": "适合关注3D点云无监督预训练与对比学习的研究者；其场景级视图混合策略和对比交叉掩码设计对缓解模式坍塌、提升预训练效率具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2303.14191",
+    "pdf_url": "https://arxiv.org/pdf/2303.14191",
+    "github_repo": "Pointcept/Pointcept",
+    "github_stars": 3346,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 103,
+    "citations_per_year": 27.5,
+    "recent_citations": 78,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2023": 4,
+      "2024": 21,
+      "2025": 27,
+      "2026": 51
+    },
+    "momentum": 2.16,
+    "importance_score": 5.28,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.87,
+      "github_star": 7.02,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 3.98
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.05449",
+    "arxiv_id": "2511.05449",
+    "doi": "10.48550/arXiv.2511.05449",
+    "title": "How Many Tokens Do 3D Point Cloud Transformer Architectures Really Need?",
+    "authors": [
+      "Tuan Anh Tran",
+      "Duy M. H. Nguyen",
+      "Hoai-Chau Tran",
+      "Michael Barz",
+      "Khoa D. Doan",
+      "Roger Wattenhofer",
+      "Ngo Anh Vien",
+      "Mathias Niepert",
+      "Daniel Sonntag",
+      "Paul Swoboda"
+    ],
+    "affiliations": [
+      "German Research Centre for Artificial Intelligence",
+      "University of Illinois Urbana-Champaign",
+      "VinUniversity",
+      "ETH Zurich"
+    ],
+    "published": "2025-11-07",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Recent advances in 3D point cloud transformers have led to state-of-the-art results in tasks such as semantic segmentation and reconstruction. However, these models typically rely on dense token representations, incurring high computational and memory costs during training and inference. In this work, we present the finding that tokens are remarkably redundant, leading to substantial inefficiency. We introduce gitmerge3D, a globally informed graph token merging method that can reduce the token count by up to 90-95% while maintaining competitive performance. This finding challenges the prevailing assumption that more tokens inherently yield better performance and highlights that many current models are over-tokenized and under-optimized for scalability. We validate our method across multiple 3D vision tasks and show consistent improvements in computational efficiency. This work is the first to assess redundancy in large-scale 3D transformer models, providing insights into the development of more efficient 3D foundation architectures. Our code and checkpoints are publicly available at https://gitmerge3d.github.io",
+    "abstract_zh": "近期3D点云Transformer的进展已在语义分割和重建等任务上取得最先进结果。然而，这些模型通常依赖稠密token表示，在训练和推理中带来高计算与内存开销。在本工作中，我们提出发现：token具有显著冗余性，导致大量低效。我们提出gitmerge3D，一种全局信息引导的图token合并方法，可在保持有竞争力性能的同时将token数量减少多达90-95%。这一发现挑战了“更多token必然带来更好性能”的普遍假设，并凸显许多当前模型存在过度token化且针对可扩展性优化不足的问题。我们在多个3D视觉任务上验证了该方法，并显示计算效率的一致提升。本工作是首个评估大规模3D Transformer模型中冗余性的工作，为开发更高效的3D基础架构提供洞见。我们的代码和检查点公开于 https://gitmerge3d.github.io",
+    "tldr_zh": "提出全局图token合并方法gitmerge3D，发现3D点云Transformer的token高度冗余，可减少90-95% token并保持竞争性能。",
+    "why_zh": "适合关注3D点云Transformer效率与可扩展性的研究者阅读；其token冗余分析与图合并机制可为压缩token表示、降低训练推理开销提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2511.05449",
+    "pdf_url": "https://arxiv.org/pdf/2511.05449",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=cFVQJepi4e",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 10.7,
+    "recent_citations": 12,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 3.54,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Point Clouds & 3D Representation"
+    ],
+    "note_href": null
+  }
+]

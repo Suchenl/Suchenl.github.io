@@ -1,4 +1,530 @@
 {
-  "updated_at": "",
-  "domains": []
+  "updated_at": "2026-12-22",
+  "domains": [
+    {
+      "id": "video_world_models",
+      "name_zh": "视频生成与世界模型",
+      "name_en": "Video Generation & World Models",
+      "topics": [
+        {
+          "id": "video_generation",
+          "domain": "video_world_models",
+          "title_zh": "视频生成基础模型",
+          "title_en": "Video Generation Foundation Models",
+          "desc_zh": "文生/图生视频基座模型、视频扩散与流匹配骨干网络。",
+          "desc_en": "Text/image-to-video foundation models, video diffusion and flow-matching backbones.",
+          "paper_count": 20,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "long_video_streaming",
+          "domain": "video_world_models",
+          "title_zh": "长视频与流式生成",
+          "title_en": "Long & Streaming Video Generation",
+          "desc_zh": "长时程、实时流式、自回归视频生成与视觉记忆机制。",
+          "desc_en": "Long-horizon, real-time streaming and autoregressive video generation with visual memory.",
+          "paper_count": 25,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "controllable_video",
+          "domain": "video_world_models",
+          "title_zh": "可控视频生成与编辑",
+          "title_en": "Controllable Video Generation & Editing",
+          "desc_zh": "相机控制、运动迁移、主体一致性、视频插入与编辑。",
+          "desc_en": "Camera control, motion transfer, subject consistency, insertion and video editing.",
+          "paper_count": 21,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "world_models",
+          "domain": "video_world_models",
+          "title_zh": "世界模型与交互模拟",
+          "title_en": "World Models & Interactive Simulation",
+          "desc_zh": "可交互、长时程一致的视频世界模型与场景模拟。",
+          "desc_en": "Interactive, temporally consistent video world models and scene simulation.",
+          "paper_count": 12,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "video_audio_cinematic",
+          "domain": "video_world_models",
+          "title_zh": "音视频与电影叙事生成",
+          "title_en": "Audio-Visual & Cinematic Generation",
+          "desc_zh": "音视频联合生成、多镜头叙事、电影与自动化影视创作。",
+          "desc_en": "Joint audio-video generation, multi-shot narrative and automated filmmaking.",
+          "paper_count": 15,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "video_data_eval",
+          "domain": "video_world_models",
+          "title_zh": "视频数据集与评测",
+          "title_en": "Video Datasets & Benchmarks",
+          "desc_zh": "长视频理解/生成数据集与生成质量评测基准。",
+          "desc_en": "Datasets and benchmarks for video understanding, generation and evaluation.",
+          "paper_count": 8,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "image_generation",
+      "name_zh": "图像生成与生成模型",
+      "name_en": "Image Generation & Generative Models",
+      "topics": [
+        {
+          "id": "image_generation_foundations",
+          "domain": "image_generation",
+          "title_zh": "图像生成基础模型",
+          "title_en": "Image Generation Foundation Models",
+          "desc_zh": "扩散/流匹配图像生成骨干与大规模文生图模型。",
+          "desc_en": "Diffusion/flow-matching image generation backbones and large text-to-image models.",
+          "paper_count": 19,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "image_editing",
+          "domain": "image_generation",
+          "title_zh": "图像编辑与可控生成",
+          "title_en": "Image Editing & Controllable Generation",
+          "desc_zh": "指令编辑、可控条件生成、个性化与图像修复/重绘。",
+          "desc_en": "Instruction editing, controllable generation, personalization and inpainting.",
+          "paper_count": 24,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "generative_model_foundations",
+          "domain": "image_generation",
+          "title_zh": "生成模型理论基础",
+          "title_en": "Generative Modeling Foundations",
+          "desc_zh": "GAN、VAE、扩散、score matching 与流匹配等基础理论。",
+          "desc_en": "GANs, VAEs, diffusion, score matching and flow matching foundations.",
+          "paper_count": 29,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "generative_posttraining_eval",
+          "domain": "image_generation",
+          "title_zh": "生成模型后训练与偏好对齐",
+          "title_en": "Generative Post-Training & Alignment",
+          "desc_zh": "生成模型的偏好对齐、强化学习后训练、人类反馈与奖励建模。",
+          "desc_en": "Preference alignment, RL post-training, human feedback and reward modeling for generation.",
+          "paper_count": 8,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "pixel_autoregressive",
+          "domain": "image_generation",
+          "title_zh": "自回归与像素空间生成",
+          "title_en": "Autoregressive & Pixel-Space Generation",
+          "desc_zh": "视觉自回归、像素扩散、表示对齐与 next-token 图像生成。",
+          "desc_en": "Visual autoregressive modeling, pixel diffusion, representation alignment and next-token generation.",
+          "paper_count": 10,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "tokenization_arch",
+      "name_zh": "视觉 Tokenization 与模型架构",
+      "name_en": "Visual Tokenization & Architectures",
+      "topics": [
+        {
+          "id": "visual_tokenization",
+          "domain": "tokenization_arch",
+          "title_zh": "视觉 Tokenizer 与 VAE",
+          "title_en": "Visual Tokenizers & VAEs",
+          "desc_zh": "图像/视频 tokenizer、离散量化、VAE 与潜空间表示。",
+          "desc_en": "Image/video tokenizers, discrete quantization, VAEs and latent representations.",
+          "paper_count": 34,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "transformer_arch",
+          "domain": "tokenization_arch",
+          "title_zh": "Transformer 与注意力架构",
+          "title_en": "Transformer & Attention Architectures",
+          "desc_zh": "Transformer、注意力机制、卷积/残差网络与基础架构分析。",
+          "desc_en": "Transformers, attention mechanisms, conv/residual networks and architecture analysis.",
+          "paper_count": 27,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "self_supervised",
+          "domain": "tokenization_arch",
+          "title_zh": "自监督与表征学习",
+          "title_en": "Self-Supervised Representation Learning",
+          "desc_zh": "对比学习、掩码建模、DINO/MAE 与通用视觉表征。",
+          "desc_en": "Contrastive learning, masked modeling, DINO/MAE and general visual representations.",
+          "paper_count": 14,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "efficiency_systems",
+          "domain": "tokenization_arch",
+          "title_zh": "高效训练与模型压缩",
+          "title_en": "Efficient Training & Compression",
+          "desc_zh": "分布式训练、显存/计算优化、模型压缩与高效推理。",
+          "desc_en": "Distributed training, memory/compute optimization, model compression and efficient inference.",
+          "paper_count": 9,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "multimodal_llm",
+      "name_zh": "多模态与大语言模型",
+      "name_en": "Multimodal & Large Language Models",
+      "topics": [
+        {
+          "id": "vlm",
+          "domain": "multimodal_llm",
+          "title_zh": "视觉语言模型",
+          "title_en": "Vision-Language Models",
+          "desc_zh": "多模态理解、视觉指令微调、视觉编码器与视频理解模型。",
+          "desc_en": "Multimodal understanding, visual instruction tuning, vision encoders and video understanding.",
+          "paper_count": 25,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "unified_multimodal",
+          "domain": "multimodal_llm",
+          "title_zh": "统一理解与生成",
+          "title_en": "Unified Understanding & Generation",
+          "desc_zh": "统一多模态理解/生成、原生多模态与交错图文视频建模。",
+          "desc_en": "Unified multimodal understanding/generation, native multimodal and interleaved modeling.",
+          "paper_count": 10,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "llm_foundation",
+          "domain": "multimodal_llm",
+          "title_zh": "LLM 基础模型与预训练",
+          "title_en": "LLM Foundations & Pretraining",
+          "desc_zh": "大语言模型基座、预训练范式、缩放定律与开源模型报告。",
+          "desc_en": "LLM foundations, pretraining paradigms, scaling laws and open model reports.",
+          "paper_count": 16,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "llm_posttraining",
+          "domain": "multimodal_llm",
+          "title_zh": "LLM 后训练与强化学习",
+          "title_en": "LLM Post-Training & Reinforcement Learning",
+          "desc_zh": "SFT、DPO、PPO/GRPO、推理强化学习与蒸馏后训练。",
+          "desc_en": "SFT, DPO, PPO/GRPO, reasoning RL and distillation post-training.",
+          "paper_count": 15,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "agents_memory",
+          "domain": "multimodal_llm",
+          "title_zh": "Agent、工具与长上下文记忆",
+          "title_en": "Agents, Tools & Long-Context Memory",
+          "desc_zh": "智能体工具调用、记忆机制、长上下文与代码/科研 Agent 基础设施。",
+          "desc_en": "Agent tool use, memory mechanisms, long-context modeling and coding/research agent infrastructure.",
+          "paper_count": 22,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "3d_vision",
+      "name_zh": "3D 视觉与重建",
+      "name_en": "3D Vision & Reconstruction",
+      "topics": [
+        {
+          "id": "feedforward_3d",
+          "domain": "3d_vision",
+          "title_zh": "前馈三维重建与几何模型",
+          "title_en": "Feed-Forward 3D & Geometry",
+          "desc_zh": "前馈/多视图三维重建、深度与几何基础模型、经典几何重建。",
+          "desc_en": "Feed-forward/multi-view 3D reconstruction, depth and geometry foundation models.",
+          "paper_count": 19,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "gaussian_nerf",
+          "domain": "3d_vision",
+          "title_zh": "3DGS / NeRF 与视图合成",
+          "title_en": "3DGS, NeRF & View Synthesis",
+          "desc_zh": "高斯泼溅、NeRF、辐射场与实时新视角合成。",
+          "desc_en": "Gaussian splatting, NeRF, radiance fields and real-time novel-view synthesis.",
+          "paper_count": 11,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "point_cloud",
+          "domain": "3d_vision",
+          "title_zh": "点云与 3D 表征学习",
+          "title_en": "Point Clouds & 3D Representation",
+          "desc_zh": "点云网络、3D 预训练、点云 Transformer 与多数据集学习。",
+          "desc_en": "Point-cloud networks, 3D pretraining, point transformers and multi-dataset learning.",
+          "paper_count": 10,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "dynamic_4d",
+          "domain": "3d_vision",
+          "title_zh": "4D 动态场景建模",
+          "title_en": "Dynamic 4D Scene Modeling",
+          "desc_zh": "动态场景重建、4D 高斯与时空视图合成。",
+          "desc_en": "Dynamic scene reconstruction, 4D Gaussians and spatio-temporal view synthesis.",
+          "paper_count": 9,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "autonomous_driving_3d",
+          "domain": "3d_vision",
+          "title_zh": "自动驾驶 3D 感知",
+          "title_en": "Autonomous Driving 3D Perception",
+          "desc_zh": "BEV、占据栅格与多相机自动驾驶场景感知。",
+          "desc_en": "BEV, occupancy and multi-camera 3D scene perception for autonomous driving.",
+          "paper_count": 3,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "robotics",
+      "name_zh": "机器人与具身智能",
+      "name_en": "Robotics & Embodied AI",
+      "topics": [
+        {
+          "id": "vla_models",
+          "domain": "robotics",
+          "title_zh": "VLA 与具身基础模型",
+          "title_en": "VLA & Embodied Foundation Models",
+          "desc_zh": "视觉-语言-动作模型、跨本体迁移与机器人基础模型。",
+          "desc_en": "Vision-language-action models, cross-embodiment transfer and robot foundation models.",
+          "paper_count": 17,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "world_action_models",
+          "domain": "robotics",
+          "title_zh": "World-Action Model 与视频策略",
+          "title_en": "World-Action Models & Video Policies",
+          "desc_zh": "动作条件世界模型、WAM、视频生成式策略与未来想象。",
+          "desc_en": "Action-conditioned world models, WAM, video-generative policies and future imagination.",
+          "paper_count": 28,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "manipulation_imitation",
+          "domain": "robotics",
+          "title_zh": "操作策略与模仿学习",
+          "title_en": "Manipulation & Imitation Learning",
+          "desc_zh": "机器人操作、模仿学习、行为克隆、动作分块与扩散策略。",
+          "desc_en": "Robot manipulation, imitation learning, behavior cloning, action chunking and diffusion policies.",
+          "paper_count": 21,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "robot_data_sim",
+          "domain": "robotics",
+          "title_zh": "机器人数据与仿真",
+          "title_en": "Robot Data & Simulation",
+          "desc_zh": "机器人数据引擎、Real-to-Sim、触觉与人类视频数据、评测。",
+          "desc_en": "Robot data engines, real-to-sim, tactile/human-video data and benchmarking.",
+          "paper_count": 13,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "motion_planning",
+          "domain": "robotics",
+          "title_zh": "运动规划与机器人控制",
+          "title_en": "Motion Planning & Control",
+          "desc_zh": "运动学优化、无碰撞轨迹生成、机器人渲染与全身控制。",
+          "desc_en": "Kinematic optimization, collision-free trajectory generation, robot rendering and control.",
+          "paper_count": 7,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "embodied_planning",
+          "domain": "robotics",
+          "title_zh": "具身推理与规划",
+          "title_en": "Embodied Reasoning & Planning",
+          "desc_zh": "具身任务规划、语言模型规划、视觉规划与交互式环境学习。",
+          "desc_en": "Embodied task planning, LLM planning, visual planning and interactive learning.",
+          "paper_count": 6,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "safety_watermarking",
+      "name_zh": "可信 AI、水印与取证",
+      "name_en": "Trustworthy AI, Watermarking & Forensics",
+      "topics": [
+        {
+          "id": "image_watermarking",
+          "domain": "safety_watermarking",
+          "title_zh": "图像与生成内容水印",
+          "title_en": "Image & Generative Watermarking",
+          "desc_zh": "图像/LLM 水印、扩散模型水印、鲁棒与可逆水印。",
+          "desc_en": "Image/LLM watermarking, diffusion watermarks, robust and invertible watermarking.",
+          "paper_count": 19,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "video_watermarking",
+          "domain": "safety_watermarking",
+          "title_zh": "视频水印与篡改定位",
+          "title_en": "Video Watermarking & Tamper Localization",
+          "desc_zh": "视频水印、音视频版权保护与深度篡改定位。",
+          "desc_en": "Video watermarking, audio-visual copyright protection and manipulation localization.",
+          "paper_count": 7,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "deepfake_forensics",
+          "domain": "safety_watermarking",
+          "title_zh": "深伪检测与内容取证",
+          "title_en": "Deepfake Detection & Forensics",
+          "desc_zh": "深伪图像检测、生成图像归因与伪造攻击分析。",
+          "desc_en": "Deepfake detection, generated-image attribution and forgery attacks.",
+          "paper_count": 5,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "security_foundations",
+          "domain": "safety_watermarking",
+          "title_zh": "安全与密码基础",
+          "title_en": "Security & Cryptography Foundations",
+          "desc_zh": "流密码与基础密码学构造。",
+          "desc_en": "Stream ciphers and foundational cryptography constructions.",
+          "paper_count": 1,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "visual_perception",
+      "name_zh": "视觉感知、光流与视频编码",
+      "name_en": "Visual Perception, Flow & Video Coding",
+      "topics": [
+        {
+          "id": "optical_flow_stereo",
+          "domain": "visual_perception",
+          "title_zh": "光流、立体匹配与帧插值",
+          "title_en": "Optical Flow, Stereo & Frame Interpolation",
+          "desc_zh": "光流估计、立体/视差匹配、场景流与视频帧插值。",
+          "desc_en": "Optical flow, stereo/disparity matching, scene flow and frame interpolation.",
+          "paper_count": 21,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "feature_matching_localization",
+          "domain": "visual_perception",
+          "title_zh": "特征匹配与视觉定位",
+          "title_en": "Feature Matching & Visual Localization",
+          "desc_zh": "局部特征匹配、图像配准与视觉位置识别。",
+          "desc_en": "Local feature matching, image registration and visual place recognition.",
+          "paper_count": 7,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "object_detection_segmentation",
+          "domain": "visual_perception",
+          "title_zh": "目标检测与分割",
+          "title_en": "Object Detection & Segmentation",
+          "desc_zh": "DETR 系列目标检测与图像/视频分割。",
+          "desc_en": "DETR-style object detection and image/video segmentation.",
+          "paper_count": 3,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "video_coding_perception",
+          "domain": "visual_perception",
+          "title_zh": "视频编码与视觉感知",
+          "title_en": "Video Coding & Visual Perception",
+          "desc_zh": "视频编码标准、视觉 JND 模型与小波信号分析。",
+          "desc_en": "Video coding standards, visual JND models and wavelet signal analysis.",
+          "paper_count": 3,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    },
+    {
+      "id": "learning_theory",
+      "name_zh": "学习理论、泛化与科研评估",
+      "name_en": "Learning Theory, Generalization & Meta-Science",
+      "topics": [
+        {
+          "id": "ood_generalization",
+          "domain": "learning_theory",
+          "title_zh": "OOD 泛化与域适应",
+          "title_en": "OOD Generalization & Domain Adaptation",
+          "desc_zh": "分布外泛化、不变风险最小化、域适应与迁移学习。",
+          "desc_en": "Out-of-distribution generalization, invariant risk minimization, domain adaptation and transfer.",
+          "paper_count": 7,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "optimization_theory",
+          "domain": "learning_theory",
+          "title_zh": "优化、初始化与学习理论",
+          "title_en": "Optimization & Learning Theory",
+          "desc_zh": "优化算法、初始化/信号传播理论与训练诊断。",
+          "desc_en": "Optimization algorithms, initialization/signal-propagation theory and training diagnostics.",
+          "paper_count": 5,
+          "updated_at": "2026-12-22",
+          "heat": null
+        },
+        {
+          "id": "research_eval",
+          "domain": "learning_theory",
+          "title_zh": "科研评估与 AI 科研自动化",
+          "title_en": "Peer Review & AI R&D",
+          "desc_zh": "同行评审度量、评审噪声研究与自动化 AI 科研。",
+          "desc_en": "Peer-review measurement/noise and automated AI research & development.",
+          "paper_count": 3,
+          "updated_at": "2026-12-22",
+          "heat": null
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "10.1038_nature14236",
+    "arxiv_id": "",
+    "doi": "10.1038/nature14236",
+    "title": "Human-level control through deep reinforcement learning",
+    "authors": [
+      "Volodymyr Mnih",
+      "Koray Kavukcuoglu",
+      "David Silver",
+      "Andrei A. Rusu",
+      "Joel Veness",
+      "Marc G. Bellemare",
+      "Alex Graves",
+      "Martin Riedmiller",
+      "Andreas K. Fidjeland",
+      "Georg Ostrovski",
+      "Stig Petersen",
+      "Charles Beattie"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2015-02-25",
+    "venue": "Nature 2015",
+    "categories": [],
+    "abstract": "The theory of reinforcement learning provides a normative account, deeply rooted in psychological and neuroscientific perspectives on animal behaviour, of how agents may optimize their control of an environment. To use reinforcement learning successfully in situations approaching real-world complexity, however, agents are confronted with a difficult task: they must derive efficient representations of the environment from high-dimensional sensory inputs, and use these to generalize past experience to new situations. Remarkably, humans and other animals seem to solve this problem through a harmonious combination of reinforcement learning and hierarchical sensory processing systems, the former evidenced by a wealth of neural data revealing notable parallels between the phasic signals emitted by dopaminergic neurons and temporal difference reinforcement learning algorithms. While reinforcement learning agents have achieved some successes in a variety of domains, their applicability has previously been limited to domains in which useful features can be handcrafted, or to domains with fully observed, low-dimensional state spaces. Here we use recent advances in training deep neural networks to develop a novel artificial agent, termed a deep Q-network, that can learn successful policies directly from high-dimensional sensory inputs using end-to-end reinforcement learning. We tested this agent on the challenging domain of classic Atari 2600 games. We demonstrate that the deep Q-network agent, receiving only the pixels and the game score as inputs, was able to surpass the performance of all previous algorithms and achieve a level comparable to that of a professional human games tester across a set of 49 games, using the same algorithm, network architecture and hyperparameters. This work bridges the divide between high-dimensional sensory inputs and actions, resulting in the first artificial agent that is capable of learning to excel at a diverse array of challenging tasks.",
+    "abstract_zh": "强化学习理论为智能体如何优化其环境控制提供了规范性解释，其根基深植于心理学和神经科学对动物行为的视角。然而，要在接近真实世界复杂度的情境中成功运用强化学习，智能体面临一项艰巨任务：必须从高维感知输入中提取高效的环境表征，并利用这些表征将过往经验泛化至新情境。值得注意的是，人类及其他动物似乎通过强化学习与层级感知处理系统的和谐结合来解决这一问题，前者有大量神经数据佐证——多巴胺能神经元释放的相位信号与时序差分强化学习算法之间存在显著平行关系。尽管强化学习智能体已在多个领域取得一定成功，但其适用性此前仅限于可手工设计有用特征的领域，或具有完全可观测、低维状态空间的领域。本文利用深度神经网络训练的最新进展，开发了一种新型人工智能体，称为深度Q网络（deep Q-network），能够利用端到端强化学习直接从高维感知输入中学习成功策略。我们在经典的Atari 2600游戏这一极具挑战性的领域对该智能体进行了测试。我们证明，深度Q网络智能体仅以像素和游戏分数作为输入，便能在49款游戏中超越所有先前算法的性能，达到与专业人类游戏测试员相当的水平，且使用的是同一算法、网络架构和超参数。本工作弥合了高维感知输入与动作之间的鸿沟，实现了首个能够在多种高难度任务中学习并达到卓越表现的人工智能体。",
+    "tldr_zh": "提出深度Q网络（DQN），仅以像素和分数为输入，通过端到端强化学习在49款Atari游戏中达到专业人类水平。",
+    "why_zh": "深度强化学习的奠基性工作，适合关注端到端感知-决策建模、游戏AI及表征学习的读者；其统一架构处理多任务的设计思路对后续研究影响深远。",
+    "abs_url": "https://doi.org/10.1038/nature14236",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 35255,
+    "citations_per_year": 2982.1,
+    "recent_citations": 12754,
+    "influential_citations": 3598,
+    "counts_by_year": {
+      "2012": 1,
+      "2014": 3,
+      "2015": 154,
+      "2016": 513,
+      "2017": 1090,
+      "2018": 2107,
+      "2019": 3210,
+      "2020": 3884,
+      "2021": 4472,
+      "2022": 4379,
+      "2023": 4751,
+      "2024": 4796,
+      "2025": 5818,
+      "2026": 6936
+    },
+    "momentum": 2.38,
+    "importance_score": 5.71,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 8.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.67,
+      "velocity": 8.62
+    },
+    "tags": [
+      "Optimization & Learning Theory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_72",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Principles of Risk Minimization for Learning Theory",
+    "authors": [
+      "Vladimir N. Vapnik"
+    ],
+    "affiliations": [
+      "AT&T (United States)"
+    ],
+    "published": "1991-12-02",
+    "venue": "NeurIPS 1991",
+    "categories": [],
+    "abstract": "Learning is posed as a problem of function estimation, for which two princi(cid:173) ples of solution are considered: empirical risk minimization and structural risk minimization. These two principles are applied to two different state(cid:173) ments of the function estimation problem: global and local. Systematic improvements in prediction power are illustrated in application to zip-code recognition.",
+    "abstract_zh": "本文将学习问题表述为函数估计问题，并考虑两种求解原则：经验风险最小化（empirical risk minimization）与结构风险最小化（structural risk minimization）。这两种原则被分别应用于函数估计问题的两种不同表述形式：全局与局部。在邮政编码识别任务中，展示了预测能力的系统性提升。",
+    "tldr_zh": "提出经验风险最小化与结构风险最小化两大原则，将其应用于全局与局部函数估计问题，并在邮政编码识别中验证了预测性能的系统性提升。",
+    "why_zh": "适合统计学习理论与机器学习基础方向的研究者阅读，可借鉴其从函数估计视角统一分析泛化能力的框架，以及全局与局部风险最小化的对比思路。",
+    "abs_url": "https://proceedings.neurips.cc/paper_files/paper/1991/hash/ff4d5fbbafdf976cfdc032e3bde78de5-Abstract.html",
+    "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/1991/file/ff4d5fbbafdf976cfdc032e3bde78de5-Paper.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1419,
+    "citations_per_year": 40.5,
+    "recent_citations": 324,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 8,
+      "2013": 8,
+      "2014": 13,
+      "2015": 17,
+      "2016": 32,
+      "2017": 29,
+      "2018": 37,
+      "2019": 73,
+      "2020": 106,
+      "2021": 114,
+      "2022": 153,
+      "2023": 168,
+      "2024": 186,
+      "2025": 198,
+      "2026": 126
+    },
+    "momentum": 2.73,
+    "importance_score": 4.87,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.05,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 5.27
+    },
+    "tags": [
+      "Optimization & Learning Theory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2107.06917",
+    "arxiv_id": "2107.06917",
+    "doi": "10.48550/arXiv.2107.06917",
+    "title": "A Field Guide to Federated Optimization",
+    "authors": [
+      "Jianyu Wang",
+      "Zachary Charles",
+      "Zheng Xu",
+      "Gauri Joshi",
+      "H. Brendan McMahan",
+      "Blaise Aguera y Arcas",
+      "Maruan Al-Shedivat",
+      "Galen Andrew",
+      "Salman Avestimehr",
+      "Katharine Daly",
+      "Deepesh Data",
+      "Suhas Diggavi"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Google (United States)",
+      "University of Southern California",
+      "University of California, Los Angeles"
+    ],
+    "published": "2021-07-14",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Federated learning and analytics are a distributed approach for collaboratively learning models (or statistics) from decentralized data, motivated by and designed for privacy protection. The distributed learning process can be formulated as solving federated optimization problems, which emphasize communication efficiency, data heterogeneity, compatibility with privacy and system requirements, and other constraints that are not primary considerations in other problem settings. This paper provides recommendations and guidelines on formulating, designing, evaluating and analyzing federated optimization algorithms through concrete examples and practical implementation, with a focus on conducting effective simulations to infer real-world performance. The goal of this work is not to survey the current literature, but to inspire researchers and practitioners to design federated learning algorithms that can be used in various practical applications.",
+    "abstract_zh": "联邦学习与分析是一种分布式方法，旨在从去中心化数据中协作学习模型（或统计量），其动机与设计初衷在于隐私保护。分布式学习过程可被形式化为求解联邦优化问题，该类问题强调通信效率、数据异构性、与隐私及系统需求的兼容性，以及其他在常规问题设定中并非首要考量的约束条件。本文通过具体示例与实际实现，就联邦优化算法的建模、设计、评估与分析提供建议与指南，重点关注如何通过有效仿真推断真实场景下的性能表现。本工作的目标并非综述现有文献，而是启发研究者与从业者设计可用于多种实际应用的联邦学习算法。",
+    "tldr_zh": "本文通过具体示例与实现，为联邦优化算法的建模、设计、评估及仿真提供实践指南，指导研究者设计面向实际应用的联邦学习算法。",
+    "why_zh": "适合从事联邦学习算法设计与仿真的研究者与工程师；可借鉴其在通信效率、数据异构性等约束下的算法评估方法论，以及从仿真推断真实性能的实践建议。",
+    "abs_url": "https://arxiv.org/abs/2107.06917",
+    "pdf_url": "https://arxiv.org/pdf/2107.06917",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=hgIbi9Edoz",
+    "openreview_average": null,
+    "citation_count": 594,
+    "citations_per_year": 109.2,
+    "recent_citations": 201,
+    "influential_citations": 27,
+    "counts_by_year": {
+      "2021": 25,
+      "2022": 106,
+      "2023": 126,
+      "2024": 136,
+      "2025": 108,
+      "2026": 93
+    },
+    "momentum": 1.1,
+    "importance_score": 4.08,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.33,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.8,
+      "velocity": 4.84
+    },
+    "tags": [
+      "Optimization & Learning Theory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2207.01725",
+    "arxiv_id": "2207.01725",
+    "doi": "10.1109/CVPR52688.2022.00037",
+    "title": "How Much More Data Do I Need? Estimating Requirements for Downstream Tasks",
+    "authors": [
+      "Rafid Mahmood",
+      "James Lucas",
+      "David Acuna",
+      "Daiqing Li",
+      "Jonah Philion",
+      "Jose M. Alvarez",
+      "Zhiding Yu",
+      "Sanja Fidler",
+      "Marc T. Law"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "University of Toronto",
+      "Vector Institute"
+    ],
+    "published": "2022-07-04",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Given a small training data set and a learning algorithm, how much more data is necessary to reach a target validation or test performance? This question is of critical importance in applications such as autonomous driving or medical imaging where collecting data is expensive and time-consuming. Overestimating or underestimating data requirements incurs substantial costs that could be avoided with an adequate budget. Prior work on neural scaling laws suggest that the power-law function can fit the validation performance curve and extrapolate it to larger data set sizes. We find that this does not immediately translate to the more difficult downstream task of estimating the required data set size to meet a target performance. In this work, we consider a broad class of computer vision tasks and systematically investigate a family of functions that generalize the power-law function to allow for better estimation of data requirements. Finally, we show that incorporating a tuned correction factor and collecting over multiple rounds significantly improves the performance of the data estimators. Using our guidelines, practitioners can accurately estimate data requirements of machine learning systems to gain savings in both development time and data acquisition costs.",
+    "abstract_zh": "给定一个小规模训练数据集和一个学习算法，还需要多少额外数据才能达到目标验证或测试性能？这一问题在自动驾驶或医学影像等数据采集昂贵且耗时的应用中至关重要。高估或低估数据需求将带来可观的成本，而合理的预算规划可以避免这些损失。先前关于神经缩放定律的研究表明，幂律函数能够拟合验证性能曲线并将其外推至更大的数据集规模。我们发现，这一结论并不能直接转化为更困难的下游任务——即估计达到目标性能所需的数据集规模。在本工作中，我们考虑了广泛的计算机视觉任务，并系统研究了一族推广幂律函数的函数形式，以实现对数据需求更准确的估计。最后，我们证明引入经过调优的修正因子并进行多轮数据采集，能够显著提升数据估计器的性能。借助本文提供的指导原则，实践者可以准确估计机器学习系统的数据需求，从而在开发时间和数据采集成本两方面获得节省。",
+    "tldr_zh": "本文系统研究了一族推广幂律函数的函数形式，结合修正因子与多轮采集策略，实现对下游任务所需数据量的准确估计。",
+    "why_zh": "适合关注数据预算规划与模型缩放定律的研究者及工程实践者；其函数族设计与多轮修正策略可迁移至其他需要数据量估计的场景。",
+    "abs_url": "https://arxiv.org/abs/2207.01725",
+    "pdf_url": "https://arxiv.org/pdf/2207.01725",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 56,
+    "citations_per_year": 12.5,
+    "recent_citations": 31,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2022": 1,
+      "2023": 11,
+      "2024": 13,
+      "2025": 17,
+      "2026": 14
+    },
+    "momentum": 2.04,
+    "importance_score": 3.95,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.37,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 3.16
+    },
+    "tags": [
+      "Optimization & Learning Theory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.28975",
+    "arxiv_id": "2605.28975",
+    "doi": "10.48550/arXiv.2605.28975",
+    "title": "A Training-Time Diagnostic for Generalization via the Log-Alignment Ratio",
+    "authors": [
+      "Ali Shehper",
+      "Ashish Vaswani"
+    ],
+    "affiliations": [],
+    "published": "2026-05-27",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "We study the log-alignment ratio (LAR), a measure of parameter-activation alignment, introduced in parameterization theory. We reformulate it as the overlap between a weight spectrum $p$ of the normalized squared singular values of a matrix and an activation spectrum $q$ of the normalized squared projections of inputs onto its singular directions. We show that unembedding LAR tracks the transition between memorization and generalization in two different settings by capturing the spread of $p$ and $q$ during training. In grokking, LAR predicts the effective dimension of the learned function: $k \\approx n^{2(1-\\text{LAR})}$, where $n$ is the input dimension of the matrix. In 3B-parameter language model pre-training, its deviation from a non-overfitting baseline tracks the generalization gap, and its rate of decline increases as overfitting approaches. LAR is computable from quantities available during the forward pass with negligible computational overhead, and requires no held-out validation data.",
+    "abstract_zh": "我们研究了参数化理论中提出的对数对齐比（log-alignment ratio, LAR），一种参数-激活对齐度量。我们将其重新表述为权重谱 p（矩阵归一化平方奇异值的分布）与激活谱 q（输入在其奇异方向上归一化平方投影的分布）之间的重叠。我们表明，unembedding LAR 通过捕捉训练过程中 p 和 q 的展布，追踪两种不同设定下从记忆到泛化的转变。在 grokking 中，LAR 预测所学函数的有效维度：k ≈ n^{2(1−LAR)}，其中 n 为矩阵的输入维度。在 30 亿参数语言模型的预训练中，LAR 相对于无过拟合基线的偏差追踪泛化差距，且其下降速率随过拟合临近而增大。LAR 可由前向传播中可获取的量计算得出，计算开销可忽略不计，且无需留出验证数据。",
+    "tldr_zh": "提出将参数化理论中的对数对齐比（LAR）作为训练时泛化诊断指标，无需验证集即可追踪记忆-泛化转变及过拟合趋势。",
+    "why_zh": "适合关注模型泛化机制与训练动态的研究者；LAR 仅需前向传播信息、零额外开销，可作为无需验证集的轻量过拟合预警信号，对大模型预训练监控有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2605.28975",
+    "pdf_url": "https://arxiv.org/pdf/2605.28975",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.07,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.79,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Optimization & Learning Theory"
+    ],
+    "note_href": null
+  }
+]

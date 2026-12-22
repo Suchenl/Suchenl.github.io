@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "2302.05543",
+    "arxiv_id": "2302.05543",
+    "doi": "10.1109/ICCV51070.2023.00355",
+    "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+    "authors": [
+      "Lvmin Zhang",
+      "Anyi Rao",
+      "Maneesh Agrawala"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2023-02-10",
+    "venue": "ICCV 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.HC",
+      "cs.MM"
+    ],
+    "abstract": "We present ControlNet, a neural network architecture to add spatial conditioning controls to large, pretrained text-to-image diffusion models. ControlNet locks the production-ready large diffusion models, and reuses their deep and robust encoding layers pretrained with billions of images as a strong backbone to learn a diverse set of conditional controls. The neural architecture is connected with \"zero convolutions\" (zero-initialized convolution layers) that progressively grow the parameters from zero and ensure that no harmful noise could affect the finetuning. We test various conditioning controls, eg, edges, depth, segmentation, human pose, etc, with Stable Diffusion, using single or multiple conditions, with or without prompts. We show that the training of ControlNets is robust with small (<50k) and large (>1m) datasets. Extensive results show that ControlNet may facilitate wider applications to control image diffusion models.",
+    "abstract_zh": "我们提出 ControlNet，一种神经网络架构，用于向大型预训练文本到图像扩散模型添加空间条件控制。ControlNet 锁定已可用于生产的大型扩散模型，并复用其以数十亿图像预训练的深层且稳健的编码层作为强主干，以学习多样化的条件控制。该神经架构通过“零卷积”（零初始化卷积层）连接，这些层从零逐步增长参数，并确保没有有害噪声影响微调。我们使用 Stable Diffusion 测试各种条件控制，例如边缘、深度、分割、人体姿态等，使用单一或多个条件，有或无提示词。我们表明 ControlNet 的训练在小（<50k）和大（>1m）数据集上均具有稳健性。大量结果表明，ControlNet 可能促进更广泛的应用以控制图像扩散模型。",
+    "tldr_zh": "提出ControlNet，通过零卷积将空间条件控制接入冻结的文本到图像扩散模型，并在多类条件与不同数据规模下验证稳健性。",
+    "why_zh": "适合关注可控图像生成与扩散模型适配的研究者阅读；其冻结主干、零初始化连接和跨条件实验，为低成本引入空间控制提供了可借鉴范式。",
+    "abs_url": "https://arxiv.org/abs/2302.05543",
+    "pdf_url": "https://arxiv.org/pdf/2302.05543",
+    "github_repo": "lllyasviel/ControlNet",
+    "github_stars": 34204,
+    "hf_repo": "xinsir/controlnet-openpose-sdxl-1.0",
+    "hf_likes": 61,
+    "hf_downloads": 241758,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11620,
+    "citations_per_year": 3007.9,
+    "recent_citations": 8685,
+    "influential_citations": 1201,
+    "counts_by_year": {
+      "2019": 1,
+      "2021": 1,
+      "2022": 6,
+      "2023": 531,
+      "2024": 2391,
+      "2025": 3921,
+      "2026": 4764
+    },
+    "momentum": 5.0,
+    "importance_score": 7.97,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.8,
+      "github_star": 9.03,
+      "huggingface_downloads": 7.24,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 8.27
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.15742",
+    "arxiv_id": "2506.15742",
+    "doi": "10.48550/arXiv.2506.15742",
+    "title": "FLUX.1 Kontext: Flow Matching for In-Context Image Generation and Editing in Latent Space",
+    "authors": [
+      "Black Forest Labs",
+      "Stephen Batifol",
+      "Andreas Blattmann",
+      "Frederic Boesel",
+      "Saksham Consul",
+      "Cyril Diagne",
+      "Tim Dockhorn",
+      "Jack English",
+      "Zion English",
+      "Patrick Esser",
+      "Sumith Kulal",
+      "Kyle Lacey"
+    ],
+    "affiliations": [],
+    "published": "2025-06-17",
+    "venue": "",
+    "categories": [
+      "cs.GR"
+    ],
+    "abstract": "We present evaluation results for FLUX.1 Kontext, a generative flow matching model that unifies image generation and editing. The model generates novel output views by incorporating semantic context from text and image inputs. Using a simple sequence concatenation approach, FLUX.1 Kontext handles both local editing and generative in-context tasks within a single unified architecture. Compared to current editing models that exhibit degradation in character consistency and stability across multiple turns, we observe that FLUX.1 Kontext improved preservation of objects and characters, leading to greater robustness in iterative workflows. The model achieves competitive performance with current state-of-the-art systems while delivering significantly faster generation times, enabling interactive applications and rapid prototyping workflows. To validate these improvements, we introduce KontextBench, a comprehensive benchmark with 1026 image-prompt pairs covering five task categories: local editing, global editing, character reference, style reference and text editing. Detailed evaluations show the superior performance of FLUX.1 Kontext in terms of both single-turn quality and multi-turn consistency, setting new standards for unified image processing models.",
+    "abstract_zh": "我们展示了 FLUX.1 Kontext 的评估结果，这是一种生成式流匹配（flow matching）模型，将图像生成与编辑统一于单一架构中。该模型通过融合文本和图像输入的语义上下文来生成新的输出视图。采用简单的序列拼接方法，FLUX.1 Kontext 在统一架构内同时处理局部编辑和生成式上下文任务。与当前在角色一致性和多轮稳定性方面存在退化的编辑模型相比，我们观察到 FLUX.1 Kontext 在物体和角色保持方面有所提升，从而在迭代工作流中表现出更强的鲁棒性。该模型在保持与当前最先进系统相当性能的同时，实现了显著更快的生成速度，支持交互式应用和快速原型工作流。为验证上述改进，我们提出了 KontextBench，一个包含 1026 组图像-提示对的综合性基准，涵盖五类任务：局部编辑、全局编辑、角色参考、风格参考和文本编辑。详细评估表明，FLUX.1 Kontext 在单轮质量和多轮一致性方面均表现优异，为统一图像处理模型树立了新标准。",
+    "tldr_zh": "提出 FLUX.1 Kontext，基于流匹配与序列拼接统一图像生成和编辑，在多轮一致性与生成速度上优于现有方法，并发布 KontextBench 基准。",
+    "why_zh": "适合关注统一图像生成与编辑架构、多轮迭代编辑鲁棒性及流匹配方法的研究者；其序列拼接设计思路与 KontextBench 评测框架可直接借鉴。",
+    "abs_url": "https://arxiv.org/abs/2506.15742",
+    "pdf_url": "https://arxiv.org/pdf/2506.15742",
+    "github_repo": "black-forest-labs/flux",
+    "github_stars": 26112,
+    "hf_repo": "black-forest-labs/FLUX.1-Kontext-dev",
+    "hf_likes": 10,
+    "hf_downloads": 105548,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1873,
+    "citations_per_year": 1237.1,
+    "recent_citations": 1871,
+    "influential_citations": 266,
+    "counts_by_year": {
+      "2021": 1,
+      "2024": 1,
+      "2025": 208,
+      "2026": 1663
+    },
+    "momentum": 5.0,
+    "importance_score": 6.7,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.28,
+      "github_star": 8.8,
+      "huggingface_downloads": 6.75,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 6.87
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.06721",
+    "arxiv_id": "2308.06721",
+    "doi": "10.48550/arXiv.2308.06721",
+    "title": "IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models",
+    "authors": [
+      "Hu Ye",
+      "Jun Zhang",
+      "Sibo Liu",
+      "Xiao Han",
+      "Wei Yang"
+    ],
+    "affiliations": [],
+    "published": "2023-08-13",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent years have witnessed the strong power of large text-to-image diffusion models for the impressive generative capability to create high-fidelity images. However, it is very tricky to generate desired images using only text prompt as it often involves complex prompt engineering. An alternative to text prompt is image prompt, as the saying goes: \"an image is worth a thousand words\". Although existing methods of direct fine-tuning from pretrained models are effective, they require large computing resources and are not compatible with other base models, text prompt, and structural controls. In this paper, we present IP-Adapter, an effective and lightweight adapter to achieve image prompt capability for the pretrained text-to-image diffusion models. The key design of our IP-Adapter is decoupled cross-attention mechanism that separates cross-attention layers for text features and image features. Despite the simplicity of our method, an IP-Adapter with only 22M parameters can achieve comparable or even better performance to a fully fine-tuned image prompt model. As we freeze the pretrained diffusion model, the proposed IP-Adapter can be generalized not only to other custom models fine-tuned from the same base model, but also to controllable generation using existing controllable tools. With the benefit of the decoupled cross-attention strategy, the image prompt can also work well with the text prompt to achieve multimodal image generation. The project page is available at \\url{https://ip-adapter.github.io}.",
+    "abstract_zh": "近年来，大规模文本到图像扩散模型展现出强大的生成能力，能够创建高保真图像。然而，仅使用文本提示生成所需图像非常棘手，因为通常涉及复杂的提示工程。文本提示的一种替代方案是图像提示，正如俗话所说：“一图胜千言”。尽管现有从预训练模型直接微调的方法有效，但它们需要大量计算资源，并且与其他基础模型、文本提示和结构控制不兼容。本文提出 IP-Adapter，一种有效且轻量的适配器，为预训练文本到图像扩散模型实现图像提示能力。IP-Adapter 的关键设计是解耦交叉注意力机制，将文本特征和图像特征的交叉注意力层分离。尽管方法简单，仅含 22M 参数的 IP-Adapter 就能达到与完全微调的图像提示模型相当甚至更好的性能。由于冻结预训练扩散模型，所提出的 IP-Adapter 不仅可泛化到从同一基础模型微调的其他自定义模型，还可泛化到使用现有可控工具的可控生成。借助解耦交叉注意力策略，图像提示也能与文本提示良好配合，实现多模态图像生成。项目页面见 https://ip-adapter.github.io。",
+    "tldr_zh": "提出轻量 IP-Adapter，用解耦交叉注意力分离文本与图像特征，仅 22M 参数即达到全量微调水平，并兼容文本提示与可控生成。",
+    "why_zh": "适合关注文本到图像扩散模型、图像提示与参数高效适配的研究者阅读。其解耦交叉注意力设计简洁，展示了冻结基座下以少量参数获得图像提示能力并兼容文本和可控工具的路径，可借鉴其适配器设计与泛化思路。",
+    "abs_url": "https://arxiv.org/abs/2308.06721",
+    "pdf_url": "https://arxiv.org/pdf/2308.06721",
+    "github_repo": "tencent-ailab/ip-adapter",
+    "github_stars": 6739,
+    "hf_repo": "h94/IP-Adapter-FaceID",
+    "hf_likes": 37,
+    "hf_downloads": 280234,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2618,
+    "citations_per_year": 779.3,
+    "recent_citations": 2234,
+    "influential_citations": 352,
+    "counts_by_year": {
+      "2023": 13,
+      "2024": 370,
+      "2025": 1029,
+      "2026": 1205
+    },
+    "momentum": 5.0,
+    "importance_score": 6.66,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.56,
+      "github_star": 7.62,
+      "huggingface_downloads": 7.32,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 7.03
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2211.09794",
+    "arxiv_id": "2211.09794",
+    "doi": "10.1109/CVPR52729.2023.00585",
+    "title": "Null-text Inversion for Editing Real Images using Guided Diffusion Models",
+    "authors": [
+      "Ron Mokady",
+      "Amir Hertz",
+      "Kfir Aberman",
+      "Yael Pritch",
+      "Daniel Cohen-Or"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "Tel Aviv University"
+    ],
+    "published": "2022-11-17",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent text-guided diffusion models provide powerful image generation capabilities. Currently, a massive effort is given to enable the modification of these images using text only as means to offer intuitive and versatile editing. To edit a real image using these state-of-the-art tools, one must first invert the image with a meaningful text prompt into the pretrained model's domain. In this paper, we introduce an accurate inversion technique and thus facilitate an intuitive text-based modification of the image. Our proposed inversion consists of two novel key components: (i) Pivotal inversion for diffusion models. While current methods aim at mapping random noise samples to a single input image, we use a single pivotal noise vector for each timestamp and optimize around it. We demonstrate that a direct inversion is inadequate on its own, but does provide a good anchor for our optimization. (ii) NULL-text optimization, where we only modify the unconditional textual embedding that is used for classifier-free guidance, rather than the input text embedding. This allows for keeping both the model weights and the conditional embedding intact and hence enables applying prompt-based editing while avoiding the cumbersome tuning of the model's weights. Our Null-text inversion, based on the publicly available Stable Diffusion model, is extensively evaluated on a variety of images and prompt editing, showing high-fidelity editing of real images.",
+    "abstract_zh": "近期文本引导的扩散模型提供了强大的图像生成能力。目前，大量研究致力于仅通过文本实现这些图像的修改，以提供直观且通用的编辑方式。要使用这些最先进的工具编辑真实图像，首先必须将图像连同有意义的文本提示反演到预训练模型的域中。本文提出了一种精确的反演技术，从而促进了基于文本的直观图像修改。我们提出的反演包含两个新颖的关键组件：(i) 扩散模型的枢轴反演（Pivotal inversion）。现有方法旨在将随机噪声样本映射到单一输入图像，而我们为每个时间步使用一个枢轴噪声向量并围绕其进行优化。我们证明，直接反演本身并不充分，但能为我们的优化提供良好的锚点。(ii) NULL-text 优化，其中我们仅修改用于无分类器引导（classifier-free guidance）的无条件文本嵌入，而非输入文本嵌入。这使得模型权重和条件嵌入保持不变，从而能够在避免繁琐的模型权重调优的同时应用基于提示的编辑。我们基于公开可用的 Stable Diffusion 模型的 Null-text 反演在多种图像和提示编辑上进行了广泛评估，展示了对真实图像的高保真编辑效果。",
+    "tldr_zh": "提出枢轴反演与NULL-text优化两种机制，无需调优模型权重即可通过文本提示对真实图像进行高保真编辑。",
+    "why_zh": "适合关注扩散模型图像编辑与反演方法的研究者；其枢轴噪声锚定策略和仅修改无条件嵌入的思路，为免微调的文本驱动编辑提供了可借鉴的技术路径。",
+    "abs_url": "https://arxiv.org/abs/2211.09794",
+    "pdf_url": "https://arxiv.org/pdf/2211.09794",
+    "github_repo": "thepowerfuldeez/null-text-inversion",
+    "github_stars": 89,
+    "hf_repo": "diffusers/community-pipelines-mirror",
+    "hf_likes": 0,
+    "hf_downloads": 37558,
+    "openreview_url": "https://openreview.net/forum?id=QPl53WVhO9",
+    "openreview_average": null,
+    "citation_count": 1879,
+    "citations_per_year": 458.8,
+    "recent_citations": 1269,
+    "influential_citations": 179,
+    "counts_by_year": {
+      "2022": 2,
+      "2023": 132,
+      "2024": 475,
+      "2025": 609,
+      "2026": 660
+    },
+    "momentum": 3.0,
+    "importance_score": 6.42,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.28,
+      "github_star": 3.89,
+      "huggingface_downloads": 6.15,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 6.51
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.15098",
+    "arxiv_id": "2411.15098",
+    "doi": "10.1109/ICCV51701.2025.01386",
+    "title": "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+    "authors": [
+      "Zhenxiong Tan",
+      "Songhua Liu",
+      "Xingyi Yang",
+      "Qiaochu Xue",
+      "Xinchao Wang"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2024-11-22",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "We present OminiControl, a novel approach that rethinks how image conditions are integrated into Diffusion Transformer (DiT) architectures. Current image conditioning methods either introduce substantial parameter overhead or handle only specific control tasks effectively, limiting their practical versatility. OminiControl addresses these limitations through three key innovations: (1) a minimal architectural design that leverages the DiT's own VAE encoder and transformer blocks, requiring just 0.1% additional parameters; (2) a unified sequence processing strategy that combines condition tokens with image tokens for flexible token interactions; and (3) a dynamic position encoding mechanism that adapts to both spatially-aligned and non-aligned control tasks. Our extensive experiments show that this streamlined approach not only matches but surpasses the performance of specialized methods across multiple conditioning tasks. To overcome data limitations in subject-driven generation, we also introduce Subjects200K, a large-scale dataset of identity-consistent image pairs synthesized using DiT models themselves. This work demonstrates that effective image control can be achieved without architectural complexity, opening new possibilities for efficient and versatile image generation systems.",
+    "abstract_zh": "我们提出OminiControl，一种重新思考如何将图像条件整合到Diffusion Transformer（DiT）架构中的新方法。现有的图像条件方法要么引入大量参数开销，要么仅能有效处理特定控制任务，限制了其实际通用性。OminiControl通过三项关键创新解决上述局限：（1）一种极简架构设计，利用DiT自身的VAE编码器和Transformer模块，仅需0.1%的额外参数；（2）一种统一的序列处理策略，将条件token与图像token组合以实现灵活的token交互；（3）一种动态位置编码机制，可适配空间对齐与非对齐的控制任务。大量实验表明，这一精简方法在多种条件生成任务上不仅匹敌、甚至超越了专用方法的性能。为克服主体驱动生成中的数据不足问题，我们还引入了Subjects200K，一个利用DiT模型自身合成的大规模身份一致性图像对数据集。本工作表明，无需复杂的架构设计即可实现有效的图像控制，为高效且通用的图像生成系统开辟了新可能。",
+    "tldr_zh": "OminiControl以仅0.1%额外参数和统一序列处理策略，在DiT架构上实现跨多种控制任务的通用图像条件生成，性能超越专用方法。",
+    "why_zh": "适合关注DiT架构扩展与图像条件控制的研究者；其极简参数设计与统一token交互策略可为轻量化控制模块提供直接参考，Subjects200K数据集亦可用于主体一致性生成研究。",
+    "abs_url": "https://arxiv.org/abs/2411.15098",
+    "pdf_url": "https://arxiv.org/pdf/2411.15098",
+    "github_repo": "Yuanshi9815/OminiControl",
+    "github_stars": 1964,
+    "hf_repo": "neta-art/Neta-Lumina",
+    "hf_likes": 60,
+    "hf_downloads": 17787,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 503,
+    "citations_per_year": 241.7,
+    "recent_citations": 500,
+    "influential_citations": 70,
+    "counts_by_year": {
+      "2024": 3,
+      "2025": 135,
+      "2026": 365
+    },
+    "momentum": 5.0,
+    "importance_score": 6.39,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.19,
+      "github_star": 6.56,
+      "huggingface_downloads": 5.71,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 5.67
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2208.01626",
+    "arxiv_id": "2208.01626",
+    "doi": "10.48550/arXiv.2208.01626",
+    "title": "Prompt-to-Prompt Image Editing with Cross Attention Control",
+    "authors": [
+      "Amir Hertz",
+      "Ron Mokady",
+      "Jay Tenenbaum",
+      "Kfir Aberman",
+      "Yael Pritch",
+      "Daniel Cohen-Or"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "Tel Aviv University"
+    ],
+    "published": "2022-08-02",
+    "venue": "ICLR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.CL",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Recent large-scale text-driven synthesis models have attracted much attention thanks to their remarkable capabilities of generating highly diverse images that follow given text prompts. Such text-based synthesis methods are particularly appealing to humans who are used to verbally describe their intent. Therefore, it is only natural to extend the text-driven image synthesis to text-driven image editing. Editing is challenging for these generative models, since an innate property of an editing technique is to preserve most of the original image, while in the text-based models, even a small modification of the text prompt often leads to a completely different outcome. State-of-the-art methods mitigate this by requiring the users to provide a spatial mask to localize the edit, hence, ignoring the original structure and content within the masked region. In this paper, we pursue an intuitive prompt-to-prompt editing framework, where the edits are controlled by text only. To this end, we analyze a text-conditioned model in depth and observe that the cross-attention layers are the key to controlling the relation between the spatial layout of the image to each word in the prompt. With this observation, we present several applications which monitor the image synthesis by editing the textual prompt only. This includes localized editing by replacing a word, global editing by adding a specification, and even delicately controlling the extent to which a word is reflected in the image. We present our results over diverse images and prompts, demonstrating high-quality synthesis and fidelity to the edited prompts.",
+    "abstract_zh": "近年来，大规模文本驱动的图像合成模型因其能够根据给定文本提示生成高度多样化图像而备受关注。这类基于文本的合成方法对于习惯用语言描述意图的人类尤为吸引人。因此，将文本驱动的图像合成扩展为文本驱动的图像编辑是自然而然的方向。然而，编辑对这些生成模型而言极具挑战性，因为编辑技术的一个固有属性是保留原始图像的大部分信息，而在基于文本的模型中，即使对文本提示进行微小修改也往往导致完全不同的结果。现有最先进方法通过要求用户提供空间掩码来定位编辑区域来缓解这一问题，但这会忽略掩码区域内的原始结构和内容。本文提出一种直观的 prompt-to-prompt 编辑框架，其中编辑仅由文本控制。为此，我们深入分析了文本条件模型，发现 cross-attention 层是控制图像空间布局与提示中每个词之间关系的关键。基于这一观察，我们提出了若干应用，仅通过编辑文本提示来监控图像合成过程。这包括通过替换一个词实现的局部编辑、通过添加限定词实现的全局编辑，以及精细控制某个词在图像中体现程度的编辑。我们在多样化的图像和提示上展示了实验结果，证明了高质量的合成效果以及对编辑后提示的忠实度。",
+    "tldr_zh": "发现 cross-attention 层控制空间布局与文本词的对应关系，提出仅编辑文本提示即可实现局部与全局图像编辑的 prompt-to-prompt 框架。",
+    "why_zh": "适合关注文本驱动图像编辑与扩散模型可解释性的研究者；其通过操控 cross-attention 实现无掩码编辑的思路，对理解注意力机制与生成控制有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2208.01626",
+    "pdf_url": "https://arxiv.org/pdf/2208.01626",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "diffusers/community-pipelines-mirror",
+    "hf_likes": 3,
+    "hf_downloads": 37558,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3513,
+    "citations_per_year": 800.5,
+    "recent_citations": 2319,
+    "influential_citations": 410,
+    "counts_by_year": {
+      "2022": 11,
+      "2023": 346,
+      "2024": 834,
+      "2025": 1068,
+      "2026": 1251
+    },
+    "momentum": 2.69,
+    "importance_score": 6.06,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.81,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.15,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 7.06
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2211.09800",
+    "arxiv_id": "2211.09800",
+    "doi": "10.1109/CVPR52729.2023.01764",
+    "title": "InstructPix2Pix: Learning to Follow Image Editing Instructions",
+    "authors": [
+      "Tim Brooks",
+      "Aleksander Holynski",
+      "Alexei A. Efros"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2022-11-17",
+    "venue": "WWW 2022",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "We propose a method for editing images from human instructions: given an input image and a written instruction that tells the model what to do, our model follows these instructions to edit the image. To obtain training data for this problem, we combine the knowledge of two large pretrained models -- a language model (GPT-3) and a text-to-image model (Stable Diffusion) -- to generate a large dataset of image editing examples. Our conditional diffusion model, InstructPix2Pix, is trained on our generated data, and generalizes to real images and user-written instructions at inference time. Since it performs edits in the forward pass and does not require per example fine-tuning or inversion, our model edits images quickly, in a matter of seconds. We show compelling editing results for a diverse collection of input images and written instructions.",
+    "abstract_zh": "我们提出了一种根据人类指令编辑图像的方法：给定一张输入图像和一条告知模型应如何操作的书面指令，我们的模型遵循这些指令对图像进行编辑。为获取该问题的训练数据，我们结合两个大型预训练模型——语言模型（GPT-3）和文本到图像模型（Stable Diffusion）——的知识，生成大规模图像编辑示例数据集。我们的条件扩散模型 InstructPix2Pix 在生成数据上训练，并在推理时泛化到真实图像和用户编写的指令。由于该模型在前向传播中完成编辑，无需逐样本微调或反演，因此能在数秒内快速编辑图像。我们在多样化的输入图像和书面指令集合上展示了令人信服的编辑效果。",
+    "tldr_zh": "结合 GPT-3 与 Stable Diffusion 联合生成训练数据，训练条件扩散模型 InstructPix2Pix，实现无需逐样本微调或反演的秒级图像编辑。",
+    "why_zh": "适合关注指令驱动图像编辑及扩散模型应用的研究者；其利用两个预训练模型联合构造编辑训练数据的思路，对构建类似监督数据集具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2211.09800",
+    "pdf_url": "https://arxiv.org/pdf/2211.09800",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "timbrooks/instructpix2pix-clip-filtered",
+    "hf_likes": 4,
+    "hf_downloads": 5836,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4444,
+    "citations_per_year": 1085.0,
+    "recent_citations": 3226,
+    "influential_citations": 538,
+    "counts_by_year": {
+      "2023": 275,
+      "2024": 943,
+      "2025": 1385,
+      "2026": 1841
+    },
+    "momentum": 2.27,
+    "importance_score": 6.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.06,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 7.36
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2211.12446",
+    "arxiv_id": "2211.12446",
+    "doi": "10.1109/CVPR52729.2023.02158",
+    "title": "EDICT: Exact Diffusion Inversion via Coupled Transformations",
+    "authors": [
+      "Bram Wallace",
+      "Akash Gokul",
+      "Nikhil Naik"
+    ],
+    "affiliations": [
+      "Salesforce (United States)"
+    ],
+    "published": "2022-11-22",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Finding an initial noise vector that produces an input image when fed into the diffusion process (known as inversion) is an important problem in denoising diffusion models (DDMs), with applications for real image editing. The state-of-the-art approach for real image editing with inversion uses denoising diffusion implicit models (DDIMs) to deterministically noise the image to the intermediate state along the path that the denoising would follow given the original conditioning. However, DDIM inversion for real images is unstable as it relies on local linearization assumptions, which result in the propagation of errors, leading to incorrect image reconstruction and loss of content. To alleviate these problems, we propose Exact Diffusion Inversion via Coupled Transformations (EDICT), an inversion method that draws inspiration from affine coupling layers. EDICT enables mathematically exact inversion of real and model-generated images by maintaining two coupled noise vectors which are used to invert each other in an alternating fashion. Using Stable Diffusion, a state-of-the-art latent diffusion model, we demonstrate that EDICT successfully reconstructs real images with high fidelity. On complex image datasets like MS-COCO, EDICT reconstruction significantly outperforms DDIM, improving the mean square error of reconstruction by a factor of two. Using noise vectors inverted from real images, EDICT enables a wide range of image edits--from local and global semantic edits to image stylization--while maintaining fidelity to the original image structure. EDICT requires no model training/finetuning, prompt tuning, or extra data and can be combined with any pretrained DDM. Code is available at https://github.com/salesforce/EDICT.",
+    "abstract_zh": "在去噪扩散模型（DDMs）中，寻找一个初始噪声向量使其经扩散过程后能生成输入图像（即反演，inversion）是一个重要问题，在真实图像编辑中具有应用价值。当前基于反演的真实图像编辑的最先进方法使用去噪扩散隐式模型（DDIMs），沿给定原始条件时去噪过程所遵循的路径，确定性地对图像加噪至中间状态。然而，DDIM对真实图像的反演是不稳定的，因为它依赖于局部线性化假设，导致误差传播，进而造成图像重建不正确和内容丢失。为缓解这些问题，我们提出了通过耦合变换实现精确扩散反演（EDICT）的方法，该方法受仿射耦合层启发。EDICT通过维护两个耦合的噪声向量，使其以交替方式相互反演，从而实现对真实图像和模型生成图像的数学精确反演。使用Stable Diffusion（一种最先进的潜空间扩散模型），我们证明EDICT能够以高保真度重建真实图像。在MS-COCO等复杂图像数据集上，EDICT的重建性能显著优于DDIM，将重建均方误差降低至原来的二分之一。利用从真实图像反演得到的噪声向量，EDICT支持广泛的图像编辑——从局部和全局语义编辑到图像风格化——同时保持对原始图像结构的保真度。EDICT无需模型训练/微调、提示词调优或额外数据，且可与任何预训练DDM结合使用。代码已开源。",
+    "tldr_zh": "提出EDICT，利用两个耦合噪声向量交替反演实现扩散模型的数学精确反演，重建MSE较DDIM降低一半，无需训练即可支持多种真实图像编辑。",
+    "why_zh": "适合关注扩散模型反演稳定性与免训练图像编辑的研究者。其耦合噪声向量交替反演的机制为精确可逆映射提供了简洁思路，可借鉴于其他需要无损反演的生成模型任务。",
+    "abs_url": "https://arxiv.org/abs/2211.12446",
+    "pdf_url": "https://arxiv.org/pdf/2211.12446",
+    "github_repo": "salesforce/EDICT",
+    "github_stars": 325,
+    "hf_repo": "diffusers/community-pipelines-mirror",
+    "hf_likes": 0,
+    "hf_downloads": 37558,
+    "openreview_url": "https://openreview.net/forum?id=Gsu66xDogQ",
+    "openreview_average": null,
+    "citation_count": 388,
+    "citations_per_year": 95.0,
+    "recent_citations": 271,
+    "influential_citations": 35,
+    "counts_by_year": {
+      "2023": 25,
+      "2024": 92,
+      "2025": 123,
+      "2026": 148
+    },
+    "momentum": 2.1,
+    "importance_score": 6.04,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.97,
+      "github_star": 5.01,
+      "huggingface_downloads": 6.15,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 5.11
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2304.08465",
+    "arxiv_id": "2304.08465",
+    "doi": "10.1109/ICCV51070.2023.02062",
+    "title": "MasaCtrl: Tuning-Free Mutual Self-Attention Control for Consistent Image Synthesis and Editing",
+    "authors": [
+      "Mingdeng Cao",
+      "Xintao Wang",
+      "Zhongang Qi",
+      "Ying Shan",
+      "Xiaohu Qie",
+      "Yinqiang Zheng"
+    ],
+    "affiliations": [
+      "Tencent (China)",
+      "The University of Tokyo"
+    ],
+    "published": "2023-04-17",
+    "venue": "ICCV 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Despite the success in large-scale text-to-image generation and text-conditioned image editing, existing methods still struggle to produce consistent generation and editing results. For example, generation approaches usually fail to synthesize multiple images of the same objects/characters but with different views or poses. Meanwhile, existing editing methods either fail to achieve effective complex non-rigid editing while maintaining the overall textures and identity, or require time-consuming fine-tuning to capture the image-specific appearance. In this paper, we develop MasaCtrl, a tuning-free method to achieve consistent image generation and complex non-rigid image editing simultaneously. Specifically, MasaCtrl converts existing self-attention in diffusion models into mutual self-attention, so that it can query correlated local contents and textures from source images for consistency. To further alleviate the query confusion between foreground and background, we propose a mask-guided mutual self-attention strategy, where the mask can be easily extracted from the cross-attention maps. Extensive experiments show that the proposed MasaCtrl can produce impressive results in both consistent image generation and complex non-rigid real image editing.",
+    "abstract_zh": "尽管大规模文本到图像生成和文本条件图像编辑已取得显著成功，现有方法在生成与编辑结果的一致性方面仍面临挑战。例如，生成方法通常无法合成同一物体或角色在不同视角、不同姿态下的多张图像；而现有编辑方法要么无法在保持整体纹理和身份特征的同时实现有效的复杂非刚性编辑，要么需要耗时的微调来捕获图像特定的外观。本文提出MasaCtrl，一种无需微调即可同时实现一致图像生成和复杂非刚性图像编辑的方法。具体而言，MasaCtrl将扩散模型中现有的自注意力机制转换为互自注意力（mutual self-attention），使其能够从源图像中查询相关的局部内容与纹理以实现一致性。为进一步缓解前景与背景之间的查询混淆问题，我们提出了一种掩码引导的互自注意力策略，其中掩码可方便地从交叉注意力图中提取。大量实验表明，所提出的MasaCtrl在一致图像生成和复杂非刚性真实图像编辑两方面均能产生令人印象深刻的结果。",
+    "tldr_zh": "提出MasaCtrl，将扩散模型中的自注意力转换为互自注意力并结合掩码引导策略，实现无需微调的一致图像生成与复杂非刚性编辑。",
+    "why_zh": "适合关注扩散模型注意力机制改进及图像编辑一致性的研究者；其互自注意力与掩码引导的设计思路可迁移至其他需要跨图像特征对齐的生成任务。",
+    "abs_url": "https://arxiv.org/abs/2304.08465",
+    "pdf_url": "https://arxiv.org/pdf/2304.08465",
+    "github_repo": "tencentarc/masactrl",
+    "github_stars": 839,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=lyULJv796H",
+    "openreview_average": null,
+    "citation_count": 1132,
+    "citations_per_year": 307.4,
+    "recent_citations": 872,
+    "influential_citations": 157,
+    "counts_by_year": {
+      "2023": 25,
+      "2024": 235,
+      "2025": 410,
+      "2026": 462
+    },
+    "momentum": 3.15,
+    "importance_score": 6.01,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.86,
+      "github_star": 5.82,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 6.17
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.07027",
+    "arxiv_id": "2503.07027",
+    "doi": "10.1109/ICCV51701.2025.01814",
+    "title": "EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer",
+    "authors": [
+      "Yuxuan Zhang",
+      "Yirui Yuan",
+      "Yiren Song",
+      "Haofan Wang",
+      "Jiaming Liu"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "ShanghaiTech University",
+      "National University of Singapore",
+      "Alibaba Group (China)"
+    ],
+    "published": "2025-03-10",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in Unet-based diffusion models, such as ControlNet and IP-Adapter, have introduced effective spatial and subject control mechanisms. However, the DiT (Diffusion Transformer) architecture still struggles with efficient and flexible control. To tackle this issue, we propose EasyControl, a novel framework designed to unify condition-guided diffusion transformers with high efficiency and flexibility. Our framework is built on three key innovations. First, we introduce a lightweight Condition Injection LoRA Module. This module processes conditional signals in isolation, acting as a plug-and-play solution. It avoids modifying the base model weights, ensuring compatibility with customized models and enabling the flexible injection of diverse conditions. Notably, this module also supports harmonious and robust zero-shot multi-condition generalization, even when trained only on single-condition data. Second, we propose a Position-Aware Training Paradigm. This approach standardizes input conditions to fixed resolutions, allowing the generation of images with arbitrary aspect ratios and flexible resolutions. At the same time, it optimizes computational efficiency, making the framework more practical for real-world applications. Third, we develop a Causal Attention Mechanism combined with the KV Cache technique, adapted for conditional generation tasks. This innovation significantly reduces the latency of image synthesis, improving the overall efficiency of the framework. Through extensive experiments, we demonstrate that EasyControl achieves exceptional performance across various application scenarios. These innovations collectively make our framework highly efficient, flexible, and suitable for a wide range of tasks.",
+    "abstract_zh": "近年来，基于Unet的扩散模型（如ControlNet和IP-Adapter）已引入有效的空间与主体控制机制。然而，DiT（Diffusion Transformer）架构在高效且灵活的控制方面仍面临挑战。为解决这一问题，我们提出EasyControl，一种旨在以高效率和灵活性统一条件引导扩散Transformer的新框架。该框架基于三项关键创新。第一，我们引入轻量级条件注入LoRA模块，该模块独立处理条件信号，作为即插即用方案，避免修改基础模型权重，确保与定制化模型的兼容性，并支持多样化条件的灵活注入。值得注意的是，该模块即使仅在单条件数据上训练，也能实现和谐且鲁棒的零样本多条件泛化。第二，我们提出位置感知训练范式，将输入条件标准化为固定分辨率，从而支持生成任意宽高比和灵活分辨率的图像，同时优化计算效率，使框架更具实际应用价值。第三，我们开发了因果注意力机制并结合KV Cache技术，适配条件生成任务，显著降低图像合成延迟，提升框架整体效率。通过大量实验，我们证明EasyControl在多种应用场景中均取得了优异性能。这些创新共同使我们的框架具备高效率、高灵活性，适用于广泛的任务。",
+    "tldr_zh": "提出EasyControl框架，通过轻量级条件注入LoRA模块、位置感知训练范式及因果注意力机制，为DiT架构实现高效灵活的条件控制。",
+    "why_zh": "适合关注扩散Transformer条件控制的研究者。其即插即用的LoRA条件注入与零样本多条件泛化设计，可为需要多条件组合生成或模型兼容性的工作提供实用参考。",
+    "abs_url": "https://arxiv.org/abs/2503.07027",
+    "pdf_url": "https://arxiv.org/pdf/2503.07027",
+    "github_repo": "Xiaojiu-z/EasyControl",
+    "github_stars": 1742,
+    "hf_repo": "Xiaojiu-Z/EasyControl",
+    "hf_likes": 29,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 176,
+    "citations_per_year": 98.6,
+    "recent_citations": 176,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2025": 44,
+      "2026": 132
+    },
+    "momentum": null,
+    "importance_score": 5.63,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.31,
+      "github_star": 6.45,
+      "huggingface_downloads": 1.99,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.55,
+      "velocity": 4.72
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2210.04885",
+    "arxiv_id": "2210.04885",
+    "doi": "10.48550/arXiv.2210.04885",
+    "title": "What the DAAM: Interpreting Stable Diffusion Using Cross Attention",
+    "authors": [
+      "Raphael Tang",
+      "Linqing Liu",
+      "Akshat Pandey",
+      "Zhiying Jiang",
+      "Gefei Yang",
+      "Karun Kumar",
+      "Pontus Stenetorp",
+      "Jimmy Lin",
+      "Ferhan Ture"
+    ],
+    "affiliations": [
+      "Comcast (United States)",
+      "University College London",
+      "University of Waterloo"
+    ],
+    "published": "2022-10-10",
+    "venue": "ACL 2022",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "abstract": "Large-scale diffusion neural networks represent a substantial milestone in text-to-image generation, but they remain poorly understood, lacking interpretability analyses. In this paper, we perform a text-image attribution analysis on Stable Diffusion, a recently open-sourced model. To produce pixel-level attribution maps, we upscale and aggregate cross-attention word-pixel scores in the denoising subnetwork, naming our method DAAM. We evaluate its correctness by testing its semantic segmentation ability on nouns, as well as its generalized attribution quality on all parts of speech, rated by humans. We then apply DAAM to study the role of syntax in the pixel space, characterizing head--dependent heat map interaction patterns for ten common dependency relations. Finally, we study several semantic phenomena using DAAM, with a focus on feature entanglement, where we find that cohyponyms worsen generation quality and descriptive adjectives attend too broadly. To our knowledge, we are the first to interpret large diffusion models from a visuolinguistic perspective, which enables future lines of research. Our code is at https://github.com/castorini/daam.",
+    "abstract_zh": "大规模扩散神经网络代表了文本到图像生成领域的重要里程碑，但其可解释性分析仍然匮乏。本文对近期开源的 Stable Diffusion 模型进行了文本-图像归因分析。为生成像素级归因图，我们在去噪子网络中对交叉注意力（cross-attention）的词-像素得分进行上采样与聚合，将该方法命名为 DAAM。我们通过测试其在名词上的语义分割能力，以及由人类评估的涵盖所有词性的泛化归因质量来验证其正确性。随后，我们利用 DAAM 研究句法在像素空间中的作用，刻画了十种常见依存关系下与注意力头相关的热力图交互模式。最后，我们借助 DAAM 研究若干语义现象，重点关注特征纠缠问题，发现同下位词（cohyponyms）会降低生成质量，而描述性形容词的注意力分布过于宽泛。据我们所知，本文首次从视觉-语言视角对大型扩散模型进行解释，为后续研究方向奠定了基础。代码见 https://github.com/castorini/daam。",
+    "tldr_zh": "提出DAAM方法，聚合Stable Diffusion去噪子网络中交叉注意力的词-像素得分生成像素级归因图，首次从视觉-语言视角解释大型扩散模型。",
+    "why_zh": "适合关注扩散模型可解释性与视觉-语言交互的研究者；DAAM的归因框架及句法-像素空间分析范式可为文本条件生成模型的解释与改进提供方法论参考。",
+    "abs_url": "https://arxiv.org/abs/2210.04885",
+    "pdf_url": "https://arxiv.org/pdf/2210.04885",
+    "github_repo": "castorini/daam",
+    "github_stars": 803,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 410,
+    "citations_per_year": 97.6,
+    "recent_citations": 289,
+    "influential_citations": 33,
+    "counts_by_year": {
+      "2022": 1,
+      "2023": 24,
+      "2024": 96,
+      "2025": 118,
+      "2026": 171
+    },
+    "momentum": 2.93,
+    "importance_score": 5.61,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.02,
+      "github_star": 5.79,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 5.17
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.06679",
+    "arxiv_id": "2510.06679",
+    "doi": "10.1109/CVPR54509.2026.02730",
+    "title": "DreamOmni2: Multimodal Instruction-based Editing and Generation",
+    "authors": [
+      "Bin Xia",
+      "Bohao Peng",
+      "Yuechen Zhang",
+      "Junjia Huang",
+      "Jiyang Liu",
+      "Jingyao Li",
+      "Haoru Tan",
+      "Sitong Wu",
+      "Chengyao Wang",
+      "Yitong Wang",
+      "Xinglong Wu",
+      "Bei Yu"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "ByteDance (China)",
+      "University of Hong Kong",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2025-10-08",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in instruction-based image editing and subject-driven generation have garnered significant attention, yet both tasks still face limitations in meeting practical user needs. Instruction-based editing relies solely on language instructions, which often fail to capture specific editing details, making reference images necessary. Meanwhile, subject-driven generation is limited to combining concrete objects or people, overlooking broader, abstract concepts. To address these challenges, we propose two novel tasks: multimodal instruction-based editing and generation. These tasks support both text and image instructions and extend the scope to include both concrete and abstract concepts, greatly enhancing their practical applications. We introduce DreamOmni2, tackling two primary challenges: data creation and model framework design. Our data synthesis pipeline consists of three steps: (1) using a feature mixing method to create extraction data for both abstract and concrete concepts, (2) generating multimodal instruction-based editing training data using the editing and extraction models, and (3) further applying the extraction model to create training data for multimodal instruction-based editing. For the framework, to handle multi-image input, we propose an index encoding and position encoding shift scheme, which helps the model distinguish images and avoid pixel confusion. Additionally, we introduce joint training with the VLM and our generation/editing model to better process complex instructions. In addition, we have proposed comprehensive benchmarks for these two new tasks to drive their development. Experiments show that DreamOmni2 has achieved impressive results. Models and codes will be released.",
+    "abstract_zh": "基于指令的图像编辑和主体驱动生成等近期进展受到了广泛关注，但这两项任务在满足实际用户需求方面仍面临局限。基于指令的编辑仅依赖语言指令，往往难以捕捉具体的编辑细节，因此需要参考图像。同时，主体驱动生成仅限于组合具体的物体或人物，忽略了更广泛的抽象概念。为应对这些挑战，我们提出了两项新任务：多模态指令编辑与生成。这些任务同时支持文本和图像指令，并将适用范围扩展至具体和抽象概念，显著增强了其实际应用价值。我们提出DreamOmni2，解决数据构建和模型框架设计两大核心挑战。我们的数据合成流程包含三个步骤：（1）利用特征混合方法为抽象和具体概念创建提取数据；（2）利用编辑模型和提取模型生成多模态指令编辑训练数据；（3）进一步应用提取模型创建多模态指令编辑的训练数据。在框架方面，为处理多图输入，我们提出了索引编码与位置编码偏移方案，帮助模型区分图像并避免像素混淆。此外，我们引入VLM与生成/编辑模型的联合训练，以更好地处理复杂指令。同时，我们为这两项新任务提出了全面的基准测试以推动其发展。实验表明DreamOmni2取得了令人瞩目的成果。模型和代码将会开源。",
+    "tldr_zh": "DreamOmni2提出多模态指令编辑与生成新任务，结合特征混合数据合成、索引编码偏移及VLM联合训练，支持文本与图像指令并扩展至抽象概念。",
+    "why_zh": "适合关注多模态图像编辑与生成、指令跟随及数据合成流程的研究者；其索引编码偏移方案与VLM联合训练策略对多图输入建模有参考价值，新任务基准亦可用于评估。",
+    "abs_url": "https://arxiv.org/abs/2510.06679",
+    "pdf_url": "https://arxiv.org/pdf/2510.06679",
+    "github_repo": "dvlab-research/DreamOmni2",
+    "github_stars": 1972,
+    "hf_repo": "rafacost/DreamOmni2-7.6B-GGUF",
+    "hf_likes": 25,
+    "hf_downloads": 3570,
+    "openreview_url": "https://openreview.net/forum?id=WGdAtm50q8",
+    "openreview_average": null,
+    "citation_count": 65,
+    "citations_per_year": 54.0,
+    "recent_citations": 65,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 64
+    },
+    "momentum": null,
+    "importance_score": 5.58,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.49,
+      "github_star": 6.56,
+      "huggingface_downloads": 4.78,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.82
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": "/research/papers/2025/dreamomni2/"
+  },
+  {
+    "id": "2410.23775",
+    "arxiv_id": "2410.23775",
+    "doi": "10.48550/arXiv.2410.23775",
+    "title": "In-Context LoRA for Diffusion Transformers",
+    "authors": [
+      "Lianghua Huang",
+      "Wei Wang",
+      "Zhi-Fan Wu",
+      "Yupeng Shi",
+      "Huanzhang Dou",
+      "Chen Liang",
+      "Yutong Feng",
+      "Yu Liu",
+      "Jingren Zhou"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Chinese Academy of Sciences",
+      "Institute of Automation"
+    ],
+    "published": "2024-10-31",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "Recent research arXiv:2410.15027 has explored the use of diffusion transformers (DiTs) for task-agnostic image generation by simply concatenating attention tokens across images. However, despite substantial computational resources, the fidelity of the generated images remains suboptimal. In this study, we reevaluate and streamline this framework by hypothesizing that text-to-image DiTs inherently possess in-context generation capabilities, requiring only minimal tuning to activate them. Through diverse task experiments, we qualitatively demonstrate that existing text-to-image DiTs can effectively perform in-context generation without any tuning. Building on this insight, we propose a remarkably simple pipeline to leverage the in-context abilities of DiTs: (1) concatenate images instead of tokens, (2) perform joint captioning of multiple images, and (3) apply task-specific LoRA tuning using small datasets (e.g., 20~100 samples) instead of full-parameter tuning with large datasets. We name our models In-Context LoRA (IC-LoRA). This approach requires no modifications to the original DiT models, only changes to the training data. Remarkably, our pipeline generates high-fidelity image sets that better adhere to prompts. While task-specific in terms of tuning data, our framework remains task-agnostic in architecture and pipeline, offering a powerful tool for the community and providing valuable insights for further research on product-level task-agnostic generation systems. We release our code, data, and models at https://github.com/ali-vilab/In-Context-LoRA",
+    "abstract_zh": "近期研究 arXiv:2410.15027 探索了通过简单拼接跨图像的注意力 token，将扩散 Transformer（DiTs）用于任务无关的图像生成。然而，尽管投入了大量计算资源，生成图像的保真度仍不理想。在本研究中，我们重新评估并精简了该框架，假设文本到图像 DiTs 本身具备上下文生成能力，只需极少调优即可激活。通过多样化的任务实验，我们定性地证明现有文本到图像 DiTs 无需任何调优即可有效执行上下文生成。基于这一发现，我们提出一个极其简单的流程来利用 DiTs 的上下文能力：（1）拼接图像而非 token；（2）对多张图像进行联合描述；（3）使用小数据集（例如 20~100 个样本）进行任务特定的 LoRA 调优，而非使用大数据集进行全参数调优。我们将模型命名为 In-Context LoRA（IC-LoRA）。该方法无需修改原始 DiT 模型，仅需改变训练数据。值得注意的是，我们的流程能够生成高保真图像集，并更好地贴合提示词。虽然调优数据是任务特定的，但我们的框架在架构和流程上仍保持任务无关，为社区提供了强大工具，并为进一步研究产品级任务无关生成系统提供了有价值的见解。我们在 https://github.com/ali-vilab/In-Context-LoRA 发布了代码、数据和模型。",
+    "tldr_zh": "提出 In-Context LoRA（IC-LoRA），通过图像拼接、联合描述和少量样本任务特定 LoRA 微调，激活 DiT 的上下文生成能力并提升保真度。",
+    "why_zh": "适合关注扩散 Transformer 上下文生成与高效适配的研究者阅读；其核心价值在于用极简数据与 LoRA 流程激活现有 DiT 能力，可借鉴其任务特定微调与任务无关架构的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2410.23775",
+    "pdf_url": "https://arxiv.org/pdf/2410.23775",
+    "github_repo": "ali-vilab/In-Context-LoRA",
+    "github_stars": 2073,
+    "hf_repo": "ali-vilab/In-Context-LoRA",
+    "hf_likes": 11,
+    "hf_downloads": 2524,
+    "openreview_url": "https://openreview.net/forum?id=oMh923GJTz",
+    "openreview_average": null,
+    "citation_count": 241,
+    "citations_per_year": 112.6,
+    "recent_citations": 236,
+    "influential_citations": 24,
+    "counts_by_year": {
+      "2024": 5,
+      "2025": 86,
+      "2026": 150
+    },
+    "momentum": 5.0,
+    "importance_score": 5.42,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.58,
+      "github_star": 6.61,
+      "huggingface_downloads": 4.57,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 4.98
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2408.06070",
+    "arxiv_id": "2408.06070",
+    "doi": "10.48550/arXiv.2408.06070",
+    "title": "ControlNeXt: Powerful and Efficient Control for Image and Video Generation",
+    "authors": [
+      "Bohao Peng",
+      "Jian Wang",
+      "Yuechen Zhang",
+      "Wenbo Li",
+      "Ming-Chang Yang",
+      "Jiaya Jia"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2024-08-12",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion models have demonstrated remarkable and robust abilities in both image and video generation. To achieve greater control over generated results, researchers introduce additional architectures, such as ControlNet, Adapters and ReferenceNet, to integrate conditioning controls. However, current controllable generation methods often require substantial additional computational resources, especially for video generation, and face challenges in training or exhibit weak control. In this paper, we propose ControlNeXt: a powerful and efficient method for controllable image and video generation. We first design a more straightforward and efficient architecture, replacing heavy additional branches with minimal additional cost compared to the base model. Such a concise structure also allows our method to seamlessly integrate with other LoRA weights, enabling style alteration without the need for additional training. As for training, we reduce up to 90% of learnable parameters compared to the alternatives. Furthermore, we propose another method called Cross Normalization (CN) as a replacement for Zero-Convolution' to achieve fast and stable training convergence. We have conducted various experiments with different base models across images and videos, demonstrating the robustness of our method.",
+    "abstract_zh": "扩散模型在图像和视频生成方面展现了卓越且稳健的能力。为了实现对生成结果更强的控制，研究者引入了额外的架构（如ControlNet、Adapters和ReferenceNet）来整合条件控制。然而，当前的可控生成方法通常需要大量额外的计算资源（尤其是视频生成），并且面临训练困难或控制力不足的问题。本文提出ControlNeXt：一种强大且高效的可控图像与视频生成方法。我们首先设计了一种更为简洁高效的架构，以相比基础模型极小的额外开销替代了沉重的额外分支。这种精简的结构还使我们的方法能够与其他LoRA权重无缝集成，无需额外训练即可实现风格变换。在训练方面，相比替代方案，我们将可学习参数减少了高达90%。此外，我们提出了Cross Normalization（CN）方法作为Zero-Convolution的替代方案，以实现快速且稳定的训练收敛。我们在不同基础模型上针对图像和视频开展了多种实验，验证了本方法的鲁棒性。",
+    "tldr_zh": "提出ControlNeXt，以极简架构替代重型控制分支，减少90%可学习参数，并用Cross Normalization替代Zero-Convolution，实现高效可控图像与视频生成。",
+    "why_zh": "适合关注扩散模型可控生成效率的研究者。其极简架构设计与Cross Normalization训练策略可借鉴于降低条件控制模块的计算开销，尤其对视频生成场景下的轻量化部署有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2408.06070",
+    "pdf_url": "https://arxiv.org/pdf/2408.06070",
+    "github_repo": "dvlab-research/controlnext",
+    "github_stars": 1644,
+    "hf_repo": "Eugeoter/controlnext-sdxl-vidit-depth",
+    "hf_likes": 55,
+    "hf_downloads": 238,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 245,
+    "citations_per_year": 103.8,
+    "recent_citations": 232,
+    "influential_citations": 28,
+    "counts_by_year": {
+      "2024": 13,
+      "2025": 113,
+      "2026": 119
+    },
+    "momentum": 5.0,
+    "importance_score": 5.26,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.59,
+      "github_star": 6.4,
+      "huggingface_downloads": 3.2,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 4.97
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.13686",
+    "arxiv_id": "2404.13686",
+    "doi": "10.48550/arXiv.2404.13686",
+    "title": "Hyper-SD: Trajectory Segmented Consistency Model for Efficient Image Synthesis",
+    "authors": [
+      "Yuxi Ren",
+      "Xin Xia",
+      "Yanzuo Lu",
+      "Jiacheng Zhang",
+      "Jie Wu",
+      "Pan Xie",
+      "Xing Wang",
+      "Xuefeng Xiao"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2024-04-21",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recently, a series of diffusion-aware distillation algorithms have emerged to alleviate the computational overhead associated with the multi-step inference process of Diffusion Models (DMs). Current distillation techniques often dichotomize into two distinct aspects: i) ODE Trajectory Preservation; and ii) ODE Trajectory Reformulation. However, these approaches suffer from severe performance degradation or domain shifts. To address these limitations, we propose Hyper-SD, a novel framework that synergistically amalgamates the advantages of ODE Trajectory Preservation and Reformulation, while maintaining near-lossless performance during step compression. Firstly, we introduce Trajectory Segmented Consistency Distillation to progressively perform consistent distillation within pre-defined time-step segments, which facilitates the preservation of the original ODE trajectory from a higher-order perspective. Secondly, we incorporate human feedback learning to boost the performance of the model in a low-step regime and mitigate the performance loss incurred by the distillation process. Thirdly, we integrate score distillation to further improve the low-step generation capability of the model and offer the first attempt to leverage a unified LoRA to support the inference process at all steps. Extensive experiments and user studies demonstrate that Hyper-SD achieves SOTA performance from 1 to 8 inference steps for both SDXL and SD1.5. For example, Hyper-SDXL surpasses SDXL-Lightning by +0.68 in CLIP Score and +0.51 in Aes Score in the 1-step inference.",
+    "abstract_zh": "近年来，一系列扩散感知蒸馏算法相继出现，以缓解扩散模型（DMs）多步推理过程中的计算开销。当前的蒸馏技术通常分为两个截然不同的方向：i）ODE轨迹保持；ii）ODE轨迹重构。然而，这些方法存在严重的性能退化或域偏移问题。为解决上述局限，我们提出Hyper-SD，一种新颖的框架，协同融合ODE轨迹保持与轨迹重构的优势，同时在步数压缩过程中保持近乎无损的性能。首先，我们引入轨迹分段一致性蒸馏，在预定义的时间步段内逐步执行一致性蒸馏，从而从更高阶的视角促进原始ODE轨迹的保持。其次，我们引入人类反馈学习，以提升模型在低步数场景下的性能，并缓解蒸馏过程带来的性能损失。第三，我们整合分数蒸馏以进一步提升模型的低步数生成能力，并首次尝试利用统一的LoRA支持所有步数的推理过程。大量实验和用户研究表明，Hyper-SD在SDXL和SD1.5上均实现了1至8步推理的SOTA性能。例如，在1步推理中，Hyper-SDXL在CLIP Score上超越SDXL-Lightning +0.68，在Aes Score上超越+0.51。",
+    "tldr_zh": "提出Hyper-SD，融合轨迹分段一致性蒸馏、人类反馈与分数蒸馏，在1至8步推理中实现近乎无损的高效图像生成。",
+    "why_zh": "适合关注扩散模型加速与蒸馏的研究者；其轨迹分段策略与统一LoRA多步推理设计可为步数压缩与生成质量之间的权衡提供可借鉴的新思路。",
+    "abs_url": "https://arxiv.org/abs/2404.13686",
+    "pdf_url": "https://arxiv.org/pdf/2404.13686",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "ByteDance/Hyper-SD",
+    "hf_likes": 29,
+    "hf_downloads": 99632,
+    "openreview_url": "https://openreview.net/forum?id=O5XbOoi0x3",
+    "openreview_average": null,
+    "citation_count": 204,
+    "citations_per_year": 76.4,
+    "recent_citations": 189,
+    "influential_citations": 29,
+    "counts_by_year": {
+      "2024": 15,
+      "2025": 79,
+      "2026": 110
+    },
+    "momentum": 5.0,
+    "importance_score": 5.19,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.44,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.72,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 4.78
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.15466",
+    "arxiv_id": "2411.15466",
+    "doi": "10.1109/CVPR52734.2025.00748",
+    "title": "Large-Scale Text-to-Image Model with Inpainting is a Zero-Shot Subject-Driven Image Generator",
+    "authors": [
+      "Chaehun Shin",
+      "Jooyoung Choi",
+      "Heeseung Kim",
+      "Sungroh Yoon"
+    ],
+    "affiliations": [
+      "Seoul National University"
+    ],
+    "published": "2024-11-23",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Subject-driven text-to-image generation aims to produce images of a new subject within a desired context by accurately capturing both the visual characteristics of the subject and the semantic content of a text prompt. Traditional methods rely on time- and resource-intensive fine-tuning for subject alignment, while recent zero-shot approaches leverage on-the-fly image prompting, often sacrificing subject alignment. In this paper, we introduce Diptych Prompting, a novel zero-shot approach that reinterprets as an inpainting task with precise subject alignment by leveraging the emergent property of diptych generation in large-scale text-to-image models. Diptych Prompting arranges an incomplete diptych with the reference image in the left panel, and performs text-conditioned inpainting on the right panel. We further prevent unwanted content leakage by removing the background in the reference image and improve fine-grained details in the generated subject by enhancing attention weights between the panels during inpainting. Experimental results confirm that our approach significantly outperforms zero-shot image prompting methods, resulting in images that are visually preferred by users. Additionally, our method supports not only subject-driven generation but also stylized image generation and subject-driven image editing, demonstrating versatility across diverse image generation applications. Project page: https://diptychprompting.github.io/",
+    "abstract_zh": "主体驱动的文本到图像生成旨在通过准确捕捉主体的视觉特征和文本提示的语义内容，在期望的上下文中生成新主体的图像。传统方法依赖耗时且资源密集的微调来实现主体对齐，而近期的零样本方法利用即时图像提示，往往牺牲了主体对齐。本文提出 Diptych Prompting，一种新颖的零样本方法，通过利用大规模文本到图像模型中双联画生成的涌现特性，将该任务重新诠释为具有精确主体对齐的修复（inpainting）任务。Diptych Prompting 将参考图像置于不完整双联画的左侧面板，并在右侧面板执行文本条件修复。我们进一步通过去除参考图像中的背景来防止不需要的内容泄漏，并通过在修复过程中增强面板之间的注意力权重来改善生成主体的细粒度细节。实验结果证实，我们的方法显著优于零样本图像提示方法，生成的图像在视觉上更受用户青睐。此外，我们的方法不仅支持主体驱动生成，还支持风格化图像生成和主体驱动图像编辑，展示了在多样化图像生成应用中的通用性。",
+    "tldr_zh": "提出 Diptych Prompting，利用大规模文生图模型双联画生成的涌现特性，将主体驱动生成重构为修复任务，实现零样本下的精确主体对齐。",
+    "why_zh": "适合关注零样本主体驱动生成与图像修复交叉方向的研究者；其双联画布局设计与面板间注意力增强机制，可为无需微调的个性化图像生成提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2411.15466",
+    "pdf_url": "https://arxiv.org/pdf/2411.15466",
+    "github_repo": "chaehunshin/DiptychPrompting",
+    "github_stars": 63,
+    "hf_repo": null,
+    "hf_likes": 38,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=V9d4Lba5yd",
+    "openreview_average": null,
+    "citation_count": 68,
+    "citations_per_year": 32.7,
+    "recent_citations": 68,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 23,
+      "2026": 45
+    },
+    "momentum": null,
+    "importance_score": 4.89,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.53,
+      "github_star": 3.6,
+      "huggingface_downloads": 2.14,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.86
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.06558",
+    "arxiv_id": "2411.06558",
+    "doi": "10.48550/arXiv.2411.06558",
+    "title": "Region-Aware Text-to-Image Generation via Hard Binding and Soft Refinement",
+    "authors": [
+      "Zhennan Chen",
+      "Yajie Li",
+      "Haofan Wang",
+      "Zhibo Chen",
+      "Zhengkai Jiang",
+      "Jun Li",
+      "Qian Wang",
+      "Jian Yang",
+      "Ying Tai"
+    ],
+    "affiliations": [
+      "Nanjing University",
+      "Hong Kong University of Science and Technology",
+      "China Mobile (China)"
+    ],
+    "published": "2024-11-10",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Regional prompting, or compositional generation, which enables fine-grained spatial control, has gained increasing attention for its practicality in real-world applications. However, previous methods either introduce additional trainable modules, thus only applicable to specific models, or manipulate on score maps within cross-attention layers using attention masks, resulting in limited control strength when the number of regions increases. To handle these limitations, we present RAG, a Regional-Aware text-to-image Generation method conditioned on regional descriptions for precise layout composition. RAG decouple the multi-region generation into two sub-tasks, the construction of individual region (Regional Hard Binding) that ensures the regional prompt is properly executed, and the overall detail refinement (Regional Soft Refinement) over regions that dismiss the visual boundaries and enhance adjacent interactions. Furthermore, RAG novelly makes repainting feasible, where users can modify specific unsatisfied regions in the last generation while keeping all other regions unchanged, without relying on additional inpainting models. Our approach is tuning-free and applicable to other frameworks as an enhancement to the prompt following property. Quantitative and qualitative experiments demonstrate that RAG achieves superior performance over attribute binding and object relationship than previous tuning-free methods.",
+    "abstract_zh": "区域提示（即组合生成）能够实现细粒度的空间控制，因其在实际应用中的实用性而受到越来越多的关注。然而，现有方法要么引入额外的可训练模块，从而仅适用于特定模型；要么在交叉注意力层中利用注意力掩码操控score maps，导致区域数量增多时控制力有限。为克服上述局限，我们提出RAG（Regional-Aware text-to-image Generation），一种以区域描述为条件、面向精确布局组合的区域感知文本到图像生成方法。RAG将多区域生成解耦为两个子任务：区域硬绑定（Regional Hard Binding），确保区域提示被正确执行；区域软细化（Regional Soft Refinement），消除区域间的视觉边界并增强相邻区域的交互。此外，RAG新颖地使重绘（repainting）成为可能，用户可在上一次生成结果中仅修改不满意的特定区域，而保持其余区域不变，无需依赖额外的修复（inpainting）模型。本方法无需微调（tuning-free），可作为提示遵循能力的增强模块应用于其他框架。定量与定性实验表明，RAG在属性绑定和物体关系方面均优于先前的免调优方法。",
+    "tldr_zh": "RAG将多区域生成解耦为区域硬绑定与区域软细化两个子任务，实现免微调的精确布局控制及无需额外模型的区域重绘。",
+    "why_zh": "适合关注组合生成与空间布局控制的研究者。其硬绑定/软细化解耦范式及免调优的区域重绘机制，可为多区域提示遵循与局部编辑任务提供可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2411.06558",
+    "pdf_url": "https://arxiv.org/pdf/2411.06558",
+    "github_repo": "NJU-PCALab/RAG-Diffusion",
+    "github_stars": 626,
+    "hf_repo": null,
+    "hf_likes": 32,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ycHuUAxB5b",
+    "openreview_average": null,
+    "citation_count": 47,
+    "citations_per_year": 22.2,
+    "recent_citations": 46,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 29,
+      "2026": 17
+    },
+    "momentum": 5.0,
+    "importance_score": 4.45,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.23,
+      "github_star": 5.57,
+      "huggingface_downloads": 2.04,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 3.51
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.02395",
+    "arxiv_id": "2411.02395",
+    "doi": "10.48550/arXiv.2411.02395",
+    "title": "Training-free Regional Prompting for Diffusion Transformers",
+    "authors": [
+      "Anthony Chen",
+      "Jianjin Xu",
+      "Wenzhao Zheng",
+      "Gaole Dai",
+      "Yida Wang",
+      "Renrui Zhang",
+      "Haofan Wang",
+      "Shanghang Zhang"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Carnegie Mellon University",
+      "University of California, Berkeley",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2024-11-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion models have demonstrated excellent capabilities in text-to-image generation. Their semantic understanding (i.e., prompt following) ability has also been greatly improved with large language models (e.g., T5, Llama). However, existing models cannot perfectly handle long and complex text prompts, especially when the text prompts contain various objects with numerous attributes and interrelated spatial relationships. While many regional prompting methods have been proposed for UNet-based models (SD1.5, SDXL), but there are still no implementations based on the recent Diffusion Transformer (DiT) architecture, such as SD3 and FLUX.1.In this report, we propose and implement regional prompting for FLUX.1 based on attention manipulation, which enables DiT with fined-grained compositional text-to-image generation capability in a training-free manner. Code is available at https://github.com/antonioo-c/Regional-Prompting-FLUX.",
+    "abstract_zh": "扩散模型在文本到图像生成方面展现了卓越的能力。借助大语言模型（如T5、Llama），其语义理解（即提示词遵循）能力也得到了大幅提升。然而，现有模型仍无法完美处理长且复杂的文本提示词，尤其是当提示词包含多种对象、大量属性以及相互关联的空间关系时。尽管已有许多针对基于UNet的模型（SD1.5、SDXL）的区域提示方法被提出，但基于近期Diffusion Transformer（DiT）架构（如SD3和FLUX.1）的实现仍然缺失。在本报告中，我们提出并实现了基于注意力操控的FLUX.1区域提示方法，以无需训练的方式赋予DiT细粒度的组合式文本到图像生成能力。代码已开源：https://github.com/antonioo-c/Regional-Prompting-FLUX。",
+    "tldr_zh": "提出一种基于注意力操控的免训练区域提示方法，使FLUX.1（DiT架构）具备细粒度组合式文本到图像生成能力。",
+    "why_zh": "适合关注DiT架构可控生成与区域提示的研究者，可借鉴其免训练注意力操控思路，将UNet时代的区域提示范式迁移至DiT模型。",
+    "abs_url": "https://arxiv.org/abs/2411.02395",
+    "pdf_url": "https://arxiv.org/pdf/2411.02395",
+    "github_repo": "antonioo-c/Regional-Prompting-FLUX",
+    "github_stars": 699,
+    "hf_repo": null,
+    "hf_likes": 25,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=EkWgKAGTWc",
+    "openreview_average": null,
+    "citation_count": 43,
+    "citations_per_year": 20.2,
+    "recent_citations": 43,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2025": 15,
+      "2026": 28
+    },
+    "momentum": null,
+    "importance_score": 4.41,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.15,
+      "github_star": 5.67,
+      "huggingface_downloads": 1.9,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 3.45
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.08485",
+    "arxiv_id": "2510.08485",
+    "doi": "10.48550/arXiv.2510.08485",
+    "title": "InstructX: Towards Unified Visual Editing with MLLM Guidance",
+    "authors": [
+      "Chong Mou",
+      "Qichao Sun",
+      "Yanze Wu",
+      "Pengze Zhang",
+      "Xinghui Li",
+      "Fulong Ye",
+      "Songtao Zhao",
+      "Qian He"
+    ],
+    "affiliations": [],
+    "published": "2025-10-09",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "With recent advances in Multimodal Large Language Models (MLLMs) showing strong visual understanding and reasoning, interest is growing in using them to improve the editing performance of diffusion models. Despite rapid progress, most studies lack an in-depth analysis of MLLM design choices. Moreover, the integration of MLLMs and diffusion models remains an open challenge in some difficult tasks, such as video editing. In this paper, we present InstructX, a unified framework for image and video editing. Specifically, we conduct a comprehensive study on integrating MLLMs and diffusion models for instruction-driven editing across diverse tasks. Building on this study, we analyze the cooperation and distinction between images and videos in unified modeling. (1) We show that training on image data can lead to emergent video editing capabilities without explicit supervision, thereby alleviating the constraints imposed by scarce video training data. (2) By incorporating modality-specific MLLM features, our approach effectively unifies image and video editing tasks within a single model. Extensive experiments demonstrate that our method can handle a broad range of image and video editing tasks and achieves state-of-the-art performance.",
+    "abstract_zh": "随着多模态大语言模型（MLLMs）在视觉理解与推理方面展现出强大能力，利用其提升扩散模型编辑性能的兴趣日益增长。尽管进展迅速，大多数研究仍缺乏对MLLM设计选择的深入分析。此外，MLLM与扩散模型的整合在视频编辑等困难任务中仍是一个开放挑战。本文提出InstructX，一个面向图像与视频编辑的统一框架。具体而言，我们对MLLM与扩散模型在指令驱动编辑中的整合进行了跨多样任务的全面研究。基于该研究，我们分析了图像与视频在统一建模中的协同与差异。（1）我们表明，在图像数据上训练可以产生无需显式监督的涌现式视频编辑能力，从而缓解视频训练数据稀缺带来的限制。（2）通过引入模态特定的MLLM特征，我们的方法在单一模型中有效统一了图像与视频编辑任务。大量实验表明，该方法能够处理广泛的图像与视频编辑任务，并达到了最先进的性能。",
+    "tldr_zh": "提出InstructX统一框架，系统研究MLLM与扩散模型的整合，实现图像训练涌现视频编辑能力并在单模型中统一图像与视频编辑，达到SOTA。",
+    "why_zh": "适合关注MLLM与扩散模型协同机制及统一视觉编辑的研究者；其关于图像训练涌现视频编辑能力的分析及模态特定特征设计具有方法论参考价值。",
+    "abs_url": "https://arxiv.org/abs/2510.08485",
+    "pdf_url": "https://arxiv.org/pdf/2510.08485",
+    "github_repo": "MC-E/InstructX",
+    "github_stars": 86,
+    "hf_repo": "Simons212/VIE-Bench",
+    "hf_likes": 18,
+    "hf_downloads": 179,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 46,
+    "citations_per_year": 38.3,
+    "recent_citations": 46,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 43
+    },
+    "momentum": null,
+    "importance_score": 4.28,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.21,
+      "github_star": 3.86,
+      "huggingface_downloads": 3.03,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 3.51
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.11824",
+    "arxiv_id": "2404.11824",
+    "doi": "10.48550/arXiv.2404.11824",
+    "title": "TextCenGen: Attention-Guided Text-Centric Background Adaptation for Text-to-Image Generation",
+    "authors": [
+      "Tianyi Liang",
+      "Jiangqi Liu",
+      "Yifei Huang",
+      "Shiqi Jiang",
+      "Jianshen Shi",
+      "Changbo Wang",
+      "Chenhui Li"
+    ],
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "East China Normal University"
+    ],
+    "published": "2024-04-18",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Text-to-image (T2I) generation has made remarkable progress in producing high-quality images, but a fundamental challenge remains: creating backgrounds that naturally accommodate text placement without compromising image quality. This capability is non-trivial for real-world applications like graphic design, where clear visual hierarchy between content and text is essential. Prior work has primarily focused on arranging layouts within existing static images, leaving unexplored the potential of T2I models for generating text-friendly backgrounds. We present TextCenGen, a training-free dynamic background adaptation in the blank region for text-friendly image generation. Instead of directly reducing attention in text areas, which degrades image quality, we relocate conflicting objects before background optimization. Our method analyzes cross-attention maps to identify conflicting objects overlapping with text regions and uses a force-directed graph approach to guide their relocation, followed by attention excluding constraints to ensure smooth backgrounds. Our method is plug-and-play, requiring no additional training while well balancing both semantic fidelity and visual quality. Evaluated on our proposed text-friendly T2I benchmark of 27,000 images across four seed datasets, TextCenGen outperforms existing methods by achieving 23% lower saliency overlap in text regions while maintaining 98% of the semantic fidelity measured by CLIP score and our proposed Visual-Textual Concordance Metric (VTCM).",
+    "abstract_zh": "文本到图像（T2I）生成在产出高质量图像方面已取得显著进展，但一个根本性挑战仍然存在：如何生成能够自然容纳文本放置而不损害图像质量的背景。这一能力对于平面设计等实际应用而言并非易事，其中内容与文本之间清晰的视觉层次至关重要。已有工作主要聚焦于在现有静态图像中排布布局，尚未探索T2I模型生成文本友好背景的潜力。我们提出TextCenGen，一种无需训练的动态背景适配方法，通过在空白区域进行背景优化以实现文本友好的图像生成。不同于直接降低文本区域的注意力（这会损害图像质量），我们在背景优化之前先重新安置冲突物体。我们的方法分析交叉注意力图以识别与文本区域重叠的冲突物体，并采用力导向图方法引导其重新定位，随后施加注意力排除约束以确保背景平滑。该方法即插即用，无需额外训练，同时良好平衡了语义保真度与视觉质量。在我们提出的涵盖四个种子数据集、共27,000张图像的文本友好T2I基准上，TextCenGen在文本区域的显著性重叠方面较现有方法降低23%，同时保持了98%的语义保真度（以CLIP分数及我们提出的视觉-文本一致性指标VTCM衡量）。",
+    "tldr_zh": "TextCenGen利用交叉注意力图识别冲突物体并以力导向图引导重定位，实现免训练的文本友好背景生成，显著性重叠降低23%。",
+    "why_zh": "适合关注T2I生成中图文布局与背景适配的研究者；其免训练、即插即用的注意力引导重定位思路及VTCM评估指标可为相关设计生成任务提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2404.11824",
+    "pdf_url": "https://arxiv.org/pdf/2404.11824",
+    "github_repo": "tianyilt/TextCenGen_Background_Adapt",
+    "github_stars": 37,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=nGjw3UxRf2",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 4.9,
+    "recent_citations": 13,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 3.15,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 2.41
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.02487",
+    "arxiv_id": "2501.02487",
+    "doi": "10.1109/ICCVW69036.2025.00207",
+    "title": "ACE++: Instruction-Based Image Creation and Editing via Context-Aware Content Filling",
+    "authors": [
+      "Chaojie Mao",
+      "Jingfeng Zhang",
+      "Yulin Pan",
+      "Zeyinzi Jiang",
+      "Zhen Han",
+      "Yu Liu",
+      "Jingren Zhou"
+    ],
+    "affiliations": [],
+    "published": "2025-01-05",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We report ACE++, an instruction-based diffusion framework that tackles various image generation and editing tasks. Inspired by the input format for the inpainting task proposed by FLUX.1-Fill-dev, we improve the Long-context Condition Unit (LCU) introduced in ACE and extend this input paradigm to any editing and generation tasks. To take full advantage of image generative priors, we develop a two-stage training scheme to minimize the efforts of finetuning powerful text-to-image diffusion models like FLUX.1-dev. In the first stage, we pre-train the model using task data with the 0-ref tasks from the text-to-image model. There are many models in the community based on the post-training of text-to-image foundational models that meet this training paradigm of the first stage. For example, FLUX.1-Fill-dev deals primarily with painting tasks and can be used as an initialization to accelerate the training process. In the second stage, we finetune the above model to support the general instructions using all tasks defined in ACE. To promote the widespread application of ACE++ in different scenarios, we provide a comprehensive set of models that cover both full finetuning and lightweight finetuning, while considering general applicability and applicability in vertical scenarios. The qualitative analysis showcases the superiority of ACE++ in terms of generating image quality and prompt following ability. Code and models will be available on the project page: https://ali-vilab. github.io/ACE_plus_page/.",
+    "abstract_zh": "我们提出ACE++，一个基于指令的扩散框架，可处理多种图像生成与编辑任务。受FLUX.1-Fill-dev提出的修复任务输入格式启发，我们改进了ACE中引入的长上下文条件单元（LCU），并将该输入范式扩展至任意编辑与生成任务。为充分利用图像生成先验，我们设计了两阶段训练方案，以最小化对FLUX.1-dev等强大文生图扩散模型的微调成本。第一阶段，我们使用来自文生图模型的0-ref任务数据对模型进行预训练；社区中许多基于文生图基础模型后训练的模型符合该第一阶段训练范式，例如FLUX.1-Fill-dev主要处理修复任务，可作为初始化以加速训练过程。第二阶段，我们对上述模型进行微调，使其支持ACE中定义的所有任务下的通用指令。为促进ACE++在不同场景中的广泛应用，我们提供了一套涵盖全量微调与轻量微调的综合模型，兼顾通用适用性与垂直场景适用性。定性分析表明ACE++在生成图像质量和指令遵循能力方面具有优势。代码与模型将在项目页面发布：https://ali-vilab.github.io/ACE_plus_page/。",
+    "tldr_zh": "ACE++通过改进长上下文条件单元并设计两阶段训练方案，将FLUX.1-dev等文生图模型高效适配为支持任意指令的图像生成与编辑框架。",
+    "why_zh": "适合关注指令驱动图像编辑及文生图模型高效微调的研究者；其两阶段训练策略与LCU扩展设计可为基于基础扩散模型的下游任务适配提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2501.02487",
+    "pdf_url": "https://arxiv.org/pdf/2501.02487",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "ali-vilab/ACE_Plus",
+    "hf_likes": 0,
+    "hf_downloads": 296,
+    "openreview_url": "https://openreview.net/forum?id=uZigE8gnIm",
+    "openreview_average": null,
+    "citation_count": 129,
+    "citations_per_year": 65.8,
+    "recent_citations": 129,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2025": 45,
+      "2026": 84
+    },
+    "momentum": null,
+    "importance_score": 4.1,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.06,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.32,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 4.44
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.17098",
+    "arxiv_id": "2412.17098",
+    "doi": "10.1109/CVPR52734.2025.02657",
+    "title": "DreamOmni: Unified Image Generation and Editing",
+    "authors": [
+      "Bin Xia",
+      "Yuechen Zhang",
+      "Jingyao Li",
+      "Chengyao Wang",
+      "Yitong Wang",
+      "Xinglong Wu",
+      "Bei Yu",
+      "Jiaya Jia"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "ByteDance (China)",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2024-12-22",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Currently, the success of large language models (LLMs) illustrates that a unified multitasking approach can significantly enhance model usability, streamline deployment, and foster synergistic benefits across different tasks. However, in computer vision, while text-to-image (T2I) models have significantly improved generation quality through scaling up, their framework design did not initially consider how to unify with downstream tasks, such as various types of editing. To address this, we introduce DreamOmni, a unified model for image generation and editing. We begin by analyzing existing frameworks and the requirements of downstream tasks, proposing a unified framework that integrates both T2I models and various editing tasks. Furthermore, another key challenge is the efficient creation of high-quality editing data, particularly for instruction-based and drag-based editing. To this end, we develop a synthetic data pipeline using sticker-like elements to synthesize accurate, high-quality datasets efficiently, which enables editing data scaling up for unified model training. For training, DreamOmni jointly trains T2I generation and downstream tasks. T2I training enhances the model's understanding of specific concepts and improves generation quality, while editing training helps the model grasp the nuances of the editing task. This collaboration significantly boosts editing performance. Extensive experiments confirm the effectiveness of DreamOmni. The code and model will be released.",
+    "abstract_zh": "当前，大语言模型（LLMs）的成功表明，统一的多任务方法能够显著提升模型可用性、简化部署流程，并促进不同任务间的协同增益。然而，在计算机视觉领域，尽管文本到图像（T2I）模型通过规模扩展显著提升了生成质量，但其框架设计最初并未考虑如何与下游任务（如各类图像编辑）进行统一。为解决这一问题，我们提出了 DreamOmni，一个统一的图像生成与编辑模型。我们首先分析现有框架及下游任务的需求，提出了一个将 T2I 模型与多种编辑任务集成的统一框架。此外，另一个关键挑战在于高效创建高质量的编辑数据，尤其是指令式编辑和拖拽式编辑。为此，我们开发了一种基于贴纸式元素的合成数据管线，以高效合成准确、高质量的数据集，从而实现编辑数据的规模化扩展以支持统一模型训练。在训练方面，DreamOmni 联合训练 T2I 生成与下游任务。T2I 训练增强了模型对特定概念的理解并提升生成质量，而编辑训练则帮助模型把握编辑任务的细微之处。这种协作显著提升了编辑性能。大量实验验证了 DreamOmni 的有效性。代码和模型将公开发布。",
+    "tldr_zh": "DreamOmni提出统一图像生成与编辑框架，利用贴纸式元素合成高质量编辑数据并联合训练T2I与编辑任务，显著提升编辑性能。",
+    "why_zh": "适合关注统一多模态生成框架及图像编辑数据构建的研究者；其贴纸式合成数据管线与联合训练策略对编辑数据稀缺问题具有实际参考价值。",
+    "abs_url": "https://arxiv.org/abs/2412.17098",
+    "pdf_url": "https://arxiv.org/pdf/2412.17098",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=puR9iFZn2i",
+    "openreview_average": null,
+    "citation_count": 45,
+    "citations_per_year": 22.5,
+    "recent_citations": 44,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 11,
+      "2026": 33
+    },
+    "momentum": 5.0,
+    "importance_score": 4.03,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.19,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.47
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.07236",
+    "arxiv_id": "2603.07236",
+    "doi": "10.48550/arXiv.2603.07236",
+    "title": "HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing",
+    "authors": [
+      "Mengxuan Wu",
+      "Xuanlei Zhao",
+      "Ziqiao Wang",
+      "Ruicheng Feng",
+      "Zhangyang Wang",
+      "Kai Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-03-07",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Foundation models are transitioning from offline predictors to deployed systems expected to operate over long time horizons. In real deployments, objectives are not fixed: domains drift, user preferences evolve, and new tasks appear after the model has shipped. This elevates continual learning and instant personalization from optional features to core architectural requirements. Yet most adaptation pipelines still follow a static weight paradigm: after training (or after any adaptation step), inference executes a single parameter vector regardless of user intent, domain, or instance-specific constraints. This treats the trained or adapted model as a single point in parameter space. In heterogeneous and continually evolving regimes, distinct objectives can induce separated feasible regions over parameters, forcing any single shared update into compromise, interference, or overspecialization. As a result, continual learning and personalization are often implemented as repeated overwriting of shared weights, risking degradation of previously learned behaviors. We propose HY-WU (Weight Unleashing), a memory-first adaptation framework that shifts adaptation pressure away from overwriting a single shared parameter point. HY-WU implements functional (operator-level) memory as a neural module: a generator that synthesizes weight updates on-the-fly from the instance condition, yielding instance-specific operators without test-time optimization.",
+    "abstract_zh": "基础模型正从离线预测器向预期在长时间跨度上运行的部署系统转变。在真实部署场景中，目标并非固定：领域发生漂移、用户偏好持续演化、新任务在模型上线后不断涌现。这使得持续学习与即时个性化从可选特性上升为核心架构需求。然而，现有大多数适配流程仍遵循静态权重范式：在训练（或任何适配步骤）之后，推理阶段无论用户意图、领域或实例级约束如何，均执行单一参数向量。这将训练或适配后的模型视为参数空间中的一个点。在异构且持续演化的场景下，不同目标可能在参数空间上诱导彼此分离的可行区域，迫使任何单一共享更新陷入折中、干扰或过度特化。因此，持续学习与个性化往往被实现为对共享权重的反复覆写，存在退化先前已学行为的风险。我们提出 HY-WU（Weight Unleashing，权重释放），一种以记忆为先的适配框架，将适配压力从覆写单一共享参数点上转移开。HY-WU 将功能性（算子级）记忆实现为一个神经模块：一个生成器，根据实例条件即时合成权重更新，从而无需测试时优化即可产生实例专属算子。",
+    "tldr_zh": "提出HY-WU框架，以神经生成器根据实例条件即时合成权重更新，实现无需测试时优化的实例专属算子，避免共享权重覆写导致的灾难性遗忘。",
+    "why_zh": "适合关注基础模型持续学习、即时个性化及参数高效适配的研究者。其将适配压力从共享权重转移至功能性记忆生成器的思路，可为设计不依赖测试时优化的动态推理架构提供新范式。",
+    "abs_url": "https://arxiv.org/abs/2603.07236",
+    "pdf_url": "https://arxiv.org/pdf/2603.07236",
+    "github_repo": "Tencent-Hunyuan/HY-WU",
+    "github_stars": 1194,
+    "hf_repo": null,
+    "hf_likes": 3,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 17.6,
+    "recent_citations": 14,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 4.01,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 6.13,
+      "huggingface_downloads": 0.81,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 2.47
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.22525",
+    "arxiv_id": "2512.22525",
+    "doi": "10.48550/arXiv.2512.22525",
+    "title": "DreamOmni3: Scribble-based Editing and Generation",
+    "authors": [
+      "Bin Xia",
+      "Bohao Peng",
+      "Jiyang Liu",
+      "Sitong Wu",
+      "Jingyao Li",
+      "Junjia Huang",
+      "Xu Zhao",
+      "Yitong Wang",
+      "Ruihang Chu",
+      "Bei Yu",
+      "Jiaya Jia"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Hong Kong University of Science and Technology",
+      "ByteDance (China)",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "published": "2025-12-27",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recently unified generation and editing models have achieved remarkable success with their impressive performance. These models rely mainly on text prompts for instruction-based editing and generation, but language often fails to capture users intended edit locations and fine-grained visual details. To this end, we propose two tasks: scribble-based editing and generation, that enables more flexible creation on graphical user interface (GUI) combining user textual, images, and freehand sketches. We introduce DreamOmni3, tackling two challenges: data creation and framework design. Our data synthesis pipeline includes two parts: scribble-based editing and generation. For scribble-based editing, we define four tasks: scribble and instruction-based editing, scribble and multimodal instruction-based editing, image fusion, and doodle editing. Based on DreamOmni2 dataset, we extract editable regions and overlay hand-drawn boxes, circles, doodles or cropped image to construct training data. For scribble-based generation, we define three tasks: scribble and instruction-based generation, scribble and multimodal instruction-based generation, and doodle generation, following similar data creation pipelines. For the framework, instead of using binary masks, which struggle with complex edits involving multiple scribbles, images, and instructions, we propose a joint input scheme that feeds both the original and scribbled source images into the model, using different colors to distinguish regions and simplify processing. By applying the same index and position encodings to both images, the model can precisely localize scribbled regions while maintaining accurate editing. Finally, we establish comprehensive benchmarks for these tasks to promote further research. Experimental results demonstrate that DreamOmni3 achieves outstanding performance, and models and code will be publicly released.",
+    "abstract_zh": "近期，统一的生成与编辑模型凭借其出色的性能取得了显著成功。这些模型主要依赖文本提示进行基于指令的编辑与生成，但语言往往难以准确表达用户期望的编辑位置和细粒度视觉细节。为此，我们提出两项任务：基于涂鸦的编辑与生成，使用户能够在图形用户界面（GUI）上结合文本、图像和手绘草图进行更灵活的创作。我们提出DreamOmni3，解决数据构建与框架设计两大挑战。数据合成流水线包含两部分：基于涂鸦的编辑与生成。对于基于涂鸦的编辑，我们定义了四项任务：基于涂鸦与指令的编辑、基于涂鸦与多模态指令的编辑、图像融合以及涂鸦编辑。基于DreamOmni2数据集，我们提取可编辑区域并叠加手绘框、圆、涂鸦或裁剪图像以构建训练数据。对于基于涂鸦的生成，我们定义了三类任务：基于涂鸦与指令的生成、基于涂鸦与多模态指令的生成以及涂鸦生成，遵循类似的数据构建流程。在框架方面，针对二值掩码难以处理涉及多个涂鸦、图像和指令的复杂编辑这一问题，我们提出了一种联合输入方案，将原始图像和涂鸦源图像同时输入模型，利用不同颜色区分区域并简化处理。通过对两幅图像施加相同的索引和位置编码，模型能够精确定位涂鸦区域并保持准确的编辑效果。最后，我们为这些任务建立了全面的基准以推动后续研究。实验结果表明DreamOmni3取得了优异的性能，模型和代码将公开发布。",
+    "tldr_zh": "DreamOmni3提出基于涂鸦的编辑与生成任务，以联合输入方案替代二值掩码，实现文本、图像与手绘草图融合的灵活创作。",
+    "why_zh": "适合关注统一生成编辑模型及交互式图像创作的研究者；其联合输入与多色区域编码思路可为复杂多模态编辑提供设计参考，配套基准亦便于方法对比。",
+    "abs_url": "https://arxiv.org/abs/2512.22525",
+    "pdf_url": "https://arxiv.org/pdf/2512.22525",
+    "github_repo": "dvlab-research/DreamOmni3",
+    "github_stars": 41,
+    "hf_repo": null,
+    "hf_likes": 15,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5,
+    "citations_per_year": 5.1,
+    "recent_citations": 5,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 3.32,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.49,
+      "github_star": 3.23,
+      "huggingface_downloads": 1.62,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 1.63
+    },
+    "tags": [
+      "Image Editing & Controllable Generation"
+    ],
+    "note_href": null
+  }
+]

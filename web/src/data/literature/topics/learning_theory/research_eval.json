@@ -1,0 +1,180 @@
+[
+  {
+    "id": "2609.36054",
+    "arxiv_id": "2609.36054",
+    "doi": "10.48550/arXiv.2609.36054",
+    "title": "What if automating AI R&D triggers an intelligence explosion?",
+    "authors": [
+      "Alan Chan",
+      "Christoph Winter",
+      "Andrew Barto",
+      "Jakub Pachocki",
+      "Geoffrey Hinton",
+      "Eric Horvitz",
+      "Yoshua Bengio",
+      "Dawn Song",
+      "Jack Clark",
+      "Hilary Greaves",
+      "Anton Korinek",
+      "Samuel Hammond"
+    ],
+    "affiliations": [
+      "Centre for the Governance of AI",
+      "University of Cambridge",
+      "University of Massachusetts Amherst",
+      "OpenAI (United States)"
+    ],
+    "published": "2026-09-28",
+    "venue": "",
+    "categories": [
+      "cs.CY",
+      "cs.AI"
+    ],
+    "abstract": "In contrast to even a year ago, AI systems now write most of the code inside the companies that build them. As more of the AI research and development (R&D) pipeline is automated, could AI progress radically accelerate in an \"intelligence explosion,\" where years of advances are compressed into months or less? Preliminary evidence suggests that it could. In this work, we assess this evidence, analyze an intelligence explosion's potential impacts, and propose policy responses. AI systems are on track to automate most AI R\\&D work within a few years, and possibly all of it. If this triggers an intelligence explosion, it could dramatically bring forward AI's benefits, but also pose extreme risks: capabilities growth could accelerate far beyond what society can keep up with, humanity could lose control over superhuman AI systems, and checks on power within and between states, companies, and branches of government could be severely eroded. Although there remains much uncertainty about these possibilities, the high stakes warrant serious further attention. Policymakers should urgently obtain more visibility into the automation of AI R&D, develop ways to steer and constrain an intelligence explosion, and prepare society to adapt to an intelligence explosion's impacts.",
+    "abstract_zh": "与仅仅一年前相比，如今AI系统已经编写了构建它们的公司内部的大部分代码。随着AI研究与开发（R&D）流程中越来越多的环节被自动化，AI进展是否会以“智能爆炸”的方式急剧加速，将数年的进步压缩到数月甚至更短时间内？初步证据表明，这种情况可能发生。在本研究中，我们评估了这些证据，分析了智能爆炸的潜在影响，并提出了政策应对措施。AI系统有望在几年内自动化大部分AI R&D工作，甚至可能实现全部自动化。如果这触发智能爆炸，它可能大幅提前AI带来的收益，但也会带来极端风险：能力增长可能加速到远超社会所能跟上的程度，人类可能失去对超人类AI系统的控制，国家内部及国家之间、公司之间以及政府各部门之间的权力制衡可能遭到严重侵蚀。尽管这些可能性仍存在很大不确定性，但其高风险值得认真进一步关注。政策制定者应紧急提高对AI R&D自动化的可见性，制定引导和约束智能爆炸的方法，并让社会做好准备以适应智能爆炸的影响。",
+    "tldr_zh": "本文评估AI研发自动化触发智能爆炸的证据与影响，并提出政策应对，警示收益提前与失控等极端风险。",
+    "why_zh": "适合关注AI治理、前沿安全与科技政策的研究者阅读；文章将研发自动化、智能爆炸风险与政策工具联系起来，有助于理解能力加速下的治理缺口及可借鉴的应对方向。",
+    "abs_url": "https://arxiv.org/abs/2609.36054",
+    "pdf_url": "https://arxiv.org/pdf/2609.36054",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 17,
+    "citations_per_year": 34.0,
+    "recent_citations": 17,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 17
+    },
+    "momentum": null,
+    "importance_score": 3.09,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.8,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Peer Review & AI R&D"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.27209",
+    "arxiv_id": "2607.27209",
+    "doi": "10.48550/arXiv.2607.27209",
+    "title": "Reviewer Scores Are Not Comparable Across Research Areas in ML Peer Review",
+    "authors": [
+      "Binyan Xu",
+      "Xilin Dai",
+      "Fan Yang",
+      "Kehuan Zhang"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Zhejiang University"
+    ],
+    "published": "2026-04-30",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.DL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Peer review at ML conferences increasingly relies on reviewer scores as the primary decision instrument. As submissions have scaled from thousands to tens of thousands per year, no systematic audit has examined whether this instrument functions uniformly across research areas, or whether acceptance outcomes are in practice shaped by forces that reviewer scores neither capture nor control. This position paper argues that acceptance outcomes are shaped by forces beyond reviewer scores, and that the underlying cause is a measurement design failure, not individual bias. When a fixed numerical scale aggregates quality judgments across communities with structurally non-uniform reviewer pools, absolute scores become incomparable across areas, and area chairs must substitute community priors for score-based decisions. Using ICLR 2021--2026 data covering 50,289 papers across 219 research topics, we show that at any given reviewer score, a paper's acceptance probability varies by up to 8x depending on its topic. We rule out scoring culture, expert reviewer standards, rational area chair reweighting, and quality dilution as alternative explanations. We call on program committees to adopt inherently calibrated review signals and publish topic-stratified, score-conditional acceptance rates as a first-class fairness metric.",
+    "abstract_zh": "机器学习会议的同行评审日益依赖审稿人评分作为主要决策工具。随着每年投稿量从数千篇增长至数万篇，尚无系统性审计考察该工具是否在各研究领域间均匀运作，或录用结果在实践中是否受到审稿人评分既未捕捉也未控制的力量所塑造。本立场论文论证，录用结果受到审稿人评分之外的力量影响，其根本原因在于测量设计缺陷，而非个体偏见。当固定的数值量表聚合了审稿人池结构上非均匀的各社区的学术质量判断时，绝对评分在各领域间变得不可比较，领域主席不得不以社区先验替代基于评分的决策。利用覆盖219个研究主题、50,289篇论文的ICLR 2021–2026数据，我们表明：在任意给定审稿人评分下，论文的录用概率因主题不同而存在高达8倍的差异。我们排除了评分文化、资深审稿人标准、领域主席的理性重新加权以及质量稀释作为替代解释。我们呼吁程序委员会采用内在校准的评审信号，并将按主题分层的评分条件录用率作为一等公平性指标予以公开。",
+    "tldr_zh": "基于ICLR 2021–2026数据，本文揭示同一审稿评分下不同研究主题的录用概率差异可达8倍，指出根源在于测量设计缺陷而非个体偏见。",
+    "why_zh": "适合关注ML会议评审公平性与程序设计的研究者；其跨主题录用概率差异的量化分析及对多种替代解释的系统排除，可为评审制度改进提供实证依据。",
+    "abs_url": "https://arxiv.org/abs/2607.27209",
+    "pdf_url": "https://arxiv.org/pdf/2607.27209",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=VcG54FOUwI",
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 3.1,
+    "recent_citations": 2,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 3.06,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.84,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Peer Review & AI R&D"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.06591",
+    "arxiv_id": "2610.06591",
+    "doi": "10.48550/arXiv.2610.06591",
+    "title": "The Review Lottery: Benchmarking an Observational Estimator of Peer-Review Noise (ICLR 2017-2025)",
+    "authors": [
+      "Feilian Huang"
+    ],
+    "affiliations": [],
+    "published": "2026-10-05",
+    "venue": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "How much of a conference accept/reject decision would change if the same paper were reviewed by a different set of reviewers? Running a second independent program committee is the gold standard for answering this, but it is prohibitively expensive: done only twice (NeurIPS 2014 and 2021). We build an observational estimator of this quantity from public review data alone, calibrate it twice, and apply it to nine years of ICLR (2017-2025; 36,113 papers, 134,912 reviews). The estimator decomposes scores with a Bayesian ordered-probit model into paper quality and reviewer noise, maps scores to decisions with a logistic model, and simulates two independent committees (posterior draws B=1,000; committee sizes k=2,3,4). Estimated disagreement rates are 23-30% at k=2 and 18-24% at k=4; 30-50% of accepted papers would be rejected. External calibration: at the NeurIPS 2021 reviewer-count caliber (k=3), the simulated 2021 disagreement rate is 23.3% [21.7%, 25.0%] vs. reported 23.0% (bias +0.3pp); accept precision and committee correlation agree within 5pp and 0.04. Internal calibration: on 18,740 papers with 4+ reviews, random model-free 2+2 reviewer splits agree with the k=2 simulation within 1pp in 2018 and 2021-2025. Longitudinally, we find no robust time trend in reviewer noise over 2017-2025. The high accepted-paper flip rates of 2020 and 2021 have distinct mechanisms: the 2020 four-point scale compressed scores (23.7% of papers had zero within-paper variance), and a counterfactual shows coarsening the scale raises disagreement by about 7pp; 2021 instead combined the lowest signal-to-noise ratio in the sample with the most threshold-crowded acceptances. For the LLM era, a 2023 breakpoint test on within-paper score variance finds no break, but the design has almost no power, and no post-2022 review text or confidence data exist, so no LLM attribution is attempted.",
+    "abstract_zh": "如果同一篇论文由不同审稿人评审，会议的录用/拒稿决定会有多大变化？运行第二个独立程序委员会是回答此问题的金标准，但成本极高：仅在NeurIPS 2014和2021各做过一次。本文仅利用公开评审数据构建该量的观测估计器，进行两次校准，并应用于ICLR九年数据（2017–2025；36,113篇论文，134,912份评审）。该估计器使用贝叶斯有序probit模型将分数分解为论文质量与审稿人噪声，用logistic模型将分数映射为录用决定，并模拟两个独立委员会（后验抽样B=1,000；委员会规模k=2,3,4）。估计的分歧率在k=2时为23–30%，k=4时为18–24%；30–50%的已录用论文将被拒稿。外部校准：在NeurIPS 2021审稿人数量口径（k=3）下，模拟的2021年分歧率为23.3% [21.7%, 25.0%]，报告值为23.0%（偏差+0.3个百分点）；录用精确率和委员会相关性在5个百分点和0.04以内一致。内部校准：在18,740篇拥有4份及以上评审的论文上，随机无模型2+2审稿人划分与k=2模拟在2018年和2021–2025年内的分歧率差异在1个百分点以内。纵向来看，2017–2025年审稿人噪声无稳健时间趋势。2020年和2021年较高的已录用论文翻转率具有不同机制：2020年四点量表压缩了分数（23.7%的论文论文内方差为零），反事实分析表明量表粗化使分歧率上升约7个百分点；2021年则结合了样本中最低的信噪比与最拥挤的录用阈值。对于LLM时代，对论文内分数方差的2023年断点检验未发现断点，但该设计几乎无统计功效，且不存在2022年之后的评审文本或置信度数据，因此未尝试LLM归因。",
+    "tldr_zh": "利用贝叶斯有序probit模型从公开评审数据估计同行评审噪声，发现ICLR录用决定分歧率达23–30%，30–50%已录用论文可能被拒。",
+    "why_zh": "适合关注学术评审公平性与会议决策机制的研究者；其观测估计器设计与双重校准方法可迁移至其他评审场景，对理解审稿噪声来源及量表设计影响有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2610.06591",
+    "pdf_url": "https://arxiv.org/pdf/2610.06591",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 4.0,
+    "recent_citations": 2,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 2.46,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.81,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Peer Review & AI R&D"
+    ],
+    "note_href": null
+  }
+]

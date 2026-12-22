@@ -1,0 +1,700 @@
+[
+  {
+    "id": "2308.04079",
+    "arxiv_id": "2308.04079",
+    "doi": "10.1145/3592433",
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "authors": [
+      "Bernhard Kerbl",
+      "Georgios Kopanas",
+      "Thomas Leimkühler",
+      "George Drettakis"
+    ],
+    "affiliations": [
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Université Côte d'Azur",
+      "Centre Inria d'Université Côte d'Azur",
+      "Université Nice Sophia Antipolis"
+    ],
+    "published": "2023-08-08",
+    "venue": "ACM TOG 2023",
+    "categories": [
+      "cs.GR",
+      "cs.CV"
+    ],
+    "abstract": "Radiance Field methods have recently revolutionized novel-view synthesis of scenes captured with multiple photos or videos. However, achieving high visual quality still requires neural networks that are costly to train and render, while recent faster methods inevitably trade off speed for quality. For unbounded and complete scenes (rather than isolated objects) and 1080p resolution rendering, no current method can achieve real-time display rates. We introduce three key elements that allow us to achieve state-of-the-art visual quality while maintaining competitive training times and importantly allow high-quality real-time (>= 30 fps) novel-view synthesis at 1080p resolution. First, starting from sparse points produced during camera calibration, we represent the scene with 3D Gaussians that preserve desirable properties of continuous volumetric radiance fields for scene optimization while avoiding unnecessary computation in empty space; Second, we perform interleaved optimization/density control of the 3D Gaussians, notably optimizing anisotropic covariance to achieve an accurate representation of the scene; Third, we develop a fast visibility-aware rendering algorithm that supports anisotropic splatting and both accelerates training and allows realtime rendering. We demonstrate state-of-the-art visual quality and real-time rendering on several established datasets.",
+    "abstract_zh": "辐射场方法近期彻底改变了由多张照片或视频采集场景的新视角合成。然而，实现高视觉质量仍需训练和渲染代价高昂的神经网络，而近期更快的方法不可避免地以牺牲质量换取速度。对于无界且完整的场景（而非孤立物体）以及1080p分辨率渲染，目前尚无任何方法能达到实时显示帧率。我们引入三个关键要素，在保持有竞争力的训练时间的同时实现最先进的视觉质量，并尤为重要的是在1080p分辨率下实现高质量实时（≥30 fps）新视角合成。第一，从相机标定过程中产生的稀疏点出发，我们用3D高斯表示场景，这些高斯在场景优化中保留了连续体积辐射场的理想特性，同时避免在空白空间中的不必要计算；第二，我们对3D高斯执行交替的优化与密度控制，特别是优化各向异性协方差以实现对场景的精确表示；第三，我们开发了一种支持各向异性溅射的快速可见性感知渲染算法，既加速了训练又实现了实时渲染。我们在多个已有数据集上展示了最先进的视觉质量和实时渲染性能。",
+    "tldr_zh": "以可优化的3D高斯表示场景，结合各向异性协方差优化与可见性感知的快速溅射渲染算法，实现1080p下≥30fps的实时新视角合成。",
+    "why_zh": "适合从事三维重建、新视角合成及实时渲染的研究者。其将连续辐射场离散为可微3D高斯并设计高效光栅化管线以兼顾质量与速度的思路，对渲染管线设计具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2308.04079",
+    "pdf_url": "https://arxiv.org/pdf/2308.04079",
+    "github_repo": "graphdeco-inria/gaussian-splatting",
+    "github_stars": 24764,
+    "hf_repo": "Voxel51/gaussian_splatting",
+    "hf_likes": 206,
+    "hf_downloads": 2640,
+    "openreview_url": "https://openreview.net/forum?id=ccJLjyoHPM",
+    "openreview_average": null,
+    "citation_count": 13902,
+    "citations_per_year": 4121.5,
+    "recent_citations": 12126,
+    "influential_citations": 3117,
+    "counts_by_year": {
+      "2019": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 81,
+      "2024": 1687,
+      "2025": 4573,
+      "2026": 7553
+    },
+    "momentum": 5.0,
+    "importance_score": 7.36,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 7.95,
+      "github_star": 8.75,
+      "huggingface_downloads": 4.6,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.69,
+      "velocity": 8.57
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.17888",
+    "arxiv_id": "2403.17888",
+    "doi": "10.1145/3641519.3657428",
+    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+    "authors": [
+      "Binbin Huang",
+      "Zehao Yu",
+      "Anpei Chen",
+      "Andreas Geiger",
+      "Shenghua Gao"
+    ],
+    "affiliations": [
+      "ShanghaiTech University",
+      "University of Tübingen"
+    ],
+    "published": "2024-03-26",
+    "venue": "SIGGRAPH 2024",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "3D Gaussian Splatting (3DGS) has recently revolutionized radiance field reconstruction, achieving high quality novel view synthesis and fast rendering speed without baking. However, 3DGS fails to accurately represent surfaces due to the multi-view inconsistent nature of 3D Gaussians. We present 2D Gaussian Splatting (2DGS), a novel approach to model and reconstruct geometrically accurate radiance fields from multi-view images. Our key idea is to collapse the 3D volume into a set of 2D oriented planar Gaussian disks. Unlike 3D Gaussians, 2D Gaussians provide view-consistent geometry while modeling surfaces intrinsically. To accurately recover thin surfaces and achieve stable optimization, we introduce a perspective-correct 2D splatting process utilizing ray-splat intersection and rasterization. Additionally, we incorporate depth distortion and normal consistency terms to further enhance the quality of the reconstructions. We demonstrate that our differentiable renderer allows for noise-free and detailed geometry reconstruction while maintaining competitive appearance quality, fast training speed, and real-time rendering.",
+    "abstract_zh": "3D Gaussian Splatting (3DGS) 近期革新了辐射场重建，在无需烘焙的情况下实现了高质量的 Novel View Synthesis 和快速渲染。然而，由于 3D Gaussian 的多视角不一致性，3DGS 无法准确表示表面。我们提出 2D Gaussian Splatting (2DGS)，一种从多视角图像建模和重建几何精确辐射场的新方法。其核心思想是将 3D 体积坍缩为一组 2D 有向平面 Gaussian 圆盘。与 3D Gaussian 不同，2D Gaussian 在本质上建模表面的同时提供视角一致的几何。为精确恢复薄表面并实现稳定优化，我们引入了一种利用射线-splat 相交与光栅化的透视校正 2D splatting 过程。此外，我们引入深度畸变和法线一致性项以进一步提升重建质量。我们证明，该可微渲染器能够在保持有竞争力的外观质量、快速训练速度和实时渲染的同时，实现无噪声且精细的几何重建。",
+    "tldr_zh": "提出2DGS，将3D体积坍缩为2D有向平面Gaussian圆盘，通过射线-splat相交与光栅化实现视角一致的几何精确辐射场重建。",
+    "why_zh": "适合从事NeRF/3DGS几何重建与表面提取的研究者；其2D splatting机制及深度畸变、法线一致性正则化设计可直接借鉴于需要视角一致几何的场景重建任务。",
+    "abs_url": "https://arxiv.org/abs/2403.17888",
+    "pdf_url": "https://arxiv.org/pdf/2403.17888",
+    "github_repo": "hbb1/2d-gaussian-splatting",
+    "github_stars": 3377,
+    "hf_repo": null,
+    "hf_likes": 30,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jYBd7lmtJ2",
+    "openreview_average": null,
+    "citation_count": 2251,
+    "citations_per_year": 821.4,
+    "recent_citations": 2097,
+    "influential_citations": 371,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 151,
+      "2025": 749,
+      "2026": 1348
+    },
+    "momentum": 5.0,
+    "importance_score": 6.62,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.44,
+      "github_star": 7.03,
+      "huggingface_downloads": 2.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 6.97
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.12337",
+    "arxiv_id": "2312.12337",
+    "doi": "10.1109/CVPR52733.2024.01840",
+    "title": "pixelSplat: 3D Gaussian Splats from Image Pairs for Scalable Generalizable 3D Reconstruction",
+    "authors": [
+      "David Charatan",
+      "Sizhe Li",
+      "Andrea Tagliasacchi",
+      "Vincent Sitzmann"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Simon Fraser University",
+      "University of Toronto"
+    ],
+    "published": "2023-12-19",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We introduce pixelSplat, a feed-forward model that learns to reconstruct 3D radiance fields parameterized by 3D Gaussian primitives from pairs of images. Our model features real-time and memory-efficient rendering for scalable training as well as fast 3D reconstruction at inference time. To overcome local minima inherent to sparse and locally supported representations, we predict a dense probability distribution over 3D and sample Gaussian means from that probability distribution. We make this sampling operation differentiable via a reparameterization trick, allowing us to back-propagate gradients through the Gaussian splatting representation. We benchmark our method on wide-baseline novel view synthesis on the real-world RealEstate10k and ACID datasets, where we outperform state-of-the-art light field transformers and accelerate rendering by 2.5 orders of magnitude while reconstructing an interpretable and editable 3D radiance field.",
+    "abstract_zh": "我们提出 pixelSplat，一种前馈模型，能够从图像对中学习重建由 3D 高斯基元参数化的 3D 辐射场。该模型具备实时且内存高效的渲染能力，支持可扩展训练，并在推理时实现快速 3D 重建。为克服稀疏且局部支撑表示固有的局部极小值问题，我们预测 3D 空间上的稠密概率分布，并从该分布中采样高斯均值。通过重参数化技巧使该采样操作可微，从而允许梯度通过高斯泼溅表示进行反向传播。我们在真实世界的 RealEstate10k 和 ACID 数据集上对宽基线新视角合成任务进行了基准测试，结果表明我们的方法超越了最先进的 Light Field Transformer，渲染速度提升 2.5 个数量级，同时重建出可解释且可编辑的 3D 辐射场。",
+    "tldr_zh": "pixelSplat 通过稠密概率分布采样高斯均值并结合重参数化技巧，实现从图像对前馈重建 3D 高斯泼溅，渲染速度提升 2.5 个数量级。",
+    "why_zh": "适合关注前馈式 3D 重建与高斯泼溅可微优化的研究者；其稠密分布采样与重参数化设计为稀疏表示的梯度传播提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2312.12337",
+    "pdf_url": "https://arxiv.org/pdf/2312.12337",
+    "github_repo": "dcharatan/pixelsplat",
+    "github_stars": 1290,
+    "hf_repo": "dylanebert/pixelSplat",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=EQwV8oVhvi",
+    "openreview_average": null,
+    "citation_count": 1187,
+    "citations_per_year": 394.5,
+    "recent_citations": 1095,
+    "influential_citations": 157,
+    "counts_by_year": {
+      "2024": 92,
+      "2025": 365,
+      "2026": 730
+    },
+    "momentum": 3.97,
+    "importance_score": 6.13,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.9,
+      "github_star": 6.2,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 6.38
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.14627",
+    "arxiv_id": "2403.14627",
+    "doi": "10.1007/978-3-031-72664-4_21",
+    "title": "MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images",
+    "authors": [
+      "Yuedong Chen",
+      "Haofei Xu",
+      "Chuanxia Zheng",
+      "Bohan Zhuang",
+      "Marc Pollefeys",
+      "Andreas Geiger",
+      "Tat-Jen Cham",
+      "Jianfei Cai"
+    ],
+    "affiliations": [
+      "Monash University",
+      "ETH Zurich",
+      "Tübingen AI Center",
+      "University of Tübingen"
+    ],
+    "published": "2024-03-21",
+    "venue": "ECCV 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce MVSplat, an efficient model that, given sparse multi-view images as input, predicts clean feed-forward 3D Gaussians. To accurately localize the Gaussian centers, we build a cost volume representation via plane sweeping, where the cross-view feature similarities stored in the cost volume can provide valuable geometry cues to the estimation of depth. We also learn other Gaussian primitives' parameters jointly with the Gaussian centers while only relying on photometric supervision. We demonstrate the importance of the cost volume representation in learning feed-forward Gaussians via extensive experimental evaluations. On the large-scale RealEstate10K and ACID benchmarks, MVSplat achieves state-of-the-art performance with the fastest feed-forward inference speed (22~fps). More impressively, compared to the latest state-of-the-art method pixelSplat, MVSplat uses $10\\times$ fewer parameters and infers more than $2\\times$ faster while providing higher appearance and geometry quality as well as better cross-dataset generalization.",
+    "abstract_zh": "我们提出MVSplat，一种高效模型，以稀疏多视角图像为输入，前馈式预测干净的3D高斯。为精确定位高斯中心，我们通过平面扫描构建代价体表示，其中代价体中存储的跨视角特征相似度可为深度估计提供有价值的几何线索。我们仅依赖光度监督，将高斯基元的其他参数与高斯中心联合学习。通过大量实验评估，我们证明了代价体表示在学习前馈式高斯中的重要性。在大规模RealEstate10K和ACID基准上，MVSplat取得了最先进的性能，并实现了最快的前馈推理速度（22~fps）。更令人印象深刻的是，与最新的最先进方法pixelSplat相比，MVSplat使用的参数量减少10倍，推理速度快2倍以上，同时提供更高的外观和几何质量以及更好的跨数据集泛化能力。",
+    "tldr_zh": "MVSplat通过平面扫描构建代价体实现稀疏多视角图像到3D高斯的高效前馈预测，参数量仅为pixelSplat的1/10且推理速度提升2倍以上。",
+    "why_zh": "适合关注前馈式3D重建与高斯泼溅加速的研究者；其代价体辅助高斯定位的设计思路及仅用光度监督的联合训练策略，对降低前馈式3DGS的参数量和推理开销具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2403.14627",
+    "pdf_url": "https://arxiv.org/pdf/2403.14627",
+    "github_repo": "donydchen/mvsplat",
+    "github_stars": 1333,
+    "hf_repo": "dylanebert/mvsplat",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=i4WSkukTed",
+    "openreview_average": null,
+    "citation_count": 1081,
+    "citations_per_year": 392.5,
+    "recent_citations": 1038,
+    "influential_citations": 138,
+    "counts_by_year": {
+      "2024": 43,
+      "2025": 318,
+      "2026": 720
+    },
+    "momentum": 5.0,
+    "importance_score": 6.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.82,
+      "github_star": 6.22,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 6.33
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2003.08934",
+    "arxiv_id": "2003.08934",
+    "doi": "10.48550/arXiv.2003.08934",
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "authors": [
+      "Ben Mildenhall",
+      "Pratul P. Srinivasan",
+      "Matthew Tancik",
+      "Jonathan T. Barron",
+      "Ravi Ramamoorthi",
+      "Ren Ng"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "Google (United States)",
+      "University of California San Diego"
+    ],
+    "published": "2020-03-19",
+    "venue": "ECCV 2020",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "We present a method that achieves state-of-the-art results for synthesizing novel views of complex scenes by optimizing an underlying continuous volumetric scene function using a sparse set of input views. Our algorithm represents a scene using a fully-connected (non-convolutional) deep network, whose input is a single continuous 5D coordinate (spatial location $(x,y,z)$ and viewing direction $(θ, φ)$) and whose output is the volume density and view-dependent emitted radiance at that spatial location. We synthesize views by querying 5D coordinates along camera rays and use classic volume rendering techniques to project the output colors and densities into an image. Because volume rendering is naturally differentiable, the only input required to optimize our representation is a set of images with known camera poses. We describe how to effectively optimize neural radiance fields to render photorealistic novel views of scenes with complicated geometry and appearance, and demonstrate results that outperform prior work on neural rendering and view synthesis. View synthesis results are best viewed as videos, so we urge readers to view our supplementary video for convincing comparisons.",
+    "abstract_zh": "我们提出了一种方法，通过利用稀疏的输入视图优化一个底层连续体积场景函数，在复杂场景的新视角合成方面取得了最先进的结果。我们的算法使用一个全连接（非卷积）深度网络来表示场景，其输入为单个连续5D坐标（空间位置(x,y,z)和观察方向(θ, φ)），输出为该空间位置处的体积密度和视角相关的发射辐射。我们沿相机光线查询5D坐标来合成视图，并使用经典体积渲染技术将输出的颜色和密度投影到图像中。由于体积渲染天然可微，优化该表示所需的唯一输入是一组已知相机位姿的图像。我们描述了如何有效优化神经辐射场以渲染具有复杂几何和外观的场景的光真实感新视图，并展示了在神经渲染和视图合成方面优于先前工作的结果。视图合成结果以视频形式观看效果最佳，因此我们建议读者观看补充视频以获得有说服力的对比。",
+    "tldr_zh": "提出NeRF，用全连接网络将场景表示为5D坐标到体积密度与辐射的连续函数，结合可微体积渲染实现新视角合成。",
+    "why_zh": "本文是神经渲染领域的奠基性工作，适合从事三维重建、新视角合成及可微渲染方向的研究者阅读，其将场景建模为连续辐射场并以体积渲染实现端到端优化的范式被广泛借鉴。",
+    "abs_url": "https://arxiv.org/abs/2003.08934",
+    "pdf_url": "https://arxiv.org/pdf/2003.08934",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9490,
+    "citations_per_year": 1403.9,
+    "recent_citations": 4712,
+    "influential_citations": 382,
+    "counts_by_year": {
+      "2019": 1,
+      "2020": 56,
+      "2021": 436,
+      "2022": 973,
+      "2023": 1462,
+      "2024": 1846,
+      "2025": 2100,
+      "2026": 2612
+    },
+    "momentum": 2.64,
+    "importance_score": 5.99,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 7.63,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.72,
+      "velocity": 7.71
+    },
+    "tags": [
+      "Oral",
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.23716",
+    "arxiv_id": "2505.23716",
+    "doi": "10.1145/3763326",
+    "title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
+    "authors": [
+      "Lihan Jiang",
+      "Yucheng Mao",
+      "Linning Xu",
+      "Tao Lu",
+      "Kerui Ren",
+      "Yichen Jin",
+      "Xudong Xu",
+      "Mulin Yu",
+      "Jiangmiao Pang",
+      "Feng Zhao",
+      "Dahua Lin",
+      "Bo Dai"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Chinese University of Hong Kong",
+      "Brown University"
+    ],
+    "published": "2025-05-29",
+    "venue": "ACM TOG 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce AnySplat, a feed forward network for novel view synthesis from uncalibrated image collections. In contrast to traditional neural rendering pipelines that demand known camera poses and per scene optimization, or recent feed forward methods that buckle under the computational weight of dense views, our model predicts everything in one shot. A single forward pass yields a set of 3D Gaussian primitives encoding both scene geometry and appearance, and the corresponding camera intrinsics and extrinsics for each input image. This unified design scales effortlessly to casually captured, multi view datasets without any pose annotations. In extensive zero shot evaluations, AnySplat matches the quality of pose aware baselines in both sparse and dense view scenarios while surpassing existing pose free approaches. Moreover, it greatly reduce rendering latency compared to optimization based neural fields, bringing real time novel view synthesis within reach for unconstrained capture settings.Project page: https://city-super.github.io/anysplat/",
+    "abstract_zh": "我们提出 AnySplat，一种用于从未经标定的图像集合进行新视角合成的前馈网络。与传统神经渲染管线需要已知相机位姿和逐场景优化，或近期前馈方法在密集视角下承受巨大计算负担不同，我们的模型在一次前向传播中完成所有预测：输出一组编码场景几何与外观的 3D 高斯基元，以及每张输入图像对应的相机内参和外参。这一统一设计可轻松扩展至无位姿标注的随意拍摄多视角数据集。在广泛的零样本评估中，AnySplat 在稀疏和密集视角场景下均达到与位姿感知基线相当的质量，同时超越现有无位姿方法。此外，相较于基于优化的神经场，它大幅降低了渲染延迟，使无约束采集场景下的实时新视角合成成为可能。项目主页：https://city-super.github.io/anysplat/",
+    "tldr_zh": "AnySplat 通过单次前向传播同时预测 3D 高斯基元与相机内外参，实现无需位姿标注的无约束多视角新视角合成。",
+    "why_zh": "适合关注前馈式 3D 重建与无位姿新视角合成的研究者；其将高斯泼溅与相机估计统一于单次推理的范式，对降低实时渲染延迟和摆脱位姿标注依赖具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2505.23716",
+    "pdf_url": "https://arxiv.org/pdf/2505.23716",
+    "github_repo": "OpenRobotLab/AnySplat",
+    "github_stars": 988,
+    "hf_repo": "lhjiang/anysplat",
+    "hf_likes": 31,
+    "hf_downloads": 7098,
+    "openreview_url": "https://openreview.net/forum?id=0HMhNlgamV",
+    "openreview_average": null,
+    "citation_count": 425,
+    "citations_per_year": 271.4,
+    "recent_citations": 425,
+    "influential_citations": 102,
+    "counts_by_year": {
+      "2025": 15,
+      "2026": 410
+    },
+    "momentum": null,
+    "importance_score": 5.8,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 5.05,
+      "github_star": 5.96,
+      "huggingface_downloads": 5.18,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.65,
+      "velocity": 5.52
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.00860",
+    "arxiv_id": "2312.00860",
+    "doi": "10.48550/arXiv.2312.00860",
+    "title": "Segment Any 3D Gaussians",
+    "authors": [
+      "Jiazhong Cen",
+      "Jiemin Fang",
+      "Chen Yang",
+      "Lingxi Xie",
+      "Xiaopeng Zhang",
+      "Wei Shen",
+      "Qi Tian"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Huawei Technologies (China)"
+    ],
+    "published": "2023-12-01",
+    "venue": "AAAI 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This paper presents SAGA (Segment Any 3D GAussians), a highly efficient 3D promptable segmentation method based on 3D Gaussian Splatting (3D-GS). Given 2D visual prompts as input, SAGA can segment the corresponding 3D target represented by 3D Gaussians within 4 ms. This is achieved by attaching an scale-gated affinity feature to each 3D Gaussian to endow it a new property towards multi-granularity segmentation. Specifically, a scale-aware contrastive training strategy is proposed for the scale-gated affinity feature learning. It 1) distills the segmentation capability of the Segment Anything Model (SAM) from 2D masks into the affinity features and 2) employs a soft scale gate mechanism to deal with multi-granularity ambiguity in 3D segmentation through adjusting the magnitude of each feature channel according to a specified 3D physical scale. Evaluations demonstrate that SAGA achieves real-time multi-granularity segmentation with quality comparable to state-of-the-art methods. As one of the first methods addressing promptable segmentation in 3D-GS, the simplicity and effectiveness of SAGA pave the way for future advancements in this field. Our code will be released.",
+    "abstract_zh": "本文提出SAGA（Segment Any 3D GAussians），一种基于3D高斯泼溅（3D-GS）的高效3D可提示分割方法。给定2D视觉提示作为输入，SAGA可在4毫秒内分割由3D高斯表示的对应3D目标。这通过为每个3D高斯附加一个尺度门控亲和特征来实现，赋予其面向多粒度分割的新属性。具体而言，提出了一种尺度感知对比训练策略用于尺度门控亲和特征的学习：1）将Segment Anything Model（SAM）从2D掩码中获得的分割能力蒸馏到亲和特征中；2）采用软尺度门控机制，通过根据指定的3D物理尺度调整每个特征通道的幅度来处理3D分割中的多粒度歧义。实验表明，SAGA实现了实时多粒度分割，质量与最先进方法相当。作为首批解决3D-GS中可提示分割问题的方法之一，SAGA的简洁性和有效性为该领域的后续进展奠定了基础。代码将开源。",
+    "tldr_zh": "SAGA为每个3D高斯附加尺度门控亲和特征，结合SAM蒸馏与软尺度门控机制，实现4毫秒内实时多粒度3D可提示分割。",
+    "why_zh": "适合关注3D-GS场景下交互式分割与多粒度语义理解的读者；其尺度门控特征设计与SAM蒸馏策略可为3D可提示分割的轻量化方案提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2312.00860",
+    "pdf_url": "https://arxiv.org/pdf/2312.00860",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 9,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 341,
+    "citations_per_year": 111.5,
+    "recent_citations": 309,
+    "influential_citations": 33,
+    "counts_by_year": {
+      "2024": 32,
+      "2025": 96,
+      "2026": 213
+    },
+    "momentum": 3.0,
+    "importance_score": 4.83,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 5.23
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2205.14330",
+    "arxiv_id": "2205.14330",
+    "doi": "10.1145/3550469.3555413",
+    "title": "Differentiable Point-Based Radiance Fields for Efficient View Synthesis",
+    "authors": [
+      "Qiang Zhang",
+      "Seung-Hwan Baek",
+      "Szymon Rusinkiewicz",
+      "Felix Heide"
+    ],
+    "affiliations": [
+      "Princeton University"
+    ],
+    "published": "2022-05-28",
+    "venue": "SIGGRAPH Asia 2022",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "We propose a differentiable rendering algorithm for efficient novel view synthesis. By departing from volume-based representations in favor of a learned point representation, we improve on existing methods more than an order of magnitude in memory and runtime, both in training and inference. The method begins with a uniformly-sampled random point cloud and learns per-point position and view-dependent appearance, using a differentiable splat-based renderer to evolve the model to match a set of input images. Our method is up to 300x faster than NeRF in both training and inference, with only a marginal sacrifice in quality, while using less than 10~MB of memory for a static scene. For dynamic scenes, our method trains two orders of magnitude faster than STNeRF and renders at near interactive rate, while maintaining high image quality and temporal coherence even without imposing any temporal-coherency regularizers.",
+    "abstract_zh": "我们提出了一种可微渲染算法，用于高效的新视角合成。通过从基于体积的表示转向学习到的点表示，我们在训练和推理的内存与运行时间上均比现有方法提升了一个数量级以上。该方法从一个均匀采样的随机点云出发，学习每个点的位置和视角相关外观，并使用可微的基于溅射（splat）的渲染器使模型演化以匹配一组输入图像。我们的方法在训练和推理上比 NeRF 快至 300 倍，质量仅有微小牺牲，而静态场景仅需不到 10 MB 内存。对于动态场景，我们的方法训练速度比 STNeRF 快两个数量级，渲染速度接近交互级别，同时在不施加任何时间一致性正则化的情况下仍保持高图像质量和时间连贯性。",
+    "tldr_zh": "提出基于可微点溅射渲染的辐射场方法，以学习点云替代体积表示，训练与推理速度较NeRF提升最高300倍，静态场景内存占用不足10 MB。",
+    "why_zh": "适合关注神经渲染效率与实时性的研究者；其点表示与可微溅射渲染的设计思路可迁移至资源受限场景，动态场景无需时间正则化即获连贯结果也具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2205.14330",
+    "pdf_url": "https://arxiv.org/pdf/2205.14330",
+    "github_repo": "sjtuzq/point-radiance",
+    "github_stars": 129,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 128,
+    "citations_per_year": 28.0,
+    "recent_citations": 58,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2023": 22,
+      "2024": 48,
+      "2025": 38,
+      "2026": 20
+    },
+    "momentum": 1.09,
+    "importance_score": 4.82,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.05,
+      "github_star": 4.21,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 3.72
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.17774",
+    "arxiv_id": "2404.17774",
+    "doi": "10.1145/3641519.3657441",
+    "title": "High-quality Surface Reconstruction using Gaussian Surfels",
+    "authors": [
+      "Pinxuan Dai",
+      "Jiamin Xu",
+      "Wenxiang Xie",
+      "Xinguo Liu",
+      "Huamin Wang",
+      "Weiwei Xu"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Hangzhou Dianzi University"
+    ],
+    "published": "2024-04-27",
+    "venue": "SIGGRAPH 2024",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "We propose a novel point-based representation, Gaussian surfels, to combine the advantages of the flexible optimization procedure in 3D Gaussian points and the surface alignment property of surfels. This is achieved by directly setting the z-scale of 3D Gaussian points to 0, effectively flattening the original 3D ellipsoid into a 2D ellipse. Such a design provides clear guidance to the optimizer. By treating the local z-axis as the normal direction, it greatly improves optimization stability and surface alignment. While the derivatives to the local z-axis computed from the covariance matrix are zero in this setting, we design a self-supervised normal-depth consistency loss to remedy this issue. Monocular normal priors and foreground masks are incorporated to enhance the quality of the reconstruction, mitigating issues related to highlights and background. We propose a volumetric cutting method to aggregate the information of Gaussian surfels so as to remove erroneous points in depth maps generated by alpha blending. Finally, we apply screened Poisson reconstruction method to the fused depth maps to extract the surface mesh. Experimental results show that our method demonstrates superior performance in surface reconstruction compared to state-of-the-art neural volume rendering and point-based rendering methods.",
+    "abstract_zh": "我们提出了一种新颖的基于点的表示方法——Gaussian Surfels（高斯面元），将3D高斯点灵活的优化过程与面元的表面对齐特性相结合。具体而言，通过将3D高斯点的z轴尺度直接设为0，将原始3D椭球体压平为2D椭圆，该设计为优化器提供了明确的引导。通过将局部z轴视为法线方向，显著提升了优化稳定性和表面对齐效果。由于在此设定下，由协方差矩阵计算得到的对局部z轴的导数为零，我们设计了一种自监督的法线-深度一致性损失来解决这一问题。同时引入单目法线先验和前景掩码以提升重建质量，缓解高光和背景相关的问题。我们提出了一种体积切割方法来聚合Gaussian Surfels的信息，从而去除由alpha混合生成的深度图中的错误点。最后，对融合后的深度图应用Screened Poisson重建方法以提取表面网格。实验结果表明，与最先进的神经体渲染和基于点的渲染方法相比，我们的方法在表面重建方面表现出更优的性能。",
+    "tldr_zh": "提出Gaussian Surfels表示，将3D高斯点z尺度置零以对齐表面，结合自监督法线-深度一致性损失与体积切割方法，实现高质量表面重建。",
+    "why_zh": "适合关注3D重建与可微渲染的研究者。将高斯点压平为面元的设计思路简洁有效，自监督法线-深度损失和体积切割方法对处理高光、背景干扰及深度图噪声具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2404.17774",
+    "pdf_url": "https://arxiv.org/pdf/2404.17774",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=bWKTDhdyxX",
+    "openreview_average": null,
+    "citation_count": 333,
+    "citations_per_year": 125.5,
+    "recent_citations": 304,
+    "influential_citations": 56,
+    "counts_by_year": {
+      "2024": 29,
+      "2025": 129,
+      "2026": 175
+    },
+    "momentum": 4.45,
+    "importance_score": 4.7,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.77,
+      "velocity": 5.21
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.10219",
+    "arxiv_id": "2406.10219",
+    "doi": "10.1109/CVPR52734.2025.00558",
+    "title": "PUP 3D-GS: Principled Uncertainty Pruning for 3D Gaussian Splatting",
+    "authors": [
+      "Alex Hanson",
+      "Allen Tu",
+      "Vasu Singla",
+      "Mayuka Jayawardhana",
+      "Matthias Zwicker",
+      "Tom Goldstein"
+    ],
+    "affiliations": [
+      "University of Maryland, College Park"
+    ],
+    "published": "2024-06-14",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Recent advances in novel view synthesis have enabled real-time rendering speeds with high reconstruction accuracy. 3D Gaussian Splatting (3D-GS), a foundational point-based parametric 3D scene representation, models scenes as large sets of 3D Gaussians. However, complex scenes can consist of millions of Gaussians, resulting in high storage and memory requirements that limit the viability of 3D-GS on devices with limited resources. Current techniques for compressing these pretrained models by pruning Gaussians rely on combining heuristics to determine which Gaussians to remove. At high compression ratios, these pruned scenes suffer from heavy degradation of visual fidelity and loss of foreground details. In this paper, we propose a principled sensitivity pruning score that preserves visual fidelity and foreground details at significantly higher compression ratios than existing approaches. It is computed as a second-order approximation of the reconstruction error on the training views with respect to the spatial parameters of each Gaussian. Additionally, we propose a multi-round prune-refine pipeline that can be applied to any pretrained 3D-GS model without changing its training pipeline. After pruning 90% of Gaussians, a substantially higher percentage than previous methods, our PUP 3D-GS pipeline increases average rendering speed by 3.56$\\times$ while retaining more salient foreground information and achieving higher image quality metrics than existing techniques on scenes from the Mip-NeRF 360, Tanks & Temples, and Deep Blending datasets.",
+    "abstract_zh": "新视角合成的最新进展已实现实时渲染速度与高重建精度的结合。3D Gaussian Splatting（3D-GS）作为一种基础的基于点的参数化三维场景表示方法，将场景建模为大规模三维高斯集合。然而，复杂场景可能包含数百万个高斯，导致高存储与内存需求，限制了3D-GS在资源受限设备上的应用。当前通过剪枝高斯来压缩预训练模型的技术依赖启发式规则来决定移除哪些高斯，在高压缩比下，这些剪枝后的场景会出现严重的视觉保真度退化和前景细节丢失。本文提出了一种有原则的敏感度剪枝分数，能够在显著高于现有方法的压缩比下保持视觉保真度和前景细节。该分数计算为训练视图上重建误差关于每个高斯空间参数的二阶近似。此外，我们提出了一种多轮剪枝-精化流水线，可应用于任何预训练3D-GS模型而无需改变其训练流程。在剪除90%的高斯（远高于先前方法的比例）后，PUP 3D-GS流水线将平均渲染速度提升3.56倍，同时在Mip-NeRF 360、Tanks & Temples和Deep Blending数据集的场景上保留了更显著的前景信息，并取得了比现有技术更高的图像质量指标。",
+    "tldr_zh": "提出基于重建误差二阶近似的敏感度剪枝分数与多轮剪枝-精化流水线，在剪除90%高斯的同时实现3.56倍渲染加速并保持视觉质量。",
+    "why_zh": "适合关注3D-GS模型压缩与移动端部署的研究者；其基于二阶敏感度分析的剪枝准则可迁移至其他参数化场景表示的压缩任务。",
+    "abs_url": "https://arxiv.org/abs/2406.10219",
+    "pdf_url": "https://arxiv.org/pdf/2406.10219",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=z0bE6gVyg6",
+    "openreview_average": null,
+    "citation_count": 237,
+    "citations_per_year": 94.0,
+    "recent_citations": 235,
+    "influential_citations": 30,
+    "counts_by_year": {
+      "2024": 2,
+      "2025": 29,
+      "2026": 206
+    },
+    "momentum": 5.0,
+    "importance_score": 4.57,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.56,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 4.98
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.00970",
+    "arxiv_id": "2506.00970",
+    "doi": "10.1109/TRO.2026.3697159",
+    "title": "Globally Consistent RGB-D SLAM with 2D Gaussian Splatting",
+    "authors": [
+      "Xingguang Zhong",
+      "Yue Pan",
+      "Liren Jin",
+      "Marija Popović",
+      "Jens Behley",
+      "Cyrill Stachniss"
+    ],
+    "affiliations": [
+      "University of Bonn",
+      "Delft University of Technology",
+      "Lamarr Institute for Machine Learning and Artificial Intelligence"
+    ],
+    "published": "2025-06-01",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Recently, 3D Gaussian splatting-based RGB-D SLAM displays remarkable performance of high-fidelity 3D reconstruction. However, the lack of depth rendering consistency and efficient loop closure limits the quality of its geometric reconstructions and its ability to perform globally consistent mapping online. In this paper, we present 2DGS-SLAM, an RGB-D SLAM system using 2D Gaussian splatting as the map representation. By leveraging the depth-consistent rendering property of the 2D variant, we propose an accurate camera pose optimization method and achieve geometrically accurate 3D reconstruction. In addition, we implement efficient loop detection and camera relocalization by leveraging MASt3R, a 3D foundation model, and achieve efficient map updates by maintaining a local active map. Experiments show that our 2DGS-SLAM approach achieves superior tracking accuracy, higher surface reconstruction quality, and more consistent global map reconstruction compared to existing rendering-based SLAM methods, while maintaining high-fidelity image rendering and improved computational efficiency.",
+    "abstract_zh": "近期，基于3D Gaussian splatting的RGB-D SLAM在高保真三维重建方面展现出卓越性能。然而，深度渲染一致性的缺失以及高效回环检测的不足，限制了其几何重建质量与在线全局一致建图的能力。本文提出2DGS-SLAM，一种以2D Gaussian splatting作为地图表示的RGB-D SLAM系统。通过利用2D变体的深度一致渲染特性，我们提出了一种精确的相机位姿优化方法，实现了几何精确的三维重建。此外，我们借助MASt3R这一三维基础模型实现了高效的回环检测与相机重定位，并通过维护局部活跃地图实现了高效的地图更新。实验表明，与现有基于渲染的SLAM方法相比，2DGS-SLAM在跟踪精度、表面重建质量及全局地图重建一致性方面均表现更优，同时保持了高保真图像渲染并提升了计算效率。",
+    "tldr_zh": "提出2DGS-SLAM，利用2D Gaussian splatting的深度一致渲染特性与MASt3R回环检测，实现全局一致的RGB-D SLAM与高精度三维重建。",
+    "why_zh": "适合关注Gaussian splatting在SLAM中应用及三维重建的研究者。其将2DGS深度一致性引入位姿优化、结合基础模型做回环检测的思路，对改进渲染式SLAM的全局一致性有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2506.00970",
+    "pdf_url": "https://arxiv.org/pdf/2506.00970",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2CyMhlCKAE",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 7.7,
+    "recent_citations": 12,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 2.96,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 2.34
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null
+  }
+]

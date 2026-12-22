@@ -1,0 +1,199 @@
+[
+  {
+    "id": "2005.12872",
+    "arxiv_id": "2005.12872",
+    "doi": "10.48550/arXiv.2005.12872",
+    "title": "End-to-End Object Detection with Transformers",
+    "authors": [
+      "Nicolas Carion",
+      "Francisco Massa",
+      "Gabriel Synnaeve",
+      "Nicolas Usunier",
+      "Alexander Kirillov",
+      "Sergey Zagoruyko"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "Université Paris Dauphine-PSL"
+    ],
+    "published": "2020-05-26",
+    "venue": "ECCV 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present a new method that views object detection as a direct set prediction problem. Our approach streamlines the detection pipeline, effectively removing the need for many hand-designed components like a non-maximum suppression procedure or anchor generation that explicitly encode our prior knowledge about the task. The main ingredients of the new framework, called DEtection TRansformer or DETR, are a set-based global loss that forces unique predictions via bipartite matching, and a transformer encoder-decoder architecture. Given a fixed small set of learned object queries, DETR reasons about the relations of the objects and the global image context to directly output the final set of predictions in parallel. The new model is conceptually simple and does not require a specialized library, unlike many other modern detectors. DETR demonstrates accuracy and run-time performance on par with the well-established and highly-optimized Faster RCNN baseline on the challenging COCO object detection dataset. Moreover, DETR can be easily generalized to produce panoptic segmentation in a unified manner. We show that it significantly outperforms competitive baselines. Training code and pretrained models are available at https://github.com/facebookresearch/detr.",
+    "abstract_zh": "我们提出了一种新方法，将目标检测视为直接的集合预测问题。该方法简化了检测流程，有效去除了许多手工设计的组件，如非极大值抑制（NMS）程序或锚框生成，这些组件显式编码了我们对任务的先验知识。新框架DEtection TRansformer（DETR）的核心要素包括：通过二分图匹配强制唯一预测的基于集合的全局损失，以及Transformer编码器-解码器架构。给定一组固定的、经过学习的小型目标查询集合，DETR推理目标之间的关系及全局图像上下文，并行地直接输出最终的预测集合。该模型在概念上简洁，与许多其他现代检测器不同，不需要专门的库。在具有挑战性的COCO目标检测数据集上，DETR展示了与成熟且高度优化的Faster R-CNN基线相当的精度和运行时间性能。此外，DETR可以轻松地以统一方式泛化以生成全景分割，我们表明它显著优于具有竞争力的基线方法。训练代码和预训练模型可在 https://github.com/facebookresearch/detr 获取。",
+    "tldr_zh": "提出DETR框架，将目标检测建模为集合预测问题，利用Transformer编码器-解码器与二分图匹配实现端到端检测，无需NMS和锚框，性能与Faster R-CNN相当。",
+    "why_zh": "适合关注目标检测范式变革的研究者。DETR以极简设计替代传统流水线中的手工组件，其集合预测与二分图匹配思路可迁移至分割、跟踪等任务，是理解Transformer在视觉中应用的经典起点。",
+    "abs_url": "https://arxiv.org/abs/2005.12872",
+    "pdf_url": "https://arxiv.org/pdf/2005.12872",
+    "github_repo": "facebookresearch/detr",
+    "github_stars": 15352,
+    "hf_repo": "TahaDouaji/detr-doc-table-detection",
+    "hf_likes": 8,
+    "hf_downloads": 253327,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 27456,
+    "citations_per_year": 4176.7,
+    "recent_citations": 13855,
+    "influential_citations": 2116,
+    "counts_by_year": {
+      "2013": 1,
+      "2014": 2,
+      "2015": 1,
+      "2018": 1,
+      "2019": 2,
+      "2020": 61,
+      "2021": 1030,
+      "2022": 2749,
+      "2023": 4226,
+      "2024": 5524,
+      "2025": 6614,
+      "2026": 7241
+    },
+    "momentum": 4.86,
+    "importance_score": 8.08,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.52,
+      "github_star": 8.34,
+      "huggingface_downloads": 7.26,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 8.69
+    },
+    "tags": [
+      "Object Detection & Segmentation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2010.04159",
+    "arxiv_id": "2010.04159",
+    "doi": "10.48550/arXiv.2010.04159",
+    "title": "Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+    "authors": [
+      "Xizhou Zhu",
+      "Weijie Su",
+      "Lewei Lu",
+      "Bin Li",
+      "Xiaogang Wang",
+      "Jifeng Dai"
+    ],
+    "affiliations": [
+      "Sensetime (China)",
+      "University of Science and Technology of China",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2020-10-08",
+    "venue": "ICLR 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "DETR has been recently proposed to eliminate the need for many hand-designed components in object detection while demonstrating good performance. However, it suffers from slow convergence and limited feature spatial resolution, due to the limitation of Transformer attention modules in processing image feature maps. To mitigate these issues, we proposed Deformable DETR, whose attention modules only attend to a small set of key sampling points around a reference. Deformable DETR can achieve better performance than DETR (especially on small objects) with 10 times less training epochs. Extensive experiments on the COCO benchmark demonstrate the effectiveness of our approach. Code is released at https://github.com/fundamentalvision/Deformable-DETR.",
+    "abstract_zh": "DETR 近期被提出以消除目标检测中许多手工设计组件的需求，同时展现出良好的性能。然而，由于 Transformer 注意力模块在处理图像特征图时的局限性，DETR 存在收敛速度慢和特征空间分辨率有限的问题。为缓解这些问题，我们提出了 Deformable DETR，其注意力模块仅关注参考点周围的一小组关键采样点。Deformable DETR 能够以 10 倍的训练轮数减少实现优于 DETR 的性能（尤其在小目标上）。在 COCO 基准上的大量实验验证了我们方法的有效性。代码已发布于 https://github.com/fundamentalvision/Deformable-DETR。",
+    "tldr_zh": "提出 Deformable DETR，通过让注意力模块仅关注参考点周围少量关键采样点，以 1/10 训练轮数实现优于 DETR 的检测性能，尤其改善小目标检测。",
+    "why_zh": "适合关注端到端目标检测及 Transformer 注意力机制改进的研究者。其可变形注意力设计思路简洁有效，对理解稀疏采样注意力在视觉任务中的应用及 DETR 系列后续工作有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2010.04159",
+    "pdf_url": "https://arxiv.org/pdf/2010.04159",
+    "github_repo": "fundamentalvision/Deformable-DETR",
+    "github_stars": 4031,
+    "hf_repo": "SenseTime/deformable-detr",
+    "hf_likes": 2,
+    "hf_downloads": 14356,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10240,
+    "citations_per_year": 1650.6,
+    "recent_citations": 5647,
+    "influential_citations": 1070,
+    "counts_by_year": {
+      "2020": 3,
+      "2021": 267,
+      "2022": 841,
+      "2023": 1479,
+      "2024": 2001,
+      "2025": 2624,
+      "2026": 3023
+    },
+    "momentum": 2.86,
+    "importance_score": 7.62,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 7.7,
+      "github_star": 7.18,
+      "huggingface_downloads": 5.59,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.71,
+      "velocity": 7.87
+    },
+    "tags": [
+      "Oral",
+      "Object Detection & Segmentation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.12042",
+    "arxiv_id": "2403.12042",
+    "doi": "10.48550/arXiv.2403.12042",
+    "title": "Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation",
+    "authors": [
+      "Zixin Zhu",
+      "Xuelu Feng",
+      "Dongdong Chen",
+      "Junsong Yuan",
+      "Chunming Qiao",
+      "Gang Hua"
+    ],
+    "affiliations": [
+      "University at Buffalo, State University of New York",
+      "Dolby (United States)"
+    ],
+    "published": "2024-03-18",
+    "venue": "ECCV 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In this paper, we explore the visual representations produced from a pre-trained text-to-video (T2V) diffusion model for video understanding tasks. We hypothesize that the latent representation learned from a pretrained generative T2V model encapsulates rich semantics and coherent temporal correspondences, thereby naturally facilitating video understanding. Our hypothesis is validated through the classic referring video object segmentation (R-VOS) task. We introduce a novel framework, termed \"VD-IT\", tailored with dedicatedly designed components built upon a fixed pretrained T2V model. Specifically, VD-IT uses textual information as a conditional input, ensuring semantic consistency across time for precise temporal instance matching. It further incorporates image tokens as supplementary textual inputs, enriching the feature set to generate detailed and nuanced masks. Besides, instead of using the standard Gaussian noise, we propose to predict the video-specific noise with an extra noise prediction module, which can help preserve the feature fidelity and elevates segmentation quality. Through extensive experiments, we surprisingly observe that fixed generative T2V diffusion models, unlike commonly used video backbones (e.g., Video Swin Transformer) pretrained with discriminative image/video pre-tasks, exhibit better potential to maintain semantic alignment and temporal consistency. On existing standard benchmarks, our VD-IT achieves highly competitive results, surpassing many existing state-of-the-art methods. The code is available at https://github.com/buxiangzhiren/VD-IT.",
+    "abstract_zh": "本文探索预训练文本到视频（T2V）扩散模型产生的视觉表示在视频理解任务中的应用。我们假设，从预训练生成式T2V模型学习到的潜在表示蕴含丰富的语义和连贯的时间对应关系，从而自然促进视频理解。我们通过经典的指代视频目标分割（R-VOS）任务验证了这一假设。我们提出了一种新颖的框架，称为“VD-IT”，其基于固定的预训练T2V模型，并配有专门设计的组件。具体而言，VD-IT使用文本信息作为条件输入，确保跨时间的语义一致性，以实现精确的时间实例匹配。它进一步引入图像token作为补充文本输入，丰富特征集以生成详细且细腻的掩码。此外，我们不使用标准高斯噪声，而是提出通过额外的噪声预测模块预测视频特定噪声，这有助于保持特征保真度并提升分割质量。通过大量实验，我们惊讶地观察到，固定的生成式T2V扩散模型不同于常用视频骨干网络（如Video Swin Transformer）经判别式图像/视频预任务预训练，表现出更好的潜力来维持语义对齐和时间一致性。在现有标准基准上，我们的VD-IT取得了极具竞争力的结果，超越了许多现有最先进方法。代码可在https://github.com/buxiangzhiren/VD-IT获取。",
+    "tldr_zh": "提出VD-IT，利用固定预训练T2V扩散模型表示，结合文本条件、图像token和视频特定噪声预测，提升指代视频目标分割性能。",
+    "why_zh": "适合关注视频理解、扩散模型表示复用与指代视频目标分割的研究者阅读；其固定生成式T2V模型、文本条件与噪声预测设计，可为语义对齐和时间一致性建模提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2403.12042",
+    "pdf_url": "https://arxiv.org/pdf/2403.12042",
+    "github_repo": "buxiangzhiren/VD-IT",
+    "github_stars": 48,
+    "hf_repo": "buxiangzhiren/VD-IT",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=dgUGhxpePI",
+    "openreview_average": null,
+    "citation_count": 53,
+    "citations_per_year": 19.2,
+    "recent_citations": 53,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2025": 17,
+      "2026": 36
+    },
+    "momentum": null,
+    "importance_score": 4.55,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.33,
+      "github_star": 3.37,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.64
+    },
+    "tags": [
+      "Object Detection & Segmentation"
+    ],
+    "note_href": null
+  }
+]

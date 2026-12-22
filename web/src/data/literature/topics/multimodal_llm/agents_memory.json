@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "2210.03629",
+    "arxiv_id": "2210.03629",
+    "doi": "10.48550/arXiv.2210.03629",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": [
+      "Shunyu Yao",
+      "Jeffrey Zhao",
+      "Dian Yu",
+      "Nan Du",
+      "Izhak Shafran",
+      "Karthik Narasimhan",
+      "Yuan Cao"
+    ],
+    "affiliations": [
+      "Princeton University",
+      "Google (United States)"
+    ],
+    "published": "2022-10-06",
+    "venue": "ICLR 2022",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io",
+    "abstract_zh": "尽管大语言模型（LLMs）在语言理解和交互式决策等任务中展现了令人印象深刻的能力，但其推理能力（如思维链提示）与行动能力（如行动计划生成）长期以来被作为独立课题分别研究。本文探索利用LLMs以交替方式同时生成推理轨迹和任务特定动作，从而实现两者的深度协同：推理轨迹帮助模型归纳、跟踪和更新行动计划并处理异常情况，而动作则使模型能够与外部信息源（如知识库或环境）交互以获取额外信息。我们将该方法命名为ReAct，并将其应用于多种语言与决策任务，证明了其相对于最先进基线的有效性，以及在人类可解释性和可信度方面优于不含推理或行动组件的方法。具体而言，在问答（HotpotQA）和事实验证（Fever）任务上，ReAct通过与简单的Wikipedia API交互，克服了思维链推理中普遍存在的幻觉和错误传播问题，并生成了比无推理轨迹基线更具可解释性的类人任务求解轨迹。在两个交互式决策基准（ALFWorld和WebShop）上，ReAct仅使用一到两个上下文示例进行提示，即分别以34%和10%的绝对成功率超越模仿学习和强化学习方法。项目主页及代码：https://react-lm.github.io",
+    "tldr_zh": "提出ReAct方法，将推理轨迹与任务动作交替生成，在问答和交互式决策任务上显著超越基线并提升可解释性。",
+    "why_zh": "适合关注LLM推理与决策协同的研究者。其推理-行动交替范式及与外部API交互的设计，对构建可解释、低幻觉的智能体系统具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2210.03629",
+    "pdf_url": "https://arxiv.org/pdf/2210.03629",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Qwen/Qwen-7B-Chat",
+    "hf_likes": 38,
+    "hf_downloads": 42132,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 17363,
+    "citations_per_year": 4123.4,
+    "recent_citations": 15536,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2018": 2,
+      "2022": 4,
+      "2023": 330,
+      "2024": 1478,
+      "2025": 3267,
+      "2026": 12269
+    },
+    "momentum": 5.0,
+    "importance_score": 6.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.22,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 8.8
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2302.04761",
+    "arxiv_id": "2302.04761",
+    "doi": "10.48550/arXiv.2302.04761",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "authors": [
+      "Timo Schick",
+      "Jane Dwivedi-Yu",
+      "Roberto Dessì",
+      "Roberta Raileanu",
+      "Maria Lomeli",
+      "Luke Zettlemoyer",
+      "Nicola Cancedda",
+      "Thomas Scialom"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "Universitat Pompeu Fabra"
+    ],
+    "published": "2023-02-09",
+    "venue": "NeurIPS 2023",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API. We incorporate a range of tools, including a calculator, a Q\\&A system, two different search engines, a translation system, and a calendar. Toolformer achieves substantially improved zero-shot performance across a variety of downstream tasks, often competitive with much larger models, without sacrificing its core language modeling abilities.",
+    "abstract_zh": "语言模型（LMs）展现出仅凭少量示例或文本指令解决新任务的显著能力，尤其是在规模扩大时。但矛盾的是，它们在算术或事实查询等基本功能上表现不佳，而更简单、更小的模型却擅长这些。本文表明，语言模型可以通过简单 API 自学使用外部工具，兼得两者之长。我们提出 Toolformer，一个经过训练的模型，用于决定调用哪些 API、何时调用、传递什么参数，以及如何最好地将结果纳入后续 token 预测。这以自监督方式完成，每个 API 只需少量演示。我们整合了一系列工具，包括计算器、问答系统、两个不同的搜索引擎、翻译系统和日历。Toolformer 在多种下游任务上显著提升零样本性能，通常可与大得多的模型竞争，同时不牺牲核心语言建模能力。",
+    "tldr_zh": "提出 Toolformer，让语言模型以自监督方式自学调用计算器、搜索、翻译等 API，并决定调用时机与参数，显著提升零样本下游性能。",
+    "why_zh": "适合关注工具增强语言模型与自监督学习的研究者阅读；可借鉴其 API 调用决策、参数生成及结果融合的训练思路，并了解零样本性能与核心语言建模能力的权衡。",
+    "abs_url": "https://arxiv.org/abs/2302.04761",
+    "pdf_url": "https://arxiv.org/pdf/2302.04761",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "GloriaaaM/LLM-Agent-Harness-Survey",
+    "hf_likes": 12,
+    "hf_downloads": 539,
+    "openreview_url": "https://openreview.net/forum?id=Yacmpz84TH",
+    "openreview_average": null,
+    "citation_count": 9643,
+    "citations_per_year": 2494.4,
+    "recent_citations": 8302,
+    "influential_citations": 251,
+    "counts_by_year": {
+      "2017": 1,
+      "2022": 2,
+      "2023": 359,
+      "2024": 959,
+      "2025": 1597,
+      "2026": 6705
+    },
+    "momentum": 4.84,
+    "importance_score": 6.42,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 7.65,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.67,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.67,
+      "velocity": 8.23
+    },
+    "tags": [
+      "Oral",
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.13958",
+    "arxiv_id": "2504.13958",
+    "doi": "10.48550/arXiv.2504.13958",
+    "title": "ToolRL: Reward is All Tool Learning Needs",
+    "authors": [
+      "Cheng Qian",
+      "Emre Can Acikgoz",
+      "Qi He",
+      "Hongru Wang",
+      "Xiusi Chen",
+      "Dilek Hakkani-Tür",
+      "Gokhan Tur",
+      "Heng Ji"
+    ],
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Fudan University",
+      "Chinese University of Hong Kong",
+      "Amazon (United States)"
+    ],
+    "published": "2025-04-16",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Current Large Language Models (LLMs) often undergo supervised fine-tuning (SFT) to acquire tool use capabilities. However, SFT struggles to generalize to unfamiliar or complex tool use scenarios. Recent advancements in reinforcement learning (RL), particularly with R1-like models, have demonstrated promising reasoning and generalization abilities. Yet, reward design for tool use presents unique challenges: multiple tools may be invoked with diverse parameters, and coarse-grained reward signals, such as answer matching, fail to offer the finegrained feedback required for effective learning. In this work, we present the first comprehensive study on reward design for tool selection and application tasks within the RL paradigm. We systematically explore a wide range of reward strategies, analyzing their types, scales, granularity, and temporal dynamics. Building on these insights, we propose a principled reward design tailored for tool use tasks and apply it to train LLMs using Group Relative Policy Optimization (GRPO). Empirical evaluations across diverse benchmarks demonstrate that our approach yields robust, scalable, and stable training, achieving a 17% improvement over base models and a 15% gain over SFT models. These results highlight the critical role of thoughtful reward design in enhancing the tool use capabilities and generalization performance of LLMs. All the codes are released to facilitate future research.",
+    "abstract_zh": "当前大语言模型（LLMs）通常通过监督微调（SFT）来获取工具使用能力，但SFT难以泛化到不熟悉的或复杂的工具使用场景。近期强化学习（RL）的进展，尤其是R1类模型，已展现出令人瞩目的推理与泛化能力。然而，工具使用的奖励设计面临独特挑战：多个工具可能被调用且参数各异，而粗粒度的奖励信号（如答案匹配）无法提供有效学习所需的细粒度反馈。本文首次对RL范式下工具选择与应用任务的奖励设计进行了全面研究，系统探索了多种奖励策略，分析其类型、尺度、粒度及时间动态。基于上述发现，我们提出了一种面向工具使用任务的有原则的奖励设计，并采用组相对策略优化（GRPO）训练LLMs。在多个基准上的实验表明，该方法实现了鲁棒、可扩展且稳定的训练，相比基座模型提升17%，相比SFT模型提升15%。这些结果凸显了精心设计的奖励在增强LLMs工具使用能力与泛化性能方面的关键作用。所有代码均已开源以促进后续研究。",
+    "tldr_zh": "本文首次系统研究RL范式下工具使用的奖励设计，提出面向工具任务的有原则奖励方案并用GRPO训练，较基座模型提升17%、较SFT提升15%。",
+    "why_zh": "适合关注LLM工具调用与RL后训练的读者。其对奖励策略在类型、粒度、时间动态上的系统分析，对设计细粒度过程奖励有直接参考价值，GRPO训练流程亦可复现。",
+    "abs_url": "https://arxiv.org/abs/2504.13958",
+    "pdf_url": "https://arxiv.org/pdf/2504.13958",
+    "github_repo": "qiancheng0/ToolRL",
+    "github_stars": 537,
+    "hf_repo": "RamAnanth1/toolrl-rlla4k",
+    "hf_likes": 48,
+    "hf_downloads": 94,
+    "openreview_url": "https://openreview.net/forum?id=eOLdGbXT6t",
+    "openreview_average": null,
+    "citation_count": 525,
+    "citations_per_year": 311.8,
+    "recent_citations": 525,
+    "influential_citations": 47,
+    "counts_by_year": {
+      "2025": 87,
+      "2026": 438
+    },
+    "momentum": null,
+    "importance_score": 5.93,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.22,
+      "github_star": 5.44,
+      "huggingface_downloads": 2.66,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 5.71
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.03724",
+    "arxiv_id": "2507.03724",
+    "doi": "10.48550/arXiv.2507.03724",
+    "title": "MemOS: A Memory OS for AI System",
+    "authors": [
+      "Zhiyu Li",
+      "Chenyang Xi",
+      "Chunyu Li",
+      "Ding Chen",
+      "Boyu Chen",
+      "Shichao Song",
+      "Simin Niu",
+      "Hanyu Wang",
+      "Jiawei Yang",
+      "Chen Tang",
+      "Qingchen Yu",
+      "Jihao Zhao"
+    ],
+    "affiliations": [
+      "China Telecom (China)",
+      "Renmin University of China",
+      "Tongji University",
+      "Beihang University"
+    ],
+    "published": "2025-07-04",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Large Language Models (LLMs) have become an essential infrastructure for Artificial General Intelligence (AGI), yet their lack of well-defined memory management systems hinders the development of long-context reasoning, continual personalization, and knowledge consistency.Existing models mainly rely on static parameters and short-lived contextual states, limiting their ability to track user preferences or update knowledge over extended periods.While Retrieval-Augmented Generation (RAG) introduces external knowledge in plain text, it remains a stateless workaround without lifecycle control or integration with persistent representations.Recent work has modeled the training and inference cost of LLMs from a memory hierarchy perspective, showing that introducing an explicit memory layer between parameter memory and external retrieval can substantially reduce these costs by externalizing specific knowledge. Beyond computational efficiency, LLMs face broader challenges arising from how information is distributed over time and context, requiring systems capable of managing heterogeneous knowledge spanning different temporal scales and sources. To address this challenge, we propose MemOS, a memory operating system that treats memory as a manageable system resource. It unifies the representation, scheduling, and evolution of plaintext, activation-based, and parameter-level memories, enabling cost-efficient storage and retrieval. As the basic unit, a MemCube encapsulates both memory content and metadata such as provenance and versioning. MemCubes can be composed, migrated, and fused over time, enabling flexible transitions between memory types and bridging retrieval with parameter-based learning. MemOS establishes a memory-centric system framework that brings controllability, plasticity, and evolvability to LLMs, laying the foundation for continual learning and personalized modeling.",
+    "abstract_zh": "大语言模型（LLM）已成为通用人工智能（AGI）的关键基础设施，但其缺乏明确定义的内存管理系统，制约了长上下文推理、持续个性化和知识一致性的发展。现有模型主要依赖静态参数和短暂的上下文状态，限制了其在较长时间内追踪用户偏好或更新知识的能力。虽然检索增强生成（RAG）引入了纯文本形式的外部知识，但它仍是一种无状态的权宜之计，缺乏生命周期控制以及与持久化表示的集成。近期研究从内存层次结构的角度建模了LLM的训练与推理开销，表明在参数记忆与外部检索之间引入显式记忆层，可通过外化特定知识来显著降低这些开销。除计算效率外，LLM还面临因信息在时间和上下文上的分布方式所带来的更广泛挑战，需要能够管理跨不同时间尺度和来源的异构知识的系统。为应对这一挑战，我们提出MemOS——一种将内存视为可管理系统资源的内存操作系统。它统一了明文、基于激活的和参数级记忆的表示、调度与演化，实现了成本高效的存储与检索。作为基本单元，MemCube封装了记忆内容及来源、版本等元数据。MemCube可随时间进行组合、迁移与融合，实现记忆类型间的灵活转换，并桥接检索与基于参数的学习。MemOS建立了以内存为中心的系统框架，为LLM带来可控性、可塑性与可演化性，为持续学习和个性化建模奠定基础。",
+    "tldr_zh": "提出MemOS内存操作系统，以MemCube为基本单元统一明文、激活与参数级记忆的表示、调度与演化，为LLM提供可控、可塑、可演化的持续学习能力。",
+    "why_zh": "适合关注LLM记忆架构、持续学习与个性化建模的研究者；其将内存视为系统资源并统一多类型记忆调度的设计思路，可为构建有状态AI系统提供架构参考。",
+    "abs_url": "https://arxiv.org/abs/2507.03724",
+    "pdf_url": "https://arxiv.org/pdf/2507.03724",
+    "github_repo": "MemTensor/MemOS",
+    "github_stars": 12680,
+    "hf_repo": "kagvi13/HMP",
+    "hf_likes": 168,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=rNHNpJ4orZ",
+    "openreview_average": null,
+    "citation_count": 309,
+    "citations_per_year": 210.6,
+    "recent_citations": 309,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2025": 18,
+      "2026": 291
+    },
+    "momentum": null,
+    "importance_score": 5.6,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.78,
+      "github_star": 8.17,
+      "huggingface_downloads": 2.99,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 5.23
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.18746",
+    "arxiv_id": "2512.18746",
+    "doi": "10.48550/arXiv.2512.18746",
+    "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+    "authors": [
+      "Guibin Zhang",
+      "Haotian Ren",
+      "Chong Zhan",
+      "Zhenhong Zhou",
+      "Junhao Wang",
+      "He Zhu",
+      "Wangchunshu Zhou",
+      "Shuicheng Yan"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "Beijing University of Posts and Telecommunications",
+      "Chinese University of Hong Kong",
+      "ByteDance (China)"
+    ],
+    "published": "2025-12-21",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CL",
+      "cs.MA"
+    ],
+    "abstract": "Self-evolving memory systems are unprecedentedly reshaping the evolutionary paradigm of large language model (LLM)-based agents. Prior work has predominantly relied on manually engineered memory architectures to store trajectories, distill experience, and synthesize reusable tools, enabling agents to evolve on the fly within environment interactions. However, this paradigm is fundamentally constrained by the staticity of the memory system itself: while memory facilitates agent-level evolving, the underlying memory architecture cannot be meta-adapted to diverse task contexts. To address this gap, we propose MemEvolve, a meta-evolutionary framework that jointly evolves agents' experiential knowledge and their memory architecture, allowing agent systems not only to accumulate experience but also to progressively refine how they learn from it. To ground MemEvolve in prior research and foster openness in future self-evolving systems, we introduce EvolveLab, a unified self-evolving memory codebase that distills twelve representative memory systems into a modular design space (encode, store, retrieve, manage), providing both a standardized implementation substrate and a fair experimental arena. Extensive evaluations on four challenging agentic benchmarks demonstrate that MemEvolve achieves (I) substantial performance gains, improving frameworks such as SmolAgent and Flash-Searcher by up to $17.06\\%$; and (II) strong cross-task and cross-LLM generalization, designing memory architectures that transfer effectively across diverse benchmarks and backbone models.",
+    "abstract_zh": "自演化记忆系统正以前所未有的方式重塑基于大语言模型（LLM）智能体的演化范式。已有工作主要依赖人工设计的记忆架构来存储轨迹、提炼经验并合成可复用工具，使智能体能够在环境交互中实时演化。然而，这一范式从根本上受限于记忆系统自身的静态性：记忆虽促进了智能体层面的演化，但底层记忆架构无法针对多样化任务上下文进行元自适应。为弥补这一空白，我们提出 MemEvolve，一种元演化框架，联合演化智能体的经验知识与其记忆架构，使智能体系统不仅能积累经验，还能逐步优化其从经验中学习的方式。为将 MemEvolve 植根于已有研究并促进未来自演化系统的开放性，我们引入 EvolveLab，一个统一的自演化记忆代码库，将十二种代表性记忆系统提炼为模块化设计空间（编码、存储、检索、管理），同时提供标准化实现基座与公平实验平台。在四个具有挑战性的智能体基准上的大量实验表明，MemEvolve 实现了（I）显著的性能提升，将 SmolAgent 和 Flash-Searcher 等框架提升最高达 17.06%；以及（II）强大的跨任务与跨 LLM 泛化能力，所设计的记忆架构能有效迁移至多样化基准与骨干模型。",
+    "tldr_zh": "提出 MemEvolve 元演化框架，联合演化智能体经验知识与记忆架构，在四个基准上最高提升 17.06% 并展现跨任务、跨模型泛化能力。",
+    "why_zh": "适合关注 LLM 智能体记忆机制与自演化架构设计的研究者；EvolveLab 将十二种记忆系统统一为模块化设计空间，可作为实验基座与对比基准直接复用。",
+    "abs_url": "https://arxiv.org/abs/2512.18746",
+    "pdf_url": "https://arxiv.org/pdf/2512.18746",
+    "github_repo": "bingreeky/MemEvolve",
+    "github_stars": 302,
+    "hf_repo": null,
+    "hf_likes": 31,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=qpkG0eKx4v",
+    "openreview_average": null,
+    "citation_count": 154,
+    "citations_per_year": 153.7,
+    "recent_citations": 154,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 152
+    },
+    "momentum": null,
+    "importance_score": 5.37,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.2,
+      "github_star": 4.94,
+      "huggingface_downloads": 2.02,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 4.6
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.25911",
+    "arxiv_id": "2509.25911",
+    "doi": "10.48550/arXiv.2509.25911",
+    "title": "Mem-α: Learning Memory Construction via Reinforcement Learning",
+    "authors": [
+      "Yu Wang",
+      "Ryuichi Takanobu",
+      "Zhiqi Liang",
+      "Yuzhen Mao",
+      "Yuanzhe Hu",
+      "Julian McAuley",
+      "Xiaojian Wu"
+    ],
+    "affiliations": [
+      "University of California San Diego",
+      "Stanford University"
+    ],
+    "published": "2025-09-30",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Large language model (LLM) agents are constrained by limited context windows, necessitating external memory systems for long-term information understanding. Current memory-augmented agents typically depend on pre-defined instructions and tools for memory updates. However, language models may lack the ability to determine which information to store, how to structure it, and when to update it, especially as memory systems become more complex. This results in suboptimal memory construction and information loss. To this end, we propose Mem-alpha, a reinforcement learning framework that trains agents to effectively manage complex memory systems through interaction and feedback. We also construct a specialized training dataset spanning diverse multi-turn interaction patterns paired with comprehensive evaluation questions designed to teach effective memory management. During training, agents process sequential information chunks, learn to extract and store relevant content, then update the memory system. The reward signal derives from downstream question-answering accuracy over the full interaction history, directly optimizing for memory construction. To illustrate the effectiveness of our training framework, we design a memory architecture comprising core, episodic, and semantic components, equipped with multiple tools for memory operations. Empirical evaluation demonstrates that Mem-alpha achieves significant improvements over existing memory-augmented agent baselines. Despite being trained exclusively on instances with a maximum length of 30k tokens, our agents exhibit remarkable generalization to sequences exceeding 400k tokens, over 13x the training length, highlighting the robustness of Mem-alpha.",
+    "abstract_zh": "大语言模型（LLM）智能体受限于有限的上下文窗口，需要外部记忆系统来实现长期信息理解。现有的记忆增强型智能体通常依赖预定义指令和工具进行记忆更新。然而，语言模型可能缺乏判断应存储哪些信息、如何组织结构以及何时更新的能力，尤其是在记忆系统日趋复杂的情况下，这导致记忆构建次优和信息丢失。为此，我们提出Mem-α，一个通过交互与反馈训练智能体有效管理复杂记忆系统的强化学习框架。我们还构建了一个专门训练数据集，涵盖多样化的多轮交互模式，并配有综合性评估问题，以教授有效的记忆管理策略。训练过程中，智能体处理顺序信息块，学习提取并存储相关内容，随后更新记忆系统。奖励信号来源于对完整交互历史的下游问答准确率，直接优化记忆构建质量。为展示训练框架的有效性，我们设计了一种包含核心（core）、情景（episodic）和语义（semantic）组件的记忆架构，并配备多种记忆操作工具。实验评估表明，Mem-α相较于现有记忆增强型智能体基线取得了显著提升。尽管训练实例的最大长度仅为30k tokens，我们的智能体在超过400k tokens的序列上展现出卓越的泛化能力，达到训练长度的13倍以上，凸显了Mem-α的鲁棒性。",
+    "tldr_zh": "提出Mem-α强化学习框架，以下游问答准确率为奖励信号训练LLM智能体自主管理多组件记忆系统，在30k训练长度下泛化至400k+ tokens。",
+    "why_zh": "适合关注LLM智能体长期记忆管理与强化学习结合的研究者；其以问答准确率为奖励直接优化记忆构建的训练范式及多组件记忆架构设计具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2509.25911",
+    "pdf_url": "https://arxiv.org/pdf/2509.25911",
+    "github_repo": "wangyu-ustc/Mem-alpha",
+    "github_stars": 229,
+    "hf_repo": null,
+    "hf_likes": 15,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=nrEgSiZ3vW",
+    "openreview_average": null,
+    "citation_count": 186,
+    "citations_per_year": 151.6,
+    "recent_citations": 186,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 4,
+      "2026": 182
+    },
+    "momentum": null,
+    "importance_score": 4.76,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.36,
+      "github_star": 4.7,
+      "huggingface_downloads": 1.62,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 4.77
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.23675",
+    "arxiv_id": "2512.23675",
+    "doi": "10.48550/arXiv.2512.23675",
+    "title": "End-to-End Test-Time Training for Long Context",
+    "authors": [
+      "Arnuv Tandon",
+      "Karan Dalal",
+      "Xinhao Li",
+      "Daniel Koceja",
+      "Marcel Rød",
+      "Sam Buchanan",
+      "Xiaolong Wang",
+      "Jure Leskovec",
+      "Sanmi Koyejo",
+      "Tatsunori Hashimoto",
+      "Carlos Guestrin",
+      "Jed McCaleb"
+    ],
+    "affiliations": [
+      "Astera Institute",
+      "Stanford University",
+      "University of California, Berkeley",
+      "University of California San Diego"
+    ],
+    "published": "2025-12-29",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "We formulate long-context language modeling as a problem in continual learning rather than architecture design. Under this formulation, we only use a standard architecture -- a Transformer with sliding-window attention. However, our model continues learning at test time via next-token prediction on the given context, compressing the context it reads into its weights. In addition, we improve the model's initialization for learning at test time via meta-learning at training time. Overall, our method, a form of Test-Time Training (TTT), is End-to-End (E2E) both at test time (via next-token prediction) and training time (via meta-learning), in contrast to previous forms. We conduct extensive experiments with a focus on scaling properties. In particular, for 3B models trained with 164B tokens, our method (TTT-E2E) scales with context length in the same way as Transformer with full attention, while others, such as Mamba 2 and Gated DeltaNet, do not. However, similar to RNNs, TTT-E2E has constant inference latency regardless of context length, making it 2.7 times faster than full attention for 128K context. Our code is publicly available.",
+    "abstract_zh": "我们将长上下文语言建模视为持续学习问题而非架构设计问题。在该框架下，我们仅使用标准架构——带有滑动窗口注意力的Transformer。然而，我们的模型在测试时通过对给定上下文进行下一词预测来持续学习，将其读取的上下文压缩到权重中。此外，我们通过在训练时进行元学习来改善模型在测试时学习的初始化。总体而言，我们的方法是一种测试时训练（Test-Time Training, TTT）的形式，在测试时（通过下一词预测）和训练时（通过元学习）均为端到端（End-to-End, E2E），这与先前的形式形成对比。我们进行了大量实验，重点关注扩展性。具体而言，对于使用164B token训练的3B模型，我们的方法（TTT-E2E）在上下文长度上的扩展方式与全注意力Transformer相同，而Mamba 2和Gated DeltaNet等其他方法则不具备这一特性。然而，与RNN类似，TTT-E2E的推理延迟不随上下文长度变化而保持恒定，在128K上下文下比全注意力快2.7倍。我们的代码已公开发布。",
+    "tldr_zh": "提出端到端测试时训练（TTT-E2E），将长上下文建模视为持续学习，以滑动窗口Transformer实现与全注意力同等的上下文扩展性，同时保持恒定推理延迟。",
+    "why_zh": "适合关注长上下文效率与架构扩展性的研究者；其将上下文压缩为权重更新的思路及元学习初始化策略，可为高效长序列建模提供新视角。",
+    "abs_url": "https://arxiv.org/abs/2512.23675",
+    "pdf_url": "https://arxiv.org/pdf/2512.23675",
+    "github_repo": "test-time-training/e2e",
+    "github_stars": 722,
+    "hf_repo": null,
+    "hf_likes": 24,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=b1IBlEzRDq",
+    "openreview_average": null,
+    "citation_count": 113,
+    "citations_per_year": 115.3,
+    "recent_citations": 112,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2026": 112
+    },
+    "momentum": null,
+    "importance_score": 4.75,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.95,
+      "github_star": 5.69,
+      "huggingface_downloads": 1.88,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 4.31
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.15902",
+    "arxiv_id": "2602.15902",
+    "doi": "10.48550/arXiv.2602.15902",
+    "title": "Doc-to-LoRA: Learning to Instantly Internalize Contexts",
+    "authors": [
+      "Rujikorn Charakorn",
+      "Edoardo Cetin",
+      "Shinnosuke Uesaka",
+      "Robert Tjarko Lange"
+    ],
+    "affiliations": [
+      "Sakana AI (Japan)",
+      "Minerva University"
+    ],
+    "published": "2026-02-13",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "Long input sequences are central to in-context learning, document understanding, and multi-step reasoning of Large Language Models (LLMs). However, the quadratic attention cost of Transformers makes inference memory-intensive and slow. While context distillation (CD) can transfer information into model parameters, per-prompt distillation is impractical due to training costs and latency. To address these limitations, we propose Doc-to-LoRA (D2L), a lightweight hypernetwork that meta-learns to perform approximate CD within a single forward pass. Given an unseen prompt, D2L generates a LoRA adapter for a target LLM, enabling subsequent queries to be answered without re-consuming the original context, reducing latency and KV-cache memory consumption during inference of the target LLM. On a long-context needle-in-a-haystack task, D2L successfully learns to map contexts into adapters that store the needle information, achieving near-perfect zero-shot accuracy at sequence lengths exceeding the target LLM's native context window by more than 4x. On real-world QA datasets with limited compute, D2L outperforms standard CD while significantly reducing peak memory consumption and update latency. We envision that D2L can facilitate rapid adaptation of LLMs, opening up the possibility of frequent knowledge updates and personalized chat behavior.",
+    "abstract_zh": "长输入序列对于大语言模型（LLMs）的上下文学习、文档理解和多步推理至关重要。然而，Transformer 的二次注意力成本使推理内存密集且缓慢。虽然上下文蒸馏（CD）可以将信息迁移到模型参数中，但逐提示蒸馏由于训练成本和延迟而不切实际。为解决这些限制，我们提出 Doc-to-LoRA（D2L），一种轻量级超网络，通过元学习在单次前向传播中执行近似 CD。给定一个未见过的提示，D2L 为目标 LLM 生成一个 LoRA 适配器，使后续查询无需重新消耗原始上下文即可得到回答，从而降低目标 LLM 推理期间的延迟和 KV-cache 内存消耗。在长上下文大海捞针任务上，D2L 成功学会将上下文映射为存储针信息的适配器，在序列长度超过目标 LLM 原生上下文窗口 4 倍以上时实现近乎完美的零样本准确率。在计算受限的真实世界 QA 数据集上，D2L 优于标准 CD，同时显著降低峰值内存消耗和更新延迟。我们设想 D2L 可以促进 LLM 的快速适应，开启频繁知识更新和个性化聊天行为的可能性。",
+    "tldr_zh": "提出轻量级超网络 Doc-to-LoRA，单次前向将未见上下文映射为 LoRA 适配器，免重读上下文并降低延迟与 KV-cache 内存。",
+    "why_zh": "适合关注长上下文推理、上下文蒸馏与参数高效适配的研究者阅读；其元学习生成 LoRA 的思路可借鉴于降低重复上下文开销，并展示了超长上下文与真实 QA 上的效果。",
+    "abs_url": "https://arxiv.org/abs/2602.15902",
+    "pdf_url": "https://arxiv.org/pdf/2602.15902",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "olzhasAl/adilet-legal-qa-kz",
+    "hf_likes": 5,
+    "hf_downloads": 55,
+    "openreview_url": "https://openreview.net/forum?id=iW1oBBO72S",
+    "openreview_average": null,
+    "citation_count": 103,
+    "citations_per_year": 120.6,
+    "recent_citations": 103,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2026": 103
+    },
+    "momentum": null,
+    "importance_score": 4.52,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.87,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.35,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 4.23
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.12790",
+    "arxiv_id": "2508.12790",
+    "doi": "10.48550/arXiv.2508.12790",
+    "title": "Reinforcement Learning with Rubric Anchors",
+    "authors": [
+      "Zenan Huang",
+      "Yihong Zhuang",
+      "Guoshan Lu",
+      "Zeyu Qin",
+      "Haokai Xu",
+      "Tianyu Zhao",
+      "Ru Peng",
+      "Jiaqi Hu",
+      "Zhanming Shen",
+      "Xiaomeng Hu",
+      "Xijun Gu",
+      "Peiyi Tu"
+    ],
+    "affiliations": [
+      "Ant Group (China)",
+      "Zhejiang University"
+    ],
+    "published": "2025-08-18",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "Reinforcement Learning from Verifiable Rewards (RLVR) has emerged as a powerful paradigm for enhancing Large Language Models (LLMs), exemplified by the success of OpenAI's o-series. In RLVR, rewards are derived from verifiable signals-such as passing unit tests in code generation or matching correct answers in mathematical reasoning. While effective, this requirement largely confines RLVR to domains with automatically checkable outcomes. To overcome this, we extend the RLVR paradigm to open-ended tasks by integrating rubric-based rewards, where carefully designed rubrics serve as structured, model-interpretable criteria for automatic scoring of subjective outputs. We construct, to our knowledge, the largest rubric reward system to date, with over 10,000 rubrics from humans, LLMs, or a hybrid human-LLM collaboration. Implementing rubric-based RL is challenging; we tackle these issues with a clear framework and present an open-sourced Qwen-30B-A3B model with notable gains: 1) With only 5K+ samples, our system improves by +5.2% on open-ended benchmarks (especially humanities), outperforming a 671B DeepSeek-V3 model by +2.4%, while preserving general and reasoning abilities. 2) Our method provides fine-grained stylistic control, using rubrics as anchors to mitigate the \"AI-like\" tone and produce more human-like, expressive responses. We share key lessons in rubric construction, data selection, and training, and discuss limitations and future releases.",
+    "abstract_zh": "基于可验证奖励的强化学习（RLVR）已成为增强大语言模型（LLMs）的强大范式，OpenAI o系列的成功即为例证。在RLVR中，奖励来自可验证信号——例如代码生成中通过单元测试，或数学推理中匹配正确答案。尽管有效，这一要求在很大程度上将RLVR局限于具有可自动检查结果的领域。为克服这一点，我们通过整合基于评分细则（rubric）的奖励，将RLVR范式扩展到开放式任务，其中精心设计的评分细则作为结构化、模型可解释的标准，用于对主观输出进行自动评分。据我们所知，我们构建了迄今最大的评分细则奖励系统，包含超过10,000条来自人类、LLM或人机混合协作的评分细则。实施基于评分细则的强化学习具有挑战性；我们通过清晰的框架解决这些问题，并发布一个开源的Qwen-30B-A3B模型，取得显著收益：1）仅使用5K+样本，我们的系统在开放式基准（尤其是人文学科）上提升+5.2%，比671B DeepSeek-V3模型高+2.4%，同时保持通用和推理能力。2）我们的方法提供细粒度的风格控制，使用评分细则作为锚点来缓解“AI式”语气，并产生更像人类、更具表现力的回答。我们分享评分细则构建、数据选择和训练方面的关键经验，并讨论局限性与未来发布。",
+    "tldr_zh": "提出基于评分细则锚点的强化学习框架，将RLVR扩展至开放式任务，构建超万条评分细则系统并开源Qwen-30B-A3B模型。",
+    "why_zh": "适合关注RLVR、开放式任务奖励建模与LLM风格控制的读者；可借鉴其评分细则构建、数据选择与训练框架，并了解开源模型在开放式基准上的收益与局限。",
+    "abs_url": "https://arxiv.org/abs/2508.12790",
+    "pdf_url": "https://arxiv.org/pdf/2508.12790",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "inclusionAI/Rubicon-Preview",
+    "hf_likes": 15,
+    "hf_downloads": 2192,
+    "openreview_url": "https://openreview.net/forum?id=rqzljqvr1L",
+    "openreview_average": null,
+    "citation_count": 170,
+    "citations_per_year": 126.5,
+    "recent_citations": 170,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2025": 13,
+      "2026": 157
+    },
+    "momentum": null,
+    "importance_score": 4.32,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.29,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.49,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 4.69
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.23516",
+    "arxiv_id": "2603.23516",
+    "doi": "10.48550/arXiv.2603.23516",
+    "title": "MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens",
+    "authors": [
+      "Yu Chen",
+      "Runkai Chen",
+      "Sheng Yi",
+      "Xinda Zhao",
+      "Xiaohong Li",
+      "Jianjin Zhang",
+      "Jun Sun",
+      "Chuanrui Hu",
+      "Yunyun Han",
+      "Lidong Bing",
+      "Yafeng Deng",
+      "Tianqiao Chen"
+    ],
+    "affiliations": [
+      "Peking University"
+    ],
+    "published": "2026-03-06",
+    "venue": "",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "abstract": "Long-term memory is a cornerstone of human intelligence. Enabling AI to process lifetime-scale information remains a long-standing pursuit in the field. Due to the constraints of full-attention architectures, the effective context length of large language models (LLMs) is typically limited to 1M tokens. Existing approaches, such as hybrid linear attention, fixed-size memory states (e.g., RNNs), and external storage methods like RAG or agent systems, attempt to extend this limit. However, they often suffer from severe precision degradation and rapidly increasing latency as context length grows, an inability to dynamically modify memory content, or a lack of end-to-end optimization. These bottlenecks impede complex scenarios like large-corpus summarization, Digital Twins, and long-history agent reasoning, while limiting memory capacity and slowing inference. We present Memory Sparse Attention (MSA), an end-to-end trainable, efficient, and massively scalable memory model framework. Through core innovations including scalable sparse attention and document-wise RoPE, MSA achieves linear complexity in both training and inference while maintaining exceptional stability, exhibiting less than 9% degradation when scaling from 16K to 100M tokens. Furthermore, KV cache compression, combined with Memory Parallel, enables 100M-token inference on 2xA800 GPUs. We also propose Memory Interleaving to facilitate complex multi-hop reasoning across scattered memory segments. MSA significantly surpasses frontier LLMs, state-of-the-art RAG systems, and leading memory agents in long-context benchmarks. These results demonstrate that by decoupling memory capacity from reasoning, MSA provides a scalable foundation to endow general-purpose models with intrinsic, lifetime-scale memory.",
+    "abstract_zh": "长期记忆是人类智能的基石。使AI能够处理终身尺度的信息一直是该领域的长期追求。由于全注意力架构的限制，大语言模型（LLM）的有效上下文长度通常被限制在100万token以内。现有方法，如混合线性注意力、固定大小的记忆状态（如RNN）以及RAG或智能体系统等外部存储方法，试图突破这一限制。然而，它们往往面临严重的精度退化、随上下文长度增长而急剧增加的延迟、无法动态修改记忆内容或缺乏端到端优化等问题。这些瓶颈阻碍了大规模语料摘要、数字孪生和长历史智能体推理等复杂场景的应用，同时限制了记忆容量并拖慢了推理速度。我们提出记忆稀疏注意力（Memory Sparse Attention, MSA），一种端到端可训练、高效且可大规模扩展的记忆模型框架。通过可扩展稀疏注意力和文档级RoPE等核心创新，MSA在训练和推理中均实现线性复杂度，同时保持卓越的稳定性，从16K扩展到1亿token时性能退化不超过9%。此外，KV缓存压缩结合Memory Parallel使得在2块A800 GPU上即可实现1亿token的推理。我们还提出Memory Interleaving以促进跨分散记忆片段的复杂多跳推理。MSA在长上下文基准测试中显著超越前沿LLM、最先进的RAG系统和领先的记忆智能体。这些结果表明，通过将记忆容量与推理能力解耦，MSA为赋予通用模型内在的终身尺度记忆提供了可扩展的基础。",
+    "tldr_zh": "提出MSA框架，通过可扩展稀疏注意力与文档级RoPE实现线性复杂度，将端到端记忆模型扩展至1亿token且性能退化低于9%。",
+    "why_zh": "适合关注长上下文建模、记忆架构设计与高效推理的研究者；其稀疏注意力、KV缓存压缩与Memory Parallel策略可为突破百万token上下文瓶颈提供可借鉴的算法与工程思路。",
+    "abs_url": "https://arxiv.org/abs/2603.23516",
+    "pdf_url": "https://arxiv.org/pdf/2603.23516",
+    "github_repo": "EverMind-AI/MSA",
+    "github_stars": 3515,
+    "hf_repo": "EverMind-AI/MSA-4B",
+    "hf_likes": 53,
+    "hf_downloads": 169,
+    "openreview_url": "https://openreview.net/forum?id=pfRc4xNq1u",
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 13.8,
+    "recent_citations": 11,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.28,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 7.06,
+      "huggingface_downloads": 3.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.03315",
+    "arxiv_id": "2602.03315",
+    "doi": "10.48550/arXiv.2602.03315",
+    "title": "Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity",
+    "authors": [
+      "Menglin Xia",
+      "Xuchao Zhang",
+      "Shantanu Dixit",
+      "Paramaguru Harimurugan",
+      "Rujia Wang",
+      "Victor Ruhle",
+      "Robert Sim",
+      "Chetan Bansal",
+      "Saravan Rajmohan"
+    ],
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "published": "2026-02-03",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Agent memory systems must accommodate continuously growing information while supporting efficient, context-aware retrieval for downstream tasks. Abstraction is essential for scaling agent memory, yet it often comes at the cost of specificity, obscuring the fine-grained details required for effective reasoning. We introduce Memora, a harmonic memory representation that structurally balances abstraction and specificity. Memora organizes information via its primary abstractions that index concrete memory values and consolidate related updates into unified memory entries, while cue anchors expand retrieval access across diverse aspects of the memory and connect related memories. Building on this structure, we employ a retrieval policy that actively exploits these memory connections to retrieve relevant information beyond direct semantic similarity. Theoretically, we show that standard Retrieval-Augmented Generation (RAG) and Knowledge Graph (KG)-based memory systems emerge as special cases of our framework. Empirically, Memora establishes a new state-of-the-art on the LoCoMo and LongMemEval benchmarks, demonstrating better retrieval relevance and reasoning effectiveness as memory scales.",
+    "abstract_zh": "智能体记忆系统需要在持续增长的信息中支持高效、上下文感知的检索以服务于下游任务。抽象对于扩展智能体记忆至关重要，但往往以牺牲具体性为代价，遮蔽了有效推理所需要的细粒度细节。我们提出 Memora，一种在抽象与具体性之间实现结构性平衡的调和记忆表示。Memora 通过其主抽象层组织信息，该层索引具体的记忆值并将相关更新整合为统一的记忆条目；同时，线索锚点（cue anchors）扩展了记忆各维度的检索访问路径，并连接相关记忆。基于该结构，我们采用一种检索策略，主动利用这些记忆连接来检索超越直接语义相似性的相关信息。理论上，我们证明标准检索增强生成（RAG）和基于知识图谱（KG）的记忆系统均可作为本框架的特例。实验上，Memora 在 LoCoMo 和 LongMemEval 基准上取得了新的最优性能，表明随着记忆规模的增长，其检索相关性和推理有效性均更优。",
+    "tldr_zh": "提出 Memora 调和记忆表示，通过主抽象与线索锚点结构平衡抽象与具体性，在 LoCoMo 和 LongMemEval 上取得 SOTA。",
+    "why_zh": "适合关注智能体记忆架构与检索策略的研究者；其将 RAG 和 KG 统一为特例的理论视角及超越语义相似性的检索机制具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2602.03315",
+    "pdf_url": "https://arxiv.org/pdf/2602.03315",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=zSrvkj0ers",
+    "openreview_average": null,
+    "citation_count": 25,
+    "citations_per_year": 28.4,
+    "recent_citations": 25,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 25
+    },
+    "momentum": null,
+    "importance_score": 3.85,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 2.97
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.09079",
+    "arxiv_id": "2606.09079",
+    "doi": "10.48550/arXiv.2606.09079",
+    "title": "FlashMemory-DeepSeek-V4: Lightning Index Ultra-Long Context via Lookahead Sparse Attention",
+    "authors": [
+      "Yan Wang",
+      "Qifan Zhang",
+      "Jiachen Yu",
+      "Tian Liang",
+      "Dongyang Ma",
+      "Xiang Hu",
+      "Zibo Lin",
+      "Chunyang Li",
+      "Zhichao Wang",
+      "Miao Peng",
+      "Nuo Chen",
+      "Jia Li"
+    ],
+    "affiliations": [
+      "Tencent (China)",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Tsinghua University"
+    ],
+    "published": "2026-06-08",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Conventional LLMs keep the full KV cache loaded during decoding, causing a severe GPU memory bottleneck for ultra-long context serving. In this report, we propose \\textbf{Lookahead Sparse Attention (LSA)}, a novel inference paradigm powered by a Neural Memory Indexer built upon the DeepSeek-V4 architecture. Rather than passively attending to all historical tokens, LSA proactively predicts future context demands and preserves only the query-critical KV chunks in the GPU memory. Crucially, we instantiate this architecture via a \\textbf{backbone-free decoupled training} strategy. By formulating the indexer as a standard dual-encoder architecture, we train it independently using standard retrieval training frameworks without ever loading the massive backbone model into GPU memory. We demonstrate that this ``less is more'' paradigm significantly maximizes serving efficiency while acting as an effective attention denoiser in tasks that rely on long-term global memory. Across primary long-context evaluation suites (e.g., LongBench-v2, LongMemEval, and RULER), \\texttt{FM-DS-V4} compresses the average physical KV cache footprint down to merely 13.5\\% of the full-context baseline, while consistently preserving or slightly elevating downstream accuracy (+0.6\\% absolute margin on average). At 1M context, per-decode-token compute drops to 0.30$\\times$ of the baseline and GPU KV cache shrinks by 90\\% (3.73$\\to$0.37 GB), translating into \\textbf{2.8$\\times$ aggregate throughput and 2.7$\\times$ concurrency gains} in PD-disaggregated serving on 8$\\times$H20 GPUs.",
+    "abstract_zh": "传统LLM在解码期间保持完整KV缓存加载，给超长上下文服务带来严重的GPU内存瓶颈。本报告提出前瞻稀疏注意力（Lookahead Sparse Attention, LSA），一种由基于DeepSeek-V4架构构建的神经记忆索引器（Neural Memory Indexer）驱动的新型推理范式。LSA不被动关注所有历史token，而是主动预测未来上下文需求，并仅在GPU内存中保留对查询关键的KV块。关键的是，我们通过无骨干解耦训练策略实例化该架构。通过将索引器表述为标准双编码器架构，我们使用标准检索训练框架独立训练它，而无需将庞大的骨干模型加载到GPU内存中。我们证明，这种“少即是多”范式显著最大化服务效率，同时在依赖长期全局记忆的任务中充当有效的注意力去噪器。在主要长上下文评估套件（如LongBench-v2、LongMemEval和RULER）上，FM-DS-V4将平均物理KV缓存占用压缩至全上下文基线的仅13.5%，同时持续保持或略微提升下游准确率（平均绝对提升+0.6%）。在1M上下文下，每个解码token的计算量降至基线的0.30倍，GPU KV缓存缩小90%（3.73→0.37 GB），在8×H20 GPU上的PD分离式服务中转化为2.8倍总吞吐量和2.7倍并发增益。",
+    "tldr_zh": "提出LSA与无骨干解耦训练，仅保留查询关键KV块，将长上下文KV缓存压至13.5%并提升服务吞吐。",
+    "why_zh": "适合关注长上下文推理、KV缓存压缩与检索式索引训练的研究者阅读；可借鉴其前瞻稀疏注意力、无骨干解耦训练及PD分离服务评测思路。",
+    "abs_url": "https://arxiv.org/abs/2606.09079",
+    "pdf_url": "https://arxiv.org/pdf/2606.09079",
+    "github_repo": "libertywing/FlashMemory-Deepseek-V4",
+    "github_stars": 112,
+    "hf_repo": "libertywing/FlashMemory-Deepseek-V4",
+    "hf_likes": 67,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 14.8,
+    "recent_citations": 8,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.69,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 4.09,
+      "huggingface_downloads": 2.46,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.73,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.26300",
+    "arxiv_id": "2606.26300",
+    "doi": "10.48550/arXiv.2606.26300",
+    "title": "The Verification Horizon: No Silver Bullet for Coding Agent Rewards",
+    "authors": [
+      "Binghai Wang",
+      "Chenlong Zhang",
+      "Dayiheng Liu",
+      "Jiajun Zhang",
+      "Jiawei Chen",
+      "Mingze Li",
+      "Mouxiang Chen",
+      "Rongyao Fang",
+      "Siyuan Zhang",
+      "Xuwu Wang",
+      "Yuheng Jing",
+      "Zeyao Ma"
+    ],
+    "affiliations": [],
+    "published": "2026-06-24",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "A classical intuition holds that verifying a solution is easier than producing one. For today's coding agents, this intuition is being inverted: as foundation models develop stronger reasoning capabilities and engineering harnesses grow more sophisticated, generating complex candidate solutions is no longer difficult -- reliably verifying them has become the harder problem. Every verifier we can build is only a proxy for human intent, never the intent itself. This makes verification subject to a twofold difficulty: first, intent is underspecified by nature, making it inherently hard to faithfully check whether it has been fulfilled; second, during model training, optimization widens the gap between proxy and intent -- manifesting as reward hacking or signal saturation. To address this, we characterize the quality of verification signals along three dimensions -- scalability, faithfulness, and robustness -- and argue that achieving all three simultaneously is the central challenge. We further study four reward constructions: a test verifier for general coding tasks, a rubric verifier for frontend tasks, the user as verifier for real-world agent tasks, and an automated agent verifier for long-horizon tasks. Across different task types and policy capability levels, we conduct in-depth analysis and experiments on the core challenges of reward design and how to more effectively leverage reward signals. Experiments show that targeted verification design can effectively suppress reward hacking, improve task completion quality, and achieve significant gains across multiple internal and public benchmarks. These experiences collectively point to a core observation: no fixed reward function can remain effective as policy capability continues to grow; and verification must co-evolve with the generator.",
+    "abstract_zh": "经典直觉认为验证一个解比生成一个解更容易。然而对于当今的编码智能体而言，这一直觉正在被颠覆：随着基础模型推理能力的增强和工程框架的日趋成熟，生成复杂候选方案已不再困难——可靠地验证它们反而成为更难的问题。我们所能构建的每一个验证器都只是人类意图的代理，而非意图本身。这使得验证面临双重困难：其一，意图在本质上是不完全指定的，因此天然难以忠实地检验其是否被满足；其二，在模型训练过程中，优化会拉大代理与意图之间的差距——表现为奖励黑客（reward hacking）或信号饱和。为应对这一挑战，我们从可扩展性（scalability）、忠实性（faithfulness）和鲁棒性（robustness）三个维度刻画验证信号的质量，并论证同时实现三者是核心挑战。我们进一步研究了四种奖励构造方式：面向通用编码任务的测试验证器、面向前端任务的评分标准验证器、面向真实世界智能体任务的用户即验证器、以及面向长程任务的自动化智能体验证器。在不同任务类型和策略能力水平下，我们对奖励设计的核心挑战及如何更有效地利用奖励信号进行了深入分析与实验。实验表明，有针对性的验证设计能够有效抑制奖励黑客、提升任务完成质量，并在多个内部及公开基准上取得显著增益。这些经验共同指向一个核心观察：随着策略能力的持续增长，不存在任何固定的奖励函数能始终保持有效；验证必须与生成器共同演化。",
+    "tldr_zh": "提出验证信号的可扩展性、忠实性、鲁棒性三维框架，通过四种奖励构造实验证明验证须与生成器共同演化，无万能奖励函数。",
+    "why_zh": "适合关注编码智能体奖励设计与RLVR的研究者；可借鉴其三维验证质量框架及四种奖励构造的对比实验设计，理解奖励黑客成因与缓解策略。",
+    "abs_url": "https://arxiv.org/abs/2606.26300",
+    "pdf_url": "https://arxiv.org/pdf/2606.26300",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 53,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=6sLgJDh75y",
+    "openreview_average": null,
+    "citation_count": 38,
+    "citations_per_year": 76.0,
+    "recent_citations": 38,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 38
+    },
+    "momentum": null,
+    "importance_score": 3.58,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.05,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.33,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 3.34
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2609.22978",
+    "arxiv_id": "2609.22978",
+    "doi": "10.48550/arXiv.2609.22978",
+    "title": "DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale",
+    "authors": [
+      "Jialiang Huang",
+      "Hongxuan Tang",
+      "Jingchang Chen",
+      "Yuxuan Liu",
+      "Yixiao Chen",
+      "Yuan Cheng",
+      "Yi Tao",
+      "Jingli Zhou",
+      "Yupeng Chen",
+      "Haoyu Chen",
+      "Jiarui Wang",
+      "Shengkai Lin"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2026-09-19",
+    "venue": "",
+    "categories": [
+      "cs.DC"
+    ],
+    "abstract": "Large-scale agentic training and evaluation with large language models (LLMs) rely on isolated, stateful execution environments in which models inspect repositories, invoke tools, execute commands, and interact with task-specific services. These workloads create sandboxes in large bursts, span heterogeneous functionality and isolation requirements, retain state across long interactions, and draw from large image corpora with limited reuse. Supporting them therefore requires an elastic execution platform rather than a single sandbox runtime. This report presents DeepSeek Elastic Compute (DSec), a production sandbox platform that exposes FnCall, container, microVM, and full-VM sandbox backends through a unified SDK. DSec coordinates placement and lifecycle management across the cluster, composes environments from independently versioned layers, combines memory sharing, reclamation, and CPU scheduling for high-density execution, and loads image data on demand from Fire-Flyer File System (3FS), a cluster-wide distributed filesystem. DSec is co-designed with the reinforcement learning (RL) framework, decouples stateful rollout execution from preemptible GPU training, coordinates sandbox lifecycle with training to preserve rollout state while reclaiming idle resources, and mitigates agent misbehavior such as reward hacking. A single production-scale unit of DSec spans around 160 nodes, serving about 3 million sandboxes per day; in production, it supports over 380,000 concurrent sandboxes and sustains over 5,000 sandbox creations per second. Our evaluation and deployment experience show that these mechanisms reduce environment setup and image-distribution overhead, improve memory efficiency, and preserve latency-sensitive performance under high-density overcommit.",
+    "abstract_zh": "大规模智能体（agentic）训练与评估依赖隔离的、有状态的执行环境，模型在其中检查代码仓库、调用工具、执行命令并与任务特定服务交互。这些工作负载以突发方式创建沙箱，涵盖异构的功能与隔离需求，在长交互中保留状态，并从大规模镜像库中按需加载且复用率有限。因此，支撑这些负载需要弹性执行平台而非单一沙箱运行时。本报告介绍 DeepSeek Elastic Compute（DSec），一个生产级沙箱平台，通过统一 SDK 暴露 FnCall、容器、microVM 和全 VM 四种沙箱后端。DSec 在集群层面协调放置与生命周期管理，由独立版本化的层组合构建环境，结合内存共享、回收与 CPU 调度实现高密度执行，并从集群级分布式文件系统 Fire-Flyer File System（3FS）按需加载镜像数据。DSec 与强化学习（RL）框架协同设计，将有状态的 rollout 执行与可抢占的 GPU 训练解耦，协调沙箱生命周期与训练以在回收空闲资源的同时保留 rollout 状态，并缓解智能体不当行为（如 reward hacking）。DSec 的单个生产规模单元覆盖约 160 个节点，每天服务约 300 万个沙箱；在生产环境中，支持超过 380,000 个并发沙箱并维持每秒超过 5,000 次沙箱创建。评估与部署经验表明，这些机制降低了环境搭建与镜像分发开销，提升了内存效率，并在高密度超配下保持了延迟敏感的性能。",
+    "tldr_zh": "DSec 提出面向大规模智能体 RL 训练的弹性沙箱平台，统一多后端并与 RL 框架协同设计，支撑 38 万并发沙箱及每秒 5000+ 创建。",
+    "why_zh": "适合关注大规模 RL 训练基础设施、沙箱调度与资源超配的研究者；其多后端统一抽象、与训练框架协同的生命周期管理及高密度内存优化方案具有工程参考价值。",
+    "abs_url": "https://arxiv.org/abs/2609.22978",
+    "pdf_url": "https://arxiv.org/pdf/2609.22978",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "stratabox/terminal-bench-erofs",
+    "hf_likes": 5,
+    "hf_downloads": 577,
+    "openreview_url": "https://openreview.net/forum?id=YTBXt09Uva",
+    "openreview_average": null,
+    "citation_count": 24,
+    "citations_per_year": 48.0,
+    "recent_citations": 24,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2026": 24
+    },
+    "momentum": null,
+    "importance_score": 3.57,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.68,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.71,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.76,
+      "velocity": 2.93
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.12369",
+    "arxiv_id": "2610.12369",
+    "doi": "10.48550/arXiv.2610.12369",
+    "title": "Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement",
+    "authors": [
+      "Kairui Hu",
+      "Siyuan Hu",
+      "Fangzhou Hong",
+      "Zhaoxi Chen",
+      "Ziwei Liu"
+    ],
+    "affiliations": [
+      "Nanyang Technological University"
+    ],
+    "published": "2026-10-08",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Most robot policies keep a model in the control loop: a VLA maps observations to actions, and an Agent Harness, such as Agent-as-Policy or Harness VLA queries a VLM for decision making at run time. We propose a different view: the embodied world is an Embodied Turing Machine, whose tape is the robot and environment state and rules are the policy. If this state can be represented accurately, the decision making can be written entirely in code. We therefore propose Code-Only-as-Policy (COAP): code measures and tracks the robot, environment, and task state from camera images and proprioception, and makes every decision from it. The same code applies across episodes, and different tasks share one library without a VLM or VLA in the loop. Compared with VLAs and Agent Harnesses, we analyze three advantages of COAP: (i) Explicit State: the state can be stored in code; (ii) Execution: code makes decision making controllable, recovers from failures flexibly, and runs fast and cheaply online; (iii) Extensibility: new tasks reuse, inherit, or extend the shared library, so capabilities can accumulate over tasks. These advantages make COAP a suitable medium for recursive self-improvement (RSI): coding agents develop the library in a closed loop, and each change is explicit and controllable. On RoboDojo's 42 bimanual tasks, the resulting library reaches a success rate of 70.24% without a model at test time. The upper bound of COAP lies in how accurately the state is represented for decision making and how robust the code logic is. We thus propose COAP as a new paradigm for embodied tasks; since it applies across episodes, it can also serve as an efficient data engine for VLAs and Agent Harnesses.",
+    "abstract_zh": "大多数机器人策略将模型保留在控制回路中：VLA将观测映射为动作，Agent Harness（如Agent-as-Policy或Harness VLA）在运行时查询VLM进行决策。我们提出一种不同的视角：具身世界是一台具身图灵机（Embodied Turing Machine），其磁带是机器人与环境状态，规则是策略。若该状态能被准确表示，则决策可完全以代码形式编写。因此，我们提出纯代码即策略（Code-Only-as-Policy, COAP）：代码从相机图像和本体感知中测量并跟踪机器人、环境和任务状态，并据此做出所有决策。同一代码跨回合适用，不同任务共享一个代码库，无需在回路中使用VLM或VLA。与VLA和Agent Harness相比，我们分析了COAP的三项优势：(i) 显式状态：状态可存储在代码中；(ii) 执行：代码使决策可控、能灵活从失败中恢复、且在线运行快速廉价；(iii) 可扩展性：新任务可复用、继承或扩展共享代码库，使能力随任务积累。这些优势使COAP成为递归自我改进（RSI）的合适载体：编码智能体在闭环中开发代码库，每次变更都是显式且可控的。在RoboDojo的42个双臂任务上，所得代码库在测试时无需任何模型即达到70.24%的成功率。COAP的上限取决于状态表示的准确性以及代码逻辑的鲁棒性。因此，我们提出COAP作为具身任务的新范式；由于其跨回合适用，它也可作为VLA和Agent Harness的高效数据引擎。",
+    "tldr_zh": "提出COAP范式，将具身决策完全编码为状态化代码，在RoboDojo 42个双臂任务上无需模型即达70.24%成功率，并支持递归自我改进。",
+    "why_zh": "适合关注具身智能、机器人策略与代码生成交叉方向的研究者；其显式状态建模与闭环自我改进机制可为VLA数据引擎及跨任务能力积累提供新思路。",
+    "abs_url": "https://arxiv.org/abs/2610.12369",
+    "pdf_url": "https://arxiv.org/pdf/2610.12369",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 24,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 37,
+    "citations_per_year": 74.0,
+    "recent_citations": 37,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2026": 37
+    },
+    "momentum": null,
+    "importance_score": 3.53,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.03,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.88,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 3.32
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.15184",
+    "arxiv_id": "2605.15184",
+    "doi": "10.48550/arXiv.2605.15184",
+    "title": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search",
+    "authors": [
+      "Sahil Sen",
+      "Akhil Kasturi",
+      "Elias Lumer",
+      "Anmol Gulati",
+      "Vamse Kumar Subbiah"
+    ],
+    "affiliations": [
+      "PricewaterhouseCoopers (United States)"
+    ],
+    "published": "2026-05-14",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Recent advances in Large Language Model (LLM) agents have enabled complex agentic workflows where models autonomously retrieve information, call tools, and reason over large corpora to complete tasks on behalf of users. Despite the growing adoption of retrieval-augmented generation (RAG) in agentic search systems, existing literature lacks a systematic comparison of how retrieval strategy choice interacts with agent architecture and tool-calling paradigm. Important practical dimensions, including how tool outputs are presented to the model and how performance changes when searches must cope with more irrelevant surrounding text, remain under-explored in agent loops. This paper reports an empirical study organized into two experiments. Experiment 1 compares grep and vector retrieval on a 116-question sample from LongMemEval, using a custom agent harness (Chronos) and provider-native CLI harnesses (Claude Code, Codex, and Gemini CLI), for both inline tool results and file-based tool results that the model reads separately. Experiment 2 compares grep-only and vector-only retrieval while progressively mixing in additional unrelated conversation history, so that each query is embedded in more distracting material alongside the passages that matter. Across Chronos and the provider CLIs, grep generally yields higher accuracy than vector retrieval in our comparisons in experiment 1; at the same time, overall scores still depend strongly on which harness and tool-calling style is used, even when the underlying conversation data are the same.",
+    "abstract_zh": "大语言模型（LLM）智能体的最新进展使得复杂的智能体工作流成为可能，模型可自主检索信息、调用工具并在大规模语料上进行推理，以代表用户完成任务。尽管检索增强生成（RAG）在智能体搜索系统中日益普及，现有文献仍缺乏对检索策略选择如何与智能体架构及工具调用范式相互作用的系统性比较。若干重要的实践维度——包括工具输出如何呈现给模型，以及当搜索必须应对更多无关上下文文本时性能如何变化——在智能体循环中仍未得到充分探索。本文报告了一项由两个实验组成的实证研究。实验1在LongMemEval的116题样本上比较了grep与向量检索，使用自定义智能体框架（Chronos）和提供商原生CLI框架（Claude Code、Codex和Gemini CLI），分别测试内联工具结果和模型单独读取的文件型工具结果两种模式。实验2在逐步混入更多无关对话历史的条件下比较了纯grep检索与纯向量检索，使每个查询被嵌入更多干扰材料中，同时保留相关段落。在Chronos和各提供商CLI中，实验1的对比结果显示grep通常比向量检索产生更高的准确率；与此同时，即使底层对话数据相同，总体得分仍强烈依赖于所使用的框架和工具调用风格。",
+    "tldr_zh": "通过两个实验系统比较grep与向量检索在不同智能体框架下的表现，发现grep通常准确率更高，但整体性能强烈依赖框架与工具调用风格。",
+    "why_zh": "适合关注智能体搜索架构与检索策略交互的研究者；实验设计（多框架对比、干扰文本递增）及工具输出呈现方式的讨论对构建实用RAG智能体有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2605.15184",
+    "pdf_url": "https://arxiv.org/pdf/2605.15184",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 45,
+    "citations_per_year": 74.0,
+    "recent_citations": 45,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 45
+    },
+    "momentum": null,
+    "importance_score": 3.41,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.19,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.49
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.00489",
+    "arxiv_id": "2411.00489",
+    "doi": "10.1109/JPROC.2026.3713201",
+    "title": "Human-inspired Perspectives: A Survey on AI Long-term Memory",
+    "authors": [
+      "Zihong He",
+      "Weizhe Lin",
+      "Hao Zheng",
+      "Fan Zhang",
+      "Matt W. Jones",
+      "Laurence Aitchison",
+      "Xuhai Xu",
+      "Miao Liu",
+      "Per Ola Kristensson",
+      "Junxiao Shen"
+    ],
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "University of Cambridge",
+      "University of Bristol",
+      "Columbia University"
+    ],
+    "published": "2024-11-01",
+    "venue": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "With the rapid advancement of AI systems, their abilities to store, retrieve, and utilize information over the long term - referred to as long-term memory - have become increasingly significant. These capabilities are crucial for enhancing the performance of AI systems across a wide range of tasks. However, there is currently no comprehensive survey that systematically investigates AI's long-term memory capabilities, formulates a theoretical framework, and inspires the development of next-generation AI long-term memory systems. This paper begins by introducing the mechanisms of human long-term memory, then explores AI long-term memory mechanisms, establishing a mapping between the two. Based on the mapping relationships identified, we extend the current cognitive architectures and propose the Cognitive Architecture of Self-Adaptive Long-term Memory (SALM). SALM provides a theoretical framework for the practice of AI long-term memory and holds potential for guiding the creation of next-generation long-term memory driven AI systems. Finally, we delve into the future directions and application prospects of AI long-term memory.",
+    "abstract_zh": "随着AI系统的快速发展，其在长期范围内存储、检索和利用信息的能力——即长期记忆——变得日益重要。这些能力对于提升AI系统在广泛任务中的表现至关重要。然而，目前尚无一篇综述能够系统性地研究AI长期记忆能力、构建理论框架并启发下一代AI长期记忆系统的发展。本文首先介绍人类长期记忆的机制，随后探讨AI长期记忆机制，并建立两者之间的映射关系。基于所识别的映射关系，我们扩展了当前的认知架构，提出了自适应长期记忆认知架构（SALM）。SALM为AI长期记忆的实践提供了理论框架，并具有指导创建下一代长期记忆驱动AI系统的潜力。最后，我们深入探讨了AI长期记忆的未来方向与应用前景。",
+    "tldr_zh": "本文系统综述AI长期记忆，建立人类与AI长期记忆的映射关系，并提出自适应长期记忆认知架构SALM作为理论框架。",
+    "why_zh": "适合关注AI记忆机制与认知架构的研究者；可借鉴其人类-AI记忆映射思路及SALM框架设计，为构建长期记忆驱动的AI系统提供理论参考。",
+    "abs_url": "https://arxiv.org/abs/2411.00489",
+    "pdf_url": "https://arxiv.org/pdf/2411.00489",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=XCeaJEOzq7",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 15.0,
+    "recent_citations": 31,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 14,
+      "2026": 17
+    },
+    "momentum": 5.0,
+    "importance_score": 3.33,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.76,
+      "velocity": 3.16
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.23254",
+    "arxiv_id": "2601.23254",
+    "doi": "10.1145/3832136",
+    "title": "Better Call Grep: Evaluating and Improving Grep-Like Lexical Retrieval for Repository-Level Code Completion",
+    "authors": [
+      "Baoyi Wang",
+      "Xingliang Wang",
+      "Guochang Li",
+      "Chen Zhi",
+      "Junxiao Han",
+      "Xinkui Zhao",
+      "Nan Wang",
+      "Shuiguang Deng",
+      "Jianwei Yin"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Hangzhou City University"
+    ],
+    "published": "2026-01-30",
+    "venue": "ACM SE 2026",
+    "categories": [
+      "cs.SE"
+    ],
+    "abstract": "Repository-level code completion remains challenging for large language models (LLMs) due to cross-file dependencies and limited context windows. Prior work addresses this challenge using Retrieval-Augmented Generation (RAG) frameworks based on semantic indexing or structure-aware graph analysis, but these approaches incur substantial computational overhead for index construction and maintenance. Motivated by common developer workflows that rely on lightweight search utilities (e.g., ripgrep), we revisit a fundamental yet underexplored question: how far can simple, index-free lexical retrieval support repository-level code completion before more complex retrieval mechanisms become necessary? To answer this question, we systematically investigate lightweight, index-free, intent-aware lexical retrieval through extensive empirical analysis. We first introduce Naive GrepRAG, a baseline framework in which LLMs autonomously generate ripgrep commands to retrieve relevant context. Despite its simplicity, Naive GrepRAG achieves performance comparable to sophisticated graph-based baselines. Further analysis shows that its effectiveness stems from retrieving lexically precise code fragments that are spatially closer to the completion site. We also identify key limitations of lexical retrieval, including sensitivity to noisy matches from high-frequency ambiguous keywords and context fragmentation caused by rigid truncation boundaries. To address these issues, we propose GrepRAG, which augments lexical retrieval with a lightweight post-processing pipeline featuring identifier-weighted re-ranking and structure-aware deduplication. Extensive evaluation on CrossCodeEval and RepoEval-Updated demonstrates that GrepRAG consistently outperforms state-of-the-art (SOTA) methods, achieving 7.04-15.58 percent relative improvement in code exact match (EM) over the best baseline on CrossCodeEval.",
+    "abstract_zh": "仓库级代码补全对大语言模型（LLM）而言仍具挑战性，原因在于跨文件依赖和有限的上下文窗口。已有工作基于语义索引或结构感知图分析的检索增强生成（RAG）框架来应对这一挑战，但这些方法在索引构建和维护上产生了大量计算开销。受开发者日常依赖轻量搜索工具（如 ripgrep）的工作流启发，我们重新审视一个基础但尚未充分探索的问题：在需要更复杂检索机制之前，简单的、无索引的词法检索能在多大程度上支持仓库级代码补全？为回答这一问题，我们通过大量实证分析系统研究了轻量、无索引、意图感知的词法检索。我们首先提出 Naive GrepRAG，一个让 LLM 自主生成 ripgrep 命令以检索相关上下文的基线框架。尽管其设计简单，Naive GrepRAG 的性能可与复杂的基于图的基线方法相媲美。进一步分析表明，其有效性源于检索到词法精确且在空间上更接近补全位置的代码片段。我们还识别了词法检索的关键局限，包括对高频歧义关键词产生的噪声匹配敏感，以及刚性截断边界导致的上下文碎片化。为解决这些问题，我们提出 GrepRAG，通过轻量后处理流水线增强词法检索，包含标识符加权重排序和结构感知去重。在 CrossCodeEval 和 RepoEval-Updated 上的广泛评估表明，GrepRAG 持续优于最先进（SOTA）方法，在 CrossCodeEval 上代码精确匹配（EM）相对最佳基线提升 7.04–15.58%。",
+    "tldr_zh": "提出GrepRAG框架，利用LLM自主生成ripgrep命令实现无索引词法检索，结合标识符加权重排序与结构感知去重，在仓库级代码补全上超越SOTA方法。",
+    "why_zh": "适合关注代码补全检索策略的研究者。本文以实证方式揭示简单词法检索的潜力与局限，其无索引设计对降低RAG系统工程复杂度有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2601.23254",
+    "pdf_url": "https://arxiv.org/pdf/2601.23254",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10,
+    "citations_per_year": 11.2,
+    "recent_citations": 10,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 10
+    },
+    "momentum": null,
+    "importance_score": 3.1,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.68,
+      "velocity": 2.19
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2609.04094",
+    "arxiv_id": "2609.04094",
+    "doi": "10.48550/arXiv.2609.04094",
+    "title": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+    "authors": [
+      "Shubham Gandhi",
+      "Saurabh Goyal",
+      "Kiran Kate",
+      "Yara Rizk"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "IBM (United States)"
+    ],
+    "published": "2026-09-03",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "cs.SE"
+    ],
+    "abstract": "Reinforcement Learning from Verifiable Rewards works well when a task has a programmatic checker, but most long-horizon agent domains have none. We work in the outcome-blind setting, where ground-truth success signals are not available. Multi-criteria rubrics are a popular way to supply such a reward; they are scored once per trajectory, but a single scalar is a poor signal across tens of steps. We propose DRACO: Distributing Rubric-based Advantage for Credit Optimization. It generates rubrics dynamically during training to track the policy's evolving capability, scores those rubrics once per completed trajectory, and redistributes that judgment over the steps responsible for annotated rubrics to produce differentiated per-step advantages in GRPO. The redistribution is closed-form and does not introduce any trained attribution module. On AppWorld, DRACO gains 15.9 points over the base model and 5.3 points over GRPO trained with a sparse ground-truth reward, despite not using any verifiers itself. On out-of-domain Tau-Bench, it gains 5.3 points over the base model even without a frontier judge, beating both ground-truth-reward training and other rubric-based training settings. The code for DRACO is available at https://github.com/IBM/draco.",
+    "abstract_zh": "基于可验证奖励的强化学习在任务具备程序化检查器时表现良好，但大多数长程智能体领域并不具备此类检查器。本文在结果不可观测（outcome-blind）的设定下展开研究，即无法获得真实成功信号。多准则评分标准（rubrics）是提供此类奖励的常用方式，但每条轨迹仅被评分一次，单个标量信号在数十步的长程任务中信号质量较差。我们提出 DRACO（Distributing Rubric-based Advantage for Credit Optimization，基于评分标准的优势分配用于信用优化）：在训练过程中动态生成评分标准以跟踪策略不断演进的能力，对每条完成的轨迹评分一次，并将该判断重新分配至与标注评分标准相关的各步骤，从而在 GRPO 中产生差异化的逐步优势。该重新分配为闭式解，无需引入任何训练归因模块。在 AppWorld 上，DRACO 相比基座模型提升 15.9 分，相比使用稀疏真实奖励训练的 GRPO 提升 5.3 分，且自身未使用任何验证器。在域外 Tau-Bench 上，即使不使用前沿评判模型，DRACO 仍比基座模型提升 5.3 分，优于基于真实奖励的训练及其他基于评分标准的训练设置。DRACO 的代码已开源：https://github.com/IBM/draco。",
+    "tldr_zh": "DRACO 动态生成评分标准，以闭式解将轨迹级评分重分配为逐步优势，在 GRPO 中实现长程智能体细粒度信用分配，无需验证器或归因模块。",
+    "why_zh": "适合关注长程智能体强化学习中奖励稀疏与信用分配问题的研究者；其闭式重分配机制无需额外训练模块，可直接借鉴于 GRPO 框架下的多步决策优化。",
+    "abs_url": "https://arxiv.org/abs/2609.04094",
+    "pdf_url": "https://arxiv.org/pdf/2609.04094",
+    "github_repo": "IBM/draco",
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 21,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.01,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.8,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.15840",
+    "arxiv_id": "2610.15840",
+    "doi": "10.48550/arXiv.2610.15840",
+    "title": "LLM Value Functions for Credit Assignment in Agentic RL",
+    "authors": [
+      "Kaijie Zhu",
+      "Weixiang Yan",
+      "Omar Attia",
+      "Abbas Kazerouni",
+      "Alexander Toshev",
+      "Andrew Szot"
+    ],
+    "affiliations": [],
+    "published": "2026-10-11",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Reinforcement learning (RL) for large language model (LLM) agents remains challenging in long-horizon tasks with sparse outcome rewards, where assigning credit to individual actions is difficult. Methods such as GRPO assign the same trajectory-level advantage to all actions, while critic-based methods require learning an additional value function that can be costly and unstable. We introduce LLM Value Function RL (LVRL), which uses the pretrained knowledge and in-context learning ability of an LLM to estimate policy-aware state values without finetuning a separate critic. LVRL conditions the value model on group context and calibrates its predictions using known values at the initial and terminal states, enabling step-level credit assignment from estimated value differences. We further extend this idea to learning from an expert policy through on-policy distillation (OPD), introducing LLM Value Function OPD (LVOPD), which focuses teacher supervision on actions associated with decreases in estimated value. We evaluate our approach across diverse agentic benchmarks: AppWorld, BabyAI, and SWE-bench Verified. Across policy scales (4B to 32B), LVRL consistently and substantially outperforms both GRPO and PPO. On AppWorld and SWE-bench Verified, LVRL yields absolute improvements of up to 13.6 and 8.6 percentage points over GRPO. Notably, on tasks requiring extended exploration like BabyAI, LVRL bridges the gap from total failure to 75.0% success. Furthermore, LVOPD yields consistent improvements over standard distillation baselines on AppWorld. Finally, Monte-Carlo analysis confirms that our frozen critic accurately identifies semantic pitfalls and recoveries, proving that LVRL extracts robust, policy-aware step-level credit from sparse terminal outcomes.",
+    "abstract_zh": "大语言模型（LLM）智能体的强化学习在具有稀疏结果奖励的长视野任务中仍面临挑战，难以对单个动作进行信用分配。GRPO等方法将相同的轨迹级优势分配给所有动作，而基于critic的方法需要学习额外的价值函数，代价高昂且不稳定。我们提出LLM Value Function RL（LVRL），利用预训练LLM的知识和上下文学习能力来估计策略感知的状态价值，无需微调独立的critic。LVRL将价值模型以组上下文为条件，并利用初始状态和终止状态的已知值对其预测进行校准，从而通过估计的价值差异实现步级信用分配。我们进一步将该思想扩展到通过在线策略蒸馏（OPD）从专家策略中学习，提出LLM Value Function OPD（LVOPD），将教师监督聚焦于估计价值下降所关联的动作。我们在多个智能体基准上评估了该方法：AppWorld、BabyAI和SWE-bench Verified。在4B到32B的策略规模上，LVRL始终且显著优于GRPO和PPO。在AppWorld和SWE-bench Verified上，LVRL相比GRPO分别带来最高13.6和8.6个百分点的绝对提升。值得注意的是，在需要扩展探索的任务（如BabyAI）上，LVRL将成功率从完全失败提升至75.0%。此外，LVOPD在AppWorld上相比标准蒸馏基线带来一致的提升。最后，蒙特卡洛分析证实我们的冻结critic能准确识别语义陷阱与恢复，证明LVRL从稀疏终止结果中提取了鲁棒的、策略感知的步级信用。",
+    "tldr_zh": "提出LVRL，利用冻结LLM的上下文学习能力估计策略感知状态价值，免训练独立critic实现步级信用分配，在多个智能体基准上显著优于GRPO和PPO。",
+    "why_zh": "适合关注LLM智能体RL中信用分配与稀疏奖励问题的研究者；LVRL免训练critic的设计可借鉴于其他需步级价值估计的场景，4B至32B多规模实验设置亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2610.15840",
+    "pdf_url": "https://arxiv.org/pdf/2610.15840",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=U28Rqi5ouc",
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 6.0,
+    "recent_citations": 3,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 2.54,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 1.26
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.12061",
+    "arxiv_id": "2610.12061",
+    "doi": "10.48550/arXiv.2610.12061",
+    "title": "When Should Agents Think? Adaptive Reasoning via Cross-Turn Estimation",
+    "authors": [
+      "Yiruo Cheng",
+      "Shen Huang",
+      "Xiaoshuai Song",
+      "Jiejun Tan",
+      "Pengjun Xie",
+      "Ji-Rong Wen",
+      "Zhicheng Dou"
+    ],
+    "affiliations": [
+      "Renmin University of China",
+      "Alibaba Group (China)"
+    ],
+    "published": "2026-10-08",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Large language model (LLM)-based agents have demonstrated strong capabilities on complex tasks. They typically perform reasoning before each action throughout an interaction trajectory. However, reasoning may not be necessary at every turn, as reasoning produced earlier can continue to support subsequent actions. A key challenge is therefore to determine when existing reasoning remains sufficient and when a new reasoning step is needed, without relying on costly generation-based verification. We find that decreases in the likelihood of subsequent reference actions after removing additional reasoning closely track whether those actions remain recoverable given earlier reasoning, providing an effective and lightweight signal for estimating cross-turn action support. Based on this observation, we propose Reasoning Adaptation through Cross-Turn Estimation (RACE), a training approach for adaptive agent reasoning. RACE introduces a Likelihood-Guided Progressive Reasoning Cover Detection (LoGiC) procedure that progressively identifies reasoning turns whose removal has limited impact on the current and subsequent reference actions. The resulting removal signals are incorporated into both supervised fine-tuning and agentic reinforcement learning, enabling the policy to learn when to reason and when to act directly. Extensive experiments on four representative agent benchmarks show that RACE substantially reduces reasoning cost while maintaining or improving task performance.",
+    "abstract_zh": "基于大语言模型（LLM）的智能体在复杂任务上展现了强大能力。它们通常在交互轨迹中的每一步行动前都进行推理。然而，推理并非在每一轮都必要，因为较早产生的推理可以继续支撑后续行动。因此，一个关键挑战在于：如何在不依赖代价高昂的生成式验证的前提下，判断已有推理是否仍然充分、何时需要新的推理步骤。我们发现，在移除额外推理后，后续参考动作的似然下降程度与这些动作在仅依赖早期推理时是否仍可恢复密切相关，这为估计跨轮次动作支撑提供了有效且轻量的信号。基于这一观察，我们提出了通过跨轮次估计实现推理自适应（RACE）的训练方法。RACE 引入了似然引导的渐进式推理覆盖检测（LoGiC）流程，逐步识别那些移除后对当前及后续参考动作影响有限的推理轮次。所得的移除信号被同时纳入监督微调和智能体强化学习中，使策略能够学习何时推理、何时直接行动。在四个代表性智能体基准上的大量实验表明，RACE 在保持甚至提升任务性能的同时，大幅降低了推理开销。",
+    "tldr_zh": "提出RACE方法，利用似然信号检测跨轮次推理冗余，使智能体自适应决定何时推理、何时直接行动，显著降低推理成本。",
+    "why_zh": "适合关注LLM智能体推理效率与自适应决策的研究者；LoGiC的似然信号设计可迁移至其他需动态控制计算开销的序列决策场景。",
+    "abs_url": "https://arxiv.org/abs/2610.12061",
+    "pdf_url": "https://arxiv.org/pdf/2610.12061",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=hupwdXzUgM",
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 4.0,
+    "recent_citations": 2,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 2.43,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.28388",
+    "arxiv_id": "2610.28388",
+    "doi": "10.48550/arXiv.2610.28388",
+    "title": "Self-Credit: Credit Assignment for Long-Horizon Agentic RL via Intra-group Rescaling",
+    "authors": [
+      "Fangcong Yin",
+      "Ming Yin",
+      "Tanvi Bhandarkar",
+      "Aashu Singh",
+      "Eryk Helenowski",
+      "Shlok Kumar Mishra",
+      "Saghar Hosseini",
+      "Karthik Abinav Sankararaman",
+      "Greg Durrett",
+      "Dinkar Juyal"
+    ],
+    "affiliations": [
+      "New York University",
+      "Duke University"
+    ],
+    "published": "2026-10-20",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "LLM agents are commonly trained with RLVR, but the sparse nature of typical RLVR rewards makes credit assignment challenging, especially for long-horizon tasks. We propose Self-Credit, an end-to-end agentic RL method that creates dense supervision signals from sparse outcome rewards using self-generated credit assignment via intra-group rescaling. Self-Credit builds on group-based RL with three components. First, during its rollouts, the policy model generates summaries with citations to earlier turns containing critical evidence, which serve as self-generated credit. Second, we refine this model-generated credit with intra-group rescaling, which compares cited actions across successful and failed rollouts for the same prompt. This approach uses group-level agreement and disagreement to remove undeserved credit and further emphasize credit assigned to critical actions. Third, advantage reweighting uses the rescaled credit weights to update the advantages of the cited turns. On BrowseComp-Plus, Self-Credit improves over the base models by 37.0 and 36.2 points on Qwen3 8B and 32B respectively, and outperforms the strongest agentic RL baselines by 8.5 and 5.6 points, respectively. Self-Credit also improves over the strongest baselines by 4.9 points on GAIA and 4.7 points on xBench-DeepSearch. Analyses show that self-generated credit provides useful signals for selecting critical actions, and that intra-group rescaling, especially on failed rollouts, is important across model scales.",
+    "abstract_zh": "LLM 智能体通常使用 RLVR 训练，但典型 RLVR 奖励的稀疏性使信用分配颇具挑战，尤其是在长程任务中。我们提出 Self-Credit，一种端到端的智能体强化学习方法，通过基于组内重缩放的自生成信用分配，从稀疏结果奖励中构建稠密监督信号。Self-Credit 建立在基于组的强化学习之上，包含三个组成部分。第一，在 rollout 过程中，策略模型生成摘要，并引用包含关键证据的早期轮次，这些引用作为自生成信用。第二，我们通过组内重缩放细化模型生成的信用，即针对同一提示，比较成功与失败 rollout 中被引用的动作。该方法利用组级的一致与不一致来去除不应得的信用，并进一步强调分配给关键动作的信用。第三，优势重加权使用重缩放后的信用权重来更新被引用轮次的优势值。在 BrowseComp-Plus 上，Self-Credit 在 Qwen3 8B 和 32B 上分别较基础模型提升 37.0 和 36.2 分，并分别较最强的智能体强化学习基线提升 8.5 和 5.6 分。Self-Credit 在 GAIA 和 xBench-DeepSearch 上也分别较最强基线提升 4.9 分和 4.7 分。分析表明，自生成信用为选择关键动作提供了有用信号，而组内重缩放，尤其是在失败 rollout 上的重缩放，在不同模型规模下都很重要。",
+    "tldr_zh": "提出Self-Credit，通过自生成引用信用与组内重缩放，为长程智能体强化学习提供稠密信用分配，并在多个基准上显著提升。",
+    "why_zh": "适合研究长程智能体强化学习与稀疏奖励信用分配的研究者阅读；其自生成信用、组内重缩放和优势重加权的组合提供了可借鉴的端到端方案，并给出跨模型规模的分析。",
+    "abs_url": "https://arxiv.org/abs/2610.28388",
+    "pdf_url": "https://arxiv.org/pdf/2610.28388",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 8,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.19,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.28,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.74,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Agents, Tools & Long-Context Memory"
+    ],
+    "note_href": null
+  }
+]

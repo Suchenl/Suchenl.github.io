@@ -1,0 +1,1340 @@
+[
+  {
+    "id": "2003.12039",
+    "arxiv_id": "2003.12039",
+    "doi": "10.48550/arXiv.2003.12039",
+    "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+    "authors": [
+      "Zachary Teed",
+      "Jia Deng"
+    ],
+    "affiliations": [
+      "Princeton University"
+    ],
+    "published": "2020-03-26",
+    "venue": "ECCV 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Recurrent All-Pairs Field Transforms (RAFT), a new deep network architecture for optical flow. RAFT extracts per-pixel features, builds multi-scale 4D correlation volumes for all pairs of pixels, and iteratively updates a flow field through a recurrent unit that performs lookups on the correlation volumes. RAFT achieves state-of-the-art performance. On KITTI, RAFT achieves an F1-all error of 5.10%, a 16% error reduction from the best published result (6.10%). On Sintel (final pass), RAFT obtains an end-point-error of 2.855 pixels, a 30% error reduction from the best published result (4.098 pixels). In addition, RAFT has strong cross-dataset generalization as well as high efficiency in inference time, training speed, and parameter count. Code is available at https://github.com/princeton-vl/RAFT.",
+    "abstract_zh": "本文提出循环全对场变换（Recurrent All-Pairs Field Transforms, RAFT），一种用于光流估计的新型深度网络架构。RAFT 提取逐像素特征，为所有像素对构建多尺度 4D 相关体积，并通过一个在相关体积上执行查找操作的循环单元迭代更新光流场。RAFT 达到了最先进的性能。在 KITTI 数据集上，RAFT 的 F1-all 误差为 5.10%，相比已发表的最佳结果（6.10%）降低了 16% 的误差。在 Sintel（final pass）上，RAFT 的端点误差为 2.855 像素，相比已发表的最佳结果（4.098 像素）降低了 30% 的误差。此外，RAFT 具有强大的跨数据集泛化能力，并在推理时间、训练速度和参数量方面表现出高效率。代码已开源：https://github.com/princeton-vl/RAFT。",
+    "tldr_zh": "提出RAFT架构，通过多尺度4D相关体积与循环更新单元迭代估计光流，在KITTI和Sintel上分别实现16%和30%的误差降低。",
+    "why_zh": "适合从事光流估计、视频理解或密集匹配任务的研究者阅读；其全对相关体积与循环更新的设计思路对构建高效迭代式视觉匹配网络具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2003.12039",
+    "pdf_url": "https://arxiv.org/pdf/2003.12039",
+    "github_repo": "princeton-vl/RAFT",
+    "github_stars": 4136,
+    "hf_repo": "opencv/optical_flow_estimation_raft",
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5403,
+    "citations_per_year": 801.6,
+    "recent_citations": 3128,
+    "influential_citations": 775,
+    "counts_by_year": {
+      "2020": 17,
+      "2021": 230,
+      "2022": 415,
+      "2023": 673,
+      "2024": 939,
+      "2025": 1254,
+      "2026": 1874
+    },
+    "momentum": 2.76,
+    "importance_score": 6.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.16,
+      "github_star": 7.2,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 7.34
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1709.02371",
+    "arxiv_id": "1709.02371",
+    "doi": "10.48550/arXiv.1709.02371",
+    "title": "PWC-Net: CNNs for Optical Flow Using Pyramid, Warping, and Cost Volume",
+    "authors": [
+      "Deqing Sun",
+      "Xiaodong Yang",
+      "Ming-Yu Liu",
+      "Jan Kautz"
+    ],
+    "affiliations": [
+      "Nvidia (United States)"
+    ],
+    "published": "2017-09-07",
+    "venue": "CVPR 2018",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present a compact but effective CNN model for optical flow, called PWC-Net. PWC-Net has been designed according to simple and well-established principles: pyramidal processing, warping, and the use of a cost volume. Cast in a learnable feature pyramid, PWC-Net uses the cur- rent optical flow estimate to warp the CNN features of the second image. It then uses the warped features and features of the first image to construct a cost volume, which is processed by a CNN to estimate the optical flow. PWC-Net is 17 times smaller in size and easier to train than the recent FlowNet2 model. Moreover, it outperforms all published optical flow methods on the MPI Sintel final pass and KITTI 2015 benchmarks, running at about 35 fps on Sintel resolution (1024x436) images. Our models are available on https://github.com/NVlabs/PWC-Net.",
+    "abstract_zh": "我们提出了一种紧凑而高效的光流CNN模型，称为PWC-Net。PWC-Net的设计遵循简单且成熟的原理：金字塔处理、warping以及代价体积（cost volume）的使用。在可学习的特征金字塔框架下，PWC-Net利用当前光流估计对第二幅图像的CNN特征进行warping，然后将warping后的特征与第一幅图像的特征构建代价体积，再由CNN处理该代价体积以估计光流。PWC-Net的模型体积比近期的FlowNet2模型小17倍，且更易于训练。此外，它在MPI Sintel final pass和KITTI 2015基准测试上超越了所有已发表的光流方法，在Sintel分辨率（1024×436）图像上运行速度约为35 fps。我们的模型可在 https://github.com/NVlabs/PWC-Net 获取。",
+    "tldr_zh": "提出PWC-Net，将金字塔处理、warping与代价体积结合为紧凑CNN架构，以FlowNet2约1/17的模型体积在Sintel和KITTI基准上取得最优光流精度。",
+    "why_zh": "适合关注光流估计或视频理解的研究者。其将经典光流先验（金字塔、warping、cost volume）与端到端CNN融合的设计思路，对设计轻量级视觉匹配网络具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1709.02371",
+    "pdf_url": "https://arxiv.org/pdf/1709.02371",
+    "github_repo": "NVlabs/PWC-Net",
+    "github_stars": 1738,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3584,
+    "citations_per_year": 385.8,
+    "recent_citations": 900,
+    "influential_citations": 524,
+    "counts_by_year": {
+      "2012": 1,
+      "2016": 1,
+      "2017": 2,
+      "2018": 37,
+      "2019": 229,
+      "2020": 379,
+      "2021": 487,
+      "2022": 511,
+      "2023": 542,
+      "2024": 495,
+      "2025": 423,
+      "2026": 477
+    },
+    "momentum": 1.58,
+    "importance_score": 6.2,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.82,
+      "github_star": 6.45,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 6.2
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2111.13680",
+    "arxiv_id": "2111.13680",
+    "doi": "10.1109/CVPR52688.2022.00795",
+    "title": "GMFlow: Learning Optical Flow via Global Matching",
+    "authors": [
+      "Haofei Xu",
+      "Jing Zhang",
+      "Jianfei Cai",
+      "Hamid Rezatofighi",
+      "Dacheng Tao"
+    ],
+    "affiliations": [
+      "Monash University",
+      "The University of Sydney",
+      "Jingdong (China)"
+    ],
+    "published": "2021-11-26",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Learning-based optical flow estimation has been dominated with the pipeline of cost volume with convolutions for flow regression, which is inherently limited to local correlations and thus is hard to address the long-standing challenge of large displacements. To alleviate this, the state-of-the-art framework RAFT gradually improves its prediction quality by using a large number of iterative refinements, achieving remarkable performance but introducing linearly increasing inference time. To enable both high accuracy and efficiency, we completely revamp the dominant flow regression pipeline by reformulating optical flow as a global matching problem, which identifies the correspondences by directly comparing feature similarities. Specifically, we propose a GMFlow framework, which consists of three main components: a customized Transformer for feature enhancement, a correlation and softmax layer for global feature matching, and a self-attention layer for flow propagation. We further introduce a refinement step that reuses GMFlow at higher feature resolution for residual flow prediction. Our new framework outperforms 31-refinements RAFT on the challenging Sintel benchmark, while using only one refinement and running faster, suggesting a new paradigm for accurate and efficient optical flow estimation. Code is available at https://github.com/haofeixu/gmflow.",
+    "abstract_zh": "基于学习的光流估计一直由使用卷积代价体积进行光流回归的流程主导，该流程本质上局限于局部相关性，因此难以解决长期存在的大位移挑战。为缓解这一问题，最先进框架 RAFT 通过大量迭代细化逐步提高预测质量，取得了显著性能，但引入了线性增长的推理时间。为同时实现高精度和高效率，我们彻底改造了主导的光流回归流程，将光流重新表述为全局匹配问题，通过直接比较特征相似性来识别对应关系。具体而言，我们提出 GMFlow 框架，由三个主要组件组成：用于特征增强的定制 Transformer、用于全局特征匹配的相关性与 softmax 层，以及用于光流传播的自注意力层。我们进一步引入一个细化步骤，在更高特征分辨率下复用 GMFlow 进行残差光流预测。我们的新框架在具有挑战性的 Sintel 基准上优于 31 次细化的 RAFT，同时仅使用一次细化且运行更快，表明了一种准确高效光流估计的新范式。代码见 https://github.com/haofeixu/gmflow。",
+    "tldr_zh": "将光流重述为全局匹配问题，提出 GMFlow，结合 Transformer 特征增强、全局匹配与自注意力传播，单次细化即在 Sintel 上优于 31 次细化 RAFT 且更快。",
+    "why_zh": "适合关注光流估计与全局匹配的研究者阅读。论文清晰展示如何用全局特征匹配替代局部代价体积回归，并以单次细化兼顾精度与效率，可为高效光流模型设计及 Transformer 在匹配任务中的应用提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2111.13680",
+    "pdf_url": "https://arxiv.org/pdf/2111.13680",
+    "github_repo": "haofeixu/gmflow",
+    "github_stars": 807,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 796,
+    "citations_per_year": 157.0,
+    "recent_citations": 463,
+    "influential_citations": 75,
+    "counts_by_year": {
+      "2022": 13,
+      "2023": 132,
+      "2024": 188,
+      "2025": 232,
+      "2026": 231
+    },
+    "momentum": 2.09,
+    "importance_score": 5.95,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.57,
+      "github_star": 5.79,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.66,
+      "velocity": 5.6
+    },
+    "tags": [
+      "Oral",
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2405.14793",
+    "arxiv_id": "2405.14793",
+    "doi": "10.48550/arXiv.2405.14793",
+    "title": "SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow",
+    "authors": [
+      "Yihan Wang",
+      "Lahav Lipson",
+      "Jia Deng"
+    ],
+    "affiliations": [
+      "Princeton University"
+    ],
+    "published": "2024-05-23",
+    "venue": "ECCV 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce SEA-RAFT, a more simple, efficient, and accurate RAFT for optical flow. Compared with RAFT, SEA-RAFT is trained with a new loss (mixture of Laplace). It directly regresses an initial flow for faster convergence in iterative refinements and introduces rigid-motion pre-training to improve generalization. SEA-RAFT achieves state-of-the-art accuracy on the Spring benchmark with a 3.69 endpoint-error (EPE) and a 0.36 1-pixel outlier rate (1px), representing 22.9% and 17.8% error reduction from best published results. In addition, SEA-RAFT obtains the best cross-dataset generalization on KITTI and Spring. With its high efficiency, SEA-RAFT operates at least 2.3x faster than existing methods while maintaining competitive performance. The code is publicly available at https://github.com/princeton-vl/SEA-RAFT.",
+    "abstract_zh": "我们提出SEA-RAFT，一种更简单、更高效、更精确的RAFT光流估计方法。与RAFT相比，SEA-RAFT采用新的损失函数（Laplace混合分布）进行训练，直接回归初始光流以加速迭代细化中的收敛，并引入刚体运动预训练以提升泛化能力。SEA-RAFT在Spring基准上取得了最先进的精度，端点误差（EPE）为3.69，1像素外点率（1px）为0.36，相较于已发表的最佳结果分别降低了22.9%和17.8%的误差。此外，SEA-RAFT在KITTI和Spring上取得了最佳的跨数据集泛化性能。凭借其高效率，SEA-RAFT的运行速度至少比现有方法快2.3倍，同时保持有竞争力的性能。代码已公开于 https://github.com/princeton-vl/SEA-RAFT。",
+    "tldr_zh": "SEA-RAFT通过Laplace混合损失、直接回归初始光流及刚体运动预训练，在Spring基准上实现SOTA精度（EPE 3.69），速度较现有方法快至少2.3倍。",
+    "why_zh": "适合从事光流估计或迭代细化网络设计的研究者。其损失函数设计与预训练策略对提升收敛速度和跨域泛化具有直接借鉴价值，且代码开源便于复现与对比。",
+    "abs_url": "https://arxiv.org/abs/2405.14793",
+    "pdf_url": "https://arxiv.org/pdf/2405.14793",
+    "github_repo": "princeton-vl/SEA-RAFT",
+    "github_stars": 730,
+    "hf_repo": "MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=16witlcr1b",
+    "openreview_average": null,
+    "citation_count": 350,
+    "citations_per_year": 135.6,
+    "recent_citations": 344,
+    "influential_citations": 52,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 5,
+      "2025": 95,
+      "2026": 249
+    },
+    "momentum": 5.0,
+    "importance_score": 5.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.89,
+      "github_star": 5.7,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.33
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2104.02409",
+    "arxiv_id": "2104.02409",
+    "doi": "10.1109/ICCV48922.2021.00963",
+    "title": "Learning to Estimate Hidden Motions with Global Motion Aggregation",
+    "authors": [
+      "Shihao Jiang",
+      "Dylan Campbell",
+      "Yao Lu",
+      "Hongdong Li",
+      "Richard Hartley"
+    ],
+    "affiliations": [
+      "Australian National University",
+      "Canadian Association for HIV Research",
+      "University of Oxford"
+    ],
+    "published": "2021-04-06",
+    "venue": "ICCV 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Occlusions pose a significant challenge to optical flow algorithms that rely on local evidences. We consider an occluded point to be one that is imaged in the first frame but not in the next, a slight overloading of the standard definition since it also includes points that move out-of-frame. Estimating the motion of these points is extremely difficult, particularly in the two-frame setting. Previous work relies on CNNs to learn occlusions, without much success, or requires multiple frames to reason about occlusions using temporal smoothness. In this paper, we argue that the occlusion problem can be better solved in the two-frame case by modelling image self-similarities. We introduce a global motion aggregation module, a transformer-based approach to find long-range dependencies between pixels in the first image, and perform global aggregation on the corresponding motion features. We demonstrate that the optical flow estimates in the occluded regions can be significantly improved without damaging the performance in non-occluded regions. This approach obtains new state-of-the-art results on the challenging Sintel dataset, improving the average end-point error by 13.6% on Sintel Final and 13.7% on Sintel Clean. At the time of submission, our method ranks first on these benchmarks among all published and unpublished approaches. Code is available at https://github.com/zacjiang/GMA",
+    "abstract_zh": "遮挡对依赖局部证据的光流算法构成了重大挑战。本文将遮挡点定义为在第一帧中被成像但在下一帧中未被成像的点，这略微扩展了标准定义，因为该定义也包含了移出画面范围的点。估计这些点的运动极为困难，尤其是在两帧设置下。以往工作依赖卷积神经网络来学习遮挡，但效果有限，或者需要多帧图像利用时间平滑性来推理遮挡。本文认为，通过建模图像自相似性，可以在两帧设置下更好地解决遮挡问题。我们提出了全局运动聚合模块，这是一种基于Transformer的方法，用于发现第一幅图像中像素之间的长程依赖关系，并对相应的运动特征执行全局聚合。我们证明，遮挡区域的光流估计可以显著提升，同时不损害非遮挡区域的性能。该方法在极具挑战性的Sintel数据集上取得了新的最优结果，在Sintel Final上将平均端点误差降低了13.6%，在Sintel Clean上降低了13.7%。在投稿时，该方法在所有已发表和未发表的方法中在这些基准上排名第一。代码可在 https://github.com/zacjiang/GMA 获取。",
+    "tldr_zh": "提出基于Transformer的全局运动聚合模块，通过建模图像自相似性在两帧设置下显著改善遮挡区域光流估计，在Sintel上取得SOTA。",
+    "why_zh": "适合关注光流估计与遮挡处理的研究者。其将Transformer长程建模引入运动聚合的思路，可为处理局部证据不足场景提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2104.02409",
+    "pdf_url": "https://arxiv.org/pdf/2104.02409",
+    "github_repo": "zacjiang/GMA",
+    "github_stars": 335,
+    "hf_repo": "pxlpshr/pytti-models",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 577,
+    "citations_per_year": 101.0,
+    "recent_citations": 244,
+    "influential_citations": 100,
+    "counts_by_year": {
+      "2021": 4,
+      "2022": 69,
+      "2023": 119,
+      "2024": 141,
+      "2025": 129,
+      "2026": 115
+    },
+    "momentum": 1.55,
+    "importance_score": 5.45,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.3,
+      "github_star": 5.03,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 5.01
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.21526",
+    "arxiv_id": "2506.21526",
+    "doi": "10.48550/arXiv.2506.21526",
+    "title": "WAFT: Warping-Alone Field Transforms for Optical Flow",
+    "authors": [
+      "Yihan Wang",
+      "Jia Deng"
+    ],
+    "affiliations": [
+      "Princeton University"
+    ],
+    "published": "2025-06-26",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Warping-Alone Field Transforms (WAFT), a simple and effective method for optical flow. WAFT is similar to RAFT but replaces cost volume with high-resolution warping, achieving better accuracy with lower memory cost. This design challenges the conventional wisdom that constructing cost volumes is necessary for strong performance. WAFT is a simple and flexible meta-architecture with minimal inductive biases and reliance on custom designs. Compared with existing methods, WAFT ranks 1st on Spring, Sintel, and KITTI benchmarks, achieves the best zero-shot generalization on KITTI, while being 1.3-4.1x faster than existing methods that have competitive accuracy (e.g., 1.3x than Flowformer++, 4.1x than CCMR+). Code and model weights are available at \\href{https://github.com/princeton-vl/WAFT}{https://github.com/princeton-vl/WAFT}.",
+    "abstract_zh": "我们提出 Warping-Alone Field Transforms（WAFT），一种简单而有效的光流方法。WAFT 与 RAFT 类似，但用高分辨率 warping 取代 cost volume，在更低内存开销下实现更高精度。该设计挑战了构建 cost volume 对于强性能是必要的这一传统观点。WAFT 是一种简单且灵活的元架构，具有极小的归纳偏置，且不依赖定制设计。与现有方法相比，WAFT 在 Spring、Sintel 和 KITTI 基准上排名第一，在 KITTI 上取得最佳零样本泛化，同时比具有竞争精度的现有方法快 1.3-4.1 倍（例如比 Flowformer++ 快 1.3 倍，比 CCMR+ 快 4.1 倍）。代码和模型权重可在 https://github.com/princeton-vl/WAFT 获取。",
+    "tldr_zh": "提出 WAFT，用高分辨率 warping 替代 cost volume，在降低内存的同时提升光流精度，并在多个基准领先且更快。",
+    "why_zh": "适合关注光流与视觉对应估计的研究者阅读：它质疑 cost volume 的必要性，展示简洁元架构的潜力，并可借鉴其精度、内存与速度权衡及零样本泛化结果。",
+    "abs_url": "https://arxiv.org/abs/2506.21526",
+    "pdf_url": "https://arxiv.org/pdf/2506.21526",
+    "github_repo": "princeton-vl/WAFT",
+    "github_stars": 297,
+    "hf_repo": "LibreYOLO/LibreWAFTm-flow",
+    "hf_likes": 0,
+    "hf_downloads": 57,
+    "openreview_url": "https://openreview.net/forum?id=HTqGE0KcuF",
+    "openreview_average": null,
+    "citation_count": 60,
+    "citations_per_year": 40.3,
+    "recent_citations": 60,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 57
+    },
+    "momentum": null,
+    "importance_score": 5.28,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 3.43,
+      "github_star": 4.93,
+      "huggingface_downloads": 2.37,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.68,
+      "velocity": 3.75
+    },
+    "tags": [
+      "Oral",
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.14880",
+    "arxiv_id": "2503.14880",
+    "doi": "10.1109/CVPR52734.2025.01659",
+    "title": "DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework",
+    "authors": [
+      "Henrique Morimitsu",
+      "Xiaobin Zhu",
+      "Roberto M. Cesar",
+      "Xiangyang Ji",
+      "Xu-Cheng Yin"
+    ],
+    "affiliations": [
+      "University of Science and Technology Beijing",
+      "Universidade de São Paulo",
+      "Tsinghua University"
+    ],
+    "published": "2025-03-19",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Optical flow estimation is essential for video processing tasks, such as restoration and action recognition. The quality of videos is constantly increasing, with current standards reaching 8K resolution. However, optical flow methods are usually designed for low resolution and do not generalize to large inputs due to their rigid architectures. They adopt downscaling or input tiling to reduce the input size, causing a loss of details and global information. There is also a lack of optical flow benchmarks to judge the actual performance of existing methods on high-resolution samples. Previous works only conducted qualitative high-resolution evaluations on hand-picked samples. This paper fills this gap in optical flow estimation in two ways. We propose DPFlow, an adaptive optical flow architecture capable of generalizing up to 8K resolution inputs while trained with only low-resolution samples. We also introduce Kubric-NK, a new benchmark for evaluating optical flow methods with input resolutions ranging from 1K to 8K. Our high-resolution evaluation pushes the boundaries of existing methods and reveals new insights about their generalization capabilities. Extensive experimental results show that DPFlow achieves state-of-the-art results on the MPI-Sintel, KITTI 2015, Spring, and other high-resolution benchmarks.",
+    "abstract_zh": "光流估计是视频处理任务（如视频修复和动作识别）的关键环节。当前视频质量持续提升，标准分辨率已达8K。然而，现有光流方法通常针对低分辨率设计，由于其刚性架构难以泛化至大尺寸输入。这些方法采用降采样或输入分块来缩减输入尺寸，导致细节和全局信息的丢失。此外，目前缺乏用于评估现有方法在高分辨率样本上实际性能的光流基准测试，已有工作仅在精选样本上进行了定性的高分辨率评估。本文从两个方面填补了光流估计领域的这一空白。我们提出DPFlow，一种自适应光流架构，仅使用低分辨率样本训练即可泛化至8K分辨率输入。我们还引入Kubric-NK，一个输入分辨率覆盖1K至8K的新光流评估基准。我们的高分辨率评估突破了现有方法的边界，揭示了其泛化能力方面的新见解。大量实验结果表明，DPFlow在MPI-Sintel、KITTI 2015、Spring及其他高分辨率基准上取得了最先进的结果。",
+    "tldr_zh": "提出DPFlow双金字塔自适应光流架构，仅用低分辨率训练即可泛化至8K输入，并发布Kubric-NK高分辨率光流基准。",
+    "why_zh": "适合关注高分辨率光流估计及模型跨分辨率泛化能力的研究者；其双金字塔自适应架构设计与Kubric-NK基准的构建思路可为高分辨率视觉任务提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2503.14880",
+    "pdf_url": "https://arxiv.org/pdf/2503.14880",
+    "github_repo": "hmorimitsu/ptlflow",
+    "github_stars": 565,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=WnLPsdoso2",
+    "openreview_average": null,
+    "citation_count": 80,
+    "citations_per_year": 45.4,
+    "recent_citations": 80,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 11,
+      "2026": 69
+    },
+    "momentum": null,
+    "importance_score": 5.06,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.66,
+      "github_star": 5.48,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 4.01
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_cvpr.2006.19",
+    "arxiv_id": "",
+    "doi": "10.1109/cvpr.2006.19",
+    "title": "A Comparison and Evaluation of Multi-View Stereo Reconstruction Algorithms",
+    "authors": [
+      "Steven M. Seitz",
+      "Brian Curless",
+      "James R. Diebel",
+      "Daniel Scharstein",
+      "Richard Szeliski"
+    ],
+    "affiliations": [
+      "University of Washington",
+      "Stanford University",
+      "Middlebury College",
+      "Microsoft Research (United Kingdom)"
+    ],
+    "published": "2006-07-10",
+    "venue": "CVPR 2006",
+    "categories": [],
+    "abstract": "This paper presents a quantitative comparison of several multi-view stereo reconstruction algorithms. Until now, the lack of suitable calibrated multi-view image datasets with known ground truth (3D shape models) has prevented such direct comparisons. In this paper, we first survey multi-view stereo algorithms and compare them qualitatively using a taxonomy that differentiates their key properties. We then describe our process for acquiring and calibrating multiview image datasets with high-accuracy ground truth and introduce our evaluation methodology. Finally, we present the results of our quantitative comparison of state-of-the-art multi-view stereo reconstruction algorithms on six benchmark datasets. The datasets, evaluation details, and instructions for submitting new models are available online at http://vision.middlebury.edu/mview.",
+    "abstract_zh": "本文对多种多视图立体（Multi-View Stereo, MVS）重建算法进行了定量比较。此前，由于缺乏具有已知真值（3D形状模型）的合适标定多视图图像数据集，无法进行此类直接比较。本文首先综述了多视图立体算法，并使用区分其关键特性的分类体系对其进行定性比较；随后描述了获取和标定具有高精度真值的多视图图像数据集的过程，并介绍了评估方法；最后，在六个基准数据集上展示了对最先进多视图立体重建算法的定量比较结果。数据集、评估详情及提交新模型的说明可在 http://vision.middlebury.edu/mview 在线获取。",
+    "tldr_zh": "本文建立了多视图立体算法的分类体系，构建了带高精度真值的标定数据集，并在六个基准上对主流MVS算法进行了首次定量比较。",
+    "why_zh": "适合从事三维重建与多视图立体研究的读者，其算法分类体系、数据集构建流程及评估方法可作为设计新算法或搭建评测基准的参考。",
+    "abs_url": "https://doi.org/10.1109/cvpr.2006.19",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3123,
+    "citations_per_year": 152.7,
+    "recent_citations": 380,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 179,
+      "2013": 163,
+      "2014": 199,
+      "2015": 175,
+      "2016": 175,
+      "2017": 186,
+      "2018": 152,
+      "2019": 164,
+      "2020": 152,
+      "2021": 169,
+      "2022": 127,
+      "2023": 166,
+      "2024": 145,
+      "2025": 162,
+      "2026": 218
+    },
+    "momentum": 0.98,
+    "importance_score": 5.04,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.71,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.87,
+      "velocity": 5.42
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2003.13045",
+    "arxiv_id": "2003.13045",
+    "doi": "10.48550/arXiv.2003.13045",
+    "title": "Learning by Analogy: Reliable Supervision from Transformations for Unsupervised Optical Flow Estimation",
+    "authors": [
+      "Liang Liu",
+      "Jiangning Zhang",
+      "Ruifei He",
+      "Yong Liu",
+      "Yabiao Wang",
+      "Ying Tai",
+      "Donghao Luo",
+      "Chengjie Wang",
+      "Jilin Li",
+      "Feiyue Huang"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Tencent (China)"
+    ],
+    "published": "2020-03-29",
+    "venue": "CVPR 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Unsupervised learning of optical flow, which leverages the supervision from view synthesis, has emerged as a promising alternative to supervised methods. However, the objective of unsupervised learning is likely to be unreliable in challenging scenes. In this work, we present a framework to use more reliable supervision from transformations. It simply twists the general unsupervised learning pipeline by running another forward pass with transformed data from augmentation, along with using transformed predictions of original data as the self-supervision signal. Besides, we further introduce a lightweight network with multiple frames by a highly-shared flow decoder. Our method consistently gets a leap of performance on several benchmarks with the best accuracy among deep unsupervised methods. Also, our method achieves competitive results to recent fully supervised methods while with much fewer parameters.",
+    "abstract_zh": "无监督光流学习利用视图合成提供的监督，已成为监督方法的一种有前景的替代方案。然而，无监督学习的目标在挑战性场景中可能不可靠。在这项工作中，我们提出一个框架，利用来自变换的更可靠监督。它简单地改造了一般无监督学习流程：对来自数据增强的变换数据再运行一次前向传播，同时使用原始数据的变换预测作为自监督信号。此外，我们进一步引入一个通过高度共享的光流解码器处理多帧的轻量级网络。我们的方法在多个基准上持续实现性能跃升，在深度无监督方法中取得最佳精度。此外，我们的方法以少得多的参数取得了与近期全监督方法有竞争力的结果。",
+    "tldr_zh": "提出基于数据变换提供可靠自监督的无监督光流框架，并设计共享解码器多帧轻量网络，在多个基准上取得深度无监督方法最佳精度。",
+    "why_zh": "适合关注无监督光流与自监督学习的研究者。论文用增强变换构造更可靠监督，并给出共享解码器的多帧轻量设计，可借鉴其训练流程改造与精度—参数权衡思路。",
+    "abs_url": "https://arxiv.org/abs/2003.13045",
+    "pdf_url": "https://arxiv.org/pdf/2003.13045",
+    "github_repo": "lliuz/ARFlow",
+    "github_stars": 269,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 269,
+    "citations_per_year": 40.0,
+    "recent_citations": 69,
+    "influential_citations": 41,
+    "counts_by_year": {
+      "2012": 1,
+      "2020": 8,
+      "2021": 41,
+      "2022": 49,
+      "2023": 58,
+      "2024": 43,
+      "2025": 33,
+      "2026": 36
+    },
+    "momentum": 0.99,
+    "importance_score": 5.04,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.67,
+      "github_star": 4.84,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 3.87
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2303.01943",
+    "arxiv_id": "2303.01943",
+    "doi": "10.1109/CVPR52729.2023.00482",
+    "title": "Spring: A High-Resolution High-Detail Dataset and Benchmark for Scene Flow, Optical Flow and Stereo",
+    "authors": [
+      "Lukas Mehl",
+      "Jenny Schmalfuss",
+      "Azin Jahedi",
+      "Yaroslava Nalivayko",
+      "Andrés Bruhn"
+    ],
+    "affiliations": [
+      "University of Stuttgart"
+    ],
+    "published": "2023-03-03",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "While recent methods for motion and stereo estimation recover an unprecedented amount of details, such highly detailed structures are neither adequately reflected in the data of existing benchmarks nor their evaluation methodology. Hence, we introduce Spring $-$ a large, high-resolution, high-detail, computer-generated benchmark for scene flow, optical flow, and stereo. Based on rendered scenes from the open-source Blender movie \"Spring\", it provides photo-realistic HD datasets with state-of-the-art visual effects and ground truth training data. Furthermore, we provide a website to upload, analyze and compare results. Using a novel evaluation methodology based on a super-resolved UHD ground truth, our Spring benchmark can assess the quality of fine structures and provides further detailed performance statistics on different image regions. Regarding the number of ground truth frames, Spring is 60$\\times$ larger than the only scene flow benchmark, KITTI 2015, and 15$\\times$ larger than the well-established MPI Sintel optical flow benchmark. Initial results for recent methods on our benchmark show that estimating fine details is indeed challenging, as their accuracy leaves significant room for improvement. The Spring benchmark and the corresponding datasets are available at http://spring-benchmark.org.",
+    "abstract_zh": "尽管近期运动估计与立体匹配方法已能恢复前所未有的细节，但现有基准的数据及其评估方法均未能充分反映这些高细节结构。为此，我们提出了Spring——一个面向场景流、光流和立体匹配的大规模、高分辨率、高细节计算机生成基准。Spring基于开源Blender电影《Spring》的渲染场景，提供具有前沿视觉特效和真值训练数据的光真实感高清数据集。此外，我们提供了一个用于上传、分析和比较结果的网站。基于超分辨率UHD真值的新型评估方法，Spring基准能够评估精细结构的质量，并提供不同图像区域的详细性能统计。在真值帧数量方面，Spring是唯一的场景流基准KITTI 2015的60倍，是成熟的MPI Sintel光流基准的15倍。近期方法在该基准上的初步结果表明，精细细节的估计确实具有挑战性，其精度仍有显著提升空间。Spring基准及相应数据集可在 http://spring-benchmark.org 获取。",
+    "tldr_zh": "提出Spring基准，基于Blender开源电影渲染的高分辨率高细节数据集，用于场景流、光流和立体匹配评估，规模远超现有基准。",
+    "why_zh": "适合从事运动估计、立体匹配及场景流研究的读者。其超分辨率UHD真值评估方法和区域级性能统计可为精细结构建模提供新视角，数据集规模与质量也适合训练与评测。",
+    "abs_url": "https://arxiv.org/abs/2303.01943",
+    "pdf_url": "https://arxiv.org/pdf/2303.01943",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "dronefreak/Spring",
+    "hf_likes": 0,
+    "hf_downloads": 441,
+    "openreview_url": "https://openreview.net/forum?id=JY05wVsoL5",
+    "openreview_average": null,
+    "citation_count": 294,
+    "citations_per_year": 77.3,
+    "recent_citations": 261,
+    "influential_citations": 33,
+    "counts_by_year": {
+      "2023": 9,
+      "2024": 24,
+      "2025": 77,
+      "2026": 184
+    },
+    "momentum": 4.67,
+    "importance_score": 4.99,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.74,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.56,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.08
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_cvpr.2017.291",
+    "arxiv_id": "",
+    "doi": "10.1109/cvpr.2017.291",
+    "title": "Optical Flow Estimation Using a Spatial Pyramid Network",
+    "authors": [
+      "Anurag Ranjan",
+      "Michael J. Black"
+    ],
+    "affiliations": [
+      "Max Planck Institute for Intelligent Systems"
+    ],
+    "published": "2017-07-01",
+    "venue": "CVPR 2017",
+    "categories": [],
+    "abstract": "We learn to compute opticalflow by combining a classical spatial-pyramid formulation with deep learning. This estimates large motions in a coarse-to-fine approach by warping one image of a pair at each pyramid level by the current flow estimate and computing an update to the flow. Instead of the standard minimization of an objective function at each pyramid level, we train one deep network per level to compute the flow update. Unlike the recent FlowNet approach, the networks do not need to deal with large motions; these are dealt with by the pyramid. This has several advantages. First, our Spatial Pyramid Network (SPyNet) is much simpler and 96% smaller than FlowNet in terms of model parameters. This makes it more efficient and appropriate for embedded applications. Second, since the flow at each pyramid level is small (<; 1 pixel), a convolutional approach applied to pairs of warped images is appropriate. Third, unlike FlowNet, the learned convolution filters appear similar to classical spatio-temporal filters, giving insight into the method and how to improve it. Our results are more accurate than FlowNet on most standard benchmarks, suggesting a new direction of combining classical flow methods with deep learning.",
+    "abstract_zh": "我们将经典的空间金字塔公式与深度学习相结合来学习计算光流。该方法采用由粗到细的方式估计大运动：在金字塔的每一层，用当前光流估计对图像对中的一幅图像进行扭曲，然后计算光流的更新量。与在每一层最小化目标函数的标准做法不同，我们为每一层训练一个深度网络来计算光流更新。与近期的FlowNet方法不同，网络无需处理大运动——这些由金字塔结构来处理。这带来了若干优势：首先，我们的空间金字塔网络（SPyNet）在模型参数上比FlowNet简单得多且小96%，使其更高效，更适合嵌入式应用。其次，由于金字塔每层的光流很小（<1像素），对扭曲图像对应用卷积方法是合适的。第三，与FlowNet不同，学习到的卷积滤波器看起来类似于经典的时空滤波器，这为理解该方法及如何改进提供了启示。我们在大多数标准基准上的结果比FlowNet更准确，表明将经典光流方法与深度学习相结合是一个新的方向。",
+    "tldr_zh": "提出SPyNet，将经典空间金字塔与逐层深度网络结合估计光流，参数量比FlowNet减少96%且在多数基准上精度更优。",
+    "why_zh": "适合关注光流估计与经典方法融合的研究者；其金字塔分解思路、小位移卷积建模及可解释滤波器设计对轻量化光流网络设计有直接借鉴价值。",
+    "abs_url": "https://doi.org/10.1109/cvpr.2017.291",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1484,
+    "citations_per_year": 156.6,
+    "recent_citations": 434,
+    "influential_citations": 133,
+    "counts_by_year": {
+      "2017": 9,
+      "2018": 69,
+      "2019": 134,
+      "2020": 165,
+      "2021": 178,
+      "2022": 204,
+      "2023": 256,
+      "2024": 239,
+      "2025": 230,
+      "2026": 204
+    },
+    "momentum": 1.47,
+    "importance_score": 4.94,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.09,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 5.54
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.23151",
+    "arxiv_id": "2506.23151",
+    "doi": "10.1109/ICCV51701.2025.00767",
+    "title": "MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation",
+    "authors": [
+      "Vladislav Bargatin",
+      "Egor Chistov",
+      "Alexander Yakovenko",
+      "Dmitriy Vatolin"
+    ],
+    "affiliations": [
+      "Lomonosov Moscow State University"
+    ],
+    "published": "2025-06-29",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.MM"
+    ],
+    "abstract": "Recent advances in optical flow estimation have prioritized accuracy at the cost of growing GPU memory consumption, particularly for high-resolution (FullHD) inputs. We introduce MEMFOF, a memory-efficient multi-frame optical flow method that identifies a favorable trade-off between multi-frame estimation and GPU memory usage. Notably, MEMFOF requires only 2.09 GB of GPU memory at runtime for 1080p inputs, and 28.5 GB during training, which uniquely positions our method to be trained at native 1080p without the need for cropping or downsampling. We systematically revisit design choices from RAFT-like architectures, integrating reduced correlation volumes and high-resolution training protocols alongside multi-frame estimation, to achieve state-of-the-art performance across multiple benchmarks while substantially reducing memory overhead. Our method outperforms more resource-intensive alternatives in both accuracy and runtime efficiency, validating its robustness for flow estimation at high resolutions. At the time of submission, our method ranks first on the Spring benchmark with a 1-pixel (1px) outlier rate of 3.289, leads Sintel (clean) with an endpoint error (EPE) of 0.963, and achieves the best Fl-all error on KITTI-2015 at 2.94%. The code is available at https://github.com/msu-video-group/memfof.",
+    "abstract_zh": "近期光流估计领域的进展以不断增长的GPU显存消耗为代价来追求精度，尤其是在高分辨率（FullHD）输入场景下。我们提出MEMFOF，一种显存高效的多帧光流估计方法，在多帧估计与GPU显存占用之间找到了有利的平衡点。值得注意的是，MEMFOF在1080p输入下运行时仅需2.09 GB GPU显存，训练时为28.5 GB，这使该方法能够以原生1080p分辨率进行训练，无需裁剪或下采样。我们系统性地重新审视了RAFT类架构的设计选择，将缩减的相关体（correlation volume）与高分辨率训练协议同多帧估计相结合，在多个基准测试上取得了最先进的性能，同时大幅降低了显存开销。我们的方法在精度和运行效率上均优于资源消耗更高的替代方案，验证了其在高分辨率光流估计中的鲁棒性。截至投稿时，本方法在Spring基准上以3.289的1像素（1px）异常率排名第一，在Sintel（clean）上以0.963的端点误差（EPE）领先，并在KITTI-2015上以2.94%的Fl-all误差取得最佳成绩。代码已开源：https://github.com/msu-video-group/memfof。",
+    "tldr_zh": "提出MEMFOF，融合缩减相关体与高分辨率训练实现多帧光流估计，1080p运行时仅需2.09 GB显存，在Spring、Sintel、KITTI-2015多项基准达SOTA。",
+    "why_zh": "适合关注光流估计显存优化与高分辨率训练的研究者；其系统梳理RAFT类架构设计选择及多帧估计与显存权衡的实验设计，对资源受限场景下的光流方法设计有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2506.23151",
+    "pdf_url": "https://arxiv.org/pdf/2506.23151",
+    "github_repo": "msu-video-group/memfof",
+    "github_stars": 112,
+    "hf_repo": "egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
+    "hf_likes": 24,
+    "hf_downloads": 7840,
+    "openreview_url": "https://openreview.net/forum?id=f8HxI0bZNb",
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 12.2,
+    "recent_citations": 18,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 16
+    },
+    "momentum": null,
+    "importance_score": 4.82,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 4.09,
+      "huggingface_downloads": 5.23,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 2.68
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2203.16194",
+    "arxiv_id": "2203.16194",
+    "doi": "10.48550/arXiv.2203.16194",
+    "title": "FlowFormer: A Transformer Architecture for Optical Flow",
+    "authors": [
+      "Zhaoyang Huang",
+      "Xiaoyu Shi",
+      "Chao Zhang",
+      "Qiang Wang",
+      "Ka Chun Cheung",
+      "Hongwei Qin",
+      "Jifeng Dai",
+      "Hongsheng Li"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Nvidia (United States)",
+      "Samsung (South Korea)",
+      "Sensetime (China)"
+    ],
+    "published": "2022-03-30",
+    "venue": "ECCV 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce optical Flow transFormer, dubbed as FlowFormer, a transformer-based neural network architecture for learning optical flow. FlowFormer tokenizes the 4D cost volume built from an image pair, encodes the cost tokens into a cost memory with alternate-group transformer (AGT) layers in a novel latent space, and decodes the cost memory via a recurrent transformer decoder with dynamic positional cost queries. On the Sintel benchmark, FlowFormer achieves 1.159 and 2.088 average end-point-error (AEPE) on the clean and final pass, a 16.5% and 15.5% error reduction from the best published result (1.388 and 2.47). Besides, FlowFormer also achieves strong generalization performance. Without being trained on Sintel, FlowFormer achieves 1.01 AEPE on the clean pass of Sintel training set, outperforming the best published result (1.29) by 21.7%.",
+    "abstract_zh": "我们提出了光流Transformer（FlowFormer），一种基于Transformer架构的光流学习神经网络。FlowFormer将图像对构建的4D代价体进行token化，通过交替分组Transformer（AGT）层在新型潜在空间中将代价token编码为代价记忆，并借助带有动态位置代价查询的循环Transformer解码器对代价记忆进行解码。在Sintel基准上，FlowFormer在clean和final pass上分别取得1.159和2.088的平均端点误差（AEPE），相比最佳已发表结果（1.388和2.47）分别降低16.5%和15.5%。此外，FlowFormer还展现出强大的泛化性能：在未使用Sintel训练的情况下，FlowFormer在Sintel训练集clean pass上达到1.01 AEPE，比最佳已发表结果（1.29）提升21.7%。",
+    "tldr_zh": "提出FlowFormer，利用AGT层将4D代价体token编码至潜在空间代价记忆，并以动态位置代价查询的循环解码器完成光流估计，在Sintel上AEPE降低约16%。",
+    "why_zh": "适合关注光流估计与Transformer架构设计的研究者。其代价体token化与AGT编码策略、动态位置代价查询解码机制，对设计高效视觉匹配网络具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2203.16194",
+    "pdf_url": "https://arxiv.org/pdf/2203.16194",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 655,
+    "citations_per_year": 138.4,
+    "recent_citations": 373,
+    "influential_citations": 61,
+    "counts_by_year": {
+      "2022": 12,
+      "2023": 110,
+      "2024": 160,
+      "2025": 190,
+      "2026": 183
+    },
+    "momentum": 2.02,
+    "importance_score": 4.81,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 5.4
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2003.05534",
+    "arxiv_id": "2003.05534",
+    "doi": "10.1109/CVPR42600.2020.00548",
+    "title": "Softmax Splatting for Video Frame Interpolation",
+    "authors": [
+      "Simon Niklaus",
+      "Feng Liu"
+    ],
+    "affiliations": [
+      "Portland State University"
+    ],
+    "published": "2020-03-11",
+    "venue": "CVPR 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Differentiable image sampling in the form of backward warping has seen broad adoption in tasks like depth estimation and optical flow prediction. In contrast, how to perform forward warping has seen less attention, partly due to additional challenges such as resolving the conflict of mapping multiple pixels to the same target location in a differentiable way. We propose softmax splatting to address this paradigm shift and show its effectiveness on the application of frame interpolation. Specifically, given two input frames, we forward-warp the frames and their feature pyramid representations based on an optical flow estimate using softmax splatting. In doing so, the softmax splatting seamlessly handles cases where multiple source pixels map to the same target location. We then use a synthesis network to predict the interpolation result from the warped representations. Our softmax splatting allows us to not only interpolate frames at an arbitrary time but also to fine tune the feature pyramid and the optical flow. We show that our synthesis approach, empowered by softmax splatting, achieves new state-of-the-art results for video frame interpolation.",
+    "abstract_zh": "以反向warping形式实现的可微图像采样已在深度估计和光流预测等任务中得到广泛应用。相比之下，如何执行正向warping受到的关注较少，部分原因在于其面临额外挑战，例如如何以可微方式解决多个像素映射到同一目标位置的冲突。我们提出softmax splatting来应对这一范式转变，并展示了其在帧插值任务中的有效性。具体而言，给定两个输入帧，我们基于光流估计，利用softmax splatting对帧及其特征金字塔表示进行正向warping。在此过程中，softmax splatting能够无缝处理多个源像素映射到同一目标位置的情况。随后，我们使用合成网络从warping后的表示中预测插值结果。我们的softmax splatting不仅允许在任意时刻进行帧插值，还能对特征金字塔和光流进行微调。实验表明，由softmax splatting赋能的合成方法在视频帧插值任务上取得了新的最先进结果。",
+    "tldr_zh": "提出softmax splatting实现可微正向warping，以softmax归一化解决多像素映射冲突，在视频帧插值上取得新的SOTA结果。",
+    "why_zh": "适合关注可微渲染与视频插值的研究者；softmax splatting为正向warping中多对一映射冲突提供了简洁可微的解决方案，可借鉴于其他需要正向采样的视觉任务。",
+    "abs_url": "https://arxiv.org/abs/2003.05534",
+    "pdf_url": "https://arxiv.org/pdf/2003.05534",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 597,
+    "citations_per_year": 88.0,
+    "recent_citations": 224,
+    "influential_citations": 95,
+    "counts_by_year": {
+      "2020": 7,
+      "2021": 68,
+      "2022": 87,
+      "2023": 106,
+      "2024": 105,
+      "2025": 116,
+      "2026": 108
+    },
+    "momentum": 1.55,
+    "importance_score": 4.68,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.33,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 4.94
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2303.01237",
+    "arxiv_id": "2303.01237",
+    "doi": "10.1109/CVPR52729.2023.00160",
+    "title": "FlowFormer++: Masked Cost Volume Autoencoding for Pretraining Optical Flow Estimation",
+    "authors": [
+      "Xiaoyu Shi",
+      "Zhaoyang Huang",
+      "Dasong Li",
+      "Manyuan Zhang",
+      "Ka Chun Cheung",
+      "Simon See",
+      "Hongwei Qin",
+      "Jifeng Dai",
+      "Hongsheng Li"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Nvidia (United States)",
+      "Sensetime (China)",
+      "Tsinghua University"
+    ],
+    "published": "2023-03-02",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "FlowFormer introduces a transformer architecture into optical flow estimation and achieves state-of-the-art performance. The core component of FlowFormer is the transformer-based cost-volume encoder. Inspired by the recent success of masked autoencoding (MAE) pretraining in unleashing transformers' capacity of encoding visual representation, we propose Masked Cost Volume Autoencoding (MCVA) to enhance FlowFormer by pretraining the cost-volume encoder with a novel MAE scheme. Firstly, we introduce a block-sharing masking strategy to prevent masked information leakage, as the cost maps of neighboring source pixels are highly correlated. Secondly, we propose a novel pre-text reconstruction task, which encourages the cost-volume encoder to aggregate long-range information and ensures pretraining-finetuning consistency. We also show how to modify the FlowFormer architecture to accommodate masks during pretraining. Pretrained with MCVA, FlowFormer++ ranks 1st among published methods on both Sintel and KITTI-2015 benchmarks. Specifically, FlowFormer++ achieves 1.07 and 1.94 average end-point error (AEPE) on the clean and final pass of Sintel benchmark, leading to 7.76\\% and 7.18\\% error reductions from FlowFormer. FlowFormer++ obtains 4.52 F1-all on the KITTI-2015 test set, improving FlowFormer by 0.16.",
+    "abstract_zh": "FlowFormer将Transformer架构引入光流估计并取得了最先进的性能。FlowFormer的核心组件是基于Transformer的代价体编码器。受掩码自编码（MAE）预训练在释放Transformer视觉表征编码能力方面近期成功的启发，我们提出掩码代价体自编码（MCVA），通过一种新颖的MAE方案对代价体编码器进行预训练以增强FlowFormer。首先，我们引入块共享掩码策略以防止掩码信息泄露，因为相邻源像素的代价图高度相关。其次，我们提出一种新颖的预文本重建任务，鼓励代价体编码器聚合长程信息并确保预训练与微调的一致性。我们还展示了如何修改FlowFormer架构以在预训练期间容纳掩码。经MCVA预训练后，FlowFormer++在Sintel和KITTI-2015基准上均位列已发表方法第一。具体而言，FlowFormer++在Sintel基准的clean和final pass上分别取得1.07和1.94的平均端点误差（AEPE），相比FlowFormer分别降低7.76%和7.18%的误差。FlowFormer++在KITTI-2015测试集上获得4.52的F1-all，较FlowFormer提升0.16。",
+    "tldr_zh": "提出MCVA预训练策略，以块共享掩码和长程重建任务增强FlowFormer代价体编码器，在Sintel与KITTI-2015上均排名第一。",
+    "why_zh": "适合关注光流估计与Transformer预训练的研究者；其块共享掩码策略和预训练-微调一致性设计对代价体类方法的自监督预训练具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2303.01237",
+    "pdf_url": "https://arxiv.org/pdf/2303.01237",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=LweNnlCmAU",
+    "openreview_average": null,
+    "citation_count": 244,
+    "citations_per_year": 64.1,
+    "recent_citations": 161,
+    "influential_citations": 15,
+    "counts_by_year": {
+      "2023": 15,
+      "2024": 68,
+      "2025": 72,
+      "2026": 89
+    },
+    "momentum": 1.73,
+    "importance_score": 4.5,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.59,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 4.64
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1711.07837",
+    "arxiv_id": "1711.07837",
+    "doi": "10.48550/arXiv.1711.07837",
+    "title": "UnFlow: Unsupervised Learning of Optical Flow with a Bidirectional Census Loss",
+    "authors": [
+      "Simon Meister",
+      "Junhwa Hur",
+      "Stefan Roth"
+    ],
+    "affiliations": [
+      "Technische Universität Darmstadt"
+    ],
+    "published": "2017-11-21",
+    "venue": "AAAI 2018",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In the era of end-to-end deep learning, many advances in computer vision are driven by large amounts of labeled data. In the optical flow setting, however, obtaining dense per-pixel ground truth for real scenes is difficult and thus such data is rare. Therefore, recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, but the domain mismatch between training and test scenarios continues to be a challenge. Inspired by classical energy-based optical flow methods, we design an unsupervised loss based on occlusion-aware bidirectional flow estimation and the robust census transform to circumvent the need for ground truth flow. On the KITTI benchmarks, our unsupervised approach outperforms previous unsupervised deep networks by a large margin, and is even more accurate than similar supervised methods trained on synthetic datasets alone. By optionally fine-tuning on the KITTI training data, our method achieves competitive optical flow accuracy on the KITTI 2012 and 2015 benchmarks, thus in addition enabling generic pre-training of supervised networks for datasets with limited amounts of ground truth.",
+    "abstract_zh": "在端到端深度学习时代，计算机视觉的许多进展依赖于大量标注数据。然而在光流估计任务中，获取真实场景的逐像素真值十分困难，因此此类数据极为稀缺。近期用于光流估计的端到端卷积网络依赖合成数据集进行监督，但训练与测试场景之间的域不匹配问题仍然是一个挑战。受经典能量基光流方法的启发，我们设计了一种基于遮挡感知的双向光流估计和鲁棒census变换的无监督损失函数，从而避免对真值光流的需求。在KITTI基准测试上，我们的无监督方法大幅超越了先前的无监督深度网络，甚至比仅在合成数据集上训练的类似监督方法更为准确。通过可选地在KITTI训练数据上进行微调，我们的方法在KITTI 2012和2015基准上达到了有竞争力的光流精度，从而也为真值数据有限的数据集实现了监督网络的通用预训练。",
+    "tldr_zh": "提出基于遮挡感知双向光流估计与census变换的无监督损失，在KITTI上大幅超越先前无监督方法并接近监督方法精度。",
+    "why_zh": "适合关注光流估计、无监督/自监督学习及域适应的研究者。其将经典能量基方法思想融入深度网络损失设计的思路，对真值稀缺场景下的预训练策略具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/1711.07837",
+    "pdf_url": "https://arxiv.org/pdf/1711.07837",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 472,
+    "citations_per_year": 52.0,
+    "recent_citations": 81,
+    "influential_citations": 74,
+    "counts_by_year": {
+      "2017": 1,
+      "2018": 24,
+      "2019": 51,
+      "2020": 42,
+      "2021": 52,
+      "2022": 77,
+      "2023": 77,
+      "2024": 67,
+      "2025": 32,
+      "2026": 49
+    },
+    "momentum": 0.65,
+    "importance_score": 4.42,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.13,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 4.02
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.09368",
+    "arxiv_id": "2505.09368",
+    "doi": "10.48550/arXiv.2505.09368",
+    "title": "RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo",
+    "authors": [
+      "Victor Oei",
+      "Jenny Schmalfuss",
+      "Lukas Mehl",
+      "Madlen Bartsch",
+      "Shashank Agnihotri",
+      "Margret Keuper",
+      "Andreas Bulling",
+      "Andrés Bruhn"
+    ],
+    "affiliations": [
+      "University of Stuttgart",
+      "Stuttgart Center for Simulation Science",
+      "University of Mannheim",
+      "Max Planck Institute for Informatics"
+    ],
+    "published": "2025-05-14",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Standard benchmarks for optical flow, scene flow, and stereo vision algorithms generally focus on model accuracy rather than robustness to image corruptions like noise or rain. Hence, the resilience of models to such real-world perturbations is largely unquantified. To address this, we present RobustSpring, a comprehensive dataset and benchmark for evaluating robustness to image corruptions for optical flow, scene flow, and stereo models. RobustSpring applies 20 different image corruptions, including noise, blur, color changes, quality degradations, and weather distortions, in a time-, stereo-, and depth-consistent manner to the high-resolution Spring dataset, creating a suite of 20,000 corrupted images that reflect challenging conditions. RobustSpring enables comparisons of model robustness via a new corruption robustness metric. Integration with the Spring benchmark enables two-axis evaluations of both accuracy and robustness. We benchmark a curated selection of initial models, observing that robustness varies widely by corruption type, and experimentally show that evaluations on RobustSpring indicate real-world robustness. RobustSpring is a new computer vision benchmark to treat robustness as a first-class citizen, fostering models that are accurate and resilient. It is available at https://spring-benchmark.org.",
+    "abstract_zh": "光流、场景流和立体视觉算法的标准基准测试通常侧重于模型精度，而非对噪声或雨雾等图像退化的鲁棒性，因此模型对此类真实世界扰动的抗干扰能力在很大程度上尚未被量化。为解决这一问题，我们提出了RobustSpring，一个用于评估光流、场景流和立体视觉模型对图像退化鲁棒性的综合数据集与基准测试。RobustSpring以时间、立体和深度一致的方式，将20种不同的图像退化（包括噪声、模糊、颜色变化、质量退化和天气畸变）应用于高分辨率Spring数据集，生成了20,000张反映挑战性条件的退化图像。RobustSpring通过一种新的退化鲁棒性指标实现模型鲁棒性的比较，与Spring基准测试的集成支持精度与鲁棒性的双轴评估。我们对精选的初始模型进行了基准测试，观察到鲁棒性因退化类型不同而差异显著，并通过实验表明在RobustSpring上的评估能够反映真实世界的鲁棒性。RobustSpring是一个将鲁棒性视为一等公民的新型计算机视觉基准测试，旨在推动兼具精度与抗干扰能力的模型发展。该基准测试可在 https://spring-benchmark.org 获取。",
+    "tldr_zh": "提出RobustSpring基准，以时间、立体和深度一致方式对Spring数据集施加20种图像退化，量化评估光流、场景流与立体视觉模型的鲁棒性。",
+    "why_zh": "适合从事光流、场景流或立体视觉研究的开发者，可借鉴其退化施加策略与精度-鲁棒性双轴评估框架，用于诊断模型在真实退化条件下的薄弱环节。",
+    "abs_url": "https://arxiv.org/abs/2505.09368",
+    "pdf_url": "https://arxiv.org/pdf/2505.09368",
+    "github_repo": "cv-stuttgart/sceneflow_from_blender",
+    "github_stars": 46,
+    "hf_repo": "jeschmalfuss/RobustSpring",
+    "hf_likes": 0,
+    "hf_downloads": 58,
+    "openreview_url": "https://openreview.net/forum?id=RebPBMrMmk",
+    "openreview_average": null,
+    "citation_count": 16,
+    "citations_per_year": 10.0,
+    "recent_citations": 16,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.39,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.36,
+      "github_star": 3.33,
+      "huggingface_downloads": 2.38,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 2.58
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1504.06852",
+    "arxiv_id": "1504.06852",
+    "doi": "10.1109/ICCV.2015.316",
+    "title": "FlowNet: Learning Optical Flow with Convolutional Networks",
+    "authors": [
+      "Philipp Fischer",
+      "Alexey Dosovitskiy",
+      "Eddy Ilg",
+      "Philip Häusser",
+      "Caner Hazırbaş",
+      "Vladimir Golkov",
+      "Patrick van der Smagt",
+      "Daniel Cremers",
+      "Thomas Brox"
+    ],
+    "affiliations": [
+      "University of Freiburg",
+      "Technical University of Munich"
+    ],
+    "published": "2015-04-26",
+    "venue": "ICCV 2015",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Convolutional neural networks (CNNs) have recently been very successful in a variety of computer vision tasks, especially on those linked to recognition. Optical flow estimation has not been among the tasks where CNNs were successful. In this paper we construct appropriate CNNs which are capable of solving the optical flow estimation problem as a supervised learning task. We propose and compare two architectures: a generic architecture and another one including a layer that correlates feature vectors at different image locations. Since existing ground truth data sets are not sufficiently large to train a CNN, we generate a synthetic Flying Chairs dataset. We show that networks trained on this unrealistic data still generalize very well to existing datasets such as Sintel and KITTI, achieving competitive accuracy at frame rates of 5 to 10 fps.",
+    "abstract_zh": "卷积神经网络（CNN）近期在多种计算机视觉任务中取得了巨大成功，尤其是在与识别相关的任务上。光流估计此前并非CNN表现出色的任务之一。本文构建了适当的CNN，使其能够将光流估计问题作为监督学习任务来求解。我们提出并比较了两种架构：一种通用架构，另一种包含一个在不同图像位置对相关特征向量进行关联的层。由于现有的真实标注数据集规模不足以训练CNN，我们生成了一个合成的Flying Chairs数据集。实验表明，在该非真实数据上训练的网络仍能很好地泛化到Sintel和KITTI等现有数据集，并以5至10 fps的帧率达到具有竞争力的精度。",
+    "tldr_zh": "提出FlowNet，用含相关层的CNN将光流估计建模为监督学习任务，并构建合成Flying Chairs数据集训练，在Sintel和KITTI上以5-10 fps达到竞争性精度。",
+    "why_zh": "本文是深度学习光流估计的开创性工作，适合从事光流估计、视频理解或CNN架构设计的研究者阅读，其相关层设计与合成数据训练策略对后续工作有重要借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/1504.06852",
+    "pdf_url": "https://arxiv.org/pdf/1504.06852",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 513,
+    "citations_per_year": 44.0,
+    "recent_citations": 62,
+    "influential_citations": 657,
+    "counts_by_year": {
+      "2015": 10,
+      "2016": 34,
+      "2017": 65,
+      "2018": 53,
+      "2019": 55,
+      "2020": 51,
+      "2021": 60,
+      "2022": 52,
+      "2023": 33,
+      "2024": 38,
+      "2025": 32,
+      "2026": 30
+    },
+    "momentum": 0.71,
+    "importance_score": 4.37,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.78
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_cvpr52733.2024.01813",
+    "arxiv_id": "",
+    "doi": "10.1109/cvpr52733.2024.01813",
+    "title": "FlowDiffuser: Advancing Optical Flow Estimation with Diffusion Models",
+    "authors": [
+      "Ao Luo",
+      "Xin Shane Li",
+      "Fan Yang",
+      "Jiangyu Liu",
+      "Haoqiang Fan",
+      "Shuaicheng Liu"
+    ],
+    "affiliations": [
+      "Megvii (China)",
+      "Southwest Jiaotong University",
+      "University of Electronic Science and Technology of China"
+    ],
+    "published": "2024-06-16",
+    "venue": "CVPR 2024",
+    "categories": [],
+    "abstract": "Optical flow estimation, a process of predicting pixel-wise displacement between consecutive frames, has commonly been approached as a regression task in the age of deep learning. Despite notable advancements, this de facto paradigm unfortunately falls short in generalization performance when trained on synthetic or constrained data. Pioneering a paradigm shift, we reformulate optical flow estimation as a conditional flow generation challenge, unveiling FlowDiffuser — a new family of optical flow models that could have stronger learning and generalization capabilities. FlowDiffuser estimates optical flow through a ‘noise-to-flow’ strategy, progressively eliminating noise from randomly generated flows conditioned on the provided pairs. To optimize accuracy and efficiency, our FlowDiffuser incorporates a novel Conditional Recurrent Denoising Decoder (Conditional-RDD), streamlining the flow estimation process. It incorporates a unique Hidden State Denoising (HSD) paradigm, effectively leveraging the information from previous time steps. Moreover, FlowDiffuser can be easily integrated into existing flow networks, leading to significant improvements in performance metrics compared to conventional implementations. Experiments on challenging benchmarks, including Sintel and KITTI, demonstrate the effectiveness of our FlowDiffuser with superior performance to existing state-of-the-art models. Code is available at https://github.com/LA30/FlowDiffuser.",
+    "abstract_zh": "光流估计是预测连续帧之间逐像素位移的过程，在深度学习时代通常被视为回归任务。尽管取得了显著进展，但这一事实上的范式在合成数据或受限数据上训练时，泛化性能不足。我们开创了范式转变，将光流估计重新表述为条件流生成挑战，提出 FlowDiffuser——一类新的光流模型，具有更强的学习和泛化能力。FlowDiffuser 通过“噪声到光流”策略估计光流，以提供的图像对为条件，从随机生成的光流中逐步去除噪声。为优化精度和效率，FlowDiffuser 引入新颖的条件循环去噪解码器（Conditional Recurrent Denoising Decoder, Conditional-RDD），简化光流估计过程。它采用独特的隐藏状态去噪（Hidden State Denoising, HSD）范式，有效利用先前时间步的信息。此外，FlowDiffuser 可轻松集成到现有光流网络中，相比传统实现显著提升性能指标。在 Sintel 和 KITTI 等挑战性基准上的实验证明了 FlowDiffuser 的有效性，其性能优于现有最先进模型。代码见 https://github.com/LA30/FlowDiffuser。",
+    "tldr_zh": "将光流估计重构为条件流生成，提出 FlowDiffuser 及条件循环去噪解码器，在 Sintel 和 KITTI 上优于现有方法。",
+    "why_zh": "适合关注光流估计、扩散模型与生成式视觉建模的研究者阅读；其范式转换、Conditional-RDD 与 HSD 设计及与现有网络集成方式可借鉴，实验覆盖 Sintel 和 KITTI。",
+    "abs_url": "https://doi.org/10.1109/cvpr52733.2024.01813",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 102,
+    "citations_per_year": 40.5,
+    "recent_citations": 97,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 5,
+      "2025": 44,
+      "2026": 53
+    },
+    "momentum": 5.0,
+    "importance_score": 4.27,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 4.18
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1808.01838",
+    "arxiv_id": "1808.01838",
+    "doi": "10.48550/arXiv.1808.01838",
+    "title": "Occlusions, Motion and Depth Boundaries with a Generic Network for Disparity, Optical Flow or Scene Flow Estimation",
+    "authors": [
+      "Eddy Ilg",
+      "Tonmoy Saikia",
+      "Margret Keuper",
+      "Thomas Brox"
+    ],
+    "affiliations": [
+      "University of Freiburg"
+    ],
+    "published": "2018-08-06",
+    "venue": "ECCV 2018",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Occlusions play an important role in disparity and optical flow estimation, since matching costs are not available in occluded areas and occlusions indicate depth or motion boundaries. Moreover, occlusions are relevant for motion segmentation and scene flow estimation. In this paper, we present an efficient learning-based approach to estimate occlusion areas jointly with disparities or optical flow. The estimated occlusions and motion boundaries clearly improve over the state-of-the-art. Moreover, we present networks with state-of-the-art performance on the popular KITTI benchmark and good generic performance. Making use of the estimated occlusions, we also show improved results on motion segmentation and scene flow estimation.",
+    "abstract_zh": "遮挡在视差和光流估计中起着重要作用，因为在遮挡区域无法获得匹配代价，且遮挡指示了深度或运动边界。此外，遮挡与运动分割和场景流估计密切相关。本文提出了一种高效的基于学习的方法，能够联合估计遮挡区域与视差或光流。所估计的遮挡和运动边界明显优于当前最先进方法。此外，我们提出的网络在流行的KITTI基准上达到了最先进的性能，并具有良好的通用性。利用所估计的遮挡，我们还展示了在运动分割和场景流估计上的改进结果。",
+    "tldr_zh": "提出一种通用网络联合估计遮挡区域与视差/光流，在KITTI基准上达到SOTA，并提升运动分割与场景流估计性能。",
+    "why_zh": "适合从事立体匹配、光流估计及场景流研究的读者；其遮挡联合估计机制与通用网络设计可为多任务运动估计提供可借鉴的建模思路。",
+    "abs_url": "https://arxiv.org/abs/1808.01838",
+    "pdf_url": "https://arxiv.org/pdf/1808.01838",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 246,
+    "citations_per_year": 29.4,
+    "recent_citations": 31,
+    "influential_citations": 20,
+    "counts_by_year": {
+      "2019": 27,
+      "2020": 42,
+      "2021": 41,
+      "2022": 42,
+      "2023": 33,
+      "2024": 30,
+      "2025": 16,
+      "2026": 15
+    },
+    "momentum": 0.45,
+    "importance_score": 4.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.59,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 3.16
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1703.04309",
+    "arxiv_id": "1703.04309",
+    "doi": "10.48550/arXiv.1703.04309",
+    "title": "End-to-End Learning of Geometry and Context for Deep Stereo Regression",
+    "authors": [
+      "Alex Kendall",
+      "Hayk Martirosyan",
+      "Saumitro Dasgupta",
+      "Peter Henry",
+      "Ryan Kennedy",
+      "Abraham Bachrach",
+      "Adam Bry"
+    ],
+    "affiliations": [],
+    "published": "2017-03-13",
+    "venue": "ICCV 2017",
+    "categories": [
+      "cs.CV",
+      "cs.NE"
+    ],
+    "abstract": "We propose a novel deep learning architecture for regressing disparity from a rectified pair of stereo images. We leverage knowledge of the problem's geometry to form a cost volume using deep feature representations. We learn to incorporate contextual information using 3-D convolutions over this volume. Disparity values are regressed from the cost volume using a proposed differentiable soft argmin operation, which allows us to train our method end-to-end to sub-pixel accuracy without any additional post-processing or regularization. We evaluate our method on the Scene Flow and KITTI datasets and on KITTI we set a new state-of-the-art benchmark, while being significantly faster than competing approaches.",
+    "abstract_zh": "我们提出了一种新颖的深度学习架构，用于从校正后的立体图像对中回归视差。我们利用问题的几何知识，基于深度特征表示构建代价体（cost volume）。通过在该代价体上应用三维卷积，我们学习融合上下文信息。我们提出了一种可微的 soft argmin 操作，从代价体中回归视差值，从而允许端到端地训练至亚像素精度，无需任何额外的后处理或正则化。我们在 Scene Flow 和 KITTI 数据集上评估了该方法，在 KITTI 上取得了新的最先进基准，同时显著快于竞争方法。",
+    "tldr_zh": "提出基于几何代价体与3D卷积上下文的端到端立体匹配架构，通过可微soft argmin实现亚像素视差回归，在KITTI上刷新SOTA且速度显著更快。",
+    "why_zh": "该工作将几何先验与深度特征结合构建代价体，其soft argmin设计对端到端立体匹配训练具有通用参考价值，适合从事立体视觉、深度估计及3D卷积网络设计的研究者阅读。",
+    "abs_url": "https://arxiv.org/abs/1703.04309",
+    "pdf_url": "https://arxiv.org/pdf/1703.04309",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 140,
+    "citations_per_year": 14.3,
+    "recent_citations": 36,
+    "influential_citations": 269,
+    "counts_by_year": {
+      "2017": 8,
+      "2018": 24,
+      "2019": 22,
+      "2020": 10,
+      "2021": 12,
+      "2022": 12,
+      "2023": 9,
+      "2024": 7,
+      "2025": 11,
+      "2026": 25
+    },
+    "momentum": 0.85,
+    "importance_score": 4.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.13,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 3.29
+    },
+    "tags": [
+      "Optical Flow, Stereo & Frame Interpolation"
+    ],
+    "note_href": null
+  }
+]

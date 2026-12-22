@@ -1,0 +1,1885 @@
+[
+  {
+    "id": "1703.10593",
+    "arxiv_id": "1703.10593",
+    "doi": "10.1109/ICCV.2017.244",
+    "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
+    "authors": [
+      "Jun-Yan Zhu",
+      "Taesung Park",
+      "Phillip Isola",
+      "Alexei A. Efros"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2017-03-30",
+    "venue": "ICCV 2017",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Image-to-image translation is a class of vision and graphics problems where the goal is to learn the mapping between an input image and an output image using a training set of aligned image pairs. However, for many tasks, paired training data will not be available. We present an approach for learning to translate an image from a source domain $X$ to a target domain $Y$ in the absence of paired examples. Our goal is to learn a mapping $G: X \\rightarrow Y$ such that the distribution of images from $G(X)$ is indistinguishable from the distribution $Y$ using an adversarial loss. Because this mapping is highly under-constrained, we couple it with an inverse mapping $F: Y \\rightarrow X$ and introduce a cycle consistency loss to push $F(G(X)) \\approx X$ (and vice versa). Qualitative results are presented on several tasks where paired training data does not exist, including collection style transfer, object transfiguration, season transfer, photo enhancement, etc. Quantitative comparisons against several prior methods demonstrate the superiority of our approach.",
+    "abstract_zh": "图像到图像翻译是一类视觉与图形学问题，其目标是利用成对图像训练集学习输入图像到输出图像的映射。然而，对于许多任务，成对训练数据往往不可得。本文提出了一种在缺乏成对样本条件下，将源域 X 的图像翻译到目标域 Y 的方法。我们的目标是学习一个映射 G: X → Y，使得 G(X) 生成的图像分布与目标域分布 Y 在对抗损失下不可区分。由于该映射高度欠约束，我们引入逆映射 F: Y → X，并施加循环一致性损失以促使 F(G(X)) ≈ X（反之亦然）。在多个不存在成对训练数据的任务上展示了定性结果，包括集合风格迁移、物体变形、季节转换、照片增强等。与多种先前方法的定量比较表明了我们方法的优越性。",
+    "tldr_zh": "提出CycleGAN，通过引入逆映射与循环一致性损失，在无成对数据条件下实现图像域间翻译。",
+    "why_zh": "适合关注无配对图像翻译、对抗训练与循环一致性约束的研究者；其损失设计思路可迁移至其他域间转换任务。",
+    "abs_url": "https://arxiv.org/abs/1703.10593",
+    "pdf_url": "https://arxiv.org/pdf/1703.10593",
+    "github_repo": "junyanz/pytorch-CycleGAN-and-pix2pix",
+    "github_stars": 25293,
+    "hf_repo": "huggan/horse2zebra",
+    "hf_likes": 2,
+    "hf_downloads": 809,
+    "openreview_url": "https://openreview.net/forum?id=sQ0dGcx58m",
+    "openreview_average": null,
+    "citation_count": 29605,
+    "citations_per_year": 3042.6,
+    "recent_citations": 7731,
+    "influential_citations": 937,
+    "counts_by_year": {
+      "2012": 2,
+      "2013": 1,
+      "2016": 1,
+      "2017": 126,
+      "2018": 923,
+      "2019": 2153,
+      "2020": 2948,
+      "2021": 3705,
+      "2022": 3650,
+      "2023": 4169,
+      "2024": 4181,
+      "2025": 4167,
+      "2026": 3564
+    },
+    "momentum": 2.1,
+    "importance_score": 7.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.58,
+      "github_star": 8.77,
+      "huggingface_downloads": 3.91,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 8.16
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1801.03924",
+    "arxiv_id": "1801.03924",
+    "doi": "10.48550/arXiv.1801.03924",
+    "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+    "authors": [
+      "Richard Zhang",
+      "Phillip Isola",
+      "Alexei A. Efros",
+      "Eli Shechtman",
+      "Oliver Wang"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "Adobe Systems (United States)"
+    ],
+    "published": "2018-01-11",
+    "venue": "CVPR 2018",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "While it is nearly effortless for humans to quickly assess the perceptual similarity between two images, the underlying processes are thought to be quite complex. Despite this, the most widely used perceptual metrics today, such as PSNR and SSIM, are simple, shallow functions, and fail to account for many nuances of human perception. Recently, the deep learning community has found that features of the VGG network trained on ImageNet classification has been remarkably useful as a training loss for image synthesis. But how perceptual are these so-called \"perceptual losses\"? What elements are critical for their success? To answer these questions, we introduce a new dataset of human perceptual similarity judgments. We systematically evaluate deep features across different architectures and tasks and compare them with classic metrics. We find that deep features outperform all previous metrics by large margins on our dataset. More surprisingly, this result is not restricted to ImageNet-trained VGG features, but holds across different deep architectures and levels of supervision (supervised, self-supervised, or even unsupervised). Our results suggest that perceptual similarity is an emergent property shared across deep visual representations.",
+    "abstract_zh": "人类快速评估两幅图像之间的感知相似度几乎毫不费力，但其底层过程被认为相当复杂。尽管如此，当今最广泛使用的感知指标（如PSNR和SSIM）仍是简单、浅层的函数，未能考虑人类感知的许多细微差别。最近，深度学习社区发现，在ImageNet分类任务上训练的VGG网络特征作为图像合成的训练损失非常有用。但这些所谓的“感知损失”究竟具有多强的感知性？其成功的关键要素是什么？为回答这些问题，我们引入了一个新的人类感知相似性判断数据集。我们系统评估了不同架构和任务下的深度特征，并将其与经典指标进行比较。我们发现，在我们的数据集上，深度特征以较大幅度优于所有先前指标。更令人惊讶的是，这一结果并不局限于在ImageNet上训练的VGG特征，而是适用于不同的深度架构和监督水平（有监督、自监督甚至无监督）。我们的结果表明，感知相似性是跨深度视觉表示共享的一种涌现属性。",
+    "tldr_zh": "构建人类感知相似性判断数据集，系统评估深度特征，发现其大幅优于经典指标，且感知相似性是跨架构与监督方式的涌现属性。",
+    "why_zh": "适合关注图像质量评估、感知损失和视觉表示的研究者阅读。论文通过新数据集系统比较深度特征与PSNR/SSIM，并揭示其跨架构与监督方式的普适性，可为指标设计和损失函数选择提供实证依据。",
+    "abs_url": "https://arxiv.org/abs/1801.03924",
+    "pdf_url": "https://arxiv.org/pdf/1801.03924",
+    "github_repo": "richzhang/PerceptualSimilarity",
+    "github_stars": 4313,
+    "hf_repo": "nvidia/Cosmos3-Nano-Sim-Bimanual",
+    "hf_likes": 2,
+    "hf_downloads": 1673,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 26818,
+    "citations_per_year": 2998.2,
+    "recent_citations": 16359,
+    "influential_citations": 2743,
+    "counts_by_year": {
+      "2012": 1,
+      "2017": 1,
+      "2018": 48,
+      "2019": 275,
+      "2020": 558,
+      "2021": 1155,
+      "2022": 1647,
+      "2023": 2631,
+      "2024": 4132,
+      "2025": 6429,
+      "2026": 9930
+    },
+    "momentum": 5.0,
+    "importance_score": 7.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.5,
+      "github_star": 7.24,
+      "huggingface_downloads": 4.33,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 8.84
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2011.13456",
+    "arxiv_id": "2011.13456",
+    "doi": "10.48550/arXiv.2011.13456",
+    "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+    "authors": [
+      "Yang Song",
+      "Jascha Sohl-Dickstein",
+      "Diederik P. Kingma",
+      "Abhishek Kumar",
+      "Stefano Ermon",
+      "Ben Poole"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Google (United States)"
+    ],
+    "published": "2020-11-26",
+    "venue": "ICLR 2021",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Creating noise from data is easy; creating data from noise is generative modeling. We present a stochastic differential equation (SDE) that smoothly transforms a complex data distribution to a known prior distribution by slowly injecting noise, and a corresponding reverse-time SDE that transforms the prior distribution back into the data distribution by slowly removing the noise. Crucially, the reverse-time SDE depends only on the time-dependent gradient field (\\aka, score) of the perturbed data distribution. By leveraging advances in score-based generative modeling, we can accurately estimate these scores with neural networks, and use numerical SDE solvers to generate samples. We show that this framework encapsulates previous approaches in score-based generative modeling and diffusion probabilistic modeling, allowing for new sampling procedures and new modeling capabilities. In particular, we introduce a predictor-corrector framework to correct errors in the evolution of the discretized reverse-time SDE. We also derive an equivalent neural ODE that samples from the same distribution as the SDE, but additionally enables exact likelihood computation, and improved sampling efficiency. In addition, we provide a new way to solve inverse problems with score-based models, as demonstrated with experiments on class-conditional generation, image inpainting, and colorization. Combined with multiple architectural improvements, we achieve record-breaking performance for unconditional image generation on CIFAR-10 with an Inception score of 9.89 and FID of 2.20, a competitive likelihood of 2.99 bits/dim, and demonstrate high fidelity generation of 1024 x 1024 images for the first time from a score-based generative model.",
+    "abstract_zh": "从数据中制造噪声很容易；从噪声中创造数据则是生成建模。本文提出一个随机微分方程（SDE），通过缓慢注入噪声将复杂数据分布平滑地变换为已知先验分布，并给出相应的反向时间SDE，通过缓慢去除噪声将先验分布变换回数据分布。关键在于，反向时间SDE仅依赖于扰动数据分布的时间相关梯度场（即score）。借助score-based生成建模的最新进展，我们可以用神经网络准确估计这些score，并利用数值SDE求解器生成样本。我们证明该框架统一了score-based生成建模和扩散概率建模中的先前方法，从而允许新的采样程序和新建模能力。具体而言，我们引入预测-校正框架来修正离散化反向时间SDE演化中的误差。我们还推导出一个等价的神经ODE，它从与SDE相同的分布中采样，但额外支持精确似然计算和更高的采样效率。此外，我们提供了一种利用score-based模型求解逆问题的新途径，并在类条件生成、图像修复和上色实验中加以验证。结合多项架构改进，我们在CIFAR-10无条件图像生成上取得了破纪录的性能：Inception score为9.89，FID为2.20，具有竞争力的似然为2.99 bits/dim，并首次展示了score-based生成模型对1024×1024图像的高保真生成。",
+    "tldr_zh": "提出基于SDE的统一生成建模框架，通过score估计与预测-校正采样实现CIFAR-10 FID 2.20及首次1024×1024高分辨率生成。",
+    "why_zh": "本文统一了score-based与diffusion建模的理论框架，适合关注生成模型采样理论、逆问题求解及高分辨率图像生成的研究者，其预测-校正与神经ODE视角具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2011.13456",
+    "pdf_url": "https://arxiv.org/pdf/2011.13456",
+    "github_repo": "g4vrel/sde_ddpm",
+    "github_stars": 8,
+    "hf_repo": "google/ncsnpp-ffhq-256",
+    "hf_likes": 2,
+    "hf_downloads": 641,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8739,
+    "citations_per_year": 1439.7,
+    "recent_citations": 5974,
+    "influential_citations": 2130,
+    "counts_by_year": {
+      "2021": 44,
+      "2022": 137,
+      "2023": 751,
+      "2024": 1831,
+      "2025": 2758,
+      "2026": 3216
+    },
+    "momentum": 3.99,
+    "importance_score": 6.63,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 7.57,
+      "github_star": 1.9,
+      "huggingface_downloads": 3.77,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.67,
+      "velocity": 7.93
+    },
+    "tags": [
+      "Oral",
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1312.6114",
+    "arxiv_id": "1312.6114",
+    "doi": "10.48550/arXiv.1312.6114",
+    "title": "Auto-Encoding Variational Bayes",
+    "authors": [
+      "Diederik P Kingma",
+      "Max Welling"
+    ],
+    "affiliations": [
+      "University of Amsterdam"
+    ],
+    "published": "2013-12-20",
+    "venue": "ICLR 2013",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "How can we perform efficient inference and learning in directed probabilistic models, in the presence of continuous latent variables with intractable posterior distributions, and large datasets? We introduce a stochastic variational inference and learning algorithm that scales to large datasets and, under some mild differentiability conditions, even works in the intractable case. Our contributions are two-fold. First, we show that a reparameterization of the variational lower bound yields a lower bound estimator that can be straightforwardly optimized using standard stochastic gradient methods. Second, we show that for i.i.d. datasets with continuous latent variables per datapoint, posterior inference can be made especially efficient by fitting an approximate inference model (also called a recognition model) to the intractable posterior using the proposed lower bound estimator. Theoretical advantages are reflected in experimental results.",
+    "abstract_zh": "在存在具有不可解析后验分布的连续潜变量以及大规模数据集的情况下，如何在有向概率模型中进行高效的推断与学习？我们提出了一种随机变分推断与学习算法，该算法可扩展至大规模数据集，并且在某些温和的可微性条件下，即使在不可解析的情形下也能适用。我们的贡献有两方面：首先，我们证明对变分下界进行重参数化（reparameterization）可得到一个下界估计器，该估计器可直接使用标准随机梯度方法进行优化；其次，我们证明对于每个数据点含有连续潜变量的独立同分布（i.i.d.）数据集，利用所提出的下界估计器将近似推断模型（亦称识别模型，recognition model）拟合至不可解析的后验，可使后验推断变得尤为高效。理论优势在实验结果中得到了体现。",
+    "tldr_zh": "提出对变分下界的重参数化技巧与识别模型，使含连续潜变量的有向概率模型可通过标准随机梯度方法高效完成变分推断与学习。",
+    "why_zh": "本文是变分自编码器（VAE）的奠基性工作，适合从事生成模型、变分推断及概率图模型研究的读者；其重参数化技巧与识别模型的设计思路对后续大量生成与推断工作具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/1312.6114",
+    "pdf_url": "https://arxiv.org/pdf/1312.6114",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "OrangeX4/SeaSlidesBench-Rich",
+    "hf_likes": 3,
+    "hf_downloads": 95,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 49864,
+    "citations_per_year": 3834.3,
+    "recent_citations": 17604,
+    "influential_citations": 3183,
+    "counts_by_year": {
+      "2012": 2,
+      "2014": 28,
+      "2015": 101,
+      "2016": 268,
+      "2017": 765,
+      "2018": 1726,
+      "2019": 2909,
+      "2020": 3788,
+      "2021": 4665,
+      "2022": 4805,
+      "2023": 5951,
+      "2024": 7218,
+      "2025": 8807,
+      "2026": 8797
+    },
+    "momentum": 3.28,
+    "importance_score": 6.51,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 9.02,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.66,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.76,
+      "velocity": 8.91
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1406.2661",
+    "arxiv_id": "1406.2661",
+    "doi": "10.48550/arXiv.1406.2661",
+    "title": "Generative Adversarial Networks",
+    "authors": [
+      "Ian J. Goodfellow",
+      "Jean Pouget-Abadie",
+      "Mehdi Mirza",
+      "Bing Xu",
+      "David Warde-Farley",
+      "Sherjil Ozair",
+      "Aaron Courville",
+      "Yoshua Bengio"
+    ],
+    "affiliations": [
+      "Université de Montréal",
+      "École Polytechnique",
+      "Indian Institute of Technology Delhi",
+      "Canadian Institute for Advanced Research"
+    ],
+    "published": "2014-06-10",
+    "venue": "NeurIPS 2014",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G. The training procedure for G is to maximize the probability of D making a mistake. This framework corresponds to a minimax two-player game. In the space of arbitrary functions G and D, a unique solution exists, with G recovering the training data distribution and D equal to 1/2 everywhere. In the case where G and D are defined by multilayer perceptrons, the entire system can be trained with backpropagation. There is no need for any Markov chains or unrolled approximate inference networks during either training or generation of samples. Experiments demonstrate the potential of the framework through qualitative and quantitative evaluation of the generated samples.",
+    "abstract_zh": "我们提出了一种通过对抗过程估计生成模型的新框架，在该框架中同时训练两个模型：一个捕获数据分布的生成模型 G，以及一个估计样本来自训练数据而非 G 的概率的判别模型 D。G 的训练目标是最大化 D 犯错的概率。该框架对应于一个极小极大二人博弈。在任意函数 G 和 D 的空间中，存在唯一解，其中 G 恢复训练数据分布，D 处处等于 1/2。当 G 和 D 由多层感知机定义时，整个系统可通过反向传播进行训练。在训练和生成样本的过程中，无需任何马尔可夫链或展开的近似推断网络。实验通过对生成样本的定性和定量评估展示了该框架的潜力。",
+    "tldr_zh": "提出GAN框架：生成器与判别器通过极小极大博弈对抗训练，无需马尔可夫链或近似推断网络，可用反向传播端到端优化。",
+    "why_zh": "作为生成模型领域的奠基性工作，适合关注对抗训练范式、博弈论建模及无马尔可夫链采样方法的读者；其唯一解的理论分析与端到端训练思路对后续条件生成、图像合成等方向具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/1406.2661",
+    "pdf_url": "https://arxiv.org/pdf/1406.2661",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "google/electra-large-discriminator",
+    "hf_likes": 5,
+    "hf_downloads": 284225,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10316,
+    "citations_per_year": 823.0,
+    "recent_citations": 3076,
+    "influential_citations": 506,
+    "counts_by_year": {
+      "2012": 3,
+      "2014": 2,
+      "2015": 3,
+      "2016": 16,
+      "2017": 87,
+      "2018": 266,
+      "2019": 366,
+      "2020": 559,
+      "2021": 1550,
+      "2022": 1460,
+      "2023": 1378,
+      "2024": 1534,
+      "2025": 1698,
+      "2026": 1378
+    },
+    "momentum": 2.82,
+    "importance_score": 6.37,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.7,
+      "github_star": 0.0,
+      "huggingface_downloads": 7.33,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 7.32
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2010.02502",
+    "arxiv_id": "2010.02502",
+    "doi": "10.48550/arXiv.2010.02502",
+    "title": "Denoising Diffusion Implicit Models",
+    "authors": [
+      "Jiaming Song",
+      "Chenlin Meng",
+      "Stefano Ermon"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2020-10-06",
+    "venue": "ICLR 2021",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "Denoising diffusion probabilistic models (DDPMs) have achieved high quality image generation without adversarial training, yet they require simulating a Markov chain for many steps to produce a sample. To accelerate sampling, we present denoising diffusion implicit models (DDIMs), a more efficient class of iterative implicit probabilistic models with the same training procedure as DDPMs. In DDPMs, the generative process is defined as the reverse of a Markovian diffusion process. We construct a class of non-Markovian diffusion processes that lead to the same training objective, but whose reverse process can be much faster to sample from. We empirically demonstrate that DDIMs can produce high quality samples $10 \\times$ to $50 \\times$ faster in terms of wall-clock time compared to DDPMs, allow us to trade off computation for sample quality, and can perform semantically meaningful image interpolation directly in the latent space.",
+    "abstract_zh": "去噪扩散概率模型（DDPMs）无需对抗训练即可实现高质量图像生成，但需要模拟多步马尔可夫链才能产生一个样本。为加速采样，我们提出了去噪扩散隐式模型（DDIMs），这是一类更高效的迭代隐式概率模型，其训练过程与DDPMs相同。在DDPMs中，生成过程被定义为马尔可夫扩散过程的逆过程。我们构造了一类非马尔可夫扩散过程，它们导出相同的训练目标，但其逆过程的采样速度可以快得多。我们通过实验证明，DDIMs在墙钟时间上比DDPMs快10倍至50倍即可产生高质量样本，允许在计算量与样本质量之间进行权衡，并可直接在潜在空间中执行语义上有意义的图像插值。",
+    "tldr_zh": "提出DDIMs，通过构造非马尔可夫扩散过程，在保持DDPMs训练目标不变的前提下将采样速度提升10至50倍。",
+    "why_zh": "适合关注扩散模型采样效率的研究者。其非马尔可夫逆过程的设计思路可迁移至其他迭代生成模型，计算-质量权衡机制对实际部署有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2010.02502",
+    "pdf_url": "https://arxiv.org/pdf/2010.02502",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "keras-io/denoising-diffusion-implicit-models",
+    "hf_likes": 4,
+    "hf_downloads": 170,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 16077,
+    "citations_per_year": 2589.1,
+    "recent_citations": 11484,
+    "influential_citations": 1957,
+    "counts_by_year": {
+      "2018": 1,
+      "2019": 1,
+      "2021": 37,
+      "2022": 157,
+      "2023": 1227,
+      "2024": 3165,
+      "2025": 5237,
+      "2026": 6247
+    },
+    "momentum": 5.0,
+    "importance_score": 6.3,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 8.52
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2210.02747",
+    "arxiv_id": "2210.02747",
+    "doi": "10.48550/arXiv.2210.02747",
+    "title": "Flow Matching for Generative Modeling",
+    "authors": [
+      "Yaron Lipman",
+      "Ricky T. Q. Chen",
+      "Heli Ben-Hamu",
+      "Maximilian Nickel",
+      "Matt Le"
+    ],
+    "affiliations": [
+      "Weizmann Institute of Science"
+    ],
+    "published": "2022-10-06",
+    "venue": "ICLR 2022",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "abstract": "We introduce a new paradigm for generative modeling built on Continuous Normalizing Flows (CNFs), allowing us to train CNFs at unprecedented scale. Specifically, we present the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths. Flow Matching is compatible with a general family of Gaussian probability paths for transforming between noise and data samples -- which subsumes existing diffusion paths as specific instances. Interestingly, we find that employing FM with diffusion paths results in a more robust and stable alternative for training diffusion models. Furthermore, Flow Matching opens the door to training CNFs with other, non-diffusion probability paths. An instance of particular interest is using Optimal Transport (OT) displacement interpolation to define the conditional probability paths. These paths are more efficient than diffusion paths, provide faster training and sampling, and result in better generalization. Training CNFs using Flow Matching on ImageNet leads to consistently better performance than alternative diffusion-based methods in terms of both likelihood and sample quality, and allows fast and reliable sample generation using off-the-shelf numerical ODE solvers.",
+    "abstract_zh": "我们提出了一种基于连续归一化流（CNFs）的生成建模新范式，使得以空前的规模训练CNFs成为可能。具体而言，我们提出了流匹配（Flow Matching, FM）的概念，这是一种基于回归固定条件概率路径的向量场来训练CNFs的免模拟方法。流匹配兼容于在噪声样本与数据样本之间进行转换的一般高斯概率路径族——该路径族将现有的扩散路径作为特例包含在内。有趣的是，我们发现将FM与扩散路径结合使用，为训练扩散模型提供了一种更鲁棒、更稳定的替代方案。此外，流匹配为使用其他非扩散概率路径训练CNFs打开了大门。一个特别值得关注的实例是使用最优传输（OT）位移插值来定义条件概率路径。这些路径比扩散路径更高效，能够提供更快的训练和采样，并带来更好的泛化性能。在ImageNet上使用流匹配训练CNFs，在似然和样本质量两方面均持续优于其他基于扩散的方法，并且能够利用现成的数值ODE求解器实现快速且可靠的样本生成。",
+    "tldr_zh": "提出流匹配（FM）方法，通过回归固定条件概率路径的向量场免模拟训练CNFs，结合OT位移插值路径在ImageNet上超越扩散方法。",
+    "why_zh": "适合关注生成模型训练范式与ODE求解器应用的读者；FM框架将扩散路径统一为特例并引入OT路径，为设计更高效的概率路径提供了通用思路。",
+    "abs_url": "https://arxiv.org/abs/2210.02747",
+    "pdf_url": "https://arxiv.org/pdf/2210.02747",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "DavidLXu/Push-Any-Letter",
+    "hf_likes": 4,
+    "hf_downloads": 492,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10584,
+    "citations_per_year": 2513.5,
+    "recent_citations": 10073,
+    "influential_citations": 1102,
+    "counts_by_year": {
+      "2021": 1,
+      "2023": 76,
+      "2024": 429,
+      "2025": 2038,
+      "2026": 8035
+    },
+    "momentum": 5.0,
+    "importance_score": 6.27,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.62,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 8.4
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.13447",
+    "arxiv_id": "2505.13447",
+    "doi": "10.48550/arXiv.2505.13447",
+    "title": "Mean Flows for One-step Generative Modeling",
+    "authors": [
+      "Zhengyang Geng",
+      "Mingyang Deng",
+      "Xingjian Bai",
+      "J. Zico Kolter",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-05-19",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "We propose a principled and effective framework for one-step generative modeling. We introduce the notion of average velocity to characterize flow fields, in contrast to instantaneous velocity modeled by Flow Matching methods. A well-defined identity between average and instantaneous velocities is derived and used to guide neural network training. Our method, termed the MeanFlow model, is self-contained and requires no pre-training, distillation, or curriculum learning. MeanFlow demonstrates strong empirical performance: it achieves an FID of 3.43 with a single function evaluation (1-NFE) on ImageNet 256x256 trained from scratch, significantly outperforming previous state-of-the-art one-step diffusion/flow models. Our study substantially narrows the gap between one-step diffusion/flow models and their multi-step predecessors, and we hope it will motivate future research to revisit the foundations of these powerful models.",
+    "abstract_zh": "我们提出了一个原则性且有效的一步生成建模框架。我们引入平均速度的概念来刻画流场，这与 Flow Matching 方法所建模的瞬时速度形成对比。我们推导出平均速度与瞬时速度之间一个定义良好的恒等式，并用其指导神经网络训练。我们的方法称为 MeanFlow 模型，自包含且无需预训练、蒸馏或课程学习。MeanFlow 展现出很强的实证性能：在 ImageNet 256x256 上从头训练，单次函数评估（1-NFE）即可达到 FID 3.43，显著优于此前最先进的一步扩散/流模型。我们的研究大幅缩小了一步扩散/流模型与其多步前代模型之间的差距，并希望激励未来研究重新审视这些强大模型的基础。",
+    "tldr_zh": "提出MeanFlow，以平均速度与瞬时速度恒等式训练一步生成模型，在ImageNet 256×256上1-NFE达FID 3.43。",
+    "why_zh": "适合关注一步扩散/流生成建模的研究者阅读；其无需预训练、蒸馏或课程学习的训练思路，以及平均速度恒等式的推导，可为简化生成模型训练和缩小一步与多步模型差距提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2505.13447",
+    "pdf_url": "https://arxiv.org/pdf/2505.13447",
+    "github_repo": "Gsunshine/meanflow",
+    "github_stars": 633,
+    "hf_repo": "Peterande/FACM",
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=uWj4s7rMnR",
+    "openreview_average": null,
+    "citation_count": 934,
+    "citations_per_year": 586.2,
+    "recent_citations": 933,
+    "influential_citations": 198,
+    "counts_by_year": {
+      "2025": 79,
+      "2026": 854
+    },
+    "momentum": null,
+    "importance_score": 6.22,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.7,
+      "github_star": 5.58,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.68,
+      "velocity": 6.23
+    },
+    "tags": [
+      "Oral",
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.13720",
+    "arxiv_id": "2511.13720",
+    "doi": "10.48550/arXiv.2511.13720",
+    "title": "Back to Basics: Let Denoising Generative Models Denoise",
+    "authors": [
+      "Tianhong Li",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-11-17",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Today's denoising diffusion models do not \"denoise\" in the classical sense, i.e., they do not directly predict clean images. Rather, the neural networks predict noise or a noised quantity. In this paper, we suggest that predicting clean data and predicting noised quantities are fundamentally different. According to the manifold assumption, natural data should lie on a low-dimensional manifold, whereas noised quantities do not. With this assumption, we advocate for models that directly predict clean data, which allows apparently under-capacity networks to operate effectively in very high-dimensional spaces. We show that simple, large-patch Transformers on pixels can be strong generative models: using no tokenizer, no pre-training, and no extra loss. Our approach is conceptually nothing more than \"Just image Transformers\", or JiT, as we call it. We report competitive results using JiT with large patch sizes of 16 and 32 on ImageNet at resolutions of 256 and 512, where predicting high-dimensional noised quantities can fail catastrophically. With our networks mapping back to the basics of the manifold, our research goes back to basics and pursues a self-contained paradigm for Transformer-based diffusion on raw natural data.",
+    "abstract_zh": "当今的去噪扩散模型并不以经典意义进行“去噪”，即它们不直接预测干净图像。相反，神经网络预测噪声或带噪量。本文提出，预测干净数据与预测带噪量存在本质不同。根据流形假设，自然数据应位于低维流形上，而带噪量并非如此。基于这一假设，我们倡导直接预测干净数据的模型，这使看似容量不足的网络能够在很高维空间中有效运行。我们表明，像素上的简单大块 Transformer 可以成为强生成模型：不使用 tokenizer、不进行预训练、不添加额外损失。我们的方法在概念上不过是“Just image Transformers”，我们称之为 JiT。我们报告了 JiT 在大块尺寸 16 和 32、ImageNet 分辨率 256 和 512 上的有竞争力结果，而在这些设置下预测高维带噪量可能灾难性失败。通过让网络回归流形的基本原理，我们的研究回归基础，并追求一种基于 Transformer、直接在原始自然数据上进行扩散的自包含范式。",
+    "tldr_zh": "提出直接预测干净数据的 JiT，用无 tokenizer、无预训练的大块像素 Transformer 在 ImageNet 上取得有竞争力生成结果。",
+    "why_zh": "适合关注扩散模型、流形假设与 Transformer 生成建模的研究者阅读；其价值在于重新审视预测干净数据与噪声的差异，并展示极简像素 Transformer 的可行性。",
+    "abs_url": "https://arxiv.org/abs/2511.13720",
+    "pdf_url": "https://arxiv.org/pdf/2511.13720",
+    "github_repo": "LTH14/JiT",
+    "github_stars": 2595,
+    "hf_repo": "lopho/Nanosaur-250M",
+    "hf_likes": 73,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=r9W1jGRBNd",
+    "openreview_average": null,
+    "citation_count": 568,
+    "citations_per_year": 518.7,
+    "recent_citations": 568,
+    "influential_citations": 124,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 559
+    },
+    "momentum": null,
+    "importance_score": 6.17,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.29,
+      "github_star": 6.8,
+      "huggingface_downloads": 2.51,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 5.78
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2209.00796",
+    "arxiv_id": "2209.00796",
+    "doi": "10.1145/3626235",
+    "title": "Diffusion Models: A Comprehensive Survey of Methods and Applications",
+    "authors": [
+      "Ling Yang",
+      "Zhilong Zhang",
+      "Yang Song",
+      "Shenda Hong",
+      "Runsheng Xu",
+      "Yue Zhao",
+      "Wentao Zhang",
+      "Bin Cui",
+      "Ming-Hsuan Yang"
+    ],
+    "affiliations": [
+      "Peking University",
+      "OpenAI (United States)",
+      "University of California, Los Angeles",
+      "University of Southern California"
+    ],
+    "published": "2022-09-02",
+    "venue": "ACM Computing Surveys 2022",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Diffusion models have emerged as a powerful new family of deep generative models with record-breaking performance in many applications, including image synthesis, video generation, and molecule design. In this survey, we provide an overview of the rapidly expanding body of work on diffusion models, categorizing the research into three key areas: efficient sampling, improved likelihood estimation, and handling data with special structures. We also discuss the potential for combining diffusion models with other generative models for enhanced results. We further review the wide-ranging applications of diffusion models in fields spanning from computer vision, natural language generation, temporal data modeling, to interdisciplinary applications in other scientific disciplines. This survey aims to provide a contextualized, in-depth look at the state of diffusion models, identifying the key areas of focus and pointing to potential areas for further exploration. Github: https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy.",
+    "abstract_zh": "扩散模型已成为深度生成模型中一个强大的新家族，在图像合成、视频生成和分子设计等众多应用中取得了破纪录的性能。本综述对扩散模型领域迅速扩展的研究工作进行了概述，将研究划分为三个关键方向：高效采样、改进的似然估计以及处理具有特殊结构的数据。我们还讨论了将扩散模型与其他生成模型相结合以获得更优结果的潜力。此外，我们综述了扩散模型在计算机视觉、自然语言生成、时序数据建模以及其他科学学科交叉应用等广泛领域中的应用。本综述旨在对扩散模型的研究现状提供有背景脉络的深入审视，识别关键研究方向并指出潜在的进一步探索领域。GitHub: https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy。",
+    "tldr_zh": "本综述将扩散模型研究系统划分为高效采样、似然估计改进和特殊结构数据处理三大方向，并全面梳理其在视觉、语言及跨学科领域的应用现状。",
+    "why_zh": "适合刚进入扩散模型领域或需快速建立全局认知的研究者，其三分法分类框架和跨学科应用梳理可作为文献检索与选题定位的参考索引。",
+    "abs_url": "https://arxiv.org/abs/2209.00796",
+    "pdf_url": "https://arxiv.org/pdf/2209.00796",
+    "github_repo": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
+    "github_stars": 3369,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=zQVM02ZzPN",
+    "openreview_average": null,
+    "citation_count": 3539,
+    "citations_per_year": 822.3,
+    "recent_citations": 2352,
+    "influential_citations": 84,
+    "counts_by_year": {
+      "2022": 17,
+      "2023": 293,
+      "2024": 874,
+      "2025": 1196,
+      "2026": 1156
+    },
+    "momentum": 3.03,
+    "importance_score": 6.1,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.81,
+      "github_star": 7.03,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.68,
+      "velocity": 7.08
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1704.00028",
+    "arxiv_id": "1704.00028",
+    "doi": "10.48550/arXiv.1704.00028",
+    "title": "Improved Training of Wasserstein GANs",
+    "authors": [
+      "Ishaan Gulrajani",
+      "Faruk Ahmed",
+      "Martin Arjovsky",
+      "Vincent Dumoulin",
+      "Aaron Courville"
+    ],
+    "affiliations": [
+      "Mila - Quebec Artificial Intelligence Institute",
+      "Courant Institute School of Mathematics, Computing, and Data Science",
+      "Canadian Institute for Advanced Research"
+    ],
+    "published": "2017-03-31",
+    "venue": "NeurIPS 2017",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Generative Adversarial Networks (GANs) are powerful generative models, but suffer from training instability. The recently proposed Wasserstein GAN (WGAN) makes progress toward stable training of GANs, but sometimes can still generate only low-quality samples or fail to converge. We find that these problems are often due to the use of weight clipping in WGAN to enforce a Lipschitz constraint on the critic, which can lead to undesired behavior. We propose an alternative to clipping weights: penalize the norm of gradient of the critic with respect to its input. Our proposed method performs better than standard WGAN and enables stable training of a wide variety of GAN architectures with almost no hyperparameter tuning, including 101-layer ResNets and language models over discrete data. We also achieve high quality generations on CIFAR-10 and LSUN bedrooms.",
+    "abstract_zh": "生成对抗网络（GAN）是强大的生成模型，但存在训练不稳定的问题。近期提出的 Wasserstein GAN（WGAN）在 GAN 的稳定训练方面取得了进展，但有时仍只能生成低质量样本或无法收敛。我们发现这些问题通常源于 WGAN 中使用权重裁剪（weight clipping）来对判别器施加 Lipschitz 约束，这可能导致不良行为。我们提出了一种替代权重裁剪的方法：对判别器关于其输入的梯度范数施加惩罚。所提方法优于标准 WGAN，能够在几乎无需超参数调优的情况下稳定训练多种 GAN 架构，包括 101 层 ResNet 和离散数据上的语言模型。我们还在 CIFAR-10 和 LSUN bedrooms 数据集上实现了高质量的生成结果。",
+    "tldr_zh": "提出以梯度惩罚替代权重裁剪来约束判别器的 Lipschitz 条件，实现多种 GAN 架构的稳定训练。",
+    "why_zh": "适合关注 GAN 训练稳定性与判别器正则化的研究者；梯度惩罚机制简洁通用，可直接借鉴于自定义 GAN 架构的 Lipschitz 约束设计。",
+    "abs_url": "https://arxiv.org/abs/1704.00028",
+    "pdf_url": "https://arxiv.org/pdf/1704.00028",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "keras-io/WGAN-GP",
+    "hf_likes": 0,
+    "hf_downloads": 52,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 12967,
+    "citations_per_year": 1333.0,
+    "recent_citations": 3105,
+    "influential_citations": 1612,
+    "counts_by_year": {
+      "2012": 1,
+      "2016": 1,
+      "2017": 99,
+      "2018": 604,
+      "2019": 1162,
+      "2020": 1438,
+      "2021": 1694,
+      "2022": 1599,
+      "2023": 1614,
+      "2024": 1644,
+      "2025": 1574,
+      "2026": 1531
+    },
+    "momentum": 1.6,
+    "importance_score": 5.91,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.89,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.32,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 7.33
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2208.09392",
+    "arxiv_id": "2208.09392",
+    "doi": "10.48550/arXiv.2208.09392",
+    "title": "Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise",
+    "authors": [
+      "Arpit Bansal",
+      "Eitan Borgnia",
+      "Hong-Min Chu",
+      "Jie S. Li",
+      "Hamid Kazemi",
+      "Furong Huang",
+      "Micah Goldblum",
+      "Jonas Geiping",
+      "Tom Goldstein"
+    ],
+    "affiliations": [
+      "University of Maryland, College Park"
+    ],
+    "published": "2022-08-19",
+    "venue": "NeurIPS 2023",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Standard diffusion models involve an image transform -- adding Gaussian noise -- and an image restoration operator that inverts this degradation. We observe that the generative behavior of diffusion models is not strongly dependent on the choice of image degradation, and in fact an entire family of generative models can be constructed by varying this choice. Even when using completely deterministic degradations (e.g., blur, masking, and more), the training and test-time update rules that underlie diffusion models can be easily generalized to create generative models. The success of these fully deterministic models calls into question the community's understanding of diffusion models, which relies on noise in either gradient Langevin dynamics or variational inference, and paves the way for generalized diffusion models that invert arbitrary processes. Our code is available at https://github.com/arpitbansal297/Cold-Diffusion-Models",
+    "abstract_zh": "标准扩散模型涉及一种图像变换——添加高斯噪声——以及一个反转该退化的图像恢复算子。我们观察到，扩散模型的生成行为并不强烈依赖于图像退化的选择；事实上，通过改变这一选择可以构建一整个生成模型家族。即使使用完全确定性的退化（例如模糊、掩码等），扩散模型背后的训练和测试时更新规则也可以很容易地推广以创建生成模型。这些完全确定性模型的成功，对社区对扩散模型的理解提出了质疑——该理解依赖于梯度朗之万动力学或变分推断中的噪声——并为反转任意过程的广义扩散模型铺平了道路。我们的代码可在 https://github.com/arpitbansal297/Cold-Diffusion-Models 获取。",
+    "tldr_zh": "提出Cold Diffusion，将扩散模型推广到模糊、掩码等确定性退化，无需噪声即可通过反转任意图像变换生成图像。",
+    "why_zh": "适合关注扩散模型理论与生成建模的研究者阅读；它挑战了噪声是扩散模型必要条件的既有认识，并展示了训练与测试更新规则可推广至确定性退化，为设计广义扩散模型提供思路。",
+    "abs_url": "https://arxiv.org/abs/2208.09392",
+    "pdf_url": "https://arxiv.org/pdf/2208.09392",
+    "github_repo": "arpitbansal297/Cold-Diffusion-Models",
+    "github_stars": 1135,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=XH3ArccntI",
+    "openreview_average": null,
+    "citation_count": 563,
+    "citations_per_year": 129.7,
+    "recent_citations": 351,
+    "influential_citations": 63,
+    "counts_by_year": {
+      "2022": 6,
+      "2023": 86,
+      "2024": 119,
+      "2025": 174,
+      "2026": 177
+    },
+    "momentum": 2.47,
+    "importance_score": 5.77,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.28,
+      "github_star": 6.08,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.76,
+      "velocity": 5.34
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1511.06434",
+    "arxiv_id": "1511.06434",
+    "doi": "10.48550/arXiv.1511.06434",
+    "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+    "authors": [
+      "Alec Radford",
+      "Luke Metz",
+      "Soumith Chintala"
+    ],
+    "affiliations": [
+      "Meta (United States)"
+    ],
+    "published": "2015-11-19",
+    "venue": "ICLR 2015",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "In recent years, supervised learning with convolutional networks (CNNs) has seen huge adoption in computer vision applications. Comparatively, unsupervised learning with CNNs has received less attention. In this work we hope to help bridge the gap between the success of CNNs for supervised learning and unsupervised learning. We introduce a class of CNNs called deep convolutional generative adversarial networks (DCGANs), that have certain architectural constraints, and demonstrate that they are a strong candidate for unsupervised learning. Training on various image datasets, we show convincing evidence that our deep convolutional adversarial pair learns a hierarchy of representations from object parts to scenes in both the generator and discriminator. Additionally, we use the learned features for novel tasks - demonstrating their applicability as general image representations.",
+    "abstract_zh": "近年来，卷积网络（CNN）在监督学习方面于计算机视觉应用中得到了广泛采用。相比之下，基于CNN的无监督学习受到的关注较少。在本工作中，我们希望帮助弥合CNN在监督学习与无监督学习之间成功应用的差距。我们提出了一类称为深度卷积生成对抗网络（DCGANs）的CNN，其具有特定的架构约束，并证明其是无监督学习的有力候选方案。在多种图像数据集上进行训练后，我们展示了令人信服的证据，表明我们的深度卷积对抗网络对在生成器和判别器中均学习到了从物体部件到场景的层次化表示。此外，我们将学习到的特征用于新任务，展示了其作为通用图像表示的适用性。",
+    "tldr_zh": "提出具有特定架构约束的DCGAN，证明其无监督学习可获取从物体部件到场景的层次化表示，并验证其作为通用图像特征的适用性。",
+    "why_zh": "本文为GAN与CNN结合的奠基性工作，适合关注无监督表征学习、生成模型架构设计或图像特征迁移的研究者阅读，可借鉴其架构约束设计与层次化表示分析方法。",
+    "abs_url": "https://arxiv.org/abs/1511.06434",
+    "pdf_url": "https://arxiv.org/pdf/1511.06434",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "opetrova/face-frontalization",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 18274,
+    "citations_per_year": 1647.6,
+    "recent_citations": 2966,
+    "influential_citations": 1770,
+    "counts_by_year": {
+      "2012": 1,
+      "2016": 135,
+      "2017": 673,
+      "2018": 1483,
+      "2019": 2139,
+      "2020": 2338,
+      "2021": 2396,
+      "2022": 2063,
+      "2023": 2112,
+      "2024": 1962,
+      "2025": 1849,
+      "2026": 1117
+    },
+    "momentum": 1.21,
+    "importance_score": 5.76,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.18,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 7.29
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2301.11699",
+    "arxiv_id": "2301.11699",
+    "doi": "10.48550/arXiv.2301.11699",
+    "title": "Image Restoration with Mean-Reverting Stochastic Differential Equations",
+    "authors": [
+      "Ziwei Luo",
+      "Fredrik K. Gustafsson",
+      "Zheng Zhao",
+      "Jens Sjölund",
+      "Thomas B. Schön"
+    ],
+    "affiliations": [
+      "Uppsala University"
+    ],
+    "published": "2023-01-27",
+    "venue": "ICML 2023",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "This paper presents a stochastic differential equation (SDE) approach for general-purpose image restoration. The key construction consists in a mean-reverting SDE that transforms a high-quality image into a degraded counterpart as a mean state with fixed Gaussian noise. Then, by simulating the corresponding reverse-time SDE, we are able to restore the origin of the low-quality image without relying on any task-specific prior knowledge. Crucially, the proposed mean-reverting SDE has a closed-form solution, allowing us to compute the ground truth time-dependent score and learn it with a neural network. Moreover, we propose a maximum likelihood objective to learn an optimal reverse trajectory that stabilizes the training and improves the restoration results. The experiments show that our proposed method achieves highly competitive performance in quantitative comparisons on image deraining, deblurring, and denoising, setting a new state-of-the-art on two deraining datasets. Finally, the general applicability of our approach is further demonstrated via qualitative results on image super-resolution, inpainting, and dehazing. Code is available at https://github.com/Algolzw/image-restoration-sde.",
+    "abstract_zh": "本文提出了一种基于随机微分方程（SDE）的通用图像复原方法。其核心构造是一个均值回归SDE，将高质量图像转化为以固定高斯噪声为均值的退化对应图像。随后，通过模拟相应的反向时间SDE，能够在不依赖任何任务特定先验知识的情况下恢复低质量图像的原始状态。关键在于，所提出的均值回归SDE具有闭式解，使得我们能够计算真实的时间相关score并用神经网络进行学习。此外，我们提出了一种最大似然目标来学习最优反向轨迹，从而稳定训练并提升复原效果。实验表明，所提方法在图像去雨、去模糊和去噪的定量比较中取得了极具竞争力的性能，并在两个去雨数据集上刷新了最优结果。最后，通过图像超分辨率、图像修复和去雾的定性结果进一步验证了该方法的一般适用性。代码已开源：https://github.com/Algolzw/image-restoration-sde。",
+    "tldr_zh": "提出均值回归SDE框架，利用闭式解计算真实score并学习反向轨迹，实现无需任务先验的通用图像复原，在去雨任务上达到新SOTA。",
+    "why_zh": "适合关注扩散模型与图像复原交叉方向的研究者；其均值回归SDE的闭式解设计与最大似然训练目标为构建无需任务先验的复原框架提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2301.11699",
+    "pdf_url": "https://arxiv.org/pdf/2301.11699",
+    "github_repo": "Algolzw/image-restoration-sde",
+    "github_stars": 725,
+    "hf_repo": "weblzw/daclip-uir-ViT-B-32-irsde",
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=IOVYTyoqVz",
+    "openreview_average": null,
+    "citation_count": 443,
+    "citations_per_year": 113.5,
+    "recent_citations": 320,
+    "influential_citations": 48,
+    "counts_by_year": {
+      "2023": 18,
+      "2024": 105,
+      "2025": 157,
+      "2026": 163
+    },
+    "momentum": 2.55,
+    "importance_score": 5.62,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.08,
+      "github_star": 5.7,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.26
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_1390156.1390294",
+    "arxiv_id": "",
+    "doi": "10.1145/1390156.1390294",
+    "title": "Extracting and composing robust features with denoising autoencoders",
+    "authors": [
+      "Pascal Vincent",
+      "Hugo Larochelle",
+      "Yoshua Bengio",
+      "Pierre-Antoine Manzagol"
+    ],
+    "affiliations": [
+      "Université de Montréal"
+    ],
+    "published": "2008-01-01",
+    "venue": "ICML 2008",
+    "categories": [],
+    "abstract": "Previous work has shown that the difficulties in learning deep generative or discriminative models can be overcome by an initial unsupervised learning step that maps inputs to useful intermediate representations. We introduce and motivate a new training principle for unsupervised learning of a representation based on the idea of making the learned representations robust to partial corruption of the input pattern. This approach can be used to train autoencoders, and these denoising autoencoders can be stacked to initialize deep architectures. The algorithm can be motivated from a manifold learning and information theoretic perspective or from a generative model perspective. Comparative experiments clearly show the surprising advantage of corrupting the input of autoencoders on a pattern classification benchmark suite.",
+    "abstract_zh": "先前工作已表明，学习深度生成模型或判别模型中的困难可以通过一个初始无监督学习步骤来克服，该步骤将输入映射为有用的中间表示。我们引入并论证一种新的无监督表示学习训练原则，其思想是使学习到的表示对输入模式的部分损坏具有鲁棒性。该方法可用于训练自编码器，而这些去噪自编码器可以堆叠以初始化深度架构。该算法可以从流形学习和信息论视角，或从生成模型视角得到动机。比较实验清楚表明，在模式分类基准套件上，损坏自编码器输入具有令人惊讶的优势。",
+    "tldr_zh": "提出去噪自编码器训练原则，通过使表示对输入部分损坏鲁棒，并可堆叠初始化深度架构，在分类基准上显示优势。",
+    "why_zh": "适合关注无监督表示学习与深度网络初始化的研究者阅读；可借鉴其以输入损坏提升表示鲁棒性的思路，以及流形、信息论和生成模型视角下的动机与基准实验。",
+    "abs_url": "https://doi.org/10.1145/1390156.1390294",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9647,
+    "citations_per_year": 508.5,
+    "recent_citations": 1709,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 52,
+      "2013": 115,
+      "2014": 194,
+      "2015": 323,
+      "2016": 439,
+      "2017": 576,
+      "2018": 733,
+      "2019": 892,
+      "2020": 924,
+      "2021": 961,
+      "2022": 875,
+      "2023": 910,
+      "2024": 844,
+      "2025": 876,
+      "2026": 833
+    },
+    "momentum": 1.45,
+    "importance_score": 5.51,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.65,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.81,
+      "velocity": 6.79
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2303.01469",
+    "arxiv_id": "2303.01469",
+    "doi": "10.1007/978-1-4842-1329-2_9",
+    "title": "Consistency Models",
+    "authors": [
+      "Yang Song",
+      "Prafulla Dhariwal",
+      "Mark Chen",
+      "Ilya Sutskever"
+    ],
+    "affiliations": [
+      "OpenAI (United States)"
+    ],
+    "published": "2023-03-02",
+    "venue": "ICML 2023",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "abstract": "Diffusion models have significantly advanced the fields of image, audio, and video generation, but they depend on an iterative sampling process that causes slow generation. To overcome this limitation, we propose consistency models, a new family of models that generate high quality samples by directly mapping noise to data. They support fast one-step generation by design, while still allowing multistep sampling to trade compute for sample quality. They also support zero-shot data editing, such as image inpainting, colorization, and super-resolution, without requiring explicit training on these tasks. Consistency models can be trained either by distilling pre-trained diffusion models, or as standalone generative models altogether. Through extensive experiments, we demonstrate that they outperform existing distillation techniques for diffusion models in one- and few-step sampling, achieving the new state-of-the-art FID of 3.55 on CIFAR-10 and 6.20 on ImageNet 64x64 for one-step generation. When trained in isolation, consistency models become a new family of generative models that can outperform existing one-step, non-adversarial generative models on standard benchmarks such as CIFAR-10, ImageNet 64x64 and LSUN 256x256.",
+    "abstract_zh": "扩散模型显著推动了图像、音频和视频生成领域的发展，但其依赖迭代采样过程导致生成速度慢。为克服这一局限，我们提出一致性模型（Consistency Models），这是一类通过将噪声直接映射到数据来生成高质量样本的新模型家族。它们在设计上支持快速的单步生成，同时仍允许多步采样以计算量换取样本质量。它们还支持零样本数据编辑，如图像修复、上色和超分辨率，无需针对这些任务进行显式训练。一致性模型既可以通过蒸馏预训练扩散模型来训练，也可以作为独立的生成模型进行训练。通过大量实验，我们证明它们在单步和少步采样中优于现有的扩散模型蒸馏技术，在单步生成中取得了 CIFAR-10 上 FID 3.55 和 ImageNet 64x64 上 FID 6.20 的最新最优结果。当独立训练时，一致性模型成为一类新的生成模型，能够在 CIFAR-10、ImageNet 64x64 和 LSUN 256x256 等标准基准上超越现有单步非对抗生成模型。",
+    "tldr_zh": "提出一致性模型，通过噪声到数据的直接映射实现单步/少步高质量生成，支持零样本编辑，单步FID达3.55（CIFAR-10）。",
+    "why_zh": "适合关注扩散模型加速与生成模型架构设计的研究者；其蒸馏与独立训练双路径及零样本编辑能力对少步生成方法有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2303.01469",
+    "pdf_url": "https://arxiv.org/pdf/2303.01469",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "h1t/TCD-SDXL-LoRA",
+    "hf_likes": 9,
+    "hf_downloads": 1365,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1306,
+    "citations_per_year": 342.9,
+    "recent_citations": 896,
+    "influential_citations": 330,
+    "counts_by_year": {
+      "2022": 2,
+      "2023": 72,
+      "2024": 335,
+      "2025": 414,
+      "2026": 482
+    },
+    "momentum": 3.04,
+    "importance_score": 5.51,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.98,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 6.2
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.02012",
+    "arxiv_id": "2512.02012",
+    "doi": "10.1109/CVPR54509.2026.02842",
+    "title": "Improved Mean Flows: On the Challenges of Fastforward Generative Models",
+    "authors": [
+      "Zhengyang Geng",
+      "Yiyang Lu",
+      "Zongze Wu",
+      "Eli Shechtman",
+      "J. Zico Kolter",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Tsinghua University",
+      "Adobe Systems (United States)",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-12-01",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "MeanFlow (MF) has recently been established as a framework for one-step generative modeling. However, its ``fastforward'' nature introduces key challenges in both the training objective and the guidance mechanism. First, the original MF's training target depends not only on the underlying ground-truth fields but also on the network itself. To address this issue, we recast the objective as a loss on the instantaneous velocity $v$, re-parameterized by a network that predicts the average velocity $u$. Our reformulation yields a more standard regression problem and improves the training stability. Second, the original MF fixes the classifier-free guidance scale during training, which sacrifices flexibility. We tackle this issue by formulating guidance as explicit conditioning variables, thereby retaining flexibility at test time. The diverse conditions are processed through in-context conditioning, which reduces model size and benefits performance. Overall, our $\\textbf{improved MeanFlow}$ ($\\textbf{iMF}$) method, trained entirely from scratch, achieves $\\textbf{1.72}$ FID with a single function evaluation (1-NFE) on ImageNet 256$\\times$256. iMF substantially outperforms prior methods of this kind and closes the gap with multi-step methods while using no distillation. We hope our work will further advance fastforward generative modeling as a stand-alone paradigm.",
+    "abstract_zh": "MeanFlow（MF）最近被确立为一种一步生成建模框架。然而，其“fastforward”特性在训练目标和引导机制两方面带来了关键挑战。首先，原始MF的训练目标不仅依赖于底层真实场，还依赖于网络自身。为解决这一问题，我们将目标重新表述为对瞬时速度 v 的损失，并由预测平均速度 u 的网络进行重参数化。我们的重新表述形成了更标准的回归问题，并提升了训练稳定性。其次，原始MF在训练期间固定无分类器引导尺度，牺牲了灵活性。我们通过将引导表述为显式条件变量来解决该问题，从而在测试时保留灵活性。多样化的条件通过 in-context conditioning 处理，这减小了模型规模并有利于性能。总体而言，我们的改进版 MeanFlow（iMF）方法完全从零训练，在 ImageNet 256×256 上以单次函数评估（1-NFE）取得 1.72 FID。iMF 显著优于此前同类方法，并在不使用蒸馏的情况下缩小了与多步方法的差距。我们希望这项工作能进一步推动 fastforward 生成建模作为一种独立范式的发展。",
+    "tldr_zh": "提出改进MeanFlow（iMF），将训练目标重参数化为瞬时速度回归并把引导转为显式条件，在ImageNet 256×256上以1-NFE取得1.72 FID。",
+    "why_zh": "适合关注一步或少步生成建模与无蒸馏加速的研究者阅读；其目标重参数化和显式条件引导设计有助于理解并改进MeanFlow类方法的训练稳定性与测试时灵活性。",
+    "abs_url": "https://arxiv.org/abs/2512.02012",
+    "pdf_url": "https://arxiv.org/pdf/2512.02012",
+    "github_repo": "Lyy-iiis/imeanflow",
+    "github_stars": 374,
+    "hf_repo": "BiliSakura/iMF-diffusers",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=aVC3VMPUmR",
+    "openreview_average": null,
+    "citation_count": 196,
+    "citations_per_year": 185.5,
+    "recent_citations": 196,
+    "influential_citations": 36,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 193
+    },
+    "momentum": null,
+    "importance_score": 5.28,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.4,
+      "github_star": 5.13,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 4.82
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_45",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
+    "authors": [
+      "Aapo Hyvärinen"
+    ],
+    "affiliations": [],
+    "published": "2005-12-01",
+    "venue": "JMLR 2005",
+    "categories": [],
+    "abstract": "One often wants to estimate statistical models where the probability density function is known only up to a multiplicative normalization constant. Typically, one then has to resort to Markov Chain Monte Carlo methods, or approximations of the normalization constant. Here, we propose that such models can be estimated by minimizing the expected squared distance between the gradient of the log-density given by the model and the gradient of the log-density of the observed data. While the estimation of the gradient of log-density function is, in principle, a very difficult non-parametric problem, we prove a surprising result that gives a simple formula for this objective function. The density function of the observed data does not appear in this formula, which simplifies to a sample average of a sum of some derivatives of the log-density given by the model. The validity of the method is demonstrated on multivariate Gaussian and independent component analysis models, and by estimating an overcomplete filter set for natural image data.",
+    "abstract_zh": "人们常常需要估计概率密度函数仅已知至一个乘性归一化常数的统计模型。通常，此时不得不借助马尔可夫链蒙特卡洛方法或归一化常数的近似。本文提出，此类模型可通过最小化模型给出的对数密度梯度与观测数据的对数密度梯度之间期望平方距离来进行估计。尽管对数密度函数梯度的估计在原则上是一个非常困难的非参数问题，但我们证明了一个令人惊讶的结果，给出了该目标函数的简洁公式。观测数据的密度函数不出现在该公式中，公式简化为模型给出的对数密度若干导数之和的样本平均。该方法的有效性在多元高斯模型、独立成分分析模型以及自然图像数据的过完备滤波器组估计上得到了验证。",
+    "tldr_zh": "提出Score Matching方法，以模型与数据对数密度梯度的期望平方距离为目标估计非归一化模型，目标函数简化为不含数据密度的样本平均。",
+    "why_zh": "Score Matching是估计非归一化模型的经典方法，避免了MCMC采样与归一化常数计算。适合从事概率建模、能量模型或扩散模型研究的读者，可借鉴其将非参数梯度估计转化为可计算目标函数的思路。",
+    "abs_url": "https://jmlr.org/papers/v6/hyvarinen05a.html",
+    "pdf_url": "https://jmlr.org/papers/v6/hyvarinen05a/hyvarinen05a.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2633,
+    "citations_per_year": 125.0,
+    "recent_citations": 1220,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 16,
+      "2013": 22,
+      "2014": 29,
+      "2015": 33,
+      "2016": 35,
+      "2017": 38,
+      "2018": 47,
+      "2019": 56,
+      "2020": 77,
+      "2021": 110,
+      "2022": 148,
+      "2023": 305,
+      "2024": 433,
+      "2025": 521,
+      "2026": 699
+    },
+    "momentum": 5.0,
+    "importance_score": 5.27,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.78,
+      "velocity": 6.48
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1401.4082",
+    "arxiv_id": "1401.4082",
+    "doi": "10.48550/arXiv.1401.4082",
+    "title": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models",
+    "authors": [
+      "Danilo Jimenez Rezende",
+      "Shakir Mohamed",
+      "Daan Wierstra"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2014-01-16",
+    "venue": "ICML 2014",
+    "categories": [
+      "stat.ML",
+      "cs.AI",
+      "cs.LG",
+      "stat.CO",
+      "stat.ME"
+    ],
+    "abstract": "We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent approximate posterior distributions, and that acts as a stochastic encoder of the data. We develop stochastic back-propagation -- rules for back-propagation through stochastic variables -- and use this to develop an algorithm that allows for joint optimisation of the parameters of both the generative and recognition model. We demonstrate on several real-world data sets that the model generates realistic samples, provides accurate imputations of missing data and is a useful tool for high-dimensional data visualisation.",
+    "abstract_zh": "我们将深度神经网络与近似贝叶斯推断的思想相结合，推导出一类广义的深度有向生成模型，并赋予其一种可扩展的推断与学习新算法。该算法引入一个识别模型（recognition model）来表示近似后验分布，并作为数据的随机编码器。我们发展了随机反向传播（stochastic back-propagation）——即通过随机变量进行反向传播的规则——并据此提出一种算法，允许对生成模型和识别模型的参数进行联合优化。我们在多个真实数据集上验证了该模型能够生成逼真的样本、对缺失数据进行准确填补，并作为高维数据可视化的有效工具。",
+    "tldr_zh": "提出随机反向传播算法，引入识别模型近似后验分布，实现深度有向生成模型的可扩展联合推断与学习。",
+    "why_zh": "适合关注变分推断、深度概率建模及生成模型的研究者。随机反向传播的推导细节与识别模型的设计思路，是理解VAE框架及其后续扩展的基础性参考。",
+    "abs_url": "https://arxiv.org/abs/1401.4082",
+    "pdf_url": "https://arxiv.org/pdf/1401.4082",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5170,
+    "citations_per_year": 399.8,
+    "recent_citations": 875,
+    "influential_citations": 15,
+    "counts_by_year": {
+      "2013": 1,
+      "2014": 19,
+      "2015": 68,
+      "2016": 134,
+      "2017": 258,
+      "2018": 477,
+      "2019": 595,
+      "2020": 668,
+      "2021": 635,
+      "2022": 521,
+      "2023": 484,
+      "2024": 431,
+      "2025": 436,
+      "2026": 439
+    },
+    "momentum": 1.22,
+    "importance_score": 5.27,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.13,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 6.18
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1804.00891",
+    "arxiv_id": "1804.00891",
+    "doi": "10.48550/arXiv.1804.00891",
+    "title": "Hyperspherical Variational Auto-Encoders",
+    "authors": [
+      "Tim R. Davidson",
+      "Luca Falorsi",
+      "Nicola De Cao",
+      "Thomas Kipf",
+      "Jakub M. Tomczak"
+    ],
+    "affiliations": [
+      "University of Amsterdam"
+    ],
+    "published": "2018-04-03",
+    "venue": "UAI 2018",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "The Variational Auto-Encoder (VAE) is one of the most used unsupervised machine learning models. But although the default choice of a Gaussian distribution for both the prior and posterior represents a mathematically convenient distribution often leading to competitive results, we show that this parameterization fails to model data with a latent hyperspherical structure. To address this issue we propose using a von Mises-Fisher (vMF) distribution instead, leading to a hyperspherical latent space. Through a series of experiments we show how such a hyperspherical VAE, or $\\mathcal{S}$-VAE, is more suitable for capturing data with a hyperspherical latent structure, while outperforming a normal, $\\mathcal{N}$-VAE, in low dimensions on other data types. Code at http://github.com/nicola-decao/s-vae-tf and https://github.com/nicola-decao/s-vae-pytorch",
+    "abstract_zh": "变分自编码器（VAE）是最常用的无监督机器学习模型之一。尽管将先验和后验默认选择为高斯分布在数学上十分便利，且常能取得有竞争力的结果，但我们表明这种参数化方式无法对具有潜在超球面结构的数据进行建模。为解决这一问题，我们提出改用 von Mises-Fisher（vMF）分布，从而构建超球面潜在空间。通过一系列实验，我们展示了这种超球面 VAE（即 $\\mathcal{S}$-VAE）在捕获具有超球面潜在结构的数据方面更为适用，同时在低维条件下于其他类型数据上也优于常规的高斯 VAE（$\\mathcal{N}$-VAE）。代码见 http://github.com/nicola-decao/s-vae-tf 和 https://github.com/nicola-decao/s-vae-pytorch",
+    "tldr_zh": "提出以 von Mises-Fisher 分布替代高斯分布构建超球面潜在空间的 S-VAE，有效建模具有超球面结构的数据并在低维场景下优于标准 VAE。",
+    "why_zh": "适合关注潜在空间几何结构建模的研究者；若数据具有方向性或归一化特征（如文本嵌入、球面信号），可借鉴以 vMF 分布替代高斯先验的思路来改善 VAE 的表征质量。",
+    "abs_url": "https://arxiv.org/abs/1804.00891",
+    "pdf_url": "https://arxiv.org/pdf/1804.00891",
+    "github_repo": "nicola-decao/s-vae-tf",
+    "github_stars": 241,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 571,
+    "citations_per_year": 65.5,
+    "recent_citations": 184,
+    "influential_citations": 61,
+    "counts_by_year": {
+      "2016": 1,
+      "2018": 10,
+      "2019": 39,
+      "2020": 66,
+      "2021": 72,
+      "2022": 62,
+      "2023": 78,
+      "2024": 59,
+      "2025": 73,
+      "2026": 111
+    },
+    "momentum": 1.51,
+    "importance_score": 5.16,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 5.29,
+      "github_star": 4.75,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.75,
+      "velocity": 4.76
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.15213",
+    "arxiv_id": "2412.15213",
+    "doi": "10.1109/CVPR52734.2025.00263",
+    "title": "Flowing from Words to Pixels: A Noise-Free Framework for Cross-Modality Evolution",
+    "authors": [
+      "Qihao Liu",
+      "Xi Yin",
+      "Alan Yuille",
+      "Andrew Brown",
+      "Mannat Singh"
+    ],
+    "affiliations": [
+      "Johns Hopkins University",
+      "Meta (United States)"
+    ],
+    "published": "2024-12-19",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion models, and their generalization, flow matching, have had a remarkable impact on the field of media generation. Here, the conventional approach is to learn the complex mapping from a simple source distribution of Gaussian noise to the target media distribution. For cross-modal tasks such as text-to-image generation, this same mapping from noise to image is learnt whilst including a conditioning mechanism in the model. One key and thus far relatively unexplored feature of flow matching is that, unlike Diffusion models, they are not constrained for the source distribution to be noise. Hence, in this paper, we propose a paradigm shift, and ask the question of whether we can instead train flow matching models to learn a direct mapping from the distribution of one modality to the distribution of another, thus obviating the need for both the noise distribution and conditioning mechanism. We present a general and simple framework, CrossFlow, for cross-modal flow matching. We show the importance of applying Variational Encoders to the input data, and introduce a method to enable Classifier-free guidance. Surprisingly, for text-to-image, CrossFlow with a vanilla transformer without cross attention slightly outperforms standard flow matching, and we show that it scales better with training steps and model size, while also allowing for interesting latent arithmetic which results in semantically meaningful edits in the output space. To demonstrate the generalizability of our approach, we also show that CrossFlow is on par with or outperforms the state-of-the-art for various cross-modal / intra-modal mapping tasks, viz. image captioning, depth estimation, and image super-resolution. We hope this paper contributes to accelerating progress in cross-modal media generation.",
+    "abstract_zh": "扩散模型及其泛化形式——流匹配——对媒体生成领域产生了显著影响。在此，传统方法是学习从简单的高斯噪声源分布到目标媒体分布的复杂映射。对于文本到图像生成等跨模态任务，同样学习从噪声到图像的映射，同时在模型中包含条件机制。流匹配的一个关键且迄今相对未被探索的特性是：与扩散模型不同，它们并不要求源分布必须是噪声。因此，本文提出一种范式转变，并追问：我们能否改为训练流匹配模型，学习从一个模态分布到另一个模态分布的直接映射，从而同时免除噪声分布和条件机制？我们提出了一个通用且简单的跨模态流匹配框架 CrossFlow。我们展示了将变分编码器应用于输入数据的重要性，并引入一种实现无分类器引导的方法。令人惊讶的是，对于文本到图像，采用不带交叉注意力的普通 Transformer 的 CrossFlow 略优于标准流匹配；我们还表明，它在训练步数和模型规模方面具有更好的扩展性，同时允许有趣的潜在空间算术运算，从而在输出空间产生语义上有意义的编辑。为证明该方法的通用性，我们还表明，对于各种跨模态/模态内映射任务，即图像描述、深度估计和图像超分辨率，CrossFlow 与最先进方法持平或优于后者。我们希望本文有助于加速跨模态媒体生成的进展。",
+    "tldr_zh": "提出 CrossFlow 框架，训练流匹配模型直接学习模态间分布映射，省去噪声分布与条件机制，并在多项跨模态任务上持平或优于现有方法。",
+    "why_zh": "适合关注跨模态生成与流匹配的研究者阅读；其核心价值在于重新审视源分布约束，展示无需噪声和条件机制的直接模态映射思路，并可借鉴其变分编码器与无分类器引导设计。",
+    "abs_url": "https://arxiv.org/abs/2412.15213",
+    "pdf_url": "https://arxiv.org/pdf/2412.15213",
+    "github_repo": "qihao067/CrossFlow",
+    "github_stars": 349,
+    "hf_repo": "QHL067/CrossFlow",
+    "hf_likes": 27,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=QUQioCMFMf",
+    "openreview_average": null,
+    "citation_count": 62,
+    "citations_per_year": 30.9,
+    "recent_citations": 62,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 13,
+      "2026": 49
+    },
+    "momentum": null,
+    "importance_score": 5.06,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.45,
+      "github_star": 5.07,
+      "huggingface_downloads": 1.95,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 3.78
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1701.07875",
+    "arxiv_id": "1701.07875",
+    "doi": "10.48550/arXiv.1701.07875",
+    "title": "Wasserstein GAN",
+    "authors": [
+      "Martin Arjovsky",
+      "Soumith Chintala",
+      "Léon Bottou"
+    ],
+    "affiliations": [
+      "Courant Institute School of Mathematics, Computing, and Data Science",
+      "Meta (United States)"
+    ],
+    "published": "2017-01-26",
+    "venue": "",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "We introduce a new algorithm named WGAN, an alternative to traditional GAN training. In this new model, we show that we can improve the stability of learning, get rid of problems like mode collapse, and provide meaningful learning curves useful for debugging and hyperparameter searches. Furthermore, we show that the corresponding optimization problem is sound, and provide extensive theoretical work highlighting the deep connections to other distances between distributions.",
+    "abstract_zh": "我们提出了一种名为WGAN的新算法，作为传统GAN训练的替代方案。在该新模型中，我们展示了如何提升学习稳定性、消除模式崩溃等问题，并提供对调试和超参数搜索有意义的学习曲线。此外，我们证明了相应的优化问题是合理的，并提供了大量理论工作，揭示了该距离与其他分布间距离之间的深层联系。",
+    "tldr_zh": "提出WGAN算法，以Wasserstein距离替代传统GAN损失，提升训练稳定性、消除模式崩溃，并给出优化问题的理论合理性证明。",
+    "why_zh": "适合关注GAN训练稳定性与分布距离度量的研究者。将Wasserstein距离引入对抗训练的思路及其理论分析，对理解生成模型优化与调试具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1701.07875",
+    "pdf_url": "https://arxiv.org/pdf/1701.07875",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "keras-io/WGAN-GP",
+    "hf_likes": 1,
+    "hf_downloads": 52,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 7238,
+    "citations_per_year": 730.9,
+    "recent_citations": 1019,
+    "influential_citations": 800,
+    "counts_by_year": {
+      "2012": 3,
+      "2013": 1,
+      "2016": 4,
+      "2017": 211,
+      "2018": 679,
+      "2019": 1002,
+      "2020": 1179,
+      "2021": 1119,
+      "2022": 739,
+      "2023": 658,
+      "2024": 619,
+      "2025": 605,
+      "2026": 414
+    },
+    "momentum": 1.07,
+    "importance_score": 4.99,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.32,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.77,
+      "velocity": 6.31
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_38",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Noise-contrastive estimation: A new estimation principle for unnormalized statistical models",
+    "authors": [
+      "Michael U. Gutmann",
+      "Aapo Hyvärinen"
+    ],
+    "affiliations": [
+      "Helsinki Institute for Information Technology"
+    ],
+    "published": "2010-03-31",
+    "venue": "AISTATS 2010",
+    "categories": [],
+    "abstract": "We present a new estimation principle for parameterized statistical models. The idea is to perform nonlinear logistic regression to discriminate between the observed data and some artificially generated noise, using the model log-density function in the regression nonlinearity. We show that this leads to a consistent (convergent) estimator of the parameters, and analyze the asymptotic variance. In particular, the method is shown to directly work for unnormalized models, i.e. models where the density function does not integrate to one. The normalization constant can be estimated just like any other parameter. For a tractable ICA model, we compare the method with other estimation methods that can be used to learn unnormalized models, including score matching, contrastive divergence, and maximum-likelihood where the normalization constant is estimated with importance sampling. Simulations show that noise-contrastive estimation offers the best trade-off between computational and statistical efficiency. The method is then applied to the modeling of natural images: We show that the method can successfully estimate a large-scale two-layer model and a Markov random field. 1",
+    "abstract_zh": "我们提出了一种针对参数化统计模型的新估计原则。其核心思想是执行非线性逻辑回归，以区分观测数据与人工生成的噪声，并在回归的非线性项中使用模型的对数密度函数。我们证明该方法能产生一致（收敛）的参数估计量，并分析了其渐近方差。特别地，该方法可直接应用于未归一化模型，即密度函数积分不为1的模型，其归一化常数可像其他参数一样进行估计。对于一个可处理的ICA模型，我们将该方法与可用于学习未归一化模型的其他估计方法进行了比较，包括score matching、contrastive divergence以及使用重要性采样估计归一化常数的最大似然方法。仿真实验表明，噪声对比估计在计算效率与统计效率之间提供了最佳权衡。随后，该方法被应用于自然图像建模：我们证明该方法能够成功估计一个大规模两层模型和一个马尔可夫随机场。",
+    "tldr_zh": "提出噪声对比估计（NCE），通过非线性逻辑回归区分数据与噪声，为未归一化模型提供一致估计，在计算与统计效率间取得最优权衡。",
+    "why_zh": "适合从事未归一化模型（如能量模型、MRF）参数估计的研究者阅读；可借鉴其将归一化常数视为普通参数的思路，以及NCE与score matching、contrastive divergence的效率对比分析。",
+    "abs_url": "https://proceedings.mlr.press/v9/gutmann10a.html",
+    "pdf_url": "https://proceedings.mlr.press/v9/gutmann10a/gutmann10a.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3143,
+    "citations_per_year": 187.9,
+    "recent_citations": 764,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 5,
+      "2013": 10,
+      "2014": 15,
+      "2015": 35,
+      "2016": 40,
+      "2017": 49,
+      "2018": 88,
+      "2019": 114,
+      "2020": 197,
+      "2021": 390,
+      "2022": 466,
+      "2023": 493,
+      "2024": 466,
+      "2025": 424,
+      "2026": 340
+    },
+    "momentum": 2.33,
+    "importance_score": 4.97,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 6.71,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.66,
+      "velocity": 6.05
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.17638",
+    "arxiv_id": "2505.17638",
+    "doi": "10.48550/arXiv.2505.17638",
+    "title": "Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training",
+    "authors": [
+      "Tony Bonnaire",
+      "Raphaël Urfin",
+      "Giulio Biroli",
+      "Marc Mézard"
+    ],
+    "affiliations": [
+      "Université Paris Sciences et Lettres"
+    ],
+    "published": "2025-05-23",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.LG",
+      "cond-mat.dis-nn",
+      "stat.ML"
+    ],
+    "abstract": "Diffusion models have achieved remarkable success across a wide range of generative tasks. A key challenge is understanding the mechanisms that prevent their memorization of training data and allow generalization. In this work, we investigate the role of the training dynamics in the transition from generalization to memorization. Through extensive experiments and theoretical analysis, we identify two distinct timescales: an early time $τ_\\mathrm{gen}$ at which models begin to generate high-quality samples, and a later time $τ_\\mathrm{mem}$ beyond which memorization emerges. Crucially, we find that $τ_\\mathrm{mem}$ increases linearly with the training set size $n$, while $τ_\\mathrm{gen}$ remains constant. This creates a growing window of training times with $n$ where models generalize effectively, despite showing strong memorization if training continues beyond it. It is only when $n$ becomes larger than a model-dependent threshold that overfitting disappears at infinite training times. These findings reveal a form of implicit dynamical regularization in the training dynamics, which allow to avoid memorization even in highly overparameterized settings. Our results are supported by numerical experiments with standard U-Net architectures on realistic and synthetic datasets, and by a theoretical analysis using a tractable random features model studied in the high-dimensional limit.",
+    "abstract_zh": "扩散模型在广泛的生成任务中取得了显著成功。一个关键挑战在于理解防止其记忆训练数据并允许泛化的机制。本文研究了训练动力学在从泛化到记忆转变过程中的作用。通过大量实验和理论分析，我们识别出两个不同的时间尺度：模型开始生成高质量样本的早期时间 τ_gen，以及记忆开始出现的较晚时间 τ_mem。关键发现是，τ_mem 随训练集大小 n 线性增长，而 τ_gen 保持恒定。这创造了一个随 n 增长的训练时间窗口，在该窗口内模型能有效泛化，尽管若训练继续超出该窗口则表现出强记忆。只有当 n 超过一个依赖于模型的阈值时，过拟合才在无限训练时间下消失。这些发现揭示了训练动力学中的一种隐式动力学正则化，使得即使在高过参数化设置下也能避免记忆。我们的结果得到了标准 U-Net 架构在真实和合成数据集上的数值实验支持，并通过在维数极限下研究的易处理随机特征模型的理论分析加以验证。",
+    "tldr_zh": "本文发现扩散模型训练中存在隐式动力学正则化，使泛化窗口随训练集大小线性增长，从而解释其为何不易记忆训练数据。",
+    "why_zh": "适合关注扩散模型泛化机制与训练动态的研究者；其双时间尺度框架和随机特征模型的理论分析可为理解过参数化模型为何不过拟合提供新视角。",
+    "abs_url": "https://arxiv.org/abs/2505.17638",
+    "pdf_url": "https://arxiv.org/pdf/2505.17638",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=BSZqpqgqM0",
+    "openreview_average": null,
+    "citation_count": 58,
+    "citations_per_year": 36.7,
+    "recent_citations": 58,
+    "influential_citations": 18,
+    "counts_by_year": {
+      "2025": 8,
+      "2026": 50
+    },
+    "momentum": null,
+    "importance_score": 4.33,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 3.4,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.67,
+      "velocity": 3.72
+    },
+    "tags": [
+      "Oral",
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.13129",
+    "arxiv_id": "2502.13129",
+    "doi": "10.48550/arXiv.2502.13129",
+    "title": "Is Noise Conditioning Necessary for Denoising Generative Models?",
+    "authors": [
+      "Qiao Sun",
+      "Zhicheng Jiang",
+      "Hanhong Zhao",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-02-18",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "It is widely believed that noise conditioning is indispensable for denoising diffusion models to work successfully. This work challenges this belief. Motivated by research on blind image denoising, we investigate a variety of denoising-based generative models in the absence of noise conditioning. To our surprise, most models exhibit graceful degradation, and in some cases, they even perform better without noise conditioning. We provide a theoretical analysis of the error caused by removing noise conditioning and demonstrate that our analysis aligns with empirical observations. We further introduce a noise-unconditional model that achieves a competitive FID of 2.23 on CIFAR-10, significantly narrowing the gap to leading noise-conditional models. We hope our findings will inspire the community to revisit the foundations and formulations of denoising generative models.",
+    "abstract_zh": "噪声条件化被广泛认为是去噪扩散模型成功运作不可或缺的因素。本工作对这一信念提出了挑战。受盲图像去噪研究的启发，我们考察了多种去噪生成模型在去除噪声条件化后的表现。令人惊讶的是，大多数模型表现出优雅的退化，在某些情况下，去除噪声条件化后甚至表现更优。我们对去除噪声条件化所引入的误差进行了理论分析，并证明该分析与实验观察一致。我们进一步提出了一种噪声无条件模型，在 CIFAR-10 上取得了 2.23 的 FID，显著缩小了与领先的噪声条件化模型之间的差距。我们希望这些发现能激励社区重新审视去噪生成模型的基础与形式化表述。",
+    "tldr_zh": "本文证明去噪生成模型无需噪声条件化仍可优雅退化，并提出噪声无条件模型在CIFAR-10上达到FID 2.23。",
+    "why_zh": "适合关注扩散模型基础理论与简化设计的读者；本文的理论分析与噪声无条件建模思路可为降低生成模型复杂度、重新审视训练目标提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2502.13129",
+    "pdf_url": "https://arxiv.org/pdf/2502.13129",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=pTSWi6RTtJ",
+    "openreview_average": null,
+    "citation_count": 67,
+    "citations_per_year": 36.4,
+    "recent_citations": 66,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 13,
+      "2026": 53
+    },
+    "momentum": 5.0,
+    "importance_score": 4.21,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.52,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 3.83
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.27372",
+    "arxiv_id": "2607.27372",
+    "doi": "10.48550/arXiv.2607.27372",
+    "title": "Explorative Modeling: Unlocking a Third Pretraining Axis and End-to-End Generation",
+    "authors": [
+      "Alexi Gladstone",
+      "Heng Ji",
+      "Yilun Du"
+    ],
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Harvard University"
+    ],
+    "published": "2026-07-29",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "abstract": "The deep learning revolution, kicked off by AlexNet, taught us that end-to-end training beats decomposing a problem into hand-designed stages. Generative modeling, however, has remained the exception-despite generative models being remarkably capable, they are still not trained end-to-end. This is because, at its core, generative modeling is about handling distributions with many modes, and existing scalable approaches handle this the same way, by factoring the generation procedure, which prevents end-to-end generation. In this work, we introduce Explorative Modeling, a new paradigm that instead factors the training loop, exploring K candidate matches between model generations and data, and training on the best, so predictions commit to modes rather than blurring them. We find Explorative Models (XMs) useful in two settings. First, increasing exploration adds a third pretraining axis beyond parameters and data for existing generative models-where scaling exploration monotonically improves performance across both continuous and discrete domains (images, video, and language). Notably, gains from exploration increase with scale, climbing from 7% to 36% as data scales and from 13% to 23% as models grow, with efficiency gains more than doubling at 3x the compute. Concretely, exploration improves FLOP efficiency by 4.1x, sample efficiency by 6.2x, parameter efficiency by 47%, lifts the strongest of image-generation recipes to a near-state-of-the-art 1.43 FID on ImageNet without guidance, enables scaling how end-to-end existing models are, and unlocks scaling generalization. Second, XMs enable end-to-end reconstructive generative modeling, matching diffusion on control tasks with 16-256x fewer inference steps. Together, these results establish XMs as both a new pretraining axis for existing generative models and a standalone end-to-end generative modeling paradigm.",
+    "abstract_zh": "由AlexNet开启的深度学习革命告诉我们，端到端训练优于将问题分解为手工设计的阶段。然而，生成建模一直是例外——尽管生成模型能力显著，它们仍未以端到端方式训练。这是因为生成建模的核心在于处理具有多模态的分布，而现有可扩展方法都以相同方式处理：对生成过程进行分解，这阻碍了端到端生成。在本工作中，我们提出探索式建模（Explorative Modeling），一种新的范式，它改为对训练循环进行分解，探索模型生成结果与数据之间的K个候选匹配，并在最佳匹配上训练，从而使预测明确落到具体模态上，而非将其模糊化。我们发现探索模型（Explorative Models, XMs）在两种场景中有效。第一，增加探索为现有生成模型在参数和数据之外增加了第三条预训练轴——扩展探索可在连续和离散域（图像、视频和语言）中单调提升性能。值得注意的是，探索带来的收益随规模增长而增加：随着数据规模扩展从7%升至36%，随着模型增大从13%升至23%，在3倍计算量下效率收益增长超过一倍。具体而言，探索将FLOP效率提升4.1倍、样本效率提升6.2倍、参数效率提升47%，将最强的图像生成方案提升至无引导条件下ImageNet上接近最先进的1.43 FID，使现有模型的端到端程度可扩展，并解锁泛化能力的规模化扩展。第二，XMs使端到端重建式生成建模成为可能，在控制任务上以少16-256倍的推理步数达到与扩散模型相当的表现。总之，这些结果确立了XMs既是现有生成模型的新预训练轴，也是一种独立的端到端生成建模范式。",
+    "tldr_zh": "提出探索式建模（XMs），通过分解训练循环、探索K个候选匹配并训练最佳匹配，为生成模型增加第三条预训练轴并实现端到端生成。",
+    "why_zh": "适合关注生成模型预训练、缩放规律与端到端建模的研究者阅读；其将探索作为参数和数据之外的第三条预训练轴，并给出跨图像、视频和语言的效率与性能证据，可借鉴其训练循环分解与候选匹配思路。",
+    "abs_url": "https://arxiv.org/abs/2607.27372",
+    "pdf_url": "https://arxiv.org/pdf/2607.27372",
+    "github_repo": "alexiglad/XM",
+    "github_stars": 260,
+    "hf_repo": "F16/krea2-turbo-sda",
+    "hf_likes": 18,
+    "hf_downloads": 4569,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 24.0,
+    "recent_citations": 12,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 4.16,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 4.81,
+      "huggingface_downloads": 4.92,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1306.1091",
+    "arxiv_id": "1306.1091",
+    "doi": "10.48550/arXiv.1306.1091",
+    "title": "Deep Generative Stochastic Networks Trainable by Backprop",
+    "authors": [
+      "Yoshua Bengio",
+      "Éric Thibodeau-Laufer",
+      "Guillaume Alain",
+      "Jason Yosinski"
+    ],
+    "affiliations": [
+      "Canadian Institute for Advanced Research",
+      "Université de Montréal",
+      "Cornell University"
+    ],
+    "published": "2013-06-05",
+    "venue": "ICML 2014",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "We introduce a novel training principle for probabilistic models that is an alternative to maximum likelihood. The proposed Generative Stochastic Networks (GSN) framework is based on learning the transition operator of a Markov chain whose stationary distribution estimates the data distribution. The transition distribution of the Markov chain is conditional on the previous state, generally involving a small move, so this conditional distribution has fewer dominant modes, being unimodal in the limit of small moves. Thus, it is easier to learn because it is easier to approximate its partition function, more like learning to perform supervised function approximation, with gradients that can be obtained by backprop. We provide theorems that generalize recent work on the probabilistic interpretation of denoising autoencoders and obtain along the way an interesting justification for dependency networks and generalized pseudolikelihood, along with a definition of an appropriate joint distribution and sampling mechanism even when the conditionals are not consistent. GSNs can be used with missing inputs and can be used to sample subsets of variables given the rest. We validate these theoretical results with experiments on two image datasets using an architecture that mimics the Deep Boltzmann Machine Gibbs sampler but allows training to proceed with simple backprop, without the need for layerwise pretraining.",
+    "abstract_zh": "我们提出了一种概率模型的新型训练原则，作为最大似然估计的替代方案。所提出的生成随机网络（Generative Stochastic Networks, GSN）框架基于学习马尔可夫链的转移算子，该马尔可夫链的平稳分布用于估计数据分布。马尔可夫链的转移分布以前一状态为条件，通常涉及较小的移动，因此该条件分布的主导模式较少，在小移动的极限下为单峰分布。这使得学习更为容易，因为近似其配分函数更容易，更接近于监督函数逼近，梯度可通过反向传播获得。我们提供了推广近期关于去噪自编码器概率解释工作的定理，并在此过程中获得了依赖网络和广义伪似然的有趣论证，同时给出了即使条件分布不一致时适当联合分布和采样机制的定义。GSN可用于处理缺失输入，也可用于在给定其余变量的情况下对变量子集进行采样。我们在两个图像数据集上，使用一种模仿深度玻尔兹曼机Gibbs采样器但允许通过简单反向传播进行训练、无需逐层预训练的架构，验证了上述理论结果。",
+    "tldr_zh": "提出GSN框架，通过学习马尔可夫链转移算子替代最大似然训练，使深度生成模型可用简单反向传播端到端训练而无需逐层预训练。",
+    "why_zh": "适合关注深度生成模型训练方法的研究者；其将马尔可夫链转移学习与监督逼近统一，并给出依赖网络与伪似然的理论论证，对设计免预训练生成架构有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1306.1091",
+    "pdf_url": "https://arxiv.org/pdf/1306.1091",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 327,
+    "citations_per_year": 24.1,
+    "recent_citations": 15,
+    "influential_citations": 31,
+    "counts_by_year": {
+      "2013": 12,
+      "2014": 25,
+      "2015": 35,
+      "2016": 27,
+      "2017": 33,
+      "2018": 36,
+      "2019": 24,
+      "2020": 33,
+      "2021": 25,
+      "2022": 23,
+      "2023": 20,
+      "2024": 19,
+      "2025": 8,
+      "2026": 7
+    },
+    "momentum": 0.31,
+    "importance_score": 4.02,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.10953",
+    "arxiv_id": "2512.10953",
+    "doi": "10.1109/CVPR54509.2026.00198",
+    "title": "Bidirectional Normalizing Flow: From Data to Noise and Back",
+    "authors": [
+      "Yiyang Lu",
+      "Qiao Sun",
+      "Xianbang Wang",
+      "Zhicheng Jiang",
+      "Hanhong Zhao",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-12-11",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "Normalizing Flows (NFs) have been established as a principled framework for generative modeling. Standard NFs consist of a forward process and a reverse process: the forward process maps data to noise, while the reverse process generates samples by inverting it. Typical NF forward transformations are constrained by explicit invertibility, ensuring that the reverse process can serve as their exact analytic inverse. Recent developments in TARFlow and its variants have revitalized NF methods by combining Transformers and autoregressive flows, but have also exposed causal decoding as a major bottleneck. In this work, we introduce Bidirectional Normalizing Flow ($\\textbf{BiFlow}$), a framework that removes the need for an exact analytic inverse. BiFlow learns a reverse model that approximates the underlying noise-to-data inverse mapping, enabling more flexible loss functions and architectures. Experiments on ImageNet demonstrate that BiFlow, compared to its causal decoding counterpart, improves generation quality while accelerating sampling by up to two orders of magnitude. BiFlow yields state-of-the-art results among NF-based methods and competitive performance among single-evaluation (\"1-NFE\") methods. Following recent encouraging progress on NFs, we hope our work will draw further attention to this classical paradigm.",
+    "abstract_zh": "Normalizing Flows（NFs）已被确立为一种具有原则性的生成建模框架。标准NF由前向过程和反向过程组成：前向过程将数据映射为噪声，反向过程则通过逆转该过程来生成样本。典型的NF前向变换受到显式可逆性的约束，以确保反向过程能够作为其精确的解析逆。近期TARFlow及其变体的发展通过结合Transformer和自回归流，使NF方法重新受到关注，但也暴露出因果解码是一个主要瓶颈。在这项工作中，我们提出了Bidirectional Normalizing Flow（BiFlow），该框架消除了对精确解析逆的需求。BiFlow学习一个反向模型，用以近似底层的噪声到数据逆映射，从而支持更灵活的损失函数和架构。在ImageNet上的实验表明，与其因果解码对应方法相比，BiFlow在提高生成质量的同时，将采样加速最多两个数量级。BiFlow在基于NF的方法中取得了最先进的结果，并在单次评估（“1-NFE”）方法中具有竞争力。鉴于近期NF领域令人鼓舞的进展，我们希望这项工作能引起对这一经典范式的进一步关注。",
+    "tldr_zh": "提出BiFlow，用学习近似逆映射的反向模型替代精确解析逆，在ImageNet上提升生成质量并最多加速采样两个数量级。",
+    "why_zh": "适合关注归一化流、生成模型与高效采样的研究者阅读；其核心思路是放宽精确可逆约束，以学习反向映射换取架构与损失设计灵活性，并展示采样效率收益。",
+    "abs_url": "https://arxiv.org/abs/2512.10953",
+    "pdf_url": "https://arxiv.org/pdf/2512.10953",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 8.7,
+    "recent_citations": 9,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.59,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2103.01678",
+    "arxiv_id": "2103.01678",
+    "doi": "10.48550/arXiv.2103.01678",
+    "title": "Wasserstein GANs Work Because They Fail (to Approximate the Wasserstein Distance)",
+    "authors": [
+      "Jan Stanczuk",
+      "Christian Etmann",
+      "Lisa Maria Kreusser",
+      "Carola-Bibiane Schönlieb"
+    ],
+    "affiliations": [
+      "University of Cambridge"
+    ],
+    "published": "2021-03-02",
+    "venue": "",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "Wasserstein GANs are based on the idea of minimising the Wasserstein distance between a real and a generated distribution. We provide an in-depth mathematical analysis of differences between the theoretical setup and the reality of training Wasserstein GANs. In this work, we gather both theoretical and empirical evidence that the WGAN loss is not a meaningful approximation of the Wasserstein distance. Moreover, we argue that the Wasserstein distance is not even a desirable loss function for deep generative models, and conclude that the success of Wasserstein GANs can in truth be attributed to a failure to approximate the Wasserstein distance.",
+    "abstract_zh": "Wasserstein GAN 基于最小化真实分布与生成分布之间 Wasserstein 距离的思想。本文对 Wasserstein GAN 的理论设定与实际训练之间的差异进行了深入数学分析。我们收集了理论与实证两方面的证据，表明 WGAN 损失并非 Wasserstein 距离的有效近似。此外，我们论证 Wasserstein 距离本身甚至并非深度生成模型理想的损失函数，并得出结论：Wasserstein GAN 的成功实际上可归因于其未能近似 Wasserstein 距离。",
+    "tldr_zh": "通过理论与实证分析揭示 WGAN 损失并非 Wasserstein 距离的有效近似，其成功恰恰源于未能逼近该距离。",
+    "why_zh": "适合关注 GAN 训练机制与损失函数设计的读者；本文从数学层面解构了 WGAN 的理论假设，有助于理解其实际工作原理并反思生成模型中距离度量的选择。",
+    "abs_url": "https://arxiv.org/abs/2103.01678",
+    "pdf_url": "https://arxiv.org/pdf/2103.01678",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 71,
+    "citations_per_year": 12.2,
+    "recent_citations": 22,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2021": 8,
+      "2022": 11,
+      "2023": 13,
+      "2024": 17,
+      "2025": 8,
+      "2026": 14
+    },
+    "momentum": 0.65,
+    "importance_score": 3.31,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.76,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
+  }
+]

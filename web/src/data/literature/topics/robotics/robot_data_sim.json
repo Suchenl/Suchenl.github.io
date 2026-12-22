@@ -1,0 +1,825 @@
+[
+  {
+    "id": "2502.08645",
+    "arxiv_id": "2502.08645",
+    "doi": "10.1109/ICRA57385.2026.11695858",
+    "title": "Re$^3$Sim: Generating High-Fidelity Simulation Data via 3D-Photorealistic Real-to-Sim for Robotic Manipulation",
+    "authors": [
+      "Xiaoshen Han",
+      "Junqiu Yu",
+      "Minghuan Liu",
+      "Yilun Chen",
+      "Xiaoyang Lyu",
+      "Yang Tian",
+      "Bolun Wang",
+      "Weinan Zhang",
+      "Jiangmiao Pang"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "University of Hong Kong"
+    ],
+    "published": "2025-02-12",
+    "venue": "ICRA 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Real-world data collection for robotics is costly and resource-intensive, requiring skilled operators and expensive hardware. Simulations offer a scalable alternative but often fail to achieve sim-to-real generalization due to geometric and visual gaps. To address these challenges, we propose a 3D-photorealistic real-to-sim system, namely, RE$^3$SIM, addressing geometric and visual sim-to-real gaps. RE$^3$SIM employs advanced 3D reconstruction and neural rendering techniques to faithfully recreate real-world scenarios, enabling real-time rendering of simulated cross-view cameras within a physics-based simulator. By utilizing privileged information to collect expert demonstrations efficiently in simulation, and train robot policies with imitation learning, we validate the effectiveness of the real-to-sim-to-real pipeline across various manipulation task scenarios. Notably, with only simulated data, we can achieve zero-shot sim-to-real transfer with an average success rate exceeding 58%. To push the limit of real-to-sim, we further generate a large-scale simulation dataset, demonstrating how a robust policy can be built from simulation data that generalizes across various objects. Codes and demos are available at: https://re3sim.github.io/.",
+    "abstract_zh": "机器人领域的真实数据采集成本高、资源消耗大，需要熟练的操作人员和昂贵的硬件设备。仿真提供了可扩展的替代方案，但由于几何和视觉上的差距，往往难以实现 sim-to-real 泛化。为应对这些挑战，我们提出了一种 3D 照片级真实感的 real-to-sim 系统——RE³SIM，旨在弥合几何与视觉层面的 sim-to-real 差距。RE³SIM 采用先进的 3D 重建与神经渲染技术，忠实还原真实场景，并支持在基于物理的仿真器中实时渲染模拟的多视角相机图像。通过利用特权信息在仿真中高效采集专家演示，并结合模仿学习训练机器人策略，我们在多种操作任务场景中验证了 real-to-sim-to-real 流程的有效性。值得注意的是，仅使用仿真数据即可实现零样本 sim-to-real 迁移，平均成功率超过 58%。为进一步突破 real-to-sim 的极限，我们还生成了大规模仿真数据集，展示了如何从仿真数据中构建能够跨多种物体泛化的鲁棒策略。代码与演示视频可在 https://re3sim.github.io/ 获取。",
+    "tldr_zh": "提出RE³SIM，利用3D重建与神经渲染构建照片级仿真环境，仅凭仿真数据实现零样本sim-to-real迁移，平均成功率超58%。",
+    "why_zh": "适合关注机器人操作仿真与 sim-to-real 迁移的研究者。其 3D 重建＋神经渲染＋物理仿真的 pipeline 设计及特权信息辅助数据采集策略，对构建高保真仿真数据生成流程具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2502.08645",
+    "pdf_url": "https://arxiv.org/pdf/2502.08645",
+    "github_repo": "OpenRobotLab/Re3Sim",
+    "github_stars": 194,
+    "hf_repo": "RE3SIM/sim-resources",
+    "hf_likes": 0,
+    "hf_downloads": 417,
+    "openreview_url": "https://openreview.net/forum?id=mylrtjcvwJ",
+    "openreview_average": null,
+    "citation_count": 116,
+    "citations_per_year": 62.5,
+    "recent_citations": 116,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 15,
+      "2026": 101
+    },
+    "momentum": null,
+    "importance_score": 5.16,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 3.97,
+      "github_star": 4.56,
+      "huggingface_downloads": 3.52,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.65,
+      "velocity": 4.34
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.08623",
+    "arxiv_id": "2502.08623",
+    "doi": "10.48550/arXiv.2502.08623",
+    "title": "Robot Data Curation with Mutual Information Estimators",
+    "authors": [
+      "Joey Hejna",
+      "Suvir Mirchandani",
+      "Ashwin Balakrishna",
+      "Annie Xie",
+      "Ayzaan Wahid",
+      "Jonathan Tompson",
+      "Pannag Sanketi",
+      "Dhruv Shah",
+      "Coline Devin",
+      "Dorsa Sadigh"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "Stanford University"
+    ],
+    "published": "2025-02-12",
+    "venue": "RSS 2025",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "The performance of imitation learning policies often hinges on the datasets with which they are trained. Consequently, investment in data collection for robotics has grown across both industrial and academic labs. However, despite the marked increase in the quantity of demonstrations collected, little work has sought to assess the quality of said data despite mounting evidence of its importance in other areas such as vision and language. In this work, we take a critical step towards addressing the data quality in robotics. Given a dataset of demonstrations, we aim to estimate the relative quality of individual demonstrations in terms of both action diversity and predictability. To do so, we estimate the average contribution of a trajectory towards the mutual information between states and actions in the entire dataset, which captures both the entropy of the marginal action distribution and the state-conditioned action entropy. Though commonly used mutual information estimators require vast amounts of data often beyond the scale available in robotics, we introduce a novel technique based on k-nearest neighbor estimates of mutual information on top of simple VAE embeddings of states and actions. Empirically, we demonstrate that our approach is able to partition demonstration datasets by quality according to human expert scores across a diverse set of benchmarks spanning simulation and real world environments. Moreover, training policies based on data filtered by our method leads to a 5-10% improvement in RoboMimic and better performance on real ALOHA and Franka setups.",
+    "abstract_zh": "模仿学习策略的性能往往取决于其训练所用的数据集。因此，工业界和学术界对机器人数据采集的投入持续增长。然而，尽管所收集的示教数据量显著增加，鲜有工作致力于评估这些数据的质量，而视觉和语言等领域已有大量证据表明数据质量的重要性。本文朝着解决机器人领域数据质量问题迈出了关键一步。给定一组示教数据集，我们旨在从动作多样性和可预测性两个维度估计单条示教轨迹的相对质量。为此，我们估计每条轨迹对整个数据集状态-动作互信息的平均贡献，该互信息同时捕获了动作边缘分布的熵和状态条件下的动作熵。尽管常用的互信息估计器通常需要远超机器人领域可用规模的大量数据，我们提出了一种基于状态和动作的简单VAE嵌入之上的k近邻互信息估计的新方法。实验表明，我们的方法能够根据人类专家评分，在涵盖仿真和真实环境的多样化基准上按质量对示教数据集进行划分。此外，基于本方法筛选的数据训练策略，在RoboMimic上带来5-10%的性能提升，并在真实ALOHA和Franka平台上取得更优表现。",
+    "tldr_zh": "提出基于VAE嵌入与k近邻互信息估计的机器人示教数据质量评估方法，按质量筛选数据后策略性能提升5-10%。",
+    "why_zh": "适合关注模仿学习数据质量与机器人示教筛选的研究者；其将互信息估计与VAE嵌入结合以适配小样本场景的思路，可迁移至其他数据稀缺领域的样本评估任务。",
+    "abs_url": "https://arxiv.org/abs/2502.08623",
+    "pdf_url": "https://arxiv.org/pdf/2502.08623",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "rogation/leboard-training-runs",
+    "hf_likes": 0,
+    "hf_downloads": 163,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 88,
+    "citations_per_year": 47.4,
+    "recent_citations": 88,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 79
+    },
+    "momentum": null,
+    "importance_score": 4.13,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.74,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.98,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.68,
+      "velocity": 4.09
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.24744",
+    "arxiv_id": "2607.24744",
+    "doi": "10.48550/arXiv.2607.24744",
+    "title": "Data Pyramid for Embodied Manipulation: A Survey",
+    "authors": [
+      "Yifan Ye",
+      "Yankai Fu",
+      "Yaoxu Lv",
+      "Bohan Hou",
+      "Jun Cen",
+      "Lingdong Kong",
+      "Duo Zheng",
+      "Tianxing Chen",
+      "Jiaming Liu",
+      "Ziang Cao",
+      "Yunfan Lou",
+      "Wei Chow"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Nanyang Technological University",
+      "Hong Kong University of Science and Technology",
+      "National University of Singapore"
+    ],
+    "published": "2026-07-27",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Multimodal foundation models learned to see and to speak by consuming the whole internet. Embodied agents admit no such shortcut, since they require data that couple observations with physical states and actions. These signals can be provided, to varying degrees, by multiple data sources. In this work, we organize the embodied data ecosystem as a \"pyramid'' spanning five complementary sources: real-robot data, UMI-style data, egocentric and exocentric data, simulation data, and general vision-language data. We organize the pyramid around the tension between scalability and robot alignment, and further characterize each source in terms of data quality, diversity, reusability, and physical fidelity. We then analyze recent embodied foundation models through the lens of data recipes, examining how different sources are selected, aligned, and mixed during pretraining. For embodied brain models, vision-language-action models, and world-action models alike, we relate data composition to capabilities in perception, reasoning, planning, action generation, and world prediction. To facilitate community use, we additionally consolidate over 10,000 hours of trajectories from widely used robot datasets into a unified LeRobot format, with transparent frame-level quality annotations for filtering. We close by discussing six open challenges: building large-scale tactile datasets, collecting failure and recovery data, developing scalable data-collection pipelines, aligning actions across embodiments, leveraging egocentric data for dexterous manipulation, and designing principled data recipes for robot learning. We hope this work lays the foundation for the design of next-generation embodied systems.",
+    "abstract_zh": "多模态基础模型通过消费整个互联网学会了看和说。具身智能体没有这样的捷径，因为它们需要将观测与物理状态和动作耦合起来的数据。这些信号可以由多种数据源在不同程度上提供。在这项工作中，我们将具身数据生态系统组织为一个“金字塔”，涵盖五种互补的数据源：真实机器人数据、UMI 风格数据、第一人称和第三人称数据、仿真数据以及通用视觉-语言数据。我们围绕可扩展性与机器人对齐之间的张力来组织该金字塔，并进一步从数据质量、多样性、可复用性和物理保真度方面刻画每种数据源。然后，我们从数据配方的视角分析近期具身基础模型，考察预训练期间如何选择、对齐和混合不同数据源。对于具身大脑模型、视觉-语言-动作模型和世界-动作模型，我们都将数据组成与感知、推理、规划、动作生成和世界预测能力联系起来。为便于社区使用，我们还把广泛使用的机器人数据集中超过 10,000 小时的轨迹整合为统一的 LeRobot 格式，并提供透明的帧级质量标注以用于过滤。最后，我们讨论六个开放挑战：构建大规模触觉数据集、收集失败与恢复数据、开发可扩展的数据采集流水线、跨具身对齐动作、利用第一人称数据实现灵巧操作，以及为机器人学习设计有原则的数据配方。我们希望这项工作为下一代具身系统的设计奠定基础。",
+    "tldr_zh": "综述提出具身操作数据金字塔，按可扩展性与机器人对齐组织五类数据源，并从数据配方视角分析具身基础模型及开放挑战。",
+    "why_zh": "适合具身智能与机器人学习研究者阅读；文章系统梳理五类数据源、数据配方与模型能力的关系，并提供统一 LeRobot 格式数据与质量标注，可为数据采集、混合和评测设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2607.24744",
+    "pdf_url": "https://arxiv.org/pdf/2607.24744",
+    "github_repo": "worldbench/awesome-embodied-data-pyramid",
+    "github_stars": 219,
+    "hf_repo": null,
+    "hf_likes": 34,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 27,
+    "citations_per_year": 54.0,
+    "recent_citations": 27,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 27
+    },
+    "momentum": null,
+    "importance_score": 4.13,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.78,
+      "github_star": 4.66,
+      "huggingface_downloads": 2.08,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 3.04
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.10093",
+    "arxiv_id": "2602.10093",
+    "doi": "10.48550/arXiv.2602.10093",
+    "title": "UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking",
+    "authors": [
+      "Baijun Chen",
+      "Weijie Wan",
+      "Tianxing Chen",
+      "Xianda Guo",
+      "Congsheng Xu",
+      "Yuanyang Qi",
+      "Haojie Zhang",
+      "Longyan Wu",
+      "Tianling Xu",
+      "Zixuan Li",
+      "Yizhe Wu",
+      "Rui Li"
+    ],
+    "affiliations": [
+      "Nanjing University",
+      "Shenzhen University",
+      "University of Hong Kong",
+      "Wuhan University"
+    ],
+    "published": "2026-02-10",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Robotic manipulation has seen rapid progress with vision-language-action (VLA) policies. However, visuo-tactile perception is critical for contact-rich manipulation, as tasks such as insertion are difficult to complete robustly using vision alone. At the same time, acquiring large-scale and reliable tactile data in the physical world remains costly and challenging, and the lack of a unified evaluation platform further limits policy learning and systematic analysis. To address these challenges, we propose UniVTAC, a simulation-based visuo-tactile data synthesis platform that supports three commonly used visuo-tactile sensors and enables scalable and controllable generation of informative contact interactions. Based on this platform, we introduce the UniVTAC Encoder, a visuo-tactile encoder trained on large-scale simulation-synthesized data with designed supervisory signals, providing tactile-centric visuo-tactile representations for downstream manipulation tasks. In addition, we present the UniVTAC Benchmark, which consists of eight representative visuo-tactile manipulation tasks for evaluating tactile-driven policies. Experimental results show that integrating the UniVTAC Encoder improves average success rates by 17.1% on the UniVTAC Benchmark, while real-world robotic experiments further demonstrate a 25% improvement in task success. Our webpage is available at https://univtac.github.io/.",
+    "abstract_zh": "机器人操作在视觉-语言-动作（VLA）策略的推动下取得了快速进展。然而，视觉-触觉感知对于富接触操作至关重要，因为插入等任务仅依靠视觉难以稳健完成。与此同时，在物理世界中获取大规模且可靠的触觉数据仍然成本高昂且极具挑战性，而缺乏统一的评估平台进一步限制了策略学习与系统性分析。为应对这些挑战，我们提出了UniVTAC，一个基于仿真的视觉-触觉数据合成平台，支持三种常用的视觉-触觉传感器，并实现可扩展、可控的信息丰富接触交互生成。基于该平台，我们引入了UniVTAC Encoder，一种在大规模仿真合成数据上以设计的监督信号训练的视觉-触觉编码器，为下游操作任务提供以触觉为中心的视觉-触觉表征。此外，我们提出了UniVTAC Benchmark，包含八个代表性视觉-触觉操作任务，用于评估触觉驱动策略。实验结果表明，在UniVTAC Benchmark上集成UniVTAC Encoder可将平均成功率提升17.1%，而真实世界机器人实验进一步展示了25%的任务成功率提升。项目主页见 https://univtac.github.io/。",
+    "tldr_zh": "提出UniVTAC统一仿真平台，支持三种触觉传感器的可扩展数据合成，并设计以触觉为中心的编码器与八任务基准，真实世界成功率提升25%。",
+    "why_zh": "适合从事触觉感知、操作策略学习及仿真数据生成的研究者；其统一平台设计与触觉中心编码器架构可为多传感器融合及sim-to-real迁移提供可复用的方法论参考。",
+    "abs_url": "https://arxiv.org/abs/2602.10093",
+    "pdf_url": "https://arxiv.org/pdf/2602.10093",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "n5zhong/univtac51-insert-hole",
+    "hf_likes": 0,
+    "hf_downloads": 206,
+    "openreview_url": "https://openreview.net/forum?id=CtcahYuPBL",
+    "openreview_average": null,
+    "citation_count": 79,
+    "citations_per_year": 91.6,
+    "recent_citations": 79,
+    "influential_citations": 21,
+    "counts_by_year": {
+      "2026": 79
+    },
+    "momentum": null,
+    "importance_score": 4.1,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.65,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.11,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.6,
+      "velocity": 3.99
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.13083",
+    "arxiv_id": "2605.13083",
+    "doi": "10.48550/arXiv.2605.13083",
+    "title": "TouchAnything: A Dataset and Framework for Bimanual Tactile Estimation from Egocentric Video",
+    "authors": [
+      "Jianyi Zhou",
+      "Ziteng Gao",
+      "Feiyang Hong",
+      "Zirui Liu",
+      "Guannan Zhang",
+      "Weisheng Dai",
+      "Ruichen Zhen",
+      "Chuqiao Lyu",
+      "Haotian Wu",
+      "Yinian Mao",
+      "Xushi Wang",
+      "Yuxiang Jiang"
+    ],
+    "affiliations": [
+      "Harbin Institute of Technology",
+      "Meituan (China)",
+      "Tsinghua Shenzhen International Graduate School",
+      "Tsinghua University"
+    ],
+    "published": "2026-05-13",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Egocentric human video data, which captures rich human-environment interactions and can be collected at scale, has become a key driver of embodied intelligence research. However, existing egocentric datasets typically lack tactile sensing, a critical modality that provides direct cues about contact, force, and pressure in human-object interaction. Without such signals, models struggle to learn physically grounded representations of real-world interaction dynamics. While tactile sensors provide these cues, deploying high-quality tactile hardware at scale remains expensive and cumbersome. This raises a central question: can tactile feedback be inferred directly from visual observations, enabling scalable tactile supervision for egocentric video data and supporting physically grounded embodied learning? To enable research in this direction, we introduce EgoTouch, a large-scale multi-view egocentric dataset with dense tactile supervision for bimanual hand-object interaction. EgoTouch comprises 208 manipulation tasks spanning 1,891 episodes in diverse indoor and outdoor environments, with synchronized multi-view RGB (head-mounted egocentric and dual wrist-mounted cameras), bimanual 3D hand pose, and continuous pressure maps from wearable tactile sensors. Building on EgoTouch, we introduce TouchAnything, a baseline multi-view vision-to-touch prediction framework that uses the egocentric view as the primary input and flexibly leverages available wrist-mounted views at inference time. Experiments show that incorporating wrist-mounted views generally improves tactile prediction over egocentric-only input, achieving up to 5.0% relative improvement in Contact IoU and 6.1% relative improvement in Volumetric IoU. We will publicly release the dataset, code, and benchmark.",
+    "abstract_zh": "第一人称人类视频数据能够捕捉丰富的人-环境交互且可大规模采集，已成为具身智能研究的关键驱动力。然而，现有的第一人称数据集通常缺乏触觉感知这一关键模态，而触觉感知能为人-物交互中的接触、力和压力提供直接线索。缺乏此类信号，模型难以学习具有物理基础的现实世界交互动力学表征。尽管触觉传感器可提供这些线索，但大规模部署高质量触觉硬件仍然昂贵且繁琐。这引出了一个核心问题：能否直接从视觉观测中推断触觉反馈，从而为第一人称视频数据提供可扩展的触觉监督，并支持具有物理基础的具身学习？为推动该方向的研究，我们提出了EgoTouch，一个面向双手手-物交互的大规模多视角第一人称数据集，具有稠密触觉监督。EgoTouch包含208项操作任务、1,891个片段，涵盖多样化的室内外环境，并同步提供多视角RGB（头戴式第一人称相机与双腕部相机）、双手3D手部姿态以及来自可穿戴触觉传感器的连续压力图。基于EgoTouch，我们提出了TouchAnything，一个基线多视角视觉到触觉预测框架，以第一人称视角作为主要输入，并在推理时灵活利用可用的腕部视角。实验表明，引入腕部视角通常能改善触觉预测，在Contact IoU上实现最高5.0%的相对提升，在Volumetric IoU上实现最高6.1%的相对提升。我们将公开发布数据集、代码和基准。",
+    "tldr_zh": "提出EgoTouch大规模第一人称触觉数据集与TouchAnything视觉到触觉预测框架，利用多视角视频推断双手交互的连续压力图。",
+    "why_zh": "适合从事具身智能、触觉感知与手-物交互建模的研究者；其多视角触觉监督数据的构建方式及视觉到触觉的基线设计，可为触觉缺失场景下的可扩展训练提供参考。",
+    "abs_url": "https://arxiv.org/abs/2605.13083",
+    "pdf_url": "https://arxiv.org/pdf/2605.13083",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "zhenyuxie-zhzh/EgoTouch_hdf5",
+    "hf_likes": 0,
+    "hf_downloads": 35762,
+    "openreview_url": "https://openreview.net/forum?id=j6YBToNK0X",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 52.4,
+    "recent_citations": 32,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2026": 32
+    },
+    "momentum": null,
+    "importance_score": 3.89,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.12,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.06699",
+    "arxiv_id": "2607.06699",
+    "doi": "10.48550/arXiv.2607.06699",
+    "title": "RoboSnap: One-Shot Real-to-Sim Scene Generation for Generalizable Robot Learning and Evaluation",
+    "authors": [
+      "Shujie Zhang",
+      "Jingkun Yi",
+      "Weipeng Zhong",
+      "Zirui Zhou",
+      "Yangkun Zhu",
+      "Hanqing Wang",
+      "Xudong Xu",
+      "Weinan Zhang",
+      "Chunhua Shen"
+    ],
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tsinghua University",
+      "Shanghai Jiao Tong University",
+      "Zhejiang University"
+    ],
+    "published": "2026-07-07",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Recovering real-world scenes as interactive simulation environments can enable generalizable robot learning and reproducible policy evaluation. However, constructing scenes that are both physically stable and visually faithful remains slow and expensive. In this work, we present RoboSnap, a real-to-sim framework that turns a single RGB image into a simulation-ready scene. The key idea is a layered design that separates the physics-critical interaction area from the surrounding visual context: collision-aware foreground assets are refined for stable robot interaction, while a 3D Gaussian splatting visual layer preserves faithful background appearance under novel views. Experiments on DROID scenes and real-robot tasks show that RoboSnap achieves reliable trajectory replay in the recovered scenes, supports task-specific synthetic data generation for policy training, and yields meaningful sim-real correlation for policy evaluation. To further support real-to-sim research, we introduce DROID-Sim, a real-to-sim companion dataset constructed from 564 real-world scenes in DROID. Extensive experiments suggest that the value of real-to-sim methods lies not only in high-fidelity visual reconstruction, but in turning real environments into reusable infrastructure for robot learning and evaluation.",
+    "abstract_zh": "将真实世界场景恢复为可交互的仿真环境，能够推动可泛化的机器人学习与可复现的策略评估。然而，构建同时具备物理稳定性和视觉保真度的场景仍然缓慢且昂贵。本文提出 RoboSnap，一种从单张 RGB 图像生成仿真就绪场景的 real-to-sim 框架。其核心思想是采用分层设计，将物理关键的交互区域与周围视觉上下文分离：碰撞感知的前景资产经过优化以确保稳定的机器人交互，而 3D Gaussian Splatting 视觉层则在新视角下保留忠实的背景外观。在 DROID 场景和真实机器人任务上的实验表明，RoboSnap 能够在恢复的场景中实现可靠的轨迹回放，支持面向特定任务的合成数据生成以用于策略训练，并在策略评估中产生有意义的 sim-real 相关性。为进一步支持 real-to-sim 研究，我们引入 DROID-Sim，一个基于 DROID 中 564 个真实世界场景构建的 real-to-sim 配套数据集。大量实验表明，real-to-sim 方法的价值不仅在于高保真视觉重建，更在于将真实环境转化为可复用的机器人学习与评估基础设施。",
+    "tldr_zh": "RoboSnap 通过碰撞感知前景与 3D Gaussian Splatting 背景的分层解耦，将单张 RGB 图像转化为仿真就绪场景，支持机器人策略训练与 sim-real 评估。",
+    "why_zh": "适合关注 real-to-sim 场景构建、机器人策略评估及合成数据生成的研究者；其前景-背景分层解耦思路及 DROID-Sim 数据集可直接借鉴。",
+    "abs_url": "https://arxiv.org/abs/2607.06699",
+    "pdf_url": "https://arxiv.org/pdf/2607.06699",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "shutzang/DROID-Sim",
+    "hf_likes": 10,
+    "hf_downloads": 7107,
+    "openreview_url": "https://openreview.net/forum?id=MWj9u2VZPx",
+    "openreview_average": null,
+    "citation_count": 17,
+    "citations_per_year": 34.0,
+    "recent_citations": 17,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 17
+    },
+    "momentum": null,
+    "importance_score": 3.78,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.18,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.63,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.04233",
+    "arxiv_id": "2606.04233",
+    "doi": "10.48550/arXiv.2606.04233",
+    "title": "What Are We Actually Benchmarking in Robot Manipulation?",
+    "authors": [
+      "Tianchong Jiang",
+      "Xiangshan Tan",
+      "Samuel Wheeler",
+      "Luzhe Sun",
+      "Tewodros W. Ayalew",
+      "Matthew Walter"
+    ],
+    "affiliations": [
+      "Toyota Technological Institute at Chicago",
+      "Argonne National Laboratory",
+      "University of Chicago"
+    ],
+    "published": "2026-06-02",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "A robotics benchmark score measures success under one fixed evaluation setup, yet is routinely treated as evidence of general manipulation capability. We identify four failure modes, each of which weakens or invalidates a benchmark's role as a valid proxy for that capability: shortcut solvability, lack of statistical significance, creeping overfitting, and data-source dependence. We propose one diagnostic per failure mode. We audit LIBERO, CALVIN, SimplerEnv, RoboCasa, and RoboTwin 2.0 under these diagnostics. LIBERO and CALVIN fail multiple diagnostics. RoboCasa and RoboTwin 2.0 fail fewer, despite appearing far less often in recent progress claims. On LIBERO, a 0.09B probe with no language encoder scores at or near reported SOTA, and most reported gains are not provably statistically significant. On CALVIN, randomizing block poses within the training range drops performance for every tested policy. We release the four diagnostics with reference implementations for authors and reviewers to apply before treating a benchmark score as evidence of progress. Code and artifacts are available at https://ripl.github.io/manipulation_benchmark_audit/.",
+    "abstract_zh": "机器人基准测试分数衡量的是在单一固定评估设置下的成功率，却常被当作通用操作能力的证据。本文识别出四种失效模式，每种都会削弱或使基准作为该能力有效代理的角色失效：捷径可解性、缺乏统计显著性、渐进式过拟合以及数据源依赖性。针对每种失效模式，我们提出一种诊断方法。我们在这些诊断下审计了 LIBERO、CALVIN、SimplerEnv、RoboCasa 和 RoboTwin 2.0。LIBERO 和 CALVIN 未通过多项诊断。RoboCasa 和 RoboTwin 2.0 未通过的诊断较少，尽管它们出现在近期进展声明中的频率远低于前者。在 LIBERO 上，一个不含语言编码器的 0.09B 探针得分达到或接近所报告的 SOTA，且大多数所报告的增益无法证明具有统计显著性。在 CALVIN 上，在训练范围内随机化方块位姿会导致所有被测策略的性能下降。我们发布了这四种诊断方法及参考实现，供作者和审稿人在将基准分数视为进展证据之前使用。代码和工件可在 https://ripl.github.io/manipulation_benchmark_audit/ 获取。",
+    "tldr_zh": "识别机器人操作基准的四种失效模式并提出对应诊断，审计发现LIBERO和CALVIN存在捷径可解与统计不显著等问题，发布可复用诊断工具。",
+    "why_zh": "适合从事机器人操作基准设计与评估的研究者及审稿人。可借鉴其诊断框架审视现有基准的效度，避免将单一设置下的分数误读为通用能力证据。",
+    "abs_url": "https://arxiv.org/abs/2606.04233",
+    "pdf_url": "https://arxiv.org/pdf/2606.04233",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=RdvH11pAfJ",
+    "openreview_average": null,
+    "citation_count": 37,
+    "citations_per_year": 66.6,
+    "recent_citations": 37,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 37
+    },
+    "momentum": null,
+    "importance_score": 3.75,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 3.03,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.77,
+      "velocity": 3.32
+    },
+    "tags": [
+      "Oral",
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.19333",
+    "arxiv_id": "2606.19333",
+    "doi": "10.48550/arXiv.2606.19333",
+    "title": "Do as I Do: Dexterous Manipulation Data from Everyday Human Videos",
+    "authors": [
+      "Bhawna Paliwal",
+      "Haritheja Etukuru",
+      "William Liang",
+      "Pieter Abbeel",
+      "Nur Muhammad Mahi Shafiullah",
+      "Jitendra Malik"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2026-06-17",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "How can we scalably generate data for robotic manipulation, especially on human-like platforms such as dexterous multi-fingered hands? Learning from human videos has recently emerged as a likely answer to this question. However, difficulties in estimating hand-object interaction and crossing the human-to-robot embodiment gap have hindered the adoption of abundant monocular RGB-only human videos as the primary source of robot manipulation data. In this work, we present DO AS I DO, an algorithm to reconstruct and retarget monocular RGB human videos to multi-fingered dexterous robotic hands. DO AS I DO reconstructs hand-object interactions from various egocentric and exocentric in-the-wild video sources. The algorithm then retargets these hand-object interaction estimates into a sequence of actions executable in the real world, yielding robot-complete manipulation data from disparate human videos. Overall, DO AS I DO outperforms previous state of the art in estimating hand-object interactions and extracting dexterous manipulation trajectories from RGB videos, as we show in experiments on datasets with ground truths and on a dataset of video clips collected online. Our experiments enable us to propose an efficacy playbook for practitioners collecting human data for manipulation.",
+    "abstract_zh": "如何可扩展地生成机器人操作数据，尤其是类人平台（如灵巧多指手）的操作数据？从人类视频中学习已成为该问题的一个可能答案。然而，手-物交互估计的困难以及跨越人-机器人具身差异的障碍，阻碍了将大量单目纯RGB人类视频作为机器人操作数据主要来源的采用。本文提出 DO AS I DO，一种将单目RGB人类视频重建并重定向至灵巧多指机器人手的算法。DO AS I DO 从多种第一人称和第三人称的野外视频源中重建手-物交互。该算法随后将这些手-物交互估计重定向为可在真实世界中执行的动作序列，从而从各类人类视频中生成完整的机器人操作数据。实验表明，DO AS I DO 在估计手-物交互和从RGB视频中提取灵巧操作轨迹方面优于先前最先进方法，我们在带有真值标注的数据集和在线收集的视频片段数据集上进行了验证。我们的实验使我们能够为从事操作数据采集的实践者提出一套效能指南。",
+    "tldr_zh": "提出DO AS I DO算法，将单目RGB人类视频重建并重定向为灵巧多指机器人手的可执行操作数据，在手-物交互估计与轨迹提取上超越先前最先进方法。",
+    "why_zh": "适合从事机器人灵巧操作数据采集与手-物交互估计的研究者；其从野外视频到机器人可执行动作的完整流程及效能指南对构建大规模操作数据集有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.19333",
+    "pdf_url": "https://arxiv.org/pdf/2606.19333",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=sitHOFsi2x",
+    "openreview_average": null,
+    "citation_count": 62,
+    "citations_per_year": 120.5,
+    "recent_citations": 62,
+    "influential_citations": 14,
+    "counts_by_year": {
+      "2026": 62
+    },
+    "momentum": null,
+    "importance_score": 3.72,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.45,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.73,
+      "velocity": 3.78
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.13645",
+    "arxiv_id": "2604.13645",
+    "doi": "10.48550/arXiv.2604.13645",
+    "title": "A Mechanistic Analysis of Sim-and-Real Co-Training in Generative Robot Policies",
+    "authors": [
+      "Yu Lei",
+      "Minghuan Liu",
+      "Abhiram Maddukuri",
+      "Zhenyu Jiang",
+      "Yuke Zhu"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Nvidia (United States)"
+    ],
+    "published": "2026-04-15",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Co-training, which combines limited in-domain real-world data with abundant surrogate data such as simulation or cross-embodiment robot data, is widely used for training generative robot policies. Despite its empirical success, the mechanisms that determine when and why co-training is effective remain poorly understood. We investigate the mechanism of sim-and-real co-training through theoretical analysis and empirical study, and identify two intrinsic effects governing performance. The first, \\textbf{``structured representation alignment\"}, reflects a balance between cross-domain representation alignment and domain discernibility, and plays a primary role in downstream performance. The second, the \\textbf{``importance reweighting effect\"}, arises from domain-dependent modulation of action weighting and operates at a secondary level. We validate these effects with controlled experiments on a toy model and extensive sim-and-sim and sim-and-real robot manipulation experiments. Our analysis offers a unified interpretation of recent co-training techniques and motivates a simple method that consistently improves upon prior approaches. More broadly, our aim is to examine the inner workings of co-training and to facilitate research in this direction.",
+    "abstract_zh": "协同训练（co-training）将有限的域内真实世界数据与丰富的替代数据（如仿真数据或跨具身机器人数据）相结合，广泛用于训练生成式机器人策略。尽管其在经验上取得了成功，但决定协同训练何时有效以及为何有效的机制仍知之甚少。我们通过理论分析和实证研究考察仿真与真实协同训练的机制，并识别出支配性能的两种内在效应。第一种是“结构化表示对齐”（structured representation alignment），反映跨域表示对齐与域可区分性之间的平衡，并在下游性能中起主要作用。第二种是“重要性重加权效应”（importance reweighting effect），源于动作权重的域依赖调制，在次要层面发挥作用。我们通过玩具模型上的受控实验以及大量仿真-仿真和仿真-真实机器人操作实验验证了这些效应。我们的分析为近期协同训练技术提供了统一解释，并启发了一种简单方法，该方法持续优于先前方法。更广泛地说，我们的目标是考察协同训练的内部工作机制，并促进该方向的研究。",
+    "tldr_zh": "理论与实验揭示仿真-真实协同训练的两类机制：结构化表示对齐主导性能，重要性重加权起次要作用，并据此提出持续优于既有方法的简单方法。",
+    "why_zh": "适合关注生成式机器人策略与跨域数据协同训练的研究者阅读；文章以理论分析和受控实验厘清两类作用机制，可为理解协同训练有效性、设计数据混合与训练策略提供可借鉴的分析框架。",
+    "abs_url": "https://arxiv.org/abs/2604.13645",
+    "pdf_url": "https://arxiv.org/pdf/2604.13645",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=OtKDK3ZtLJ",
+    "openreview_average": null,
+    "citation_count": 17,
+    "citations_per_year": 24.7,
+    "recent_citations": 17,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 17
+    },
+    "momentum": null,
+    "importance_score": 3.68,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.13851",
+    "arxiv_id": "2410.13851",
+    "doi": "10.48550/arXiv.2410.13851",
+    "title": "Differentiable Robot Rendering",
+    "authors": [
+      "Ruoshi Liu",
+      "Alper Canberk",
+      "Shuran Song",
+      "Carl Vondrick"
+    ],
+    "affiliations": [
+      "Columbia University",
+      "Stanford University"
+    ],
+    "published": "2024-10-17",
+    "venue": "CoRL 2024",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "Vision foundation models trained on massive amounts of visual data have shown unprecedented reasoning and planning skills in open-world settings. A key challenge in applying them to robotic tasks is the modality gap between visual data and action data. We introduce differentiable robot rendering, a method allowing the visual appearance of a robot body to be directly differentiable with respect to its control parameters. Our model integrates a kinematics-aware deformable model and Gaussians Splatting and is compatible with any robot form factors and degrees of freedom. We demonstrate its capability and usage in applications including reconstruction of robot poses from images and controlling robots through vision language models. Quantitative and qualitative results show that our differentiable rendering model provides effective gradients for robotic control directly from pixels, setting the foundation for the future applications of vision foundation models in robotics.",
+    "abstract_zh": "在海量视觉数据上训练的基础视觉模型已在开放世界场景中展现出前所未有的推理与规划能力。将其应用于机器人任务的一个关键挑战在于视觉数据与动作数据之间的模态鸿沟。我们提出可微机器人渲染（Differentiable Robot Rendering），一种使机器人本体的视觉外观对其控制参数直接可微的方法。该模型融合了运动学感知的可变形模型与高斯溅射（Gaussian Splatting），兼容任意机器人形态与自由度。我们在从图像重建机器人位姿以及通过视觉语言模型控制机器人等应用中验证了其能力与用途。定量与定性结果表明，该可微渲染模型能够直接从像素为机器人控制提供有效梯度，为视觉基础模型在机器人领域的未来应用奠定了基础。",
+    "tldr_zh": "提出可微机器人渲染方法，融合运动学感知可变形模型与高斯溅射，使机器人视觉外观对控制参数直接可微，为像素级机器人控制提供有效梯度。",
+    "why_zh": "适合关注视觉基础模型与机器人控制接口、可微渲染及高斯溅射应用的研究者；其运动学感知可微渲染框架可为跨模态机器人策略学习提供可借鉴的梯度传递方案。",
+    "abs_url": "https://arxiv.org/abs/2410.13851",
+    "pdf_url": "https://arxiv.org/pdf/2410.13851",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=lt0Yf8Wh5O",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 14.7,
+    "recent_citations": 32,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2025": 14,
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 3.49,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.7,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.20033",
+    "arxiv_id": "2607.20033",
+    "doi": "10.48550/arXiv.2607.20033",
+    "title": "HOST:Robots Acquire Manipulation Skills in Seconds from a Single Human Video",
+    "authors": [
+      "Guangyan Chen",
+      "Meiling Wang",
+      "Te Cui",
+      "Zichen Zhou",
+      "Qi Shao",
+      "Shalfun Li",
+      "Hang Su",
+      "Roy Gan",
+      "Hao Wang",
+      "Mengyin Fu",
+      "Yi Yang",
+      "Yufeng Yue"
+    ],
+    "affiliations": [
+      "Beijing Institute of Technology",
+      "Tsinghua University"
+    ],
+    "published": "2026-07-22",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "The ability to acquire skills rapidly and effortlessly while retaining those already mastered is essential for robots. However, current methods still rely on a cumbersome training-time loop that is costly and slow, while eroding skills already mastered. In this paper, we introduce HOST (Human-to-robot One-Shot Skill AcquisiTion), a framework that enables a robot to acquire skills in seconds from a single human video while retaining previously mastered skills. HOST resolves skill acquisition through a cascade of self-grounded prediction. It first estimates the robot's progress within the demonstrated task, then translates the upcoming progression into the robot's own future observations, and finally derives actions from these predicted observations. This cascade is trained on targets coupled to the video demonstration, obtained by mapping the robot trajectory and the video demonstration onto a shared task progress manifold, then redefining each target to align with the future progression of the video. HOST thereby enables the robot to actively follow the demonstrated procedure and adapt it to the robot's embodiment. HOST acquires novel skills at inference time from a single human video in an average of 29 seconds and achieves a 62% average success rate. It exceeds the zero-shot baseline by 45% while retaining previously mastered skills. HOST even exceeds the baseline fine-tuned on 50 robot demonstrations per task while requiring 50 times fewer demonstrations and acquiring each skill 507 times faster. Additional information about HOST is available on the project website.",
+    "abstract_zh": "快速且毫不费力地获取技能，同时保留已掌握的技能，对机器人而言至关重要。然而，现有方法仍依赖繁琐的训练循环，成本高、速度慢，且会侵蚀已掌握的技能。本文提出 HOST（Human-to-robot One-Shot Skill AcquisiTion，人-机器人单样本技能获取）框架，使机器人能够在数秒内从单个人类视频中获取技能，同时保留先前已掌握的技能。HOST 通过自接地级联预测来解决技能获取问题：首先估计机器人在所演示任务中的进度，然后将即将到来的进展转化为机器人自身的未来观测，最后从这些预测观测中推导动作。该级联在耦合于视频演示的目标上进行训练，具体方法是将机器人轨迹与视频演示映射到共享的任务进度流形上，然后重新定义每个目标以对齐视频的未来进展。HOST 由此使机器人能够主动跟随演示流程并将其适配到机器人自身的本体形态。HOST 在推理时从单个人类视频中平均 29 秒内获取新技能，平均成功率达 62%，较零样本基线提升 45%，同时保留先前已掌握的技能。HOST 甚至超越了在每个任务上使用 50 条机器人演示进行微调的基线，所需演示数量减少 50 倍，每项技能的获取速度提升 507 倍。HOST 的更多信息可在项目网站获取。",
+    "tldr_zh": "HOST 通过自接地级联预测，使机器人从单个人类视频在 29 秒内获取操作技能，成功率达 62%，同时保留已有技能。",
+    "why_zh": "适合关注机器人技能快速迁移与持续学习的研究者；其共享任务进度流形与自接地预测级联的设计思路，可为少样本、跨本体技能获取提供可借鉴的技术路径。",
+    "abs_url": "https://arxiv.org/abs/2607.20033",
+    "pdf_url": "https://arxiv.org/pdf/2607.20033",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Guangyan/HOST",
+    "hf_likes": 3,
+    "hf_downloads": 28,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 24,
+    "citations_per_year": 48.0,
+    "recent_citations": 24,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2026": 24
+    },
+    "momentum": null,
+    "importance_score": 3.39,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.68,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.97,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 2.93
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.01072",
+    "arxiv_id": "2606.01072",
+    "doi": "10.1109/CVPR54509.2026.02614",
+    "title": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs",
+    "authors": [
+      "Jianing Qian",
+      "Qinhe Peng",
+      "Emmanuel Panov",
+      "Leonor Fermoselle",
+      "Dinesh Jayaraman",
+      "Bernadette Bucher",
+      "Tarik Kelestemur"
+    ],
+    "affiliations": [
+      "University of Pennsylvania",
+      "Robotics and AI Institute",
+      "University of Michigan"
+    ],
+    "published": "2026-05-31",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Imitation learning enables robots to learn how to execute tasks via observation. However, real-world environments like homes and offices are often severely partially observed due to their large spatial scales. In addition, many tasks involve executing a series of subtasks requiring autonomous robots to reason over extended time horizons. To address these challenges, we propose using scene graphs as an explicit and structured memory mechanism in imitation learning. By maintaining a dynamic scene graph that captures object-centric relationships and their evolution over time, our method allows the agent to retain relevant historical context during task execution to efficiently reason over incrementally accrued scene information. Our experiments on simulated mobile manipulation and real-world tabletop manipulation demonstrate that our approach substantially improves policy performance, particularly in settings that demand long-term reasoning and robust generalization under partial observability.",
+    "abstract_zh": "模仿学习使机器人能够通过观察来学习如何执行任务。然而，由于家庭、办公室等真实环境具有较大的空间尺度，它们往往存在严重的部分可观测问题。此外，许多任务涉及执行一系列子任务，要求自主机器人在较长的时间跨度上进行推理。为应对这些挑战，我们提出将场景图作为模仿学习中一种显式且结构化的记忆机制。通过维护一个动态场景图来捕捉以对象为中心的关系及其随时间的演化，我们的方法使智能体能够在任务执行过程中保留相关的历史上下文，从而高效地对逐步累积的场景信息进行推理。在模拟移动操作和真实桌面操作实验中的结果表明，该方法显著提升了策略性能，尤其是在需要长期推理和部分可观测条件下鲁棒泛化的场景中。",
+    "tldr_zh": "提出以动态场景图作为模仿学习的结构化记忆机制，通过捕捉对象关系的时间演化扩展时空上下文，显著提升部分可观测下长时序任务的策略性能。",
+    "why_zh": "适合关注机器人模仿学习中部分可观测与长时序推理问题的研究者；其将场景图作为显式记忆机制的设计思路，可为结构化状态表示与策略泛化提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2606.01072",
+    "pdf_url": "https://arxiv.org/pdf/2606.01072",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=WjVTkXDc2T",
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 5.3,
+    "recent_citations": 3,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 3.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 1.26
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.12503",
+    "arxiv_id": "2411.12503",
+    "doi": "10.48550/arXiv.2411.12503",
+    "title": "ManiSkill-ViTac 2025: Challenge on Manipulation Skill Learning With Vision and Tactile Sensing",
+    "authors": [
+      "Chuanyu Li",
+      "Renjun Dang",
+      "Xiang Li",
+      "Zhiyuan Wu",
+      "Jing Xu",
+      "Hamidreza Kasaei",
+      "Roberto Calandra",
+      "Nathan Lepora",
+      "Shan Luo",
+      "Hao Su",
+      "Rui Chen"
+    ],
+    "affiliations": [],
+    "published": "2024-11-19",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "This article introduces the ManiSkill-ViTac Challenge 2025, which focuses on learning contact-rich manipulation skills using both tactile and visual sensing. Expanding upon the 2024 challenge, ManiSkill-ViTac 2025 includes 3 independent tracks: tactile manipulation, tactile-vision fusion manipulation, and tactile sensor structure design. The challenge aims to push the boundaries of robotic manipulation skills, emphasizing the integration of tactile and visual data to enhance performance in complex, real-world tasks. Participants will be evaluated using standardized metrics across both simulated and real-world environments, spurring innovations in sensor design and significantly advancing the field of vision-tactile fusion in robotics.",
+    "abstract_zh": "本文介绍了 ManiSkill-ViTac 2025 挑战赛，该赛事聚焦于利用触觉与视觉感知学习富接触操作技能。在 2024 年挑战赛的基础上，ManiSkill-ViTac 2025 设置了三个独立赛道：触觉操作、触觉-视觉融合操作以及触觉传感器结构设计。该挑战赛旨在突破机器人操作技能的边界，强调触觉与视觉数据的融合以提升复杂真实场景任务中的性能。参赛者将在仿真与真实环境中使用标准化指标进行评估，从而推动传感器设计的创新，并显著推进机器人领域视觉-触觉融合技术的发展。",
+    "tldr_zh": "ManiSkill-ViTac 2025 挑战赛设置触觉操作、触觉-视觉融合操作及传感器结构设计三大赛道，推动富接触机器人操作技能中视觉与触觉感知的融合。",
+    "why_zh": "适合从事机器人操作、触觉传感及多模态融合研究的学者关注，可了解当前触觉-视觉融合操作的标准评测体系与传感器设计前沿方向。",
+    "abs_url": "https://arxiv.org/abs/2411.12503",
+    "pdf_url": "https://arxiv.org/pdf/2411.12503",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 5.3,
+    "recent_citations": 11,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 10
+    },
+    "momentum": null,
+    "importance_score": 2.95,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.84,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Robot Data & Simulation"
+    ],
+    "note_href": null
+  }
+]

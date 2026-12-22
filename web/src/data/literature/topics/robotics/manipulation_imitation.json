@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "2303.04137",
+    "arxiv_id": "2303.04137",
+    "doi": "10.1177/02783649241273668",
+    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+    "authors": [
+      "Cheng Chi",
+      "Zhenjia Xu",
+      "Siyuan Feng",
+      "Eric Cousineau",
+      "Yilun Du",
+      "Benjamin Burchfiel",
+      "Russ Tedrake",
+      "Shuran Song"
+    ],
+    "affiliations": [
+      "Columbia University",
+      "Toyota Research Institute",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2023-03-07",
+    "venue": "RSS 2023",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot's visuomotor policy as a conditional denoising diffusion process. We benchmark Diffusion Policy across 12 different tasks from 4 different robot manipulation benchmarks and find that it consistently outperforms existing state-of-the-art robot learning methods with an average improvement of 46.9%. Diffusion Policy learns the gradient of the action-distribution score function and iteratively optimizes with respect to this gradient field during inference via a series of stochastic Langevin dynamics steps. We find that the diffusion formulation yields powerful advantages when used for robot policies, including gracefully handling multimodal action distributions, being suitable for high-dimensional action spaces, and exhibiting impressive training stability. To fully unlock the potential of diffusion models for visuomotor policy learning on physical robots, this paper presents a set of key technical contributions including the incorporation of receding horizon control, visual conditioning, and the time-series diffusion transformer. We hope this work will help motivate a new generation of policy learning techniques that are able to leverage the powerful generative modeling capabilities of diffusion models. Code, data, and training details is publicly available diffusion-policy.cs.columbia.edu",
+    "abstract_zh": "本文提出 Diffusion Policy，一种通过将机器人视觉运动策略表示为条件去噪扩散过程来生成机器人行为的新方法。我们在来自 4 个不同机器人操作基准的 12 个不同任务上对 Diffusion Policy 进行了基准测试，发现其始终优于现有最先进机器人学习方法，平均提升 46.9%。Diffusion Policy 学习动作分布评分函数的梯度，并在推理过程中通过一系列随机 Langevin 动力学步骤对该梯度场进行迭代优化。我们发现，将扩散公式用于机器人策略时具有显著优势，包括优雅地处理多模态动作分布、适用于高维动作空间以及展现出出色的训练稳定性。为充分释放扩散模型在物理机器人视觉运动策略学习中的潜力，本文提出了一系列关键技术贡献，包括引入滚动时域控制（receding horizon control）、视觉条件化（visual conditioning）以及时序扩散 Transformer（time-series diffusion transformer）。我们希望这项工作能够推动新一代策略学习技术的发展，使其能够利用扩散模型强大的生成建模能力。代码、数据和训练细节已公开发布于 diffusion-policy.cs.columbia.edu。",
+    "tldr_zh": "将机器人视觉运动策略建模为条件去噪扩散过程，结合滚动时域控制与时序扩散Transformer，在12个操作任务上平均超越SOTA达46.9%。",
+    "why_zh": "适合从事机器人操作策略学习与扩散模型应用的研究者；其在多模态动作分布建模、高维动作空间处理及训练稳定性方面的设计思路，对视觉运动策略的生成式建模具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2303.04137",
+    "pdf_url": "https://arxiv.org/pdf/2303.04137",
+    "github_repo": "real-stanford/diffusion_policy",
+    "github_stars": 4787,
+    "hf_repo": "lerobot/pusht",
+    "hf_likes": 6,
+    "hf_downloads": 34755,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3232,
+    "citations_per_year": 851.7,
+    "recent_citations": 2859,
+    "influential_citations": 1045,
+    "counts_by_year": {
+      "2023": 62,
+      "2024": 310,
+      "2025": 795,
+      "2026": 2064
+    },
+    "momentum": 4.27,
+    "importance_score": 6.78,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.74,
+      "github_star": 7.33,
+      "huggingface_downloads": 6.1,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.65,
+      "velocity": 7.25
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2304.13705",
+    "arxiv_id": "2304.13705",
+    "doi": "10.48550/arXiv.2304.13705",
+    "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "authors": [
+      "Tony Z. Zhao",
+      "Vikash Kumar",
+      "Sergey Levine",
+      "Chelsea Finn"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "University of California, Berkeley"
+    ],
+    "published": "2023-04-23",
+    "venue": "RSS 2023",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract": "Fine manipulation tasks, such as threading cable ties or slotting a battery, are notoriously difficult for robots because they require precision, careful coordination of contact forces, and closed-loop visual feedback. Performing these tasks typically requires high-end robots, accurate sensors, or careful calibration, which can be expensive and difficult to set up. Can learning enable low-cost and imprecise hardware to perform these fine manipulation tasks? We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface. Imitation learning, however, presents its own challenges, particularly in high-precision domains: errors in the policy can compound over time, and human demonstrations can be non-stationary. To address these challenges, we develop a simple yet novel algorithm, Action Chunking with Transformers (ACT), which learns a generative model over action sequences. ACT allows the robot to learn 6 difficult tasks in the real world, such as opening a translucent condiment cup and slotting a battery with 80-90% success, with only 10 minutes worth of demonstrations. Project website: https://tonyzhaozh.github.io/aloha/",
+    "abstract_zh": "精细操作任务（如穿扎带或插入电池）对机器人而言极为困难，因为它们要求高精度、接触力的精细协调以及闭环视觉反馈。执行这些任务通常需要高端机器人、高精度传感器或精细标定，成本高昂且部署困难。学习能否使低成本、低精度的硬件完成这些精细操作任务？本文提出了一套低成本系统，通过定制遥操作接口采集真实演示数据，直接进行端到端模仿学习。然而，模仿学习在高精度领域面临自身挑战：策略中的误差会随时间累积，且人类演示具有非平稳性。为应对这些挑战，我们提出了一种简洁而新颖的算法——基于Transformer的动作分块（Action Chunking with Transformers, ACT），该算法在动作序列上学习一个生成模型。ACT使机器人仅用10分钟的演示数据即可在真实世界中学习6项高难度任务（如打开半透明调料杯和插入电池），成功率达80%–90%。项目主页：https://tonyzhaozh.github.io/aloha/",
+    "tldr_zh": "提出ACT算法，利用动作分块与Transformer生成模型，使低成本双臂机器人仅凭10分钟演示即可在精细操作任务上达到80%–90%成功率。",
+    "why_zh": "适合关注低成本机器人模仿学习与双臂精细操作的研究者；ACT的动作分块与生成建模思路对缓解策略误差累积及非平稳演示问题具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2304.13705",
+    "pdf_url": "https://arxiv.org/pdf/2304.13705",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "lerobot/aloha_sim_transfer_cube_human",
+    "hf_likes": 11,
+    "hf_downloads": 22784,
+    "openreview_url": "https://openreview.net/forum?id=e8Eu1lqLaf",
+    "openreview_average": null,
+    "citation_count": 3792,
+    "citations_per_year": 1034.4,
+    "recent_citations": 3568,
+    "influential_citations": 463,
+    "counts_by_year": {
+      "2021": 1,
+      "2023": 25,
+      "2024": 197,
+      "2025": 836,
+      "2026": 2732
+    },
+    "momentum": 5.0,
+    "importance_score": 5.74,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.87,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.86,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.74,
+      "velocity": 7.46
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1011.0686",
+    "arxiv_id": "1011.0686",
+    "doi": "10.48550/arXiv.1011.0686",
+    "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+    "authors": [
+      "Stephane Ross",
+      "Geoffrey J. Gordon",
+      "J. Andrew Bagnell"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "published": "2010-11-02",
+    "venue": "AISTATS 2011",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "abstract": "Sequential prediction problems such as imitation learning, where future observations depend on previous predictions (actions), violate the common i.i.d. assumptions made in statistical learning. This leads to poor performance in theory and often in practice. Some recent approaches provide stronger guarantees in this setting, but remain somewhat unsatisfactory as they train either non-stationary or stochastic policies and require a large number of iterations. In this paper, we propose a new iterative algorithm, which trains a stationary deterministic policy, that can be seen as a no regret algorithm in an online learning setting. We show that any such no regret algorithm, combined with additional reduction assumptions, must find a policy with good performance under the distribution of observations it induces in such sequential settings. We demonstrate that this new approach outperforms previous approaches on two challenging imitation learning problems and a benchmark sequence labeling problem.",
+    "abstract_zh": "序列预测问题（如模仿学习）中，未来的观测依赖于先前的预测（动作），这违反了统计学习中常见的独立同分布（i.i.d.）假设，导致理论和实践中的性能不佳。一些近期方法在该设定下提供了更强的保证，但仍存在不足，因为它们训练的是非平稳或随机策略，且需要大量迭代。本文提出了一种新的迭代算法，该算法训练一个平稳确定性策略，可被视为在线学习设定下的无遗憾（no-regret）算法。我们证明，任何此类无遗憾算法，结合额外的归约假设，必须能在序列设定下所诱导的观测分布上找到一个具有良好性能的策略。我们展示了这一新方法在两个具有挑战性的模仿学习问题和一个基准序列标注问题上优于先前方法。",
+    "tldr_zh": "提出一种将模仿学习与结构化预测归约为无遗憾在线学习的迭代算法，训练平稳确定性策略，在序列预测任务上显著优于先前方法。",
+    "why_zh": "适合关注模仿学习、序列预测及在线学习理论的研究者。其将序列决策问题归约为无遗憾在线学习的框架设计简洁，对理解分布偏移下的策略学习有重要参考价值。",
+    "abs_url": "https://arxiv.org/abs/1011.0686",
+    "pdf_url": "https://arxiv.org/pdf/1011.0686",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "neuralcrystal/chess-positions",
+    "hf_likes": 0,
+    "hf_downloads": 158,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5180,
+    "citations_per_year": 321.0,
+    "recent_citations": 2669,
+    "influential_citations": 624,
+    "counts_by_year": {
+      "2012": 11,
+      "2013": 13,
+      "2014": 14,
+      "2015": 32,
+      "2016": 55,
+      "2017": 89,
+      "2018": 172,
+      "2019": 252,
+      "2020": 269,
+      "2021": 368,
+      "2022": 344,
+      "2023": 430,
+      "2024": 455,
+      "2025": 620,
+      "2026": 2049
+    },
+    "momentum": 3.22,
+    "importance_score": 5.62,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 7.13,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.96,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.72,
+      "velocity": 7.19
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1906.05838",
+    "arxiv_id": "1906.05838",
+    "doi": "10.48550/arXiv.1906.05838",
+    "title": "Goal-conditioned Imitation Learning",
+    "authors": [
+      "Yiming Ding",
+      "Carlos Florensa",
+      "Mariano Phielipp",
+      "Pieter Abbeel"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "Intel (United States)"
+    ],
+    "published": "2019-06-13",
+    "venue": "NeurIPS 2019",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.NE",
+      "stat.ML"
+    ],
+    "abstract": "Designing rewards for Reinforcement Learning (RL) is challenging because it needs to convey the desired task, be efficient to optimize, and be easy to compute. The latter is particularly problematic when applying RL to robotics, where detecting whether the desired configuration is reached might require considerable supervision and instrumentation. Furthermore, we are often interested in being able to reach a wide range of configurations, hence setting up a different reward every time might be unpractical. Methods like Hindsight Experience Replay (HER) have recently shown promise to learn policies able to reach many goals, without the need of a reward. Unfortunately, without tricks like resetting to points along the trajectory, HER might require many samples to discover how to reach certain areas of the state-space. In this work we investigate different approaches to incorporate demonstrations to drastically speed up the convergence to a policy able to reach any goal, also surpassing the performance of an agent trained with other Imitation Learning algorithms. Furthermore, we show our method can also be used when the available expert trajectories do not contain the actions, which can leverage kinesthetic or third person demonstration. The code is available at https://sites.google.com/view/goalconditioned-il/.",
+    "abstract_zh": "为强化学习（RL）设计奖励函数具有挑战性，因为它需要传达期望的任务、便于高效优化，且易于计算。当将RL应用于机器人领域时，后者尤为棘手，因为检测是否达到期望构型可能需要大量的监督与仪器支持。此外，我们通常希望智能体能够到达广泛的目标构型，因此每次设置不同的奖励函数可能并不实际。近期，Hindsight Experience Replay（HER）等方法已展现出无需奖励即可学习能够到达多种目标的策略的潜力。遗憾的是，若不借助沿轨迹重置等技巧，HER可能需要大量样本才能发现如何到达状态空间中的某些区域。本文研究了将示教数据融入其中的不同方法，以大幅加速收敛至能够到达任意目标的策略，同时超越使用其他模仿学习算法训练的智能体的性能。此外，我们展示了当可用的专家轨迹不包含动作信息时，本方法同样适用，从而能够利用kinesthetic或第三人称视角的示教数据。代码可在 https://sites.google.com/view/goalconditioned-il/ 获取。",
+    "tldr_zh": "本文将示教数据融入目标条件强化学习（基于HER），大幅加速策略收敛并超越其他模仿学习方法，且支持无动作标签的示教。",
+    "why_zh": "适合关注目标条件强化学习与模仿学习结合的研究者；可借鉴其将示教融入HER的框架设计，以及处理无动作标签示教（如kinesthetic、第三人称视角）的实用方案。",
+    "abs_url": "https://arxiv.org/abs/1906.05838",
+    "pdf_url": "https://arxiv.org/pdf/1906.05838",
+    "github_repo": "dingyiming0427/goalgail",
+    "github_stars": 76,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 287,
+    "citations_per_year": 38.1,
+    "recent_citations": 98,
+    "influential_citations": 26,
+    "counts_by_year": {
+      "2019": 3,
+      "2020": 18,
+      "2021": 36,
+      "2022": 38,
+      "2023": 39,
+      "2024": 55,
+      "2025": 57,
+      "2026": 41
+    },
+    "momentum": 1.81,
+    "importance_score": 5.02,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.72,
+      "github_star": 3.76,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 4.19
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2306.17237",
+    "arxiv_id": "2306.17237",
+    "doi": "10.48550/arXiv.2306.17237",
+    "title": "HYDRA: Hybrid Robot Actions for Imitation Learning",
+    "authors": [
+      "Suneel Belkhale",
+      "Yuchen Cui",
+      "Dorsa Sadigh"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2023-06-29",
+    "venue": "CoRL 2023",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Imitation Learning (IL) is a sample efficient paradigm for robot learning using expert demonstrations. However, policies learned through IL suffer from state distribution shift at test time, due to compounding errors in action prediction which lead to previously unseen states. Choosing an action representation for the policy that minimizes this distribution shift is critical in imitation learning. Prior work propose using temporal action abstractions to reduce compounding errors, but they often sacrifice policy dexterity or require domain-specific knowledge. To address these trade-offs, we introduce HYDRA, a method that leverages a hybrid action space with two levels of action abstractions: sparse high-level waypoints and dense low-level actions. HYDRA dynamically switches between action abstractions at test time to enable both coarse and fine-grained control of a robot. In addition, HYDRA employs action relabeling to increase the consistency of actions in the dataset, further reducing distribution shift. HYDRA outperforms prior imitation learning methods by 30-40% on seven challenging simulation and real world environments, involving long-horizon tasks in the real world like making coffee and toasting bread. Videos are found on our website: https://tinyurl.com/3mc6793z",
+    "abstract_zh": "模仿学习（IL）是一种利用专家示范进行机器人学习的高效样本范式。然而，通过IL训练的策略在测试时会因动作预测中的累积误差导致出现未见过的状态，从而遭受状态分布偏移。为策略选择能最小化该分布偏移的动作表征在模仿学习中至关重要。已有工作提出使用时序动作抽象来减少累积误差，但往往牺牲策略灵巧性或需要领域特定知识。为解决这些权衡问题，我们提出HYDRA，一种利用混合动作空间的方法，包含两个层级的动作抽象：稀疏的高层航路点和密集的低层动作。HYDRA在测试时动态切换动作抽象，以实现对机器人的粗粒度和细粒度控制。此外，HYDRA采用动作重标注来增加数据集中动作的一致性，进一步减少分布偏移。HYDRA在七个具有挑战性的仿真和真实世界环境中优于已有模仿学习方法30-40%，涉及真实世界中的长时程任务，如制作咖啡和烤面包。视频可在我们的网站获取：https://tinyurl.com/3mc6793z",
+    "tldr_zh": "提出HYDRA方法，通过混合动作空间（稀疏高层航路点与密集低层动作）动态切换及动作重标注，在七个仿真与真实环境中将模仿学习性能提升30-40%。",
+    "why_zh": "适合关注模仿学习中分布偏移与动作表征设计的机器人学习研究者；其混合动作抽象与动作重标注机制可为长时程操作任务提供可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2306.17237",
+    "pdf_url": "https://arxiv.org/pdf/2306.17237",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "lerobot/stanford_hydra_dataset",
+    "hf_likes": 0,
+    "hf_downloads": 1709,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 119,
+    "citations_per_year": 34.2,
+    "recent_citations": 102,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 16,
+      "2025": 39,
+      "2026": 63
+    },
+    "momentum": 4.59,
+    "importance_score": 4.34,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.99,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.35,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.67,
+      "velocity": 4.22
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.12392",
+    "arxiv_id": "2510.12392",
+    "doi": "10.48550/arXiv.2510.12392",
+    "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
+    "authors": [
+      "Junhyuk So",
+      "Chiwoong Lee",
+      "Shinyoung Lee",
+      "Jungseul Ok",
+      "Eunhyeok Park"
+    ],
+    "affiliations": [
+      "Pohang University of Science and Technology"
+    ],
+    "published": "2025-10-14",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract": "Generative Behavior Cloning (GBC) is a simple yet effective framework for robot learning, particularly in multi-task settings. Recent GBC methods often employ diffusion policies with open-loop (OL) control, where actions are generated via a diffusion process and executed in multi-step chunks without replanning. While this approach has demonstrated strong success rates and generalization, its inherent stochasticity can result in erroneous action sampling, occasionally leading to unexpected task failures. Moreover, OL control suffers from delayed responses, which can degrade performance in noisy or dynamic environments. To address these limitations, we propose two novel techniques to enhance the consistency and reactivity of diffusion policies: (1) self-guidance, which improves action fidelity by leveraging past observations and implicitly promoting future-aware behavior; and (2) adaptive chunking, which selectively updates action sequences when the benefits of reactivity outweigh the need for temporal consistency. Extensive experiments show that our approach substantially improves GBC performance across a wide range of simulated and real-world robotic manipulation tasks. Our code is available at https://github.com/junhyukso/SGAC",
+    "abstract_zh": "生成式行为克隆（Generative Behavior Cloning, GBC）是一种简洁而有效的机器人学习框架，尤其适用于多任务场景。近期GBC方法通常采用扩散策略（diffusion policy）配合开环（open-loop, OL）控制，即通过扩散过程生成动作并以多步分块（chunk）方式执行而无需重新规划。尽管该方法已展现出较高的成功率和泛化能力，但其固有的随机性可能导致错误的动作采样，偶尔引发意外的任务失败。此外，开环控制存在响应延迟问题，在噪声或动态环境中会降低性能。为解决上述局限，我们提出两项新技术以提升扩散策略的一致性与响应性：（1）自引导（self-guidance），通过利用历史观测来提升动作保真度，并隐式地促进面向未来的行为；（2）自适应分块（adaptive chunking），在响应性收益超过时间一致性需求时，选择性地更新动作序列。大量实验表明，我们的方法在广泛的仿真与真实世界机器人操作任务中显著提升了GBC的性能。代码已开源：https://github.com/junhyukso/SGAC",
+    "tldr_zh": "提出自引导与自适应分块两项技术，分别提升扩散策略的动作保真度与响应性，显著改善生成式行为克隆在机器人操作任务中的表现。",
+    "why_zh": "适合关注扩散策略在机器人控制中开环执行局限性的研究者；其自引导机制与自适应分块策略为平衡动作一致性与实时响应提供了可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2510.12392",
+    "pdf_url": "https://arxiv.org/pdf/2510.12392",
+    "github_repo": "junhyukso/SGAC",
+    "github_stars": 25,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=GctsZXLCpl",
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 15.1,
+    "recent_citations": 18,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 4.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 2.82,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 2.68
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2307.14326",
+    "arxiv_id": "2307.14326",
+    "doi": "10.48550/arXiv.2307.14326",
+    "title": "Waypoint-Based Imitation Learning for Robotic Manipulation",
+    "authors": [
+      "Lucy Xiaoyang Shi",
+      "Archit Sharma",
+      "Tony Z. Zhao",
+      "Chelsea Finn"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2023-07-26",
+    "venue": "CoRL 2023",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "While imitation learning methods have seen a resurgent interest for robotic manipulation, the well-known problem of compounding errors continues to afflict behavioral cloning (BC). Waypoints can help address this problem by reducing the horizon of the learning problem for BC, and thus, the errors compounded over time. However, waypoint labeling is underspecified, and requires additional human supervision. Can we generate waypoints automatically without any additional human supervision? Our key insight is that if a trajectory segment can be approximated by linear motion, the endpoints can be used as waypoints. We propose Automatic Waypoint Extraction (AWE) for imitation learning, a preprocessing module to decompose a demonstration into a minimal set of waypoints which when interpolated linearly can approximate the trajectory up to a specified error threshold. AWE can be combined with any BC algorithm, and we find that AWE can increase the success rate of state-of-the-art algorithms by up to 25% in simulation and by 4-28% on real-world bimanual manipulation tasks, reducing the decision making horizon by up to a factor of 10. Videos and code are available at https://lucys0.github.io/awe/",
+    "abstract_zh": "尽管模仿学习方法在机器人操作领域重新受到关注，但行为克隆（BC）中广为人知的误差累积问题仍然困扰着该领域。航点（waypoint）可以通过缩短BC学习问题的时间跨度来缓解这一问题，从而减少随时间累积的误差。然而，航点标注缺乏明确规范，且需要额外的人工监督。我们能否在无需任何额外人工监督的情况下自动生成航点？我们的核心洞察是：若一段轨迹可用线性运动近似，则其端点即可作为航点。我们提出了面向模仿学习的自动航点提取方法（Automatic Waypoint Extraction, AWE），这是一个预处理模块，可将演示轨迹分解为一组最少的航点，使得对这些航点进行线性插值即可在指定误差阈值内近似原始轨迹。AWE可与任意BC算法结合使用，实验表明AWE可将最先进算法的成功率在仿真中提升最高25%，在真实世界双臂操作任务中提升4%–28%，并将决策时间跨度缩短至原来的十分之一。视频和代码见 https://lucys0.github.io/awe/",
+    "tldr_zh": "提出AWE方法，利用线性运动近似自动从演示中提取航点，无需额外人工标注，将决策跨度缩短至1/10，成功率提升最高25%。",
+    "why_zh": "适合关注模仿学习中误差累积问题的研究者；AWE作为即插即用的预处理模块可与任意BC算法组合，其线性近似分解思路对轨迹压缩与分段策略设计有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2307.14326",
+    "pdf_url": "https://arxiv.org/pdf/2307.14326",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 123,
+    "citations_per_year": 36.1,
+    "recent_citations": 99,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 23,
+      "2025": 51,
+      "2026": 48
+    },
+    "momentum": 4.25,
+    "importance_score": 3.91,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 4.02,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.72,
+      "velocity": 4.2
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.15600",
+    "arxiv_id": "2603.15600",
+    "doi": "10.48550/arXiv.2603.15600",
+    "title": "From Passive Observer to Active Critic: Reinforcement Learning Elicits Process Reasoning for Robotic Manipulation",
+    "authors": [
+      "Yibin Liu",
+      "Yaxing Lyu",
+      "Daqi Gao",
+      "Zhixuan Liang",
+      "Weiliang Tang",
+      "Shilong Mu",
+      "Xiaokang Yang",
+      "Yao Mu"
+    ],
+    "affiliations": [
+      "Northeastern University",
+      "Shanghai Jiao Tong University",
+      "Xiamen University Malaysia",
+      "University of Hong Kong"
+    ],
+    "published": "2026-03-16",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "abstract": "Accurate process supervision remains a critical challenge for long-horizon robotic manipulation. A primary bottleneck is that current video MLLMs, trained primarily under a Supervised Fine-Tuning (SFT) paradigm, function as passive \"Observers\" that recognize ongoing events rather than evaluating the current state relative to the final task goal. In this paper, we introduce PRIMO R1 (Process Reasoning Induced Monitoring), a 7B framework that transforms video MLLMs into active \"Critics\". We leverage outcome-based Reinforcement Learning to incentivize explicit Chain-of-Thought generation for progress estimation. Furthermore, our architecture constructs a structured temporal input by explicitly anchoring the video sequence between initial and current state images. Supported by the proposed PRIMO Dataset and Benchmark, extensive experiments across diverse in-domain environments and out-of-domain real-world humanoid scenarios demonstrate that PRIMO R1 achieves state-of-the-art performance. Quantitatively, our 7B model achieves a 50% reduction in the mean absolute error of specialized reasoning baselines, demonstrating significant relative accuracy improvements over 72B-scale general MLLMs. Furthermore, PRIMO R1 exhibits strong zero-shot generalization on difficult failure detection tasks. We establish state-of-the-art performance on RoboFail benchmark with 67.0% accuracy, surpassing closed-source models like OpenAI o1 by 6.0%.",
+    "abstract_zh": "准确的过程监督仍然是长时程机器人操作的关键挑战。主要瓶颈在于，当前主要在监督微调（SFT）范式下训练的视频多模态大语言模型（video MLLMs）充当被动的“观察者”，只能识别正在发生的事件，而不能相对于最终任务目标评估当前状态。本文提出 PRIMO R1（Process Reasoning Induced Monitoring），一个将视频 MLLMs 转变为主动“评论者”的 7B 框架。我们利用基于结果的强化学习来激励显式思维链生成，以进行进度估计。此外，我们的架构通过将视频序列显式锚定在初始状态图像与当前状态图像之间，构建结构化时序输入。在所提出的 PRIMO 数据集和基准支持下，跨多种域内环境和域外真实世界人形机器人场景的大量实验表明，PRIMO R1 达到最先进性能。定量上，我们的 7B 模型将专用推理基线的平均绝对误差降低 50%，相对于 72B 规模通用 MLLMs 展现出显著的相对准确率提升。此外，PRIMO R1 在困难失败检测任务上表现出强零样本泛化能力。我们在 RoboFail 基准上以 67.0% 准确率建立最先进性能，超过 OpenAI o1 等闭源模型 6.0%。",
+    "tldr_zh": "提出7B框架PRIMO R1，以结果强化学习激励思维链，将视频MLLM转为主动评论者，提升机器人操作过程监督与失败检测。",
+    "why_zh": "适合关注机器人操作过程监督、视频多模态模型与强化学习的研究者阅读；其结构化时序输入和结果强化学习设计，可为长时程进度估计与零样本失败检测提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2603.15600",
+    "pdf_url": "https://arxiv.org/pdf/2603.15600",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "LeonOverload/primo-video-media",
+    "hf_likes": 7,
+    "hf_downloads": 2209,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 11.7,
+    "recent_citations": 9,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.91,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.5,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.00537",
+    "arxiv_id": "2606.00537",
+    "doi": "10.48550/arXiv.2606.00537",
+    "title": "PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking",
+    "authors": [
+      "Junnan Nie",
+      "Jiayi Li",
+      "Chenghao Liu",
+      "Junyi Lao",
+      "Jiachen Zhang",
+      "Tianle Zhang",
+      "Songfang Huang"
+    ],
+    "affiliations": [
+      "Peking University"
+    ],
+    "published": "2026-05-30",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Action-chunking robot policies predict sequences of future actions, but deployment requires choosing how many actions to execute before replanning. The execution horizon trades off feedback frequency against motion continuity. However, success varies non-monotonically with the execution horizon, and the best-performing horizon differs across tasks. These effects make a single fixed horizon unreliable as a default execution strategy across tasks. We propose PACE (Phase-Aware Chunk Execution), a training-free method that selects execution horizons online from predicted action chunks. PACE uses prominent low-speed valleys in the predicted speed profile as candidate replanning boundaries, exploiting the phase-dependent kinematics of manipulation trajectories. By default, PACE calibrates the valley threshold from each task's existing training demonstrations, without task-specific fixed-horizon tuning. On the 50-task RoboTwin2.0 benchmark, PACE improves average success from 57.8% to 64.2% over the strongest fixed-horizon baseline and outperforms the adaptive execution baselines AAC and AutoHorizon. With GR00T N1.7 on LIBERO, PACE achieves the highest overall success rate among the evaluated strategies, supporting its applicability across base policies, benchmarks, and action representations. On real robots, PACE improves the average task score from 60.7 to 77.7 and success rate from 50.7% to 70.4% over full-chunk execution. Code is available at https://niejunnan25.github.io/pace-project/.",
+    "abstract_zh": "动作分块（action chunking）机器人策略预测未来动作序列，但部署时需要决定在执行多少动作后进行重新规划。执行步长（execution horizon）在反馈频率与运动连续性之间进行权衡。然而，成功率随执行步长的变化并非单调，且最优执行步长因任务而异，这些效应使得单一固定步长难以作为跨任务的默认执行策略。本文提出 PACE（Phase-Aware Chunk Execution，相位感知分块执行），一种无需训练的方法，从预测的动作分块中在线选择执行步长。PACE 利用预测速度曲线中显著的低速谷值作为候选重新规划边界，利用操作轨迹的相位相关运动学特性。默认情况下，PACE 从每个任务已有的训练演示中校准谷值阈值，无需针对特定任务进行固定步长调参。在 50 任务的 RoboTwin2.0 基准上，PACE 将平均成功率从最强固定步长基线的 57.8% 提升至 64.2%，并优于自适应执行基线 AAC 和 AutoHorizon。在 LIBERO 上使用 GR00T N1.7 时，PACE 在评估策略中取得最高总体成功率，表明其跨基础策略、基准和动作表示的适用性。在真实机器人上，相比整块执行，PACE 将平均任务得分从 60.7 提升至 77.7，成功率从 50.7% 提升至 70.4%。代码已开源。",
+    "tldr_zh": "PACE利用预测动作分块中速度曲线的低速谷值在线选择执行步长，无需训练即可跨任务自适应，在仿真与真实机器人上均显著提升成功率。",
+    "why_zh": "适合关注机器人操作策略部署中执行步长选择问题的研究者；PACE的免训练、基于运动学相位的在线选择机制可直接借鉴，实验覆盖多基准与真实机器人，参考价值较高。",
+    "abs_url": "https://arxiv.org/abs/2606.00537",
+    "pdf_url": "https://arxiv.org/pdf/2606.00537",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 29,
+    "citations_per_year": 51.4,
+    "recent_citations": 29,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 29
+    },
+    "momentum": null,
+    "importance_score": 3.85,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 3.1
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.12032",
+    "arxiv_id": "2602.12032",
+    "doi": "10.48550/arXiv.2602.12032",
+    "title": "When would Vision-Proprioception Policies Fail in Robotic Manipulation?",
+    "authors": [
+      "Jingxian Lu",
+      "Wenke Xia",
+      "Yuxuan Wu",
+      "Zhiwu Lu",
+      "Di Hu"
+    ],
+    "affiliations": [
+      "Renmin University of China",
+      "Beihang University"
+    ],
+    "published": "2026-02-12",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Proprioceptive information is critical for precise servo control by providing real-time robotic states. Its collaboration with vision is highly expected to enhance performances of the manipulation policy in complex tasks. However, recent studies have reported inconsistent observations on the generalization of vision-proprioception policies. In this work, we investigate this by conducting temporally controlled experiments. We found that during task sub-phases that robot's motion transitions, which require target localization, the vision modality of the vision-proprioception policy plays a limited role. Further analysis reveals that the policy naturally gravitates toward concise proprioceptive signals that offer faster loss reduction when training, thereby dominating the optimization and suppressing the learning of the visual modality during motion-transition phases. To alleviate this, we propose the Gradient Adjustment with Phase-guidance (GAP) algorithm that adaptively modulates the optimization of proprioception, enabling dynamic collaboration within the vision-proprioception policy. Specifically, we leverage proprioception to capture robotic states and estimate the probability of each timestep in the trajectory belonging to motion-transition phases. During policy learning, we apply fine-grained adjustment that reduces the magnitude of proprioception's gradient based on estimated probabilities, leading to robust and generalizable vision-proprioception policies. The comprehensive experiments demonstrate GAP is applicable in both simulated and real-world environments, across one-arm and dual-arm setups, and compatible with both conventional and Vision-Language-Action models. We believe this work can offer valuable insights into the development of vision-proprioception policies in robotic manipulation.",
+    "abstract_zh": "本体感觉信息通过提供实时机器人状态，对精确伺服控制至关重要。其与视觉的协同有望显著提升复杂操作任务中操作策略的性能。然而，近期研究对视觉-本体感觉策略的泛化能力报告了不一致的观察结果。本文通过时间可控实验对此进行了研究。我们发现，在需要目标定位的机器人运动过渡阶段，视觉-本体感觉策略中视觉模态的作用有限。进一步分析表明，策略在训练过程中自然倾向于利用更简洁的本体感觉信号以实现更快的损失下降，从而主导优化过程并抑制运动过渡阶段视觉模态的学习。为缓解这一问题，我们提出了基于阶段引导的梯度调整（GAP）算法，自适应地调节本体感觉的优化过程，实现视觉-本体感觉策略中的动态协同。具体而言，我们利用本体感觉捕获机器人状态，并估计轨迹中每个时间步属于运动过渡阶段的概率。在策略学习过程中，我们基于估计概率对梯度进行细粒度调整，降低本体感觉梯度的幅度，从而获得鲁棒且泛化性强的视觉-本体感觉策略。综合实验表明，GAP在仿真和真实环境中均适用，涵盖单臂和双臂配置，且兼容传统模型和视觉-语言-动作（VLA）模型。我们相信本工作能为机器人操作中视觉-本体感觉策略的发展提供有价值的见解。",
+    "tldr_zh": "本文通过时间可控实验揭示视觉-本体感觉策略在运动过渡阶段视觉模态被抑制的问题，并提出GAP算法以阶段引导的梯度调整实现动态协同。",
+    "why_zh": "适合关注多模态机器人操作策略泛化问题的研究者；其时间可控实验设计思路与GAP梯度调整机制可为视觉-本体感觉融合中的模态失衡问题提供可借鉴的解决路径。",
+    "abs_url": "https://arxiv.org/abs/2602.12032",
+    "pdf_url": "https://arxiv.org/pdf/2602.12032",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2RIqqNqALN",
+    "openreview_average": null,
+    "citation_count": 26,
+    "citations_per_year": 30.3,
+    "recent_citations": 26,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 26
+    },
+    "momentum": null,
+    "importance_score": 3.81,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.75,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 3.0
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.23408",
+    "arxiv_id": "2602.23408",
+    "doi": "10.48550/arXiv.2602.23408",
+    "title": "Demystifying Action Space Design for Robotic Manipulation Policies",
+    "authors": [
+      "Yuchun Feng",
+      "Jinliang Zheng",
+      "Zhihao Wang",
+      "Dongxiu Liu",
+      "Jianxiong Li",
+      "Jiangmiao Pang",
+      "Tai Wang",
+      "Xianyuan Zhan"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Peking University"
+    ],
+    "published": "2026-02-26",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "The specification of the action space plays a pivotal role in imitation-based robotic manipulation policy learning, fundamentally shaping the optimization landscape of policy learning. While recent advances have focused heavily on scaling training data and model capacity, the choice of action space remains guided by ad-hoc heuristics or legacy designs, leading to an ambiguous understanding of robotic policy design philosophies. To address this ambiguity, we conducted a large-scale and systematic empirical study, confirming that the action space does have significant and complex impacts on robotic policy learning. We dissect the action design space along temporal and spatial axes, facilitating a structured analysis of how these choices govern both policy learnability and control stability. Based on 13,000+ real-world rollouts on a bimanual robot and evaluation on 500+ trained models over four scenarios, we examine the trade-offs between absolute vs. delta representations, and joint-space vs. task-space parameterizations. Our large-scale results suggest that properly designing the policy to predict delta actions consistently improves performance, while joint-space and task-space representations offer complementary strengths, favoring control stability and generalization, respectively.",
+    "abstract_zh": "动作空间的设定在基于模仿学习的机器人操作策略学习中起着关键作用，从根本上塑造了策略学习的优化景观。尽管近期进展主要集中于扩展训练数据和模型容量，但动作空间的选择仍依赖于临时启发式方法或遗留设计，导致对机器人策略设计理念的理解模糊不清。为解决这一模糊性，我们开展了一项大规模、系统的实证研究，证实动作空间确实对机器人策略学习具有显著且复杂的影响。我们沿时间轴和空间轴对动作设计空间进行剖析，从而结构化地分析这些选择如何影响策略的可学习性和控制稳定性。基于双臂机器人上13,000余次真实世界滚动实验以及对四个场景中500余个训练模型的评估，我们考察了绝对表示与增量表示之间、关节空间与任务空间参数化之间的权衡。大规模实验结果表明，合理设计策略以预测增量动作能够持续提升性能，而关节空间与任务空间表示则具有互补优势，分别有利于控制稳定性和泛化能力。",
+    "tldr_zh": "通过13000+次双臂机器人真实实验与500+模型评估，系统揭示增量/绝对表示及关节/任务空间参数化对策略学习性能与控制稳定性的影响规律。",
+    "why_zh": "适合从事机器人模仿学习或策略架构设计的研究者。论文以大规模实证数据替代经验性设计选择，为动作空间参数化提供了可操作的权衡依据，对策略输出层设计有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2602.23408",
+    "pdf_url": "https://arxiv.org/pdf/2602.23408",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=8OoW6Nd7ZX",
+    "openreview_average": null,
+    "citation_count": 21,
+    "citations_per_year": 25.7,
+    "recent_citations": 21,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 21
+    },
+    "momentum": null,
+    "importance_score": 3.81,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 2.82
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.22493",
+    "arxiv_id": "2605.22493",
+    "doi": "10.48550/arXiv.2605.22493",
+    "title": "Understanding Multimodality in Generative Behavioral Cloning",
+    "authors": [
+      "Lorenzo Mazza",
+      "Massimiliano Datres",
+      "Ariel Rodriguez",
+      "Sebastian Bodenstedt",
+      "Gitta Kutyniok",
+      "Stefanie Speidel"
+    ],
+    "affiliations": [
+      "Nationales Centrum für Tumorerkrankungen Dresden",
+      "Technische Universität Dresden",
+      "Munich Center for Machine Learning",
+      "Ludwig-Maximilians-Universität München"
+    ],
+    "published": "2026-05-21",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "abstract": "Behavioral cloning becomes challenging when the same observation admits several valid actions. We study how generative behavioral-cloning policies represent such multimodal expert behavior and identify different bottlenecks across model parameterizations. For latent-variable policies, preserving demonstrated modes requires action-conditioned information in the latent representation. Excessive posterior-prior regularization can suppress this information and prevent the policy from distinguishing demonstrated modes. Weaker or aggregate regularization can preserve mode information, but shifts the challenge to ensuring that the deployment-time prior covers the relevant latent regions. For action-space generative policies, multimodality is constrained by the smoothness of the base-to-action transport: a map with a small Lipschitz constant cannot assign substantial probability to many well-separated modes. Covering many modes therefore requires either sharp transitions in base space or off-support bridge regions in action space. Experiments on synthetic multimodal navigation and a physical-robot bimodal manipulation task support these mechanisms. In contrast, our analysis reveals limited conditional multimodality in standard robotic simulation benchmarks, where deterministic regression remains competitive.",
+    "abstract_zh": "当同一观测对应多个有效动作时，行为克隆面临挑战。本文研究生成式行为克隆策略如何表征此类多模态专家行为，并识别不同模型参数化方式下的瓶颈。对于潜变量策略，保留已演示的模式需要潜表征中包含动作条件信息；过强的后验-先验正则化会抑制该信息，使策略无法区分已演示的模式。较弱或聚合式正则化虽能保留模式信息，但将挑战转移至确保部署时先验覆盖相关潜空间区域。对于动作空间生成式策略，多模态性受限于从基空间到动作空间传输映射的平滑性：Lipschitz常数较小的映射无法为多个间距较大的模式分配显著概率。因此，覆盖多个模式需要基空间中的急剧过渡或动作空间中的离支撑桥接区域。在合成多模态导航和物理机器人双模态操作任务上的实验支持了上述机制。相比之下，本文分析表明标准机器人仿真基准中的条件多模态性有限，确定性回归方法仍具竞争力。",
+    "tldr_zh": "本文从潜变量策略与动作空间生成式策略两类参数化出发，系统剖析生成式行为克隆中多模态表征的瓶颈机制，并以合成及真实机器人实验加以验证。",
+    "why_zh": "适合关注生成式策略建模与多模态行为克隆的研究者。文中对后验-先验正则化强度、Lipschitz约束与模式覆盖之间权衡的分析，可为设计多模态策略时选择参数化方式与正则化策略提供理论参考。",
+    "abs_url": "https://arxiv.org/abs/2605.22493",
+    "pdf_url": "https://arxiv.org/pdf/2605.22493",
+    "github_repo": "Lorenzo-Mazza/VersatIL",
+    "github_stars": 21,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=rH2Cz9se1a",
+    "openreview_average": null,
+    "citation_count": 5,
+    "citations_per_year": 8.5,
+    "recent_citations": 5,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 3.73,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.49,
+      "github_star": 2.67,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 1.63
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.02547",
+    "arxiv_id": "2608.02547",
+    "doi": "10.48550/arXiv.2608.02547",
+    "title": "Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?",
+    "authors": [
+      "Filippo Lazzati",
+      "Kyle Stachowicz",
+      "William Chen",
+      "Alberto Maria Metelli",
+      "Andrew Wagenmaker",
+      "Sergey Levine"
+    ],
+    "affiliations": [
+      "Politecnico di Milano",
+      "University of California, Berkeley"
+    ],
+    "published": "2026-08-03",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Action chunking---predicting and executing multiple actions instead of a single action---has proven to be a critical component for learning effective robotic control policies. However, our precise understanding of why action chunking improves performance has remained limited. In this work we seek to close this gap. Through rigorous experimental evaluations in both simulated and real-world settings, we show that existing hypotheses for the success of action chunking---temporal consistency, horizon reduction, and representation learning---fail to explain the success of action chunking. Instead, we find that action chunking benefits from greater non-Markovian expressivity and reduced compounding error compared to Markovian policies, but, in many settings of interest, these effects can be fully captured by delayed policies, which at each step predict a single action based on the observation $k$ steps in the past. We then show that there exists an additional benefit of action chunking that we refer to as implicit ensembling. In particular, by learning a diversity of temporal relationships (that is, $a_t | o_t, a_t | o_{t-1}, \\ldots$), action-chunked policies exhibit behavior matching that of a model ensemble, increasing their robustness and generalization ability over policies that only learn a single temporal relationship. Building on these insights, we show that in simulated and real-world robotic control settings, we can match the performance of action chunking without action chunking---by deploying an action chunking policy as an ensemble of policies with randomized delays. Furthermore, we propose a policy class that amplifies the benefits of action chunking by explicitly instantiating an ensemble, and which we show significantly improves over the performance of action chunking in many domains.",
+    "abstract_zh": "动作分块（action chunking）——即预测并执行多个动作而非单一动作——已被证明是学习有效机器人控制策略的关键组成部分。然而，我们对动作分块为何能提升性能的精确理解仍然有限。本工作旨在弥合这一认知空白。通过在仿真和真实环境中的严格实验评估，我们发现现有关于动作分块成功原因的解释——时间一致性、视野缩减和表征学习——均无法解释动作分块的成功。相反，我们发现动作分块相较于马尔可夫策略，受益于更强的非马尔可夫表达能力和更低的复合误差；但在许多感兴趣的场景中，这些效应可以被延迟策略完全捕获，即每一步基于过去第 k 步的观测预测单一动作。随后，我们揭示了动作分块的一项额外收益，我们称之为隐式集成（implicit ensembling）。具体而言，通过学习多样化的时间关系（即 a_t|o_t, a_t|o_{t-1}, …），动作分块策略表现出类似模型集成的行为匹配，从而增强了其相对于仅学习单一时间关系的策略的鲁棒性和泛化能力。基于这些发现，我们表明在仿真和真实机器人控制场景中，可以通过将动作分块策略部署为具有随机延迟的策略集成，在不使用动作分块的情况下匹配其性能。此外，我们提出了一种策略类，通过显式实例化集成来放大动作分块的优势，并证明其在许多领域中显著优于动作分块的性能。",
+    "tldr_zh": "本文揭示动作分块提升机器人控制性能源于非马尔可夫表达力、复合误差降低与隐式集成效应，并提出显式集成策略类以显著超越动作分块。",
+    "why_zh": "适合从事模仿学习、机器人控制及策略表征研究的读者。论文系统否定了既有假说并给出新机制解释，其随机延迟集成思路可迁移至其他序列决策任务，对设计高效策略架构有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2608.02547",
+    "pdf_url": "https://arxiv.org/pdf/2608.02547",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "learner1119/VINE2_real_200_dee",
+    "hf_likes": 0,
+    "hf_downloads": 91,
+    "openreview_url": "https://openreview.net/forum?id=u56Z5KqtkI",
+    "openreview_average": null,
+    "citation_count": 24,
+    "citations_per_year": 48.0,
+    "recent_citations": 24,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 24
+    },
+    "momentum": null,
+    "importance_score": 3.65,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.68,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.64,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.66,
+      "velocity": 2.93
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.22907",
+    "arxiv_id": "2606.22907",
+    "doi": "10.1109/IROS61738.2026.11776275",
+    "title": "Improving Robotic Imitation Learning via Trajectory Standardization",
+    "authors": [
+      "Licheng Yang",
+      "Lingfeng Qian",
+      "Fei Zheng",
+      "Yonghao He",
+      "Wei Sui",
+      "Shuangshuang Li",
+      "Hu Su"
+    ],
+    "affiliations": [
+      "Chinese Academy of Sciences"
+    ],
+    "published": "2026-06-22",
+    "venue": "IROS 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Imitation learning for robotic manipulation relies on large sets of human demonstration trajectories, which are often noisy and temporally irregular due to variable operator speed, intermittent pauses, and inconsistent action density. A common preprocessing strategy is time-uniform downsampling to shorten sequences, but it cannot effectively remove speed-induced non-uniformity or redundant pauses. This mismatch degrades data quality and hinders policy learning. To address this issue, we propose Information-Standardized Trajectory Resampling (ISR), an offline preprocessing method for effective imitation learning. ISR resamples each trajectory by enforcing approximately equal information distance between adjacent points. Specifically, we map trajectories onto an information-modulated Riemannian manifold and perform geodesic-equidistant parameterization. We construct an information-intensity field from velocity and acceleration norms: the velocity term removes small-motion redundancy, while the acceleration term preserves high-curvature and fine-manipulation phases. We evaluate ISR on three real-world manipulation tasks with mainstream imitation learning policies. Compared with the baseline time-uniform 3x downsampling, ISR improves task success rates by about 25%, remains robust across datasets collected from different operators, and reduces both dataset size and training cost. The code and videos are publicly available at https://d-robotics-ai-lab.github.io/isr.page.",
+    "abstract_zh": "机器人操作模仿学习依赖大量人类示教轨迹，但由于操作者速度变化、间歇性停顿以及动作密度不一致，这些轨迹往往存在噪声和时间不规则性。常见的预处理策略是时间均匀下采样以缩短序列长度，但该方法无法有效消除速度引起的非均匀性或冗余停顿，这种不匹配会降低数据质量并阻碍策略学习。为解决这一问题，我们提出了信息标准化轨迹重采样（ISR），一种面向有效模仿学习的离线预处理方法。ISR通过强制相邻点之间的信息距离近似相等来对每条轨迹进行重采样。具体而言，我们将轨迹映射到信息调制的黎曼流形上，并执行测地线等距参数化。我们利用速度和加速度范数构建信息强度场：速度项用于消除小幅运动冗余，加速度项用于保留高曲率和精细操作阶段。我们在三个真实世界操作任务上，使用主流模仿学习策略对ISR进行评估。与基线时间均匀3倍下采样相比，ISR将任务成功率提升约25%，在不同操作者采集的数据集上保持鲁棒性，并降低了数据集规模和训练成本。代码和视频已公开发布于 https://d-robotics-ai-lab.github.io/isr.page。",
+    "tldr_zh": "提出ISR方法，在信息调制黎曼流形上执行测地线等距参数化重采样轨迹，使相邻点信息距离均匀，较基线下采样提升约25%任务成功率。",
+    "why_zh": "适合从事机器人模仿学习数据预处理的研究者。ISR将信息论与黎曼几何引入轨迹重采样，其速度-加速度信息强度场设计可借鉴于其他时序数据标准化场景，实验设置也提供了实用的对比基线。",
+    "abs_url": "https://arxiv.org/abs/2606.22907",
+    "pdf_url": "https://arxiv.org/pdf/2606.22907",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Kavin60606/isr-aloha-transfer-cube-experiment",
+    "hf_likes": 0,
+    "hf_downloads": 2085,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 6,
+    "citations_per_year": 12.0,
+    "recent_citations": 6,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 6
+    },
+    "momentum": null,
+    "importance_score": 3.58,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 1.62,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.46,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.65,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.18644",
+    "arxiv_id": "2509.18644",
+    "doi": "10.48550/arXiv.2509.18644",
+    "title": "Do You Need Proprioceptive States in Visuomotor Policies?",
+    "authors": [
+      "Juntu Zhao",
+      "Wenbo Lu",
+      "Di Zhang",
+      "Yufeng Liu",
+      "Yushen Liang",
+      "Tianluo Zhang",
+      "Yifeng Cao",
+      "Junyuan Xie",
+      "Yingdong Hu",
+      "Shengjie Wang",
+      "Junliang Guo",
+      "Dequan Wang"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "New York University Shanghai",
+      "Tongji University",
+      "Tsinghua University"
+    ],
+    "published": "2025-09-23",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "Imitation-learning-based visuomotor policies have been widely used in robot manipulation, where both visual observations and proprioceptive states are typically adopted together for precise control. However, in this study, we find that this common practice makes the policy overly reliant on the proprioceptive state input, which causes overfitting to the training trajectories and results in poor spatial generalization. On the contrary, we propose the State-free Policy, removing the proprioceptive state input and predicting actions only conditioned on visual observations. The State-free Policy is built in the relative end-effector action space, and should ensure the full task-relevant visual observations, here provided by dual wide-angle wrist cameras. Empirical results demonstrate that the State-free policy achieves significantly stronger spatial generalization than the state-based policy: in real-world tasks such as pick-and-place, challenging shirt-folding, and complex whole-body manipulation, spanning multiple robot embodiments, the average success rate improves from 0% to 85% in height generalization and from 6% to 64% in horizontal generalization. Furthermore, they also show advantages in data efficiency and cross-embodiment adaptation, enhancing their practicality for real-world deployment. Discover more by visiting: https://statefreepolicy.github.io.",
+    "abstract_zh": "基于模仿学习的视觉运动策略已广泛应用于机器人操作，通常同时采用视觉观测和本体感知状态以实现精确控制。然而，本研究发现这一常见做法使策略过度依赖本体感知状态输入，导致对训练轨迹的过拟合，进而造成较差的空间泛化能力。相反，我们提出了State-free Policy，去除本体感知状态输入，仅以视觉观测为条件预测动作。State-free Policy构建于相对末端执行器动作空间中，并要求提供完整的任务相关视觉观测，本文通过双广角腕部相机实现。实验结果表明，State-free策略在空间泛化方面显著优于基于状态的策略：在真实世界任务中，包括抓取放置、高难度叠衬衫以及复杂全身操作，涵盖多种机器人形态，高度泛化的平均成功率从0%提升至85%，水平泛化从6%提升至64%。此外，该策略在数据效率和跨形态适应方面也展现出优势，增强了其在真实场景部署中的实用性。",
+    "tldr_zh": "提出State-free Policy，去除本体感知状态仅依赖视觉观测，在相对末端执行器动作空间中实现空间泛化成功率从0%提升至85%。",
+    "why_zh": "适合关注机器人模仿学习中视觉与状态输入耦合问题的研究者；其去除本体感知状态的设计思路及双广角腕部相机方案，对提升策略空间泛化与跨形态部署具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2509.18644",
+    "pdf_url": "https://arxiv.org/pdf/2509.18644",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 50,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ASnuRHcE0G",
+    "openreview_average": null,
+    "citation_count": 29,
+    "citations_per_year": 23.3,
+    "recent_citations": 29,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 29
+    },
+    "momentum": null,
+    "importance_score": 3.48,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.3,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 3.1
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.09061",
+    "arxiv_id": "2507.09061",
+    "doi": "10.48550/arXiv.2507.09061",
+    "title": "Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control",
+    "authors": [
+      "Thomas T. Zhang",
+      "Daniel Pfrommer",
+      "Chaoyi Pan",
+      "Nikolai Matni",
+      "Max Simchowitz"
+    ],
+    "affiliations": [
+      "University of Pennsylvania",
+      "Massachusetts Institute of Technology",
+      "Carnegie Mellon University"
+    ],
+    "published": "2025-07-11",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "eess.SY",
+      "stat.ML"
+    ],
+    "abstract": "This paper presents a theoretical analysis of two of the most impactful interventions in modern learning from demonstration in robotics and continuous control: the practice of action-chunking (predicting sequences of actions in open-loop) and exploratory augmentation of expert demonstrations. Though recent results show that learning from demonstration, also known as imitation learning (IL), can suffer errors that compound exponentially with task horizon in continuous settings, we demonstrate that action chunking and exploratory data collection circumvent exponential compounding errors in different regimes. Our results identify control-theoretic stability as the key mechanism underlying the benefits of these interventions. On the empirical side, we validate our predictions and the role of control-theoretic stability through experimentation on popular robot learning benchmarks. On the theoretical side, we demonstrate that the control-theoretic lens provides fine-grained insights into how compounding error arises, leading to tighter statistical guarantees on imitation learning error when these interventions are applied than previous techniques based on information-theoretic considerations alone.",
+    "abstract_zh": "本文对现代机器人学与连续控制中模仿学习（Imitation Learning, IL）最具影响力的两项干预措施——动作分块（action-chunking，即开环预测动作序列）和专家演示的探索性数据增强——进行了理论分析。尽管已有结果表明，在连续控制场景中，模仿学习的误差会随任务时间跨度呈指数级累积，但我们证明动作分块和探索性数据收集能够在不同条件下规避这种指数级误差累积。我们的结果识别出控制论稳定性是这些干预措施收益背后的关键机制。在实验方面，我们在主流机器人学习基准上验证了理论预测及控制论稳定性的作用。在理论方面，我们表明控制论视角为误差累积的产生机制提供了更精细的洞察，从而在应用这些干预措施时，相比仅基于信息论考量的先前方法，能够获得更紧的模仿学习误差统计保证。",
+    "tldr_zh": "本文从控制论稳定性视角理论分析并实验验证了动作分块与探索性数据收集如何规避连续控制中模仿学习的指数级误差累积。",
+    "why_zh": "适合关注模仿学习误差累积理论与连续控制策略学习的读者；其控制论视角为设计更紧的IL误差界提供了新工具，可借鉴于机器人策略部署中的稳定性分析。",
+    "abs_url": "https://arxiv.org/abs/2507.09061",
+    "pdf_url": "https://arxiv.org/pdf/2507.09061",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 33,
+    "citations_per_year": 22.8,
+    "recent_citations": 33,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 32
+    },
+    "momentum": null,
+    "importance_score": 3.31,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.94,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.74,
+      "velocity": 3.21
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.14467",
+    "arxiv_id": "2510.14467",
+    "doi": "10.1109/TNNLS.2025.3607111.",
+    "title": "Restoring Noisy Demonstration for Imitation Learning With Diffusion Models",
+    "authors": [
+      "Shang-Fu Chen",
+      "Co Yong",
+      "Shao-Hua Sun"
+    ],
+    "affiliations": [
+      "National Taiwan University",
+      "Academia Sinica"
+    ],
+    "published": "2025-10-16",
+    "venue": "TNNLS 2025",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Imitation learning (IL) aims to learn a policy from expert demonstrations and has been applied to various applications. By learning from the expert policy, IL methods do not require environmental interactions or reward signals. However, most existing imitation learning algorithms assume perfect expert demonstrations, but expert demonstrations often contain imperfections caused by errors from human experts or sensor/control system inaccuracies. To address the above problems, this work proposes a filter-and-restore framework to best leverage expert demonstrations with inherent noise. Our proposed method first filters clean samples from the demonstrations and then learns conditional diffusion models to recover the noisy ones. We evaluate our proposed framework and existing methods in various domains, including robot arm manipulation, dexterous manipulation, and locomotion. The experiment results show that our proposed framework consistently outperforms existing methods across all the tasks. Ablation studies further validate the effectiveness of each component and demonstrate the framework's robustness to different noise types and levels. These results confirm the practical applicability of our framework to noisy offline demonstration data.",
+    "abstract_zh": "模仿学习（IL）旨在从专家演示中学习策略，并已应用于多种场景。通过学习专家策略，IL方法不需要环境交互或奖励信号。然而，大多数现有模仿学习算法假设专家演示是完美的，但专家演示往往包含由人类专家错误或传感器/控制系统不准确造成的不完美。为解决上述问题，本文提出一种过滤-恢复框架，以充分利用具有固有噪声的专家演示。所提方法首先从演示中过滤出干净样本，然后学习条件扩散模型以恢复含噪样本。我们在多个领域评估所提框架和现有方法，包括机械臂操作、灵巧操作和运动控制。实验结果表明，所提框架在所有任务上均持续优于现有方法。消融研究进一步验证了每个组件的有效性，并展示了框架对不同噪声类型和噪声水平的鲁棒性。这些结果证实了该框架对含噪离线演示数据的实际适用性。",
+    "tldr_zh": "提出过滤-恢复框架：先筛选干净演示，再用条件扩散模型恢复含噪样本，在多类机器人任务上持续优于现有方法。",
+    "why_zh": "适合关注模仿学习、离线数据清洗与扩散模型应用的研究者阅读。其过滤与恢复两阶段设计清晰，消融和跨任务实验可借鉴，尤其适用于专家演示含噪的机器人学习场景。",
+    "abs_url": "https://arxiv.org/abs/2510.14467",
+    "pdf_url": "https://arxiv.org/pdf/2510.14467",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 6,
+    "citations_per_year": 5.1,
+    "recent_citations": 6,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 3.14,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 1.62,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.67,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.17568",
+    "arxiv_id": "2512.17568",
+    "doi": "10.1109/LRA.2026.3685437",
+    "title": "Kinematics-Aware Diffusion Policy with Consistent 3D Observation and Action Space for Whole-Arm Robotic Manipulation",
+    "authors": [
+      "Kangchen Lv",
+      "Mingrui Yu",
+      "Yongyi Jia",
+      "Chenyu Zhang",
+      "Xiang Li"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2025-12-19",
+    "venue": "RA-L 2025",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Whole-body control of robotic manipulators with awareness of full-arm kinematics is crucial for many manipulation scenarios involving body collision avoidance or body-object interactions, which makes it insufficient to consider only the end-effector poses in policy learning. The typical approach for whole-arm manipulation is to learn actions in the robot's joint space. However, the unalignment between the joint space and actual task space (i.e., 3D space) increases the complexity of policy learning, as generalization in task space requires the policy to intrinsically understand the non-linear arm kinematics, which is difficult to learn from limited demonstrations. To address this issue, this letter proposes a kinematics-aware imitation learning framework with consistent task, observation, and action spaces, all represented in the same 3D space. Specifically, we represent both robot states and actions using a set of 3D points on the arm body, naturally aligned with the 3D point cloud observations. This spatially consistent representation improves the policy's sample efficiency and spatial generalizability while enabling full-body control. Built upon the diffusion policy, we further incorporate kinematics priors into the diffusion processes to guarantee the kinematic feasibility of output actions. The joint angle commands are finally calculated through an optimization-based whole-body inverse kinematics solver for execution. Simulation and real-world experimental results demonstrate higher success rates and stronger spatial generalizability of our approach compared to existing methods in body-aware manipulation policy learning.",
+    "abstract_zh": "在涉及全身碰撞避免或身体-物体交互的许多操作场景中，具备全臂运动学感知的机械臂全身控制至关重要，仅考虑末端执行器位姿的策略学习是不充分的。全身操作的典型方法是在机器人关节空间中学习动作，然而关节空间与实际任务空间（即三维空间）之间的不对齐增加了策略学习的复杂性，因为任务空间中的泛化要求策略内在地理解非线性臂运动学，而这从有限的示教数据中难以学习。为解决这一问题，本文提出了一种运动学感知的模仿学习框架，其任务空间、观测空间和动作空间均在同一三维空间中保持一致表示。具体而言，我们使用臂体上的一组三维点来表示机器人状态和动作，自然地与三维点云观测对齐。这种空间一致的表示提高了策略的样本效率和空间泛化能力，同时实现了全身控制。在扩散策略的基础上，我们进一步将运动学先验融入扩散过程，以保证输出动作的运动学可行性。最终通过基于优化的全身逆运动学求解器计算关节角度指令进行执行。仿真和真实世界实验结果表明，与现有方法相比，我们的方法在身体感知操作策略学习中具有更高的成功率和更强的空间泛化能力。",
+    "tldr_zh": "提出以臂体三维点统一观测与动作空间的运动学感知扩散策略，融合运动学先验与全身逆运动学求解，提升全身操作的空间泛化能力。",
+    "why_zh": "适合关注全身机械臂操作、模仿学习及扩散策略的研究者。其将关节空间映射为三维点表示以对齐点云观测的思路，对解决动作空间与任务空间不对齐问题具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2512.17568",
+    "pdf_url": "https://arxiv.org/pdf/2512.17568",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 6.9,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 2.99,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.68,
+      "velocity": 1.9
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.10044",
+    "arxiv_id": "2605.10044",
+    "doi": "10.48550/arXiv.2605.10044",
+    "title": "Value-Guided Adaptive Action Chunking for Reinforcement Learning",
+    "authors": [
+      "Yongjae Shin",
+      "Jongeui Park",
+      "Jongseong Chae",
+      "Seongmin Kim",
+      "Youngchul Sung"
+    ],
+    "affiliations": [
+      "Korea Advanced Institute of Science and Technology"
+    ],
+    "published": "2026-05-11",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Action chunking emerged as a pivotal technique in imitation learning, enabling policies to predict cohesive action sequences rather than single actions. Recently, this approach has expanded to reinforcement learning (RL), enhancing behavioral consistency and reducing bootstrapping errors in value function estimation. However, existing methods rely on a fixed chunk length, creating a performance bottleneck as the optimal length varies across states and tasks. In this paper, we propose Adaptive Action CHunking (ACH), a novel offline-to-online RL algorithm that dynamically modulates chunk length during both training and inference. For each state, ACH takes the action value of each candidate chunk length as its optimality criterion. We estimate the action values of all candidate chunk lengths simultaneously in a single forward pass by employing a causal Transformer-based value function. Based on these values, the agent adaptively selects the most effective chunk length for the current state. Evaluated on 34 challenging tasks, ACH outperforms fixed-length baselines in most environments, demonstrating enhanced learning efficiency. Moreover, ACH improves the performance of vision-language-action (VLA) models, demonstrating its applicability to large-scale models.",
+    "abstract_zh": "动作分块（Action Chunking）已成为模仿学习中的关键技术，使策略能够预测连贯的动作序列而非单一动作。近期，该方法已扩展至强化学习（RL），增强了行为一致性并减少了价值函数估计中的自举误差。然而，现有方法依赖固定的分块长度，而最优长度因状态和任务而异，由此形成性能瓶颈。本文提出自适应动作分块（Adaptive Action CHunking, ACH），一种新颖的离线到在线强化学习算法，在训练和推理过程中动态调节分块长度。对于每个状态，ACH 以各候选分块长度的动作价值作为最优性准则。通过采用基于因果 Transformer 的价值函数，ACH 在单次前向传播中同时估计所有候选分块长度的动作价值。基于这些价值，智能体自适应地为当前状态选择最有效的分块长度。在 34 个具有挑战性的任务上的评估表明，ACH 在大多数环境中优于固定长度基线，展现出更高的学习效率。此外，ACH 提升了视觉-语言-动作（VLA）模型的性能，证明了其在大规模模型中的适用性。",
+    "tldr_zh": "提出ACH算法，利用因果Transformer价值函数在单次前向传播中评估所有候选分块长度，实现强化学习中分块长度的状态自适应选择。",
+    "why_zh": "适合关注离线到在线强化学习及VLA模型的研究者。其将分块长度选择建模为价值比较问题、以单次前向传播完成多候选评估的设计思路，对自适应策略架构设计有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2605.10044",
+    "pdf_url": "https://arxiv.org/pdf/2605.10044",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=96JvRJtabx",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 13.0,
+    "recent_citations": 8,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 2.82,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.11427",
+    "arxiv_id": "2607.11427",
+    "doi": "10.48550/arXiv.2607.11427",
+    "title": "EDAR: Learning Environment-Dependent Action Representations for Robotic Manipulation",
+    "authors": [
+      "Yuecheng Xu",
+      "Tong Yang",
+      "Jingkai Jia",
+      "Chi Zhang",
+      "Xuelong Li",
+      "Wenqiang Zhang"
+    ],
+    "affiliations": [
+      "Fudan University",
+      "China Telecom (China)"
+    ],
+    "published": "2026-07-13",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Learning effective action representations is critical for robotic manipulation, where raw control trajectories are often noisy, redundant, and difficult to model directly. Existing methods mainly encode the structure of the action stream itself, treating the role of actions in the environment as implicit. Yet manipulation is about changing the world: the same action segment can induce different outcomes under different scene contexts, making action semantics inherently environment-dependent. We propose EDAR, an Environment-Dependent Action Representation that grounds action tokens in both executable control structure and expected visual consequences. By coupling motor commands with their environment-conditioned effects, EDAR encourages the learned action space to capture interaction semantics rather than merely command-level patterns. Experiments on simulated and real-robot manipulation benchmarks demonstrate that EDAR improves downstream policy learning, especially in long-horizon manipulation. These results highlight the importance of grounding action representations in executable control structure and environment-conditioned visual change.",
+    "abstract_zh": "学习有效的动作表征对机器人操作至关重要，因为原始控制轨迹通常噪声大、冗余且难以直接建模。现有方法主要编码动作流本身的结构，将动作在环境中的作用视为隐式信息。然而，操作的本质是改变世界：相同的动作片段在不同场景上下文中可能引发不同的结果，使得动作语义本质上依赖于环境。我们提出EDAR（Environment-Dependent Action Representation，环境依赖动作表征），将动作token同时锚定于可执行的控制结构与预期的视觉后果。通过将运动指令与其环境条件化效应相耦合，EDAR促使学习到的动作空间捕捉交互语义，而非仅仅捕捉指令级模式。在仿真和真实机器人操作基准上的实验表明，EDAR改善了下游策略学习，尤其在长时程操作中表现突出。这些结果凸显了将动作表征锚定于可执行控制结构与环境条件化视觉变化的重要性。",
+    "tldr_zh": "提出EDAR方法，将动作token同时锚定于可执行控制结构与环境条件化视觉后果，使动作表征捕捉交互语义，提升长时程机器人操作策略学习。",
+    "why_zh": "适合关注机器人操作策略学习与动作表征设计的研究者；其将动作语义与环境视觉变化显式耦合的思路，可为长时程操作任务中的表征学习提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2607.11427",
+    "pdf_url": "https://arxiv.org/pdf/2607.11427",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=FJeRIKhMpU",
+    "openreview_average": null,
+    "citation_count": 1,
+    "citations_per_year": 2.0,
+    "recent_citations": 1,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 1
+    },
+    "momentum": null,
+    "importance_score": 2.3,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.26903",
+    "arxiv_id": "2607.26903",
+    "doi": "10.48550/arXiv.2607.26903",
+    "title": "From Passive Video to Editable Experience: Physically Grounded Experience Synthesis for Embodied Intelligence",
+    "authors": [
+      "Jia Luo"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology"
+    ],
+    "published": "2026-07-29",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "abstract": "The key bottleneck in embodied AI is not model architecture but data. Although billions of human manipulation videos exist online, robots cannot directly learn from them due to the embodiment gap between human morphology and robot hardware. We introduce Pegasus, a low-resource framework that bridges this gap by translating human demonstrations into robot-learnable data through structured knowledge transfer. Instead of relying on raw video prompts, Pegasus constructs a graph-based intermediate representation: a Task Graph extracted from human videos is transformed through Affordance and Constraint Graphs into a Robot Planning Graph for robot-conditioned video generation. A hierarchical affordance latent space models the relationship between object states, affordances, and tasks, enabling generalization beyond object identities. A closed-loop physics verifier further filters invalid generations using kinematic feasibility, collision constraints, and joint limits. We evaluate Pegasus across a range of egocentric manipulation benchmarks, including GTEA Gaze+ and EPIC-KITCHENS-100, and diverse robot embodiments, assessing Task Correctness, Executability, State Consistency, and Learnability. Results demonstrate reliable cross-embodiment translation and show that robot data generation can be reframed from a hardware collection problem into a scalable, low-resource knowledge transfer problem.",
+    "abstract_zh": "具身智能的关键瓶颈并非模型架构，而是数据。尽管互联网上存在数十亿条人类操作视频，但由于人类形态与机器人硬件之间的具身差异，机器人无法直接从中学习。我们提出 Pegasus，一个低资源框架，通过结构化知识迁移将人类示教转化为机器人可学习的数据。Pegasus 不依赖原始视频提示，而是构建基于图的中间表示：从人类视频中提取的任务图（Task Graph）经由可供性图（Affordance Graph）和约束图（Constraint Graph）转化为机器人规划图（Robot Planning Graph），用于机器人条件下的视频生成。层次化可供性潜空间对物体状态、可供性与任务之间的关系进行建模，使泛化能力超越物体身份。闭环物理验证器进一步利用运动学可行性、碰撞约束和关节限位过滤无效生成结果。我们在 GTEA Gaze+ 和 EPIC-KITCHENS-100 等多种第一人称操作基准及多种机器人形态上评估 Pegasus，考察任务正确性（Task Correctness）、可执行性（Executability）、状态一致性（State Consistency）和可学习性（Learnability）。实验结果表明 Pegasus 能实现可靠的跨具身迁移，并证明机器人数据生成可从硬件采集问题重新定义为可扩展、低资源的知识迁移问题。",
+    "tldr_zh": "Pegasus 通过任务图→可供性/约束图→机器人规划图的结构化知识迁移，将人类操作视频转化为机器人可学习数据，实现低资源跨具身迁移。",
+    "why_zh": "适合关注具身智能数据瓶颈与跨具身迁移的研究者；其图结构中间表示与闭环物理验证机制可为机器人数据合成管线设计提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2607.26903",
+    "pdf_url": "https://arxiv.org/pdf/2607.26903",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1,
+    "citations_per_year": 2.0,
+    "recent_citations": 1,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 1
+    },
+    "momentum": null,
+    "importance_score": 2.3,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Manipulation & Imitation Learning"
+    ],
+    "note_href": null
+  }
+]

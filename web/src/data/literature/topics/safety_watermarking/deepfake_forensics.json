@@ -1,0 +1,309 @@
+[
+  {
+    "id": "2003.08685",
+    "arxiv_id": "2003.08685",
+    "doi": "10.48550/arXiv.2003.08685",
+    "title": "Leveraging Frequency Analysis for Deep Fake Image Recognition",
+    "authors": [
+      "Joel Frank",
+      "Thorsten Eisenhofer",
+      "Lea Schönherr",
+      "Asja Fischer",
+      "Dorothea Kolossa",
+      "Thorsten Holz"
+    ],
+    "affiliations": [
+      "Ruhr University Bochum",
+      "Helmholtz Center for Information Security"
+    ],
+    "published": "2020-03-19",
+    "venue": "ICML 2020",
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ],
+    "abstract": "Deep neural networks can generate images that are astonishingly realistic, so much so that it is often hard for humans to distinguish them from actual photos. These achievements have been largely made possible by Generative Adversarial Networks (GANs). While deep fake images have been thoroughly investigated in the image domain - a classical approach from the area of image forensics - an analysis in the frequency domain has been missing so far. In this paper, we address this shortcoming and our results reveal that in frequency space, GAN-generated images exhibit severe artifacts that can be easily identified. We perform a comprehensive analysis, showing that these artifacts are consistent across different neural network architectures, data sets, and resolutions. In a further investigation, we demonstrate that these artifacts are caused by upsampling operations found in all current GAN architectures, indicating a structural and fundamental problem in the way images are generated via GANs. Based on this analysis, we demonstrate how the frequency representation can be used to identify deep fake images in an automated way, surpassing state-of-the-art methods.",
+    "abstract_zh": "深度神经网络能够生成逼真到令人惊叹的图像，以至于人类往往难以将其与真实照片区分开来。这些成就在很大程度上得益于生成对抗网络（GANs）。尽管深度伪造图像已在图像域得到了充分研究——这是图像取证领域的经典方法——但频率域的分析此前一直缺失。本文针对这一不足展开研究，结果表明在频率空间中，GAN生成的图像表现出可被轻易识别的严重伪影。我们进行了全面分析，证明这些伪影在不同的神经网络架构、数据集和分辨率下具有一致性。在进一步的研究中，我们证明这些伪影是由所有当前GAN架构中存在的上采样操作引起的，这表明GAN图像生成方式存在结构性和根本性的问题。基于此分析，我们展示了如何利用频率表示以自动化方式识别深度伪造图像，并超越了现有最先进方法。",
+    "tldr_zh": "本文发现GAN生成图像在频率域存在由上采样操作引起的严重伪影，并据此提出超越现有最先进方法的深度伪造图像自动识别方法。",
+    "why_zh": "适合关注图像取证与深度伪造检测的研究者。论文从频率域切入，揭示了GAN上采样操作的结构性缺陷，为设计更鲁棒的检测器提供了可借鉴的分析框架。",
+    "abs_url": "https://arxiv.org/abs/2003.08685",
+    "pdf_url": "https://arxiv.org/pdf/2003.08685",
+    "github_repo": "RUB-SysSec/GANDCTAnalysis",
+    "github_stars": 202,
+    "hf_repo": "SadraCoding/SDXL-Deepfake-Detector",
+    "hf_likes": 0,
+    "hf_downloads": 179,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1477,
+    "citations_per_year": 218.5,
+    "recent_citations": 971,
+    "influential_citations": 110,
+    "counts_by_year": {
+      "2020": 9,
+      "2021": 53,
+      "2022": 92,
+      "2023": 138,
+      "2024": 214,
+      "2025": 349,
+      "2026": 622
+    },
+    "momentum": 3.45,
+    "importance_score": 6.12,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.08,
+      "github_star": 4.6,
+      "huggingface_downloads": 3.03,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.27
+    },
+    "tags": [
+      "Deepfake Detection & Forensics"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.07240",
+    "arxiv_id": "2403.07240",
+    "doi": "10.48550/arXiv.2403.07240",
+    "title": "Frequency-Aware Deepfake Detection: Improving Generalizability through Frequency Space Learning",
+    "authors": [
+      "Chuangchuang Tan",
+      "Yao Zhao",
+      "Shikui Wei",
+      "Guanghua Gu",
+      "Ping Liu",
+      "Yunchao Wei"
+    ],
+    "affiliations": [
+      "Beijing Jiaotong University",
+      "Yanshan University",
+      "Agency for Science, Technology and Research",
+      "Institute of High Performance Computing"
+    ],
+    "published": "2024-03-12",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This research addresses the challenge of developing a universal deepfake detector that can effectively identify unseen deepfake images despite limited training data. Existing frequency-based paradigms have relied on frequency-level artifacts introduced during the up-sampling in GAN pipelines to detect forgeries. However, the rapid advancements in synthesis technology have led to specific artifacts for each generation model. Consequently, these detectors have exhibited a lack of proficiency in learning the frequency domain and tend to overfit to the artifacts present in the training data, leading to suboptimal performance on unseen sources. To address this issue, we introduce a novel frequency-aware approach called FreqNet, centered around frequency domain learning, specifically designed to enhance the generalizability of deepfake detectors. Our method forces the detector to continuously focus on high-frequency information, exploiting high-frequency representation of features across spatial and channel dimensions. Additionally, we incorporate a straightforward frequency domain learning module to learn source-agnostic features. It involves convolutional layers applied to both the phase spectrum and amplitude spectrum between the Fast Fourier Transform (FFT) and Inverse Fast Fourier Transform (iFFT). Extensive experimentation involving 17 GANs demonstrates the effectiveness of our proposed method, showcasing state-of-the-art performance (+9.8\\%) while requiring fewer parameters. The code is available at {\\cred \\url{https://github.com/chuangchuangtan/FreqNet-DeepfakeDetection}}.",
+    "abstract_zh": "本研究致力于解决在有限训练数据条件下开发通用深度伪造检测器以有效识别未见伪造图像的挑战。现有基于频域的方法依赖于GAN生成管线中上采样过程引入的频域伪影来检测伪造。然而，合成技术的快速进步导致每个生成模型产生特定的伪影，因此这些检测器在频域学习方面表现不足，倾向于过拟合训练数据中的伪影，导致在未见来源上性能欠佳。为解决这一问题，我们提出了一种名为FreqNet的新型频率感知方法，以频域学习为核心，专门用于增强深度伪造检测器的泛化能力。该方法迫使检测器持续关注高频信息，利用特征在空间维度和通道维度上的高频表示。此外，我们引入了一个简洁的频域学习模块来学习来源无关特征，该模块在快速傅里叶变换（FFT）与逆快速傅里叶变换（iFFT）之间对相位谱和幅度谱分别施加卷积层。在涉及17个GAN的广泛实验中，所提方法展现了有效性，取得了最先进的性能（+9.8%），同时所需参数更少。代码已开源。",
+    "tldr_zh": "提出FreqNet，通过强制关注高频信息及FFT-iFFT间频域卷积模块学习来源无关特征，在17个GAN上实现SOTA泛化性能（+9.8%）。",
+    "why_zh": "适合关注深度伪造检测跨模型泛化能力的研究者；其频域卷积模块设计简洁、参数高效，可为跨生成模型迁移检测提供可借鉴的频域特征解耦思路。",
+    "abs_url": "https://arxiv.org/abs/2403.07240",
+    "pdf_url": "https://arxiv.org/pdf/2403.07240",
+    "github_repo": "chuangchuangtan/FreqNet-DeepfakeDetection",
+    "github_stars": 158,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 608,
+    "citations_per_year": 218.8,
+    "recent_citations": 591,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2024": 17,
+      "2025": 186,
+      "2026": 405
+    },
+    "momentum": 5.0,
+    "importance_score": 4.97,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.35,
+      "github_star": 4.38,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 5.82
+    },
+    "tags": [
+      "Deepfake Detection & Forensics"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.03283",
+    "arxiv_id": "2412.03283",
+    "doi": "10.1109/CVPR52734.2025.01950",
+    "title": "Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models",
+    "authors": [
+      "Andreas Müller",
+      "Denis Lukovnikov",
+      "Jonas Thietke",
+      "Asja Fischer",
+      "Erwin Quiring"
+    ],
+    "affiliations": [
+      "Ruhr University Bochum"
+    ],
+    "published": "2024-12-04",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Integrating watermarking into the generation process of latent diffusion models (LDMs) simplifies detection and attribution of generated content. Semantic watermarks, such as Tree-Rings and Gaussian Shading, represent a novel class of watermarking techniques that are easy to implement and highly robust against various perturbations. However, our work demonstrates a fundamental security vulnerability of semantic watermarks. We show that attackers can leverage unrelated models, even with different latent spaces and architectures (UNet vs DiT), to perform powerful and realistic forgery attacks. Specifically, we design two watermark forgery attacks. The first imprints a targeted watermark into real images by manipulating the latent representation of an arbitrary image in an unrelated LDM to get closer to the latent representation of a watermarked image. We also show that this technique can be used for watermark removal. The second attack generates new images with the target watermark by inverting a watermarked image and re-generating it with an arbitrary prompt. Both attacks just need a single reference image with the target watermark. Overall, our findings question the applicability of semantic watermarks by revealing that attackers can easily forge or remove these watermarks under realistic conditions.",
+    "abstract_zh": "将水印嵌入潜在扩散模型（LDMs）的生成过程可以简化生成内容的检测与溯源。语义水印（如 Tree-Rings 和 Gaussian Shading）是一类新型水印技术，实现简便且对多种扰动具有高度鲁棒性。然而，本工作揭示了语义水印的一个根本性安全漏洞。我们证明，攻击者可以利用不相关的模型——即使具有不同的潜在空间和架构（UNet 与 DiT）——实施强大且逼真的伪造攻击。具体而言，我们设计了两种水印伪造攻击。第一种通过在无关 LDM 中操控任意图像的潜在表示，使其趋近于带水印图像的潜在表示，从而将目标水印嵌入真实图像；我们还表明该技术可用于水印移除。第二种攻击通过反转一张带水印图像并以任意提示词重新生成，从而生成带有目标水印的新图像。两种攻击仅需一张带有目标水印的参考图像。总体而言，我们的发现表明攻击者在现实条件下即可轻松伪造或移除语义水印，从而质疑了语义水印的实际适用性。",
+    "tldr_zh": "本文提出两种黑盒攻击，仅用一张参考水印图即可利用无关扩散模型伪造或移除语义水印，揭示了其根本安全漏洞。",
+    "why_zh": "适合关注扩散模型内容溯源与水印安全的研究者。本文揭示了语义水印在黑盒设定下的根本脆弱性，其跨模型潜在空间操控与反转再生成的攻击思路，对设计更鲁棒的生成水印方案具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2412.03283",
+    "pdf_url": "https://arxiv.org/pdf/2412.03283",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=zacru301cX",
+    "openreview_average": null,
+    "citation_count": 99,
+    "citations_per_year": 48.3,
+    "recent_citations": 99,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 16,
+      "2026": 83
+    },
+    "momentum": null,
+    "importance_score": 4.28,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 4.2
+    },
+    "tags": [
+      "Deepfake Detection & Forensics"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_3664647.3680776",
+    "arxiv_id": "",
+    "doi": "10.1145/3664647.3680776",
+    "title": "SemGIR: Semantic-Guided Image Regeneration Based Method for AI-generated Image Detection and Attribution",
+    "authors": [
+      "Xiao Yu",
+      "Kejiang Chen",
+      "Kai Zeng",
+      "Han Fang",
+      "Zijin Yang",
+      "Xiuwei Shang",
+      "Yuang Qi",
+      "Weiming Zhang",
+      "Nenghai Yu"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "National University of Singapore"
+    ],
+    "published": "2024-10-28",
+    "venue": "ACM MM 2024",
+    "categories": [],
+    "abstract": "The rapid development of image generative models has lowered the threshold for image creation but also raised security concerns related to the propagation of false information, urgently necessitating the development of detection technologies for AI-generated images. Presently, text-to-image generation stands as the predominant approach to image generation, where the rendering of generated images hinges on two primary factors: text prompts and the inherent characteristics of the model. However, the variety of semantic text prompts yields diverse generated images, posing significant challenges to existing detection methodologies that rely solely on learning from image features, particularly in scenarios with limited samples. To tackle these challenges, this paper presents a novel perspective on the AI-generated image detection task, advocating for detection under semantic-decoupling conditions. Building upon this insight, we propose SemGIR, a semantic-guided image regeneration based method for AI-generated image detection. SemGIR first regenerates images through image-to-text followed by a text-to-image generation process, subsequently utilizing these re-generated image pairs to derive discriminative features. This regeneration process effectively decouples semantic features organically, allowing the detection process to concentrate more on the inherent characteristics of the generative model. Such an efficient detection scheme can also be effectively applied to attribution. Experimental findings demonstrate that in realistic scenarios with limited samples, SemGIR achieves an average detection accuracy 15.76% higher than state-of-the-art (SOTA) methods. Furthermore, in attribution experiments on the SDv2.1 model, SemGIR attains an accuracy exceeding 98%, affirming the effectiveness and practical utility of the proposed method.",
+    "abstract_zh": "图像生成模型的快速发展降低了图像创作门槛，但也引发了与虚假信息传播相关的安全问题，迫切需要开发AI生成图像检测技术。目前，文本到图像生成是图像生成的主要方式，生成图像的渲染取决于两个主要因素：文本提示和模型固有特征。然而，语义文本提示的多样性会产生多样的生成图像，这对仅依赖图像特征学习的现有检测方法构成重大挑战，尤其是在样本有限场景下。为应对这些挑战，本文提出AI生成图像检测任务的新视角，倡导在语义解耦条件下进行检测。基于这一见解，我们提出SemGIR，一种基于语义引导图像再生成的AI生成图像检测方法。SemGIR首先通过图像到文本再文本到图像的生成过程重新生成图像，随后利用这些再生成图像对提取判别性特征。该再生成过程有效且有机地解耦语义特征，使检测过程能够更关注生成模型的固有特征。这种高效检测方案也可有效应用于归因。实验结果表明，在样本有限的现实场景中，SemGIR的平均检测准确率比最先进（SOTA）方法高15.76%。此外，在SDv2.1模型的归因实验中，SemGIR达到超过98%的准确率，证实了所提方法的有效性和实用价值。",
+    "tldr_zh": "提出SemGIR，通过图像-文本-图像再生成解耦语义，聚焦生成模型固有特征，在少样本检测中平均准确率较SOTA提升15.76%。",
+    "why_zh": "适合关注AI生成图像检测与归因的研究者阅读。其语义解耦与再生成思路为少样本场景提供可借鉴的特征提取方案，并给出检测与归因实验验证。",
+    "abs_url": "https://doi.org/10.1145/3664647.3680776",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=D969j33VyX",
+    "openreview_average": null,
+    "citation_count": 26,
+    "citations_per_year": 12.1,
+    "recent_citations": 29,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 5,
+      "2026": 24
+    },
+    "momentum": 5.0,
+    "importance_score": 3.84,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.75,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.1
+    },
+    "tags": [
+      "Deepfake Detection & Forensics"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_lsp.2025.3592110",
+    "arxiv_id": "",
+    "doi": "10.1109/lsp.2025.3592110",
+    "title": "Context-Aware Weakly Supervised Image Manipulation Localization With SAM Refinement",
+    "authors": [
+      "Xinghao Wang",
+      "Tao Gong",
+      "Qi Chu",
+      "Bin Liu",
+      "Nenghai Yu"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "published": "2025-01-01",
+    "venue": "IEEE SPL 2025",
+    "categories": [],
+    "abstract": "Malicious image manipulation poses societal risks, increasing the importance of effective image manipulation detection methods. Recent approaches in image manipulation detection have largely been driven by fully supervised approaches, which require labor-intensive pixel-level annotations. Thus, it is essential to explore weakly supervised image manipulation localization methods that only require image-level binary labels for training. However, existing weakly supervised image manipulation methods overlook the importance of edge information for accurate localization, leading to suboptimal localization performance. To address this, we propose a Context-Aware Boundary Localization (CABL) module to aggregate boundary features and learn context-inconsistency for localizing manipulated areas. Furthermore, by leveraging Class Activation Mapping (CAM) and Segment Anything Model (SAM), we introduce the CAM-Guided SAM Refinement (CGSR) module to generate more accurate manipulation localization maps. By integrating two modules, we present a novel weakly supervised framework based on a dual-branch Transformer-CNN architecture. Our method achieves outstanding localization performance across multiple datasets.",
+    "abstract_zh": "恶意图像篡改带来社会风险，使得有效的图像篡改检测方法愈发重要。近年来，图像篡改检测领域主要依赖全监督方法，需要耗费大量人力的像素级标注。因此，探索仅需图像级二值标签训练的弱监督图像篡改定位方法至关重要。然而，现有弱监督图像篡改方法忽视了边缘信息对精确定位的重要性，导致定位性能欠佳。为此，我们提出上下文感知边界定位（CABL）模块，通过聚合边界特征并学习上下文不一致性来定位篡改区域。此外，借助类激活映射（CAM）和分割一切模型（SAM），我们引入CAM引导的SAM精化（CGSR）模块，以生成更精确的篡改定位图。通过整合上述两个模块，我们提出了一种基于双分支Transformer-CNN架构的新型弱监督框架。该方法在多个数据集上均取得了优异的定位性能。",
+    "tldr_zh": "提出CABL与CGSR两个模块，结合CAM和SAM，在仅用图像级标签的弱监督条件下实现精确的图像篡改定位。",
+    "why_zh": "适合关注弱监督图像篡改定位的研究者，其将边缘感知与SAM精化相结合的思路，可为减少像素级标注依赖提供可借鉴的技术路径。",
+    "abs_url": "https://doi.org/10.1109/lsp.2025.3592110",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jClgf0PXKC",
+    "openreview_average": null,
+    "citation_count": 4,
+    "citations_per_year": 2.0,
+    "recent_citations": 6,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 4
+    },
+    "momentum": null,
+    "importance_score": 2.9,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 1.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.68,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Deepfake Detection & Forensics"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,1531 @@
+[
+  {
+    "id": "2506.08009",
+    "arxiv_id": "2506.08009",
+    "doi": "10.48550/arXiv.2506.08009",
+    "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
+    "authors": [
+      "Xun Huang",
+      "Zhengqi Li",
+      "Guande He",
+      "Mingyuan Zhou",
+      "Eli Shechtman"
+    ],
+    "affiliations": [
+      "Adobe Systems (United States)",
+      "The University of Texas at Austin"
+    ],
+    "published": "2025-06-09",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "We introduce Self Forcing, a novel training paradigm for autoregressive video diffusion models. It addresses the longstanding issue of exposure bias, where models trained on ground-truth context must generate sequences conditioned on their own imperfect outputs during inference. Unlike prior methods that denoise future frames based on ground-truth context frames, Self Forcing conditions each frame's generation on previously self-generated outputs by performing autoregressive rollout with key-value (KV) caching during training. This strategy enables supervision through a holistic loss at the video level that directly evaluates the quality of the entire generated sequence, rather than relying solely on traditional frame-wise objectives. To ensure training efficiency, we employ a few-step diffusion model along with a stochastic gradient truncation strategy, effectively balancing computational cost and performance. We further introduce a rolling KV cache mechanism that enables efficient autoregressive video extrapolation. Extensive experiments demonstrate that our approach achieves real-time streaming video generation with sub-second latency on a single GPU, while matching or even surpassing the generation quality of significantly slower and non-causal diffusion models. Project website: http://self-forcing.github.io/",
+    "abstract_zh": "我们提出 Self Forcing，一种面向自回归视频扩散模型的新型训练范式。该方法解决了长期存在的曝光偏差（exposure bias）问题，即模型在训练时依赖真实上下文，而在推理时却必须以自身不完美的输出为条件生成序列。与以往基于真实上下文帧对后续帧去噪的方法不同，Self Forcing 在训练过程中通过自回归展开（autoregressive rollout）结合键值缓存（KV caching），使每一帧的生成以先前自生成的输出为条件。这一策略使得监督信号可在视频层面通过整体损失函数实现，直接评估整个生成序列的质量，而非仅依赖传统的逐帧目标。为确保训练效率，我们采用少步扩散模型并结合随机梯度截断策略，有效平衡计算成本与性能。此外，我们引入滚动 KV 缓存机制，实现高效的自回归视频外推。大量实验表明，该方法在单 GPU 上即可实现亚秒级延迟的实时流式视频生成，同时生成质量可媲美甚至超越显著更慢的非因果扩散模型。",
+    "tldr_zh": "提出 Self Forcing 训练范式，在训练中自回归展开并以自生成输出为条件，用视频级整体损失消除曝光偏差，实现单 GPU 亚秒延迟实时流式视频生成。",
+    "why_zh": "适合关注自回归视频生成、扩散模型训练策略及实时推理优化的研究者；其训练时自回归展开与滚动 KV 缓存的设计思路，对缓解序列生成中的曝光偏差及流式推理工程化具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2506.08009",
+    "pdf_url": "https://arxiv.org/pdf/2506.08009",
+    "github_repo": "guandeh17/Self-Forcing",
+    "github_stars": 3580,
+    "hf_repo": "gdhe17/Self-Forcing",
+    "hf_likes": 32,
+    "hf_downloads": 33751,
+    "openreview_url": "https://openreview.net/forum?id=mSiN7i0BYH",
+    "openreview_average": null,
+    "citation_count": 1055,
+    "citations_per_year": 686.9,
+    "recent_citations": 1054,
+    "influential_citations": 303,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 46,
+      "2026": 1008
+    },
+    "momentum": 5.0,
+    "importance_score": 6.87,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 5.8,
+      "github_star": 7.08,
+      "huggingface_downloads": 6.09,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.62,
+      "velocity": 6.34
+    },
+    "tags": [
+      "Spotlight",
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.12626",
+    "arxiv_id": "2504.12626",
+    "doi": "10.52202/085713-1024",
+    "title": "Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models",
+    "authors": [
+      "Lvmin Zhang",
+      "Shengqu Cai",
+      "Muyang Li",
+      "Gordon Wetzstein",
+      "Maneesh Agrawala"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-04-17",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present a neural network structure, FramePack, to train next-frame (or next-frame-section) prediction models for video generation. FramePack compresses input frame contexts with frame-wise importance so that more frames can be encoded within a fixed context length, with more important frames having longer contexts. The frame importance can be measured using time proximity, feature similarity, or hybrid metrics. The packing method allows for inference with thousands of frames and training with relatively large batch sizes. We also present drift prevention methods to address observation bias (error accumulation), including early-established endpoints, adjusted sampling orders, and discrete history representation. Ablation studies validate the effectiveness of the anti-drifting methods in both single-directional video streaming and bi-directional video generation. Finally, we show that existing video diffusion models can be finetuned with FramePack, and analyze the differences between different packing schedules.",
+    "abstract_zh": "我们提出了一种名为 FramePack 的神经网络结构，用于训练面向视频生成的下一帧（或下一帧片段）预测模型。FramePack 通过逐帧重要性对输入帧上下文进行压缩，使得在固定上下文长度内可以编码更多帧，其中更重要的帧拥有更长的上下文。帧重要性可通过时间邻近性、特征相似度或混合指标来衡量。该打包方法支持数千帧的推理以及相对较大批次的训练。我们还提出了防止漂移的方法以应对观测偏差（误差累积），包括提前建立的端点、调整采样顺序以及离散历史表示。消融实验验证了抗漂移方法在单向视频流式生成和双向视频生成中的有效性。最后，我们展示了现有视频扩散模型可以通过 FramePack 进行微调，并分析了不同打包调度策略之间的差异。",
+    "tldr_zh": "提出FramePack结构，通过逐帧重要性压缩上下文实现长视频帧预测，并结合多种抗漂移策略抑制误差累积。",
+    "why_zh": "适合关注视频扩散模型长序列生成与误差累积问题的研究者；其逐帧重要性打包机制和抗漂移策略可直接借鉴于流式或双向视频生成任务。",
+    "abs_url": "https://arxiv.org/abs/2504.12626",
+    "pdf_url": "https://arxiv.org/pdf/2504.12626",
+    "github_repo": "lllyasviel/FramePack",
+    "github_stars": 17523,
+    "hf_repo": "agreeupon/wrkspace-backup-ttl",
+    "hf_likes": 53,
+    "hf_downloads": 952,
+    "openreview_url": "https://openreview.net/forum?id=J8JCF64aEn",
+    "openreview_average": null,
+    "citation_count": 348,
+    "citations_per_year": 207.0,
+    "recent_citations": 348,
+    "influential_citations": 21,
+    "counts_by_year": {
+      "2025": 46,
+      "2026": 302
+    },
+    "momentum": null,
+    "importance_score": 6.49,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 4.88,
+      "github_star": 8.45,
+      "huggingface_downloads": 4.0,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.72,
+      "velocity": 5.34
+    },
+    "tags": [
+      "Spotlight",
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.14773",
+    "arxiv_id": "2403.14773",
+    "doi": "10.1109/CVPR52734.2025.00245",
+    "title": "StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text",
+    "authors": [
+      "Roberto Henschel",
+      "Levon Khachatryan",
+      "Hayk Poghosyan",
+      "Daniil Hayrapetyan",
+      "Vahram Tadevosyan",
+      "Zhangyang Wang",
+      "Shant Navasardyan",
+      "Humphrey Shi"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Georgia Institute of Technology"
+    ],
+    "published": "2024-03-21",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.MM"
+    ],
+    "abstract": "Text-to-video diffusion models enable the generation of high-quality videos that follow text instructions, making it easy to create diverse and individual content. However, existing approaches mostly focus on high-quality short video generation (typically 16 or 24 frames), ending up with hard-cuts when naively extended to the case of long video synthesis. To overcome these limitations, we introduce StreamingT2V, an autoregressive approach for long video generation of 80, 240, 600, 1200 or more frames with smooth transitions. The key components are:(i) a short-term memory block called conditional attention module (CAM), which conditions the current generation on the features extracted from the previous chunk via an attentional mechanism, leading to consistent chunk transitions, (ii) a long-term memory block called appearance preservation module, which extracts high-level scene and object features from the first video chunk to prevent the model from forgetting the initial scene, and (iii) a randomized blending approach that enables to apply a video enhancer autoregressively for infinitely long videos without inconsistencies between chunks. Experiments show that StreamingT2V generates high motion amount. In contrast, all competing image-to-video methods are prone to video stagnation when applied naively in an autoregressive manner. Thus, we propose with StreamingT2V a high-quality seamless text-to-long video generator that outperforms competitors with consistency and motion. Our code will be available at: https://github.com/Picsart-AI-Research/StreamingT2V",
+    "abstract_zh": "文本到视频扩散模型能够生成遵循文本指令的高质量视频，使创建多样化和个性化内容变得便捷。然而，现有方法大多聚焦于高质量短视频生成（通常为16或24帧），在直接扩展至长视频合成时会产生生硬的拼接。为克服这些局限，我们提出StreamingT2V，一种自回归长视频生成方法，可生成80、240、600、1200帧乃至更长的视频，并实现平滑过渡。其核心组件包括：(i) 短期记忆模块——条件注意力模块（CAM），通过注意力机制将当前生成条件化于从前一视频块提取的特征，从而实现一致的视频块过渡；(ii) 长期记忆模块——外观保持模块，从首个视频块中提取高层场景与物体特征，防止模型遗忘初始场景；(iii) 随机混合方法，使视频增强器能够以自回归方式应用于无限长视频，且视频块之间不产生不一致。实验表明，StreamingT2V能够生成高运动量的视频；相比之下，所有对比的图像到视频方法在以自回归方式直接应用时均易出现视频停滞。因此，StreamingT2V提出了一种高质量、无缝的文本到长视频生成器，在一致性和运动性方面优于竞争方法。代码将发布于：https://github.com/Picsart-AI-Research/StreamingT2V",
+    "tldr_zh": "提出StreamingT2V，通过条件注意力模块、外观保持模块与随机混合方法实现自回归长视频生成，在一致性与运动量上优于现有方法。",
+    "why_zh": "适合关注长视频生成、自回归扩散模型及视频时序一致性的研究者；其短期/长期记忆设计与随机混合策略可为视频拼接与增强任务提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2403.14773",
+    "pdf_url": "https://arxiv.org/pdf/2403.14773",
+    "github_repo": "Picsart-AI-Research/StreamingT2V",
+    "github_stars": 1626,
+    "hf_repo": "benjamin-paine/vidxtend",
+    "hf_likes": 9,
+    "hf_downloads": 160,
+    "openreview_url": "https://openreview.net/forum?id=9V3japyaW4",
+    "openreview_average": null,
+    "citation_count": 385,
+    "citations_per_year": 139.8,
+    "recent_citations": 348,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 36,
+      "2025": 95,
+      "2026": 253
+    },
+    "momentum": 5.0,
+    "importance_score": 5.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.96,
+      "github_star": 6.4,
+      "huggingface_downloads": 2.97,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 5.34
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2407.01392",
+    "arxiv_id": "2407.01392",
+    "doi": "10.48550/arXiv.2407.01392",
+    "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+    "authors": [
+      "Boyuan Chen",
+      "Diego Marti Monso",
+      "Yilun Du",
+      "Max Simchowitz",
+      "Russ Tedrake",
+      "Vincent Sitzmann"
+    ],
+    "affiliations": [
+      "MIT Computer Science and Artificial Intelligence Laboratory",
+      "Technical University of Munich"
+    ],
+    "published": "2024-07-01",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "This paper presents Diffusion Forcing, a new training paradigm where a diffusion model is trained to denoise a set of tokens with independent per-token noise levels. We apply Diffusion Forcing to sequence generative modeling by training a causal next-token prediction model to generate one or several future tokens without fully diffusing past ones. Our approach is shown to combine the strengths of next-token prediction models, such as variable-length generation, with the strengths of full-sequence diffusion models, such as the ability to guide sampling to desirable trajectories. Our method offers a range of additional capabilities, such as (1) rolling-out sequences of continuous tokens, such as video, with lengths past the training horizon, where baselines diverge and (2) new sampling and guiding schemes that uniquely profit from Diffusion Forcing's variable-horizon and causal architecture, and which lead to marked performance gains in decision-making and planning tasks. In addition to its empirical success, our method is proven to optimize a variational lower bound on the likelihoods of all subsequences of tokens drawn from the true joint distribution. Project website: https://boyuan.space/diffusion-forcing",
+    "abstract_zh": "本文提出 Diffusion Forcing，一种新的训练范式，其中扩散模型被训练为对一组具有逐 token 独立噪声水平的 token 进行去噪。我们将 Diffusion Forcing 应用于序列生成建模，训练一个因果式 next-token 预测模型，在不将过去 token 完全扩散的情况下生成一个或多个未来 token。该方法结合了 next-token 预测模型的优势（如可变长度生成）与全序列扩散模型的优势（如引导采样至期望轨迹的能力）。我们的方法还提供了一系列额外能力，例如：(1) 对连续 token 序列（如视频）进行超出训练时间范围的滚动生成，而基线方法在此情况下会发散；(2) 新的采样与引导方案，这些方案独特地受益于 Diffusion Forcing 的可变时间范围与因果架构，并在决策与规划任务中带来显著性能提升。除实证成功外，我们的方法被证明优化了从真实联合分布中抽取的所有 token 子序列似然的变分下界。项目主页：https://boyuan.space/diffusion-forcing",
+    "tldr_zh": "提出 Diffusion Forcing 范式，使因果 next-token 模型以逐 token 独立噪声去噪，融合可变长度生成与全序列引导采样，在视频外推和决策规划中显著提升性能。",
+    "why_zh": "适合关注序列生成、视频建模及决策规划的读者；其逐 token 独立噪声与因果架构的设计思路可迁移至其他需要长程外推或可控采样的生成任务。",
+    "abs_url": "https://arxiv.org/abs/2407.01392",
+    "pdf_url": "https://arxiv.org/pdf/2407.01392",
+    "github_repo": "leffff/diffusion-forcing",
+    "github_stars": 9,
+    "hf_repo": "Skywork/SkyReels-V2-T2V-14B-720P",
+    "hf_likes": 41,
+    "hf_downloads": 5138,
+    "openreview_url": "https://openreview.net/forum?id=yDo1ynArjj",
+    "openreview_average": null,
+    "citation_count": 1111,
+    "citations_per_year": 448.9,
+    "recent_citations": 1104,
+    "influential_citations": 119,
+    "counts_by_year": {
+      "2024": 7,
+      "2025": 185,
+      "2026": 919
+    },
+    "momentum": 5.0,
+    "importance_score": 5.93,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.85,
+      "github_star": 1.99,
+      "huggingface_downloads": 4.99,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 6.39
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.09212",
+    "arxiv_id": "2510.09212",
+    "doi": "10.48550/arXiv.2510.09212",
+    "title": "Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+    "authors": [
+      "Wuyang Li",
+      "Wentao Pan",
+      "Po-Chien Luan",
+      "Yang Gao",
+      "Alexandre Alahi"
+    ],
+    "affiliations": [
+      "École Polytechnique Fédérale de Lausanne"
+    ],
+    "published": "2025-10-10",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We propose Stable Video Infinity (SVI) that is able to generate infinite-length videos with high temporal consistency, plausible scene transitions, and controllable streaming storylines. While existing long-video methods attempt to mitigate accumulated errors via handcrafted anti-drifting (e.g., modified noise scheduler, frame anchoring), they remain limited to single-prompt extrapolation, producing homogeneous scenes with repetitive motions. We identify that the fundamental challenge extends beyond error accumulation to a critical discrepancy between the training assumption (seeing clean data) and the test-time autoregressive reality (conditioning on self-generated, error-prone outputs). To bridge this hypothesis gap, SVI incorporates Error-Recycling Fine-Tuning, a new type of efficient training that recycles the Diffusion Transformer (DiT)'s self-generated errors into supervisory prompts, thereby encouraging DiT to actively identify and correct its own errors. This is achieved by injecting, collecting, and banking errors through closed-loop recycling, autoregressively learning from error-injected feedback. Specifically, we (i) inject historical errors made by DiT to intervene on clean inputs, simulating error-accumulated trajectories in flow matching; (ii) efficiently approximate predictions with one-step bidirectional integration and calculate errors with residuals; (iii) dynamically bank errors into replay memory across discretized timesteps, which are resampled for new input. SVI is able to scale videos from seconds to infinite durations with no additional inference cost, while remaining compatible with diverse conditions (e.g., audio, skeleton, and text streams). We evaluate SVI on three benchmarks, including consistent, creative, and conditional settings, thoroughly verifying its versatility and state-of-the-art role.",
+    "abstract_zh": "我们提出Stable Video Infinity（SVI），能够生成具有高度时间一致性、合理场景过渡和可控流式故事线的无限长度视频。现有长视频方法试图通过手工设计的抗漂移策略（如修改噪声调度器、帧锚定）来缓解累积误差，但仍局限于单提示外推，产生同质化场景与重复运动。我们发现，根本挑战不仅在于误差累积，更在于训练假设（观察干净数据）与测试时自回归现实（以自生成的、易出错的输出为条件）之间的关键差异。为弥合这一假设差距，SVI引入Error-Recycling Fine-Tuning，一种新型高效训练方法，将Diffusion Transformer（DiT）自生成的误差回收为监督提示，从而鼓励DiT主动识别并纠正自身错误。具体而言，我们通过闭环回收注入、收集和存储误差，以自回归方式从误差注入反馈中学习。具体包括：(i) 注入DiT历史误差以干预干净输入，在流匹配中模拟误差累积轨迹；(ii) 通过一步双向积分高效近似预测，并以残差计算误差；(iii) 将误差动态存入跨离散化时间步的回放记忆中，并重新采样用于新输入。SVI能够将视频从秒级扩展至无限时长，且不增加额外推理开销，同时兼容多种条件（如音频、骨架和文本流）。我们在三个基准上评估SVI，涵盖一致性、创意性和条件生成设置，充分验证了其通用性与最先进性能。",
+    "tldr_zh": "SVI通过误差回收微调弥合训练与推理间的假设差距，使DiT自纠正累积误差，实现无额外推理开销的无限时长视频生成。",
+    "why_zh": "适合关注长视频生成中误差累积与自回归漂移问题的研究者；其闭环误差回收机制和一步双向积分近似策略可迁移至其他自回归生成任务。",
+    "abs_url": "https://arxiv.org/abs/2510.09212",
+    "pdf_url": "https://arxiv.org/pdf/2510.09212",
+    "github_repo": "vita-epfl/Stable-Video-Infinity",
+    "github_stars": 2639,
+    "hf_repo": "epfl-vita/svi-benchmark",
+    "hf_likes": 22,
+    "hf_downloads": 389,
+    "openreview_url": "https://openreview.net/forum?id=X96Ei9n34a",
+    "openreview_average": null,
+    "citation_count": 106,
+    "citations_per_year": 88.4,
+    "recent_citations": 106,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 103
+    },
+    "momentum": null,
+    "importance_score": 5.87,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 3.9,
+      "github_star": 6.81,
+      "huggingface_downloads": 3.48,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.68,
+      "velocity": 4.26
+    },
+    "tags": [
+      "Oral",
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.04379",
+    "arxiv_id": "2603.04379",
+    "doi": "10.48550/arXiv.2603.04379",
+    "title": "Helios: Real Real-Time Long Video Generation Model",
+    "authors": [
+      "Shenghai Yuan",
+      "Yuanyang Yin",
+      "Zongjian Li",
+      "Xinwei Huang",
+      "Xiao Yang",
+      "Li Yuan"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Shanghai Innovation Institute",
+      "ByteDance (China)"
+    ],
+    "published": "2026-03-04",
+    "venue": "TPAMI 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Helios, the first 14B video generation model that runs at 19.5 FPS on a single NVIDIA H100 GPU and supports minute-scale generation while matching the quality of a strong baseline. We make breakthroughs along three key dimensions: (1) robustness to long-video drifting without commonly used anti-drifting heuristics such as self-forcing, error-banks, or keyframe sampling; (2) real-time generation without standard acceleration techniques such as KV-cache, sparse/linear attention, or quantization; and (3) training without parallelism or sharding frameworks, enabling image-diffusion-scale batch sizes while fitting up to four 14B models within 80 GB of GPU memory. Specifically, Helios is a 14B autoregressive diffusion model with a unified input representation that natively supports T2V, I2V, and V2V tasks. To mitigate drifting in long-video generation, we characterize typical failure modes and propose simple yet effective training strategies that explicitly simulate drifting during training, while eliminating repetitive motion at its source. For efficiency, we heavily compress the historical and noisy context and reduce the number of sampling steps, yielding computational costs comparable to -- or lower than -- those of 1.3B video generative models. Moreover, we introduce infrastructure-level optimizations that accelerate both inference and training while reducing memory consumption. Extensive experiments demonstrate that Helios consistently outperforms prior methods on both short- and long-video generation. We plan to release the code, base model, and distilled model to support further development by the community.",
+    "abstract_zh": "我们提出 Helios，首个在单张 NVIDIA H100 GPU 上以 19.5 FPS 运行、支持分钟级生成且质量匹敌强基线的 14B 视频生成模型。我们在三个关键维度取得突破：(1) 对长视频漂移的鲁棒性，无需自强制（self-forcing）、误差库（error-banks）或关键帧采样等常用抗漂移启发式方法；(2) 实时生成，无需 KV-cache、稀疏/线性注意力或量化等标准加速技术；(3) 无需并行或分片框架即可训练，支持图像扩散规模的批量大小，并可在 80 GB GPU 显存内容纳至多四个 14B 模型。具体而言，Helios 是一个 14B 自回归扩散模型，采用统一输入表示，原生支持 T2V、I2V 和 V2V 任务。为缓解长视频生成中的漂移问题，我们刻画了典型失败模式，并提出简单而有效的训练策略，在训练过程中显式模拟漂移，同时从源头消除重复运动。在效率方面，我们对历史上下文和噪声上下文进行大幅压缩并减少采样步数，使计算成本与 1.3B 视频生成模型相当甚至更低。此外，我们引入基础设施层面的优化，在加速推理和训练的同时降低显存消耗。大量实验表明，Helios 在短视频和长视频生成上均持续优于先前方法。我们计划发布代码、基础模型和蒸馏模型，以支持社区的进一步开发。",
+    "tldr_zh": "Helios 是首个在单卡 H100 上以 19.5 FPS 实现分钟级实时长视频生成的 14B 自回归扩散模型，无需抗漂移启发式或标准加速技术即可匹敌强基线质量。",
+    "why_zh": "适合关注视频生成效率与长时序一致性的研究者；其训练时显式模拟漂移的策略及上下文压缩方案可迁移至其他自回归生成任务，对资源受限场景下的模型部署亦有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2603.04379",
+    "pdf_url": "https://arxiv.org/pdf/2603.04379",
+    "github_repo": "PKU-YuanGroup/Helios",
+    "github_stars": 2317,
+    "hf_repo": "BestWishYsh/Helios-Distilled",
+    "hf_likes": 140,
+    "hf_downloads": 2220,
+    "openreview_url": "https://openreview.net/forum?id=a9qgbpfxiM",
+    "openreview_average": null,
+    "citation_count": 113,
+    "citations_per_year": 140.9,
+    "recent_citations": 113,
+    "influential_citations": 21,
+    "counts_by_year": {
+      "2026": 113
+    },
+    "momentum": null,
+    "importance_score": 5.76,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.95,
+      "github_star": 6.7,
+      "huggingface_downloads": 4.5,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 4.32
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.25161",
+    "arxiv_id": "2509.25161",
+    "doi": "10.48550/arXiv.2509.25161",
+    "title": "Rolling Forcing: Autoregressive Long Video Diffusion in Real Time",
+    "authors": [
+      "Kunhao Liu",
+      "Wenbo Hu",
+      "Jiale Xu",
+      "Ying Shan",
+      "Shijian Lu"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "Tencent (China)"
+    ],
+    "published": "2025-09-29",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Streaming video generation, as one fundamental component in interactive world models and neural game engines, aims to generate high-quality, low-latency, and temporally coherent long video streams. However, most existing work suffers from severe error accumulation that often significantly degrades the generated stream videos over long horizons. We design Rolling Forcing, a novel video generation technique that enables streaming long videos with minimal error accumulation. Rolling Forcing comes with three novel designs. First, instead of iteratively sampling individual frames, which accelerates error propagation, we design a joint denoising scheme that simultaneously denoises multiple frames with progressively increasing noise levels. This design relaxes the strict causality across adjacent frames, effectively suppressing error growth. Second, we introduce the attention sink mechanism into the long-horizon stream video generation task, which allows the model to keep key value states of initial frames as a global context anchor and thereby enhances long-term global consistency. Third, we design an efficient training algorithm that enables few-step distillation over largely extended denoising windows. This algorithm operates on non-overlapping windows and mitigates exposure bias conditioned on self-generated histories. Extensive experiments show that Rolling Forcing enables real-time streaming generation of multi-minute videos on a single GPU, with substantially reduced error accumulation.",
+    "abstract_zh": "流式视频生成作为交互式世界模型和神经游戏引擎的基础组件之一，旨在生成高质量、低延迟且时间连贯的长视频流。然而，现有方法普遍存在严重的误差累积问题，导致生成的流式视频在长时间跨度上显著退化。我们提出了Rolling Forcing，一种新型视频生成技术，能够以极小的误差累积实现长视频流式生成。Rolling Forcing包含三项创新设计。首先，不同于逐帧迭代采样（这会加速误差传播），我们设计了一种联合去噪方案，同时对多帧进行去噪且各帧噪声水平逐步递增，该设计放松了相邻帧之间的严格因果约束，从而有效抑制误差增长。其次，我们将attention sink机制引入长时程流式视频生成任务，使模型能够保留初始帧的键值状态作为全局上下文锚点，从而增强长期全局一致性。第三，我们设计了一种高效的训练算法，能够在大幅扩展的去噪窗口上实现少步蒸馏；该算法在非重叠窗口上运行，并缓解了以自生成历史为条件的曝光偏差问题。大量实验表明，Rolling Forcing能够在单张GPU上实现多分钟视频的实时流式生成，并显著降低误差累积。",
+    "tldr_zh": "提出Rolling Forcing，通过联合去噪、attention sink与少步蒸馏三项设计，在单GPU上实现多分钟视频实时流式生成并显著抑制误差累积。",
+    "why_zh": "适合关注流式视频生成、世界模型及神经游戏引擎的研究者。其联合去噪放松因果约束的思路与attention sink锚定全局一致性的设计，对缓解自回归生成中的误差累积具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2509.25161",
+    "pdf_url": "https://arxiv.org/pdf/2509.25161",
+    "github_repo": "TencentARC/RollingForcing",
+    "github_stars": 469,
+    "hf_repo": "TencentARC/RollingForcing",
+    "hf_likes": 26,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=IAyzXjbfwo",
+    "openreview_average": null,
+    "citation_count": 365,
+    "citations_per_year": 296.9,
+    "recent_citations": 365,
+    "influential_citations": 58,
+    "counts_by_year": {
+      "2025": 11,
+      "2026": 354
+    },
+    "momentum": null,
+    "importance_score": 5.72,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.92,
+      "github_star": 5.32,
+      "huggingface_downloads": 1.92,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 5.38
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.03141",
+    "arxiv_id": "2506.03141",
+    "doi": "10.1145/3757377.3763833",
+    "title": "Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval",
+    "authors": [
+      "Jiwen Yu",
+      "Jianhong Bai",
+      "Yiran Qin",
+      "Quande Liu",
+      "Xintao Wang",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Xihui Liu"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Zhejiang University",
+      "Chinese University of Hong Kong, Shenzhen",
+      "Kuaishou (China)"
+    ],
+    "published": "2025-06-03",
+    "venue": "SIGGRAPH Asia 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advances in interactive video generation have shown promising results, yet existing approaches struggle with scene-consistent memory capabilities in long video generation due to limited use of historical context. In this work, we propose Context-as-Memory, which utilizes historical context as memory for video generation. It includes two simple yet effective designs: (1) storing context in frame format without additional post-processing; (2) conditioning by concatenating context and frames to be predicted along the frame dimension at the input, requiring no external control modules. Furthermore, considering the enormous computational overhead of incorporating all historical context, we propose the Memory Retrieval module to select truly relevant context frames by determining FOV (Field of View) overlap between camera poses, which significantly reduces the number of candidate frames without substantial information loss. Experiments demonstrate that Context-as-Memory achieves superior memory capabilities in interactive long video generation compared to SOTAs, even generalizing effectively to open-domain scenarios not seen during training. The link of our project page is https://context-as-memory.github.io/.",
+    "abstract_zh": "交互式视频生成的最新进展已展现出令人鼓舞的结果，然而现有方法由于对历史上下文的利用有限，在长视频生成中难以实现场景一致的记忆能力。本文提出 Context-as-Memory，将历史上下文作为视频生成的记忆。该方法包含两个简洁而有效的设计：（1）以帧格式存储上下文，无需额外后处理；（2）在输入端沿帧维度将上下文与待预测帧进行拼接以实现条件化，无需外部控制模块。此外，考虑到纳入全部历史上下文带来的巨大计算开销，我们提出 Memory Retrieval 模块，通过判断相机位姿之间的 FOV（视场角）重叠来选择真正相关的上下文帧，从而在不造成显著信息损失的前提下大幅减少候选帧数量。实验表明，Context-as-Memory 在交互式长视频生成中取得了优于现有 SOTA 方法的记忆能力，甚至能有效泛化至训练期间未见过的开放域场景。项目主页链接为 https://context-as-memory.github.io/。",
+    "tldr_zh": "提出 Context-as-Memory，以帧格式存储历史上下文并通过 FOV 重叠检索相关帧，实现场景一致的交互式长视频生成。",
+    "why_zh": "适合关注交互式视频生成与长时序一致性建模的研究者；其帧级上下文存储与 FOV 检索机制设计简洁，可为视频记忆模块的轻量化设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2506.03141",
+    "pdf_url": "https://arxiv.org/pdf/2506.03141",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "KlingTeam/Context-as-Memory-Dataset",
+    "hf_likes": 0,
+    "hf_downloads": 864,
+    "openreview_url": "https://openreview.net/forum?id=Flq05dHoAM",
+    "openreview_average": null,
+    "citation_count": 291,
+    "citations_per_year": 187.5,
+    "recent_citations": 291,
+    "influential_citations": 33,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 272
+    },
+    "momentum": null,
+    "importance_score": 5.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.95,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 5.17
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.21058",
+    "arxiv_id": "2508.21058",
+    "doi": "10.48550/arXiv.2508.21058",
+    "title": "Mixture of Contexts for Long Video Generation",
+    "authors": [
+      "Shengqu Cai",
+      "Ceyuan Yang",
+      "Lvmin Zhang",
+      "Yuwei Guo",
+      "Junfei Xiao",
+      "Ziyan Yang",
+      "Yinghao Xu",
+      "Zhenheng Yang",
+      "Alan Yuille",
+      "Leonidas Guibas",
+      "Maneesh Agrawala",
+      "Lu Jiang"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "Stanford University",
+      "Chinese University of Hong Kong",
+      "Johns Hopkins University"
+    ],
+    "published": "2025-08-28",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.GR",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Long video generation is fundamentally a long context memory problem: models must retain and retrieve salient events across a long range without collapsing or drifting. However, scaling diffusion transformers to generate long-context videos is fundamentally limited by the quadratic cost of self-attention, which makes memory and computation intractable and difficult to optimize for long sequences. We recast long-context video generation as an internal information retrieval task and propose a simple, learnable sparse attention routing module, Mixture of Contexts (MoC), as an effective long-term memory retrieval engine. In MoC, each query dynamically selects a few informative chunks plus mandatory anchors (caption, local windows) to attend to, with causal routing that prevents loop closures. As we scale the data and gradually sparsify the routing, the model allocates compute to salient history, preserving identities, actions, and scenes over minutes of content. Efficiency follows as a byproduct of retrieval (near-linear scaling), which enables practical training and synthesis, and the emergence of memory and consistency at the scale of minutes.",
+    "abstract_zh": "长视频生成本质上是一个长上下文记忆问题：模型必须在长距离范围内保留和检索显著事件，而不发生坍缩或漂移。然而，将扩散Transformer扩展到生成长上下文视频受到自注意力二次复杂度的根本限制，使得长序列的显存与计算量难以承受且难以优化。本文将长上下文视频生成重新定义为一个内部信息检索任务，并提出一种简单、可学习的稀疏注意力路由模块——上下文混合（Mixture of Contexts, MoC），作为有效的长期记忆检索引擎。在MoC中，每个查询动态选择少量信息量大的上下文块以及强制锚点（字幕、局部窗口）进行注意力计算，并通过因果路由防止环路闭合。随着数据规模扩大并逐步稀疏化路由，模型将计算资源分配给显著的历史信息，在数分钟的内容中保持身份、动作和场景的一致性。效率作为检索的自然副产品随之而来（近线性扩展），使得实际训练与合成成为可能，并在分钟级尺度上涌现出记忆与一致性。",
+    "tldr_zh": "提出可学习稀疏注意力路由模块MoC，将长视频生成重构为内部信息检索任务，实现分钟级内容一致性与近线性计算扩展。",
+    "why_zh": "适合关注长视频生成、稀疏注意力机制及扩散Transformer扩展性的研究者；其将长上下文建模为检索任务的思路及因果路由设计可迁移至其他长序列生成场景。",
+    "abs_url": "https://arxiv.org/abs/2508.21058",
+    "pdf_url": "https://arxiv.org/pdf/2508.21058",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 35,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=y6XJZlEC2x",
+    "openreview_average": null,
+    "citation_count": 143,
+    "citations_per_year": 108.6,
+    "recent_citations": 143,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2025": 14,
+      "2026": 129
+    },
+    "momentum": null,
+    "importance_score": 4.62,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.09,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 4.53
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.16914",
+    "arxiv_id": "2601.16914",
+    "doi": "10.1109/CVPR54509.2026.03556",
+    "title": "LoL: Longer than Longer, Scaling Video Generation to Hour",
+    "authors": [
+      "Justin Cui",
+      "Jie Wu",
+      "Ming Li",
+      "Tao Yang",
+      "Xiaojie Li",
+      "Rui Wang",
+      "Andrew Bai",
+      "Yuanhao Ban",
+      "Cho-Jui Hsieh"
+    ],
+    "affiliations": [
+      "University of California, Los Angeles",
+      "ByteDance (China)",
+      "University of Central Florida"
+    ],
+    "published": "2026-01-23",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent research in long-form video generation has shifted from bidirectional to autoregressive models, yet these methods commonly suffer from error accumulation and a loss of long-term coherence. While attention sink frames have been introduced to mitigate this performance decay, they often induce a critical failure mode we term sink-collapse: the generated content repeatedly reverts to the sink frame, resulting in abrupt scene resets and cyclic motion patterns. Our analysis reveals that sink-collapse originates from an inherent conflict between the periodic structure of Rotary Position Embedding (RoPE) and the multi-head attention mechanisms prevalent in current generative models. To address it, we propose a lightweight, training-free approach that effectively suppresses this behavior by introducing multi-head RoPE jitter that breaks inter-head attention homogenization and mitigates long-horizon collapse. Extensive experiments show that our method successfully alleviates sink-collapse while preserving generation quality. To the best of our knowledge, this work achieves the first demonstration of real-time, streaming, and infinite-length video generation with little quality decay. As an illustration of this robustness, we generate continuous videos up to 12 hours in length, which, to our knowledge, is among the longest publicly demonstrated results in streaming video generation.",
+    "abstract_zh": "近期长视频生成研究已从双向模型转向自回归模型，但这类方法通常存在误差累积和长期连贯性丧失的问题。尽管引入注意力汇（attention sink）帧可缓解性能衰减，却常引发一种我们称为 sink-collapse 的关键失效模式：生成内容反复回退到汇帧，导致场景突然重置和循环运动模式。我们的分析表明，sink-collapse 源于旋转位置编码（RoPE）的周期性结构与当前生成模型中普遍采用的多头注意力机制之间的内在冲突。为解决该问题，我们提出一种轻量级、免训练的方法，通过引入多头 RoPE 抖动有效抑制该行为，打破头间注意力同质化并缓解长时程崩溃。大量实验表明，我们的方法在保持生成质量的同时成功缓解了 sink-collapse。据我们所知，本工作首次实现了质量几乎不衰减的实时、流式、无限长度视频生成。作为鲁棒性的例证，我们生成了长达 12 小时的连续视频；据我们所知，这是流式视频生成中公开演示的最长结果之一。",
+    "tldr_zh": "提出免训练的多头RoPE抖动方法，抑制长视频生成的sink-collapse，实现实时流式无限长度生成并演示12小时视频。",
+    "why_zh": "适合长视频生成、自回归模型与位置编码研究者阅读；可借鉴其对sink-collapse的机理分析及轻量免训练修复思路，并关注超长流式生成的评测边界。",
+    "abs_url": "https://arxiv.org/abs/2601.16914",
+    "pdf_url": "https://arxiv.org/pdf/2601.16914",
+    "github_repo": "justincui03/LoL",
+    "github_stars": 12,
+    "hf_repo": null,
+    "hf_likes": 19,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=PpAwYBvgpv",
+    "openreview_average": null,
+    "citation_count": 47,
+    "citations_per_year": 51.6,
+    "recent_citations": 47,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 47
+    },
+    "momentum": null,
+    "importance_score": 4.52,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.23,
+      "github_star": 2.22,
+      "huggingface_downloads": 1.75,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 3.53
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.02553",
+    "arxiv_id": "2606.02553",
+    "doi": "10.48550/arXiv.2606.02553",
+    "title": "LongLive-RAG: A General Retrieval-Augmented Framework for Long Video Generation",
+    "authors": [
+      "Qixin Hu",
+      "Shuai Yang",
+      "Wei Huang",
+      "Song Han",
+      "Yukang Chen"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2026-06-01",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive (AR) video diffusion enables variable-length synthesis, but long-horizon generation often suffers from accumulated errors and identity drift. For efficiency, existing methods commonly adopt sliding-window attention during generation. This creates an irreversible generation trajectory: once the active window accumulates appearance errors, subsequent generations can only condition on this degraded trajectory and drift further away. We address this limitation by formulating long video generation as a retrieval-augmented generation (RAG) problem. Rather than relying solely on the recent window, we treat previously generated latents as a dynamic, searchable history. We propose LongLive-RAG, a general retrieval framework for AR video generation. At each new block, LongLive-RAG uses a query embedding to retrieve relevant historical latents. This lightweight retrieval step adds only a small overhead relative to generation and lets the generator condition on non-local context instead of only the recent window. To make retrieval more discriminative, we introduce the Window Temporal Delta Loss that suppresses redundant local similarity and encourages embeddings to capture meaningful temporal changes. Together, these components help reduce error accumulation caused by sliding-window attention. Experiments across multiple AR backbones and generation lengths show improved long-video quality and the best average VBench-Long rank. To our knowledge, among open-ended AR long video generation methods, LongLive-RAG is the first to formulate self-generated latent history as content-addressable retrieval memory. Code is available at https://github.com/qixinhu11/LongLive-RAG.",
+    "abstract_zh": "自回归（AR）视频扩散模型支持可变长度合成，但长时程生成常因累积误差和身份漂移而质量下降。为提升效率，现有方法通常在生成过程中采用滑动窗口注意力机制，这导致生成轨迹不可逆：一旦活跃窗口累积了外观误差，后续生成只能以该退化轨迹为条件，从而进一步偏离。本文将长视频生成建模为检索增强生成（RAG）问题以解决这一局限。不同于仅依赖近期窗口，我们将先前生成的潜变量视为动态、可检索的历史。我们提出 LongLive-RAG，一种面向 AR 视频生成的通用检索框架。在每个新生成块处，LongLive-RAG 利用查询嵌入检索相关的历史潜变量。这一轻量级检索步骤相对于生成仅增加少量开销，使生成器能够以非局部上下文为条件，而非仅限于近期窗口。为增强检索的判别性，我们引入窗口时间差分损失（Window Temporal Delta Loss），抑制冗余的局部相似性并鼓励嵌入捕捉有意义的时间变化。这些组件共同有助于减轻滑动窗口注意力导致的误差累积。在多种 AR 骨干网络和不同生成长度上的实验表明，该方法提升了长视频质量，并取得了最佳的 VBench-Long 平均排名。据我们所知，在开放式 AR 长视频生成方法中，LongLive-RAG 首次将自生成的潜变量历史建模为内容可寻址的检索记忆。代码已开源。",
+    "tldr_zh": "将自回归长视频生成建模为检索增强生成问题，通过检索历史潜变量替代滑动窗口注意力，显著缓解误差累积与身份漂移。",
+    "why_zh": "适合关注自回归视频生成、长视频质量退化及检索增强机制的研究者；其将生成历史视为可检索记忆的范式及窗口时间差分损失设计，可为长序列生成中的上下文管理提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2606.02553",
+    "pdf_url": "https://arxiv.org/pdf/2606.02553",
+    "github_repo": "qixinhu11/LongLive-RAG",
+    "github_stars": 115,
+    "hf_repo": "blockqrel/LongLive-RAG",
+    "hf_likes": 18,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=7DrkJNzqyF",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 57.3,
+    "recent_citations": 32,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2026": 32
+    },
+    "momentum": null,
+    "importance_score": 4.07,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 4.11,
+      "huggingface_downloads": 1.72,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.23458",
+    "arxiv_id": "2605.23458",
+    "doi": "10.48550/arXiv.2605.23458",
+    "title": "One-Forcing: Towards Stable One-Step Autoregressive Video Generation",
+    "authors": [
+      "Jiaqi Feng",
+      "Justin Cui",
+      "Yuanhao Ban",
+      "Cho-Jui Hsieh"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "University of California, Los Angeles"
+    ],
+    "published": "2026-05-22",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent advances in autoregressive diffusion-based video generation have substantially improved the quality of real-time video synthesis. However, most existing methods still require multiple denoising steps, while reducing sampling to a single step often leads to severe quality degradation: trajectory-based consistency distillation methods often produce videos with weak dynamics, whereas DMD-based methods, such as Self-Forcing, tend to generate blurry frames. We attribute this limitation to the teacher trajectories exhibiting highly concentrated curvature near the high-noise endpoint, which poses a fundamental geometric challenge for one-step distillation under the consistency distillation framework. To address these limitations, we propose One-Forcing, a simple yet effective approach that augments the DMD objective with an auxiliary GAN loss for high-quality and efficient one-step video generation. We further find that framewise autoregression stabilizes adversarial training, enabling higher-quality generation with substantially fewer training iterations than chunkwise autoregression. Experiments on VBench show that One-Forcing achieves a total score of 83.76, establishing state-of-the-art performance among one-step causal video generation methods while remaining competitive with strong multi-step approaches.",
+    "abstract_zh": "基于自回归扩散的视频生成近期进展显著提升了实时视频合成的质量。然而，现有方法大多仍需多步去噪，而将采样缩减至单步往往导致严重的质量退化：基于轨迹的一致性蒸馏方法常生成动态较弱的视频，而基于DMD的方法（如Self-Forcing）则倾向于产生模糊帧。我们将这一局限归因于教师轨迹在高噪声端点附近呈现高度集中的曲率，这为一致性蒸馏框架下的单步蒸馏带来了根本性的几何挑战。为解决上述问题，我们提出One-Forcing，一种简洁而有效的方法，通过在DMD目标上增加辅助GAN损失来实现高质量、高效的单步视频生成。我们进一步发现，逐帧自回归能够稳定对抗训练，从而以远少于分块自回归的训练迭代次数实现更高质量的生成。在VBench上的实验表明，One-Forcing取得了83.76的总分，在单步因果视频生成方法中达到最先进性能，同时与强多步方法保持竞争力。",
+    "tldr_zh": "提出One-Forcing，在DMD目标中引入辅助GAN损失并以逐帧自回归稳定对抗训练，实现高质量一步视频生成，VBench总分达83.76。",
+    "why_zh": "适合关注视频生成加速与蒸馏方法的研究者。论文清晰剖析了单步蒸馏中曲率集中导致的几何瓶颈，并给出GAN辅助损失与逐帧自回归的实用解法，对设计高效生成管线有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2605.23458",
+    "pdf_url": "https://arxiv.org/pdf/2605.23458",
+    "github_repo": "Aurora-edu/One-Forcing",
+    "github_stars": 94,
+    "hf_repo": "JiaqiFeng/OneForcing",
+    "hf_likes": 4,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=37O3twXHM5",
+    "openreview_average": null,
+    "citation_count": 27,
+    "citations_per_year": 46.1,
+    "recent_citations": 27,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 27
+    },
+    "momentum": null,
+    "importance_score": 3.9,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.78,
+      "github_star": 3.94,
+      "huggingface_downloads": 0.94,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.58,
+      "velocity": 3.04
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.30519",
+    "arxiv_id": "2605.30519",
+    "doi": "10.48550/arXiv.2605.30519",
+    "title": "OmniMem: Scalable and Adaptive Memory Retrieval for Long Video Generation",
+    "authors": [
+      "Lin Zhao",
+      "Yushu Wu",
+      "Yifan Gong",
+      "Yanzhi Wang",
+      "Pu Zhao"
+    ],
+    "affiliations": [
+      "Northeastern University"
+    ],
+    "published": "2026-05-28",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive (AR) video generation extends videos by producing latent chunks sequentially, but scaling to long videos requires repeated access to a growing historical KV cache. Existing methods reduce this cost by truncating the KV cache or compressing it into implicit memory, but both lose explicit access to query-relevant historical details. We propose OmniMem, an explicit full-range memory retrieval framework that performs sparse KV retrieval over the historical cache. To make this practical for chunk-based AR video generation, OmniMem addresses two issues: (i) local bias in sparse KV selection and (ii) Union Explosion in memory access. Adaptive Window Exclusion removes local-window blocks from the selection candidates when sufficient long-range history is available, preserving the sparse budget for informative long-range retrieval. Query-Shared KV Selection reduces cross-query diversity, while Per-Head Scattered KV Access avoids expanding head-specific selections into a large selected KV buffer. This allows each attention head to retrieve non-contiguous KV blocks according to its own selection pattern. Experiments on long-video generation show that OmniMem improves Dynamic Degree by 52.3% and preserves strong consistency over strong baselines, while maintaining comparable memory usage.",
+    "abstract_zh": "自回归（AR）视频生成通过顺序生成潜变量块来扩展视频，但扩展到长视频需要反复访问不断增长的KV缓存。现有方法通过截断KV缓存或将其压缩为隐式记忆来降低开销，但两者都丧失了对查询相关历史细节的显式访问能力。我们提出OmniMem，一种显式全范围记忆检索框架，在历史缓存上执行稀疏KV检索。为使该框架适用于基于块的AR视频生成，OmniMem解决了两个问题：(i) 稀疏KV选择中的局部偏差；(ii) 记忆访问中的并集爆炸。自适应窗口排除在具有充足长程历史时，将局部窗口块从候选选择中移除，从而将稀疏预算保留给信息量更大的长程检索。查询共享KV选择降低了跨查询多样性，而逐头分散KV访问避免了将各头特定选择扩展为大规模选定KV缓冲区，使每个注意力头能够按照自身选择模式检索非连续的KV块。在长视频生成实验上，OmniMem将动态程度（Dynamic Degree）提升了52.3%，并在强基线上保持了强一致性，同时维持了相当的内存占用。",
+    "tldr_zh": "OmniMem通过自适应窗口排除与逐头分散KV访问实现长视频生成中的显式全范围稀疏记忆检索，动态程度提升52.3%。",
+    "why_zh": "适合关注长视频生成中KV缓存效率与检索精度的研究者；其局部偏差消除与并集爆炸缓解策略可迁移至其他自回归序列生成任务。",
+    "abs_url": "https://arxiv.org/abs/2605.30519",
+    "pdf_url": "https://arxiv.org/pdf/2605.30519",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=lJpXhbi9az",
+    "openreview_average": null,
+    "citation_count": 16,
+    "citations_per_year": 28.1,
+    "recent_citations": 16,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 16
+    },
+    "momentum": null,
+    "importance_score": 3.66,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.36,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 2.58
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.23851",
+    "arxiv_id": "2512.23851",
+    "doi": "10.48550/arXiv.2512.23851",
+    "title": "TinyHistory: Lightweight Video History Embeddings via Two-Stage Context Learning",
+    "authors": [
+      "Lvmin Zhang",
+      "Shengqu Cai",
+      "Muyang Li",
+      "Chong Zeng",
+      "Beijia Lu",
+      "Anyi Rao",
+      "Song Han",
+      "Gordon Wetzstein",
+      "Maneesh Agrawala"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Massachusetts Institute of Technology",
+      "Carnegie Mellon University",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2025-12-29",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "History context is central to autoregressive video generation, driving consistency and storytelling for both commercial models and personal use cases. For example, personal users, offline workflows, and individual-scale finetuning need to encode longer video histories under tight compute and memory budgets. We observe that content and identity consistency is an essential requirement, and that complete, uninterrupted history coverage together with content query and interpretation capabilities is broadly desired. We present TinyHistory, a lightweight history embedding learned through two-stage context learning. In the first stage, we pretrain the encoder on large-scale video data with a randomized frame query objective; in the second stage, we repurpose the pretrained encoder within an autoregressive video diffusion model to learn content-level consistency. As a result, we show that the learned lightweight embeddings achieve consistency comparable (by VLM, VBench, ELO, etc) to heavier alternatives, while reducing training overhead and extending the encodable history length within a given memory budget. We conduct ablation studies to analyze the influence and trade-offs of each component.",
+    "abstract_zh": "历史上下文是自回归视频生成的核心，驱动着商业模型和个人应用场景中的一致性与叙事连贯性。例如，个人用户、离线工作流和个体规模的微调需要在严格的计算与显存预算下编码更长的视频历史。我们观察到，内容与身份一致性是基本需求，而完整、不间断的历史覆盖以及内容查询与解读能力是广泛期望的。我们提出 TinyHistory，一种通过两阶段上下文学习获得的轻量级历史嵌入。第一阶段，我们在大规模视频数据上以随机帧查询目标预训练编码器；第二阶段，我们将预训练编码器重新用于自回归视频扩散模型中，以学习内容级一致性。结果表明，所学习的轻量级嵌入在一致性方面（通过 VLM、VBench、ELO 等指标衡量）可与更重的替代方案相媲美，同时降低了训练开销，并在给定显存预算下扩展了可编码的历史长度。我们进行了消融实验，分析各组件的影响与权衡。",
+    "tldr_zh": "提出 TinyHistory，通过两阶段上下文学习获得轻量视频历史嵌入，在降低训练开销与显存占用的同时实现与重型方案相当的一致性。",
+    "why_zh": "适合关注自回归视频生成中历史编码效率与一致性权衡的研究者；两阶段预训练-微调范式及随机帧查询目标的设计思路可迁移至其他长序列条件建模任务。",
+    "abs_url": "https://arxiv.org/abs/2512.23851",
+    "pdf_url": "https://arxiv.org/pdf/2512.23851",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 25,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 49,
+    "citations_per_year": 50.0,
+    "recent_citations": 49,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 49
+    },
+    "momentum": null,
+    "importance_score": 3.63,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.26,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.9,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.57
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.04461",
+    "arxiv_id": "2605.04461",
+    "doi": "10.48550/arXiv.2605.04461",
+    "title": "Stream-T1: Test-Time Scaling for Streaming Video Generation",
+    "authors": [
+      "Yijing Tu",
+      "Shaojin Wu",
+      "Mengqi Huang",
+      "Wenchuan Wang",
+      "Yuxin Wang",
+      "Chunxiao Liu",
+      "Zhendong Mao"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "published": "2026-05-06",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "While Test-Time Scaling (TTS) offers a promising direction to enhance video generation without the surging costs of training, current test-time video generation methods based on diffusion models suffer from exorbitant candidate exploration costs and lack temporal guidance. To address these structural bottlenecks, we propose shifting the focus to streaming video generation. We identify that its chunk-level synthesis and few denoising steps are intrinsically suited for TTS, significantly lowering computational overhead while enabling fine-grained temporal control. Driven by this insight, we introduced Stream-T1, a pioneering comprehensive TTS framework exclusively tailored for streaming video generation. Specifically, Stream-T1 is composed of three units: (1) Stream -Scaled Noise Propagation, which actively refines the initial latent noise of the generating chunk using historically proven, high-quality previous chunk noise, effectively establishes temporal dependency and utilizing the historical Gaussian prior to guide the current generation; (2) Stream -Scaled Reward Pruning, which comprehensively evaluates generated candidates to strike an optimal balance between local spatial aesthetics and global temporal coherence by integrating immediate short-term assessments with sliding-window-based long-term evaluations; (3) Stream-Scaled Memory Sinking, which dynamically routes the context evicted from KV-cache into distinct updating pathways guided by the reward feedback, ensuring that previously generated visual information effectively anchors and guides the subsequent video stream. Evaluated on both 5s and 30s comprehensive video benchmarks, Stream-T1 demonstrates profound superiority, significantly improving temporal consistency, motion smoothness, and frame-level visual quality.",
+    "abstract_zh": "测试时扩展（Test-Time Scaling, TTS）为在不大幅增加训练成本的前提下提升视频生成质量提供了一条有前景的路径，然而当前基于扩散模型的测试时视频生成方法面临候选探索成本过高且缺乏时序引导的结构性瓶颈。为解决这些问题，我们将研究重心转向流式视频生成，发现其分块合成与少步去噪的特性天然适配TTS，能显著降低计算开销并实现细粒度的时序控制。基于这一洞察，我们提出了Stream-T1——首个专为流式视频生成量身定制的综合性TTS框架。具体而言，Stream-T1由三个模块组成：（1）Stream-Scaled Noise Propagation，利用历史已验证的高质量前序分块噪声主动精炼当前生成分块的初始潜在噪声，有效建立时序依赖并利用历史高斯先验引导当前生成；（2）Stream-Scaled Reward Pruning，通过融合即时短期评估与基于滑动窗口的长期评估，全面评价生成候选，在局部空间美学与全局时序连贯性之间取得最优平衡；（3）Stream-Scaled Memory Sinking，根据奖励反馈将KV-cache中淘汰的上下文动态路由至不同的更新路径，确保先前生成的视觉信息有效锚定并引导后续视频流。在5秒和30秒综合视频基准上的评估表明，Stream-T1展现出显著优势，大幅提升了时序一致性、运动平滑度和帧级视觉质量。",
+    "tldr_zh": "提出Stream-T1，首个面向流式视频生成的测试时扩展框架，通过噪声传播、奖励剪枝与记忆下沉三模块实现低开销的时序可控视频生成。",
+    "why_zh": "适合关注视频生成推理阶段优化与流式生成架构的研究者；其分块级TTS设计思路及KV-cache上下文路由机制可为长视频时序一致性建模提供可借鉴的工程范式。",
+    "abs_url": "https://arxiv.org/abs/2605.04461",
+    "pdf_url": "https://arxiv.org/pdf/2605.04461",
+    "github_repo": "FrameX-AI/Stream-T1",
+    "github_stars": 42,
+    "hf_repo": null,
+    "hf_likes": 105,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 14.3,
+    "recent_citations": 9,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.62,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 3.25,
+      "huggingface_downloads": 2.72,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.04519",
+    "arxiv_id": "2512.04519",
+    "doi": "10.48550/arXiv.2512.04519",
+    "title": "VideoSSM: Autoregressive Long Video Generation with Hybrid State-Space Memory",
+    "authors": [
+      "Yifei Yu",
+      "Xiaoshan Wu",
+      "Xinting Hu",
+      "Tao Hu",
+      "Yangtian Sun",
+      "Xiaoyang Lyu",
+      "Bo Wang",
+      "Lin Ma",
+      "Yuewen Ma",
+      "Zhongrui Wang",
+      "Xiaojuan Qi"
+    ],
+    "affiliations": [],
+    "published": "2025-12-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive (AR) diffusion enables streaming, interactive long-video generation by producing frames causally, yet maintaining coherence over minute-scale horizons remains challenging due to accumulated errors, motion drift, and content repetition. We approach this problem from a memory perspective, treating video synthesis as a recurrent dynamical process that requires coordinated short- and long-term context. We propose VideoSSM, a Long Video Model that unifies AR diffusion with a hybrid state-space memory. The state-space model (SSM) serves as an evolving global memory of scene dynamics across the entire sequence, while a context window provides local memory for motion cues and fine details. This hybrid design preserves global consistency without frozen, repetitive patterns, supports prompt-adaptive interaction, and scales in linear time with sequence length. Experiments on short- and long-range benchmarks demonstrate state-of-the-art temporal consistency and motion stability among autoregressive video generator especially at minute-scale horizons, enabling content diversity and interactive prompt-based control, thereby establishing a scalable, memory-aware framework for long video generation.",
+    "abstract_zh": "自回归（AR）扩散通过因果地逐帧生成，实现了流式、交互式长视频生成，但在分钟级时间跨度上维持连贯性仍面临累积误差、运动漂移和内容重复等挑战。本文从记忆视角出发，将视频合成视为需要协调短期与长期上下文的循环动态过程。我们提出VideoSSM，一种将AR扩散与混合状态空间记忆统一结合的长视频模型。其中，状态空间模型（SSM）作为整个序列中场景动态的演化全局记忆，而上下文窗口则提供运动线索和细节的局部记忆。这种混合设计在保持全局一致性的同时避免了冻结、重复的模式，支持提示自适应交互，并以序列长度的线性时间复杂度进行扩展。在短程和长程基准上的实验表明，VideoSSM在自回归视频生成器中取得了最优的时间一致性和运动稳定性，尤其在分钟级时间跨度上表现突出，实现了内容多样性和交互式提示控制，从而为长视频生成建立了一个可扩展的、记忆感知的框架。",
+    "tldr_zh": "提出VideoSSM，将AR扩散与混合状态空间记忆结合，SSM作全局记忆、上下文窗口作局部记忆，实现分钟级长视频线性时间生成与最优时序一致性。",
+    "why_zh": "适合关注自回归视频生成、状态空间模型及长时序建模的研究者；其全局-局部混合记忆设计与线性复杂度方案可为流式视频生成和交互式控制提供可借鉴的架构思路。",
+    "abs_url": "https://arxiv.org/abs/2512.04519",
+    "pdf_url": "https://arxiv.org/pdf/2512.04519",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=OnzDWxidGU",
+    "openreview_average": null,
+    "citation_count": 55,
+    "citations_per_year": 52.5,
+    "recent_citations": 55,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 53
+    },
+    "momentum": null,
+    "importance_score": 3.59,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.36,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 3.67
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.09056",
+    "arxiv_id": "2606.09056",
+    "doi": "10.48550/arXiv.2606.09056",
+    "title": "MilliVid: Hierarchical Latents for Long-Range Consistency in Video Generation",
+    "authors": [
+      "Ishaan Preetam Chandratreya",
+      "David Charatan",
+      "Basile Van Hoorick",
+      "Sergey Zakharov",
+      "Vitor Guizilini",
+      "Phillip Isola",
+      "Vincent Sitzmann"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Toyota Research Institute"
+    ],
+    "published": "2026-06-08",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Video generative models have become increasingly powerful, but long-range consistency remains challenging to achieve because even a few dozen frames require impractically long transformer sequence lengths. We show that this issue can be mitigated by generating video using coarse-to-fine rollout within a multi-scale token space. Our approach is simple: first, we pre-train an autoencoder that compresses each frame into a hierarchy of tokens, with levels ranging from the typical latent resolution to only a handful of tokens per frame. The coarsest levels capture the most consequential information, such as scene layout and semantics, while finer levels add high-frequency appearance and texture. Then, we train a video diffusion model to generate these tokens using coarse-to-fine rollout. By carefully controlling the level of detail at which frames are generated and used as context during each rollout step, we are able to preserve long-range consistency in geometry and object permanence while spending less compute on the long-range consistency of less perceptually relevant details. We validate this approach using a custom dataset of long Minecraft videos, where it produces substantially more consistent rollouts compared to existing baselines.",
+    "abstract_zh": "视频生成模型已变得日益强大，但长程一致性仍然难以实现，因为即使仅数十帧也需要不切实际的长Transformer序列长度。我们表明，该问题可通过在多尺度token空间中进行由粗到细的滚动生成来缓解。我们的方法很简单：首先，预训练一个自编码器，将每一帧压缩为token层级结构，其层级从典型的latent分辨率到每帧仅少量token不等。最粗层级捕获最具决定性的信息，如场景布局和语义，而更细的层级则添加高频外观和纹理。然后，训练一个视频扩散模型，利用由粗到细的滚动生成来生成这些token。通过仔细控制每一步滚动中帧的生成和作为上下文使用的细节层级，我们能够在保持几何结构和物体持久性的长程一致性的同时，将更少的计算量用于感知相关性较低的细节的长程一致性。我们在一个定制的长Minecraft视频数据集上验证了该方法，结果表明其生成的滚动结果与现有基线相比具有显著更高的一致性。",
+    "tldr_zh": "提出MilliVid，通过多尺度token层级与由粗到细的滚动生成策略，在视频扩散模型中以更低计算成本实现长程几何与物体持久性一致性。",
+    "why_zh": "适合关注视频生成中时序一致性与计算效率平衡的研究者；其多尺度token压缩与粗到细滚动策略可为长视频生成中的上下文管理提供可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2606.09056",
+    "pdf_url": "https://arxiv.org/pdf/2606.09056",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "charatan/millivid",
+    "hf_likes": 8,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=86Z2vQcbuD",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 16.7,
+    "recent_citations": 9,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.58,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.14667",
+    "arxiv_id": "2606.14667",
+    "doi": "10.48550/arXiv.2606.14667",
+    "title": "Memento: Reconstruct to Remember for Consistent Long Video Generation",
+    "authors": [
+      "Xuan Wei",
+      "Longbin Ji",
+      "Guan Wang",
+      "Xiangrui Liu",
+      "Zhenyu Zhang",
+      "Shuohuan Wang",
+      "Yu Sun",
+      "Qingqi Hong"
+    ],
+    "affiliations": [
+      "Xiamen University",
+      "Baidu (China)"
+    ],
+    "published": "2026-06-12",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Long-form video generation requires recurring subjects to remain consistent across various shots, viewpoints, motions, and scene transitions. Existing temporal decomposition methods improve scalability by generating videos shot by shot. However, they mainly focus on optimizing plausible next-shot continuations without verifying whether the historical memory preserves identity-critical subject evidence. Consequently, as generation proceeds, recurring subjects may be diluted, overwritten, or forgotten. In this paper, we propose Memento, a subject-reconstruction-guided framework that treats subject preservation as an explicit identity grounding problem, based on the premise that a memory bank faithfully preserving a subject should support reconstructing that subject from memory alone. Specifically, Memento jointly trains autoregressive next-shot generation with memory-based subject reconstruction, recovering target appearances using historical memory and global story captions. To disentangle long-range subject evidence from short-range cues, Memento introduces a dual-query memory mechanism, where one query retrieves identity-relevant memory and the other selects short-context keyframes for coherent continuation. Additionally, a subject-aware cinematic data pipeline provides precise reconstruction supervision via consistent, pronoun-free subject descriptions. Experiments demonstrate that Memento achieves state-of-the-art performance in long-term subject consistency, cross-shot coherence, and visual quality.",
+    "abstract_zh": "长视频生成要求反复出现的主体在不同镜头、视角、运动和场景转换中保持一致。现有时间分解方法通过逐镜头生成视频来提高可扩展性。然而，它们主要关注优化合理的下一镜头延续，而没有验证历史记忆是否保留了身份关键的主体证据。因此，随着生成推进，反复出现的主体可能被稀释、覆盖或遗忘。本文提出 Memento，一种主体重建引导的框架，将主体保持视为显式的身份 grounding 问题，其前提是：忠实保留某一主体的记忆库应能仅凭记忆重建该主体。具体而言，Memento 联合训练自回归下一镜头生成与基于记忆的主体重建，利用历史记忆和全局故事描述恢复目标外观。为将长程主体证据与短程线索解耦，Memento 引入双查询记忆机制，其中一个查询检索身份相关记忆，另一个查询选择短上下文关键帧以实现连贯延续。此外，主体感知的电影化数据管线通过一致、无代词的主体描述提供精确的重建监督。实验表明，Memento 在长期主体一致性、跨镜头连贯性和视觉质量方面达到最先进性能。",
+    "tldr_zh": "提出Memento，以记忆重建主体为显式身份锚定，联合自回归生成与双查询记忆，提升长视频主体一致性。",
+    "why_zh": "适合关注长视频生成、主体一致性与记忆机制的研究者阅读。其将记忆保真度转化为可重建性监督，并给出双查询记忆与数据管线设计，可借鉴于跨镜头身份保持问题。",
+    "abs_url": "https://arxiv.org/abs/2606.14667",
+    "pdf_url": "https://arxiv.org/pdf/2606.14667",
+    "github_repo": "ernie-research/Memento",
+    "github_stars": 30,
+    "hf_repo": "ernie-research/Memento",
+    "hf_likes": 18,
+    "hf_downloads": 22,
+    "openreview_url": "https://openreview.net/forum?id=rW0pCo2qvE",
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 20.8,
+    "recent_citations": 11,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 3.56,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 2.97,
+      "huggingface_downloads": 1.83,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.03655",
+    "arxiv_id": "2601.03655",
+    "doi": "10.48550/arXiv.2601.03655",
+    "title": "VideoMemory: Toward Consistent Video Generation via Memory Integration",
+    "authors": [
+      "Jinsong Zhou",
+      "Yihua Du",
+      "Xinli Xu",
+      "Luozhou Wang",
+      "Zijie Zhuang",
+      "Yehang Zhang",
+      "Shuaibo Li",
+      "Xiaojun Hu",
+      "Bolan Su",
+      "Ying-cong Chen"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2026-01-07",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Maintaining consistent characters, props, and environments across multiple shots is a central challenge in narrative video generation. Existing models can produce high-quality short clips but often fail to preserve entity identity and appearance when scenes change or when entities reappear after long temporal gaps. We present VideoMemory, an entity-centric framework that integrates narrative planning with visual generation through a Dynamic Memory Bank. Given a structured script, a multi-agent system decomposes the narrative into shots, retrieves entity representations from memory, and synthesizes keyframes and videos conditioned on these retrieved states. The Dynamic Memory Bank stores explicit visual and semantic descriptors for characters, props, and backgrounds, and is updated after each shot to reflect story-driven changes while preserving identity. This retrieval-update mechanism enables consistent portrayal of entities across distant shots and supports coherent long-form generation. To evaluate this setting, we construct a 54-case multi-shot consistency benchmark covering character-, prop-, and background-persistent scenarios. Extensive experiments show that VideoMemory achieves strong entity-level coherence and high perceptual quality across diverse narrative sequences.",
+    "abstract_zh": "在叙事视频生成中，跨多个镜头保持角色、道具和环境的一致性是一项核心挑战。现有模型能够生成高质量的短片段，但在场景切换或实体经历较长时序间隔后重新出现时，往往难以保持实体的身份与外观。我们提出VideoMemory，一种以实体为中心的框架，通过动态记忆库（Dynamic Memory Bank）将叙事规划与视觉生成相整合。给定结构化剧本，多智能体系统将叙事分解为多个镜头，从记忆中检索实体表征，并以检索到的状态为条件合成关键帧和视频。动态记忆库存储角色、道具和背景的显式视觉与语义描述符，并在每个镜头生成后更新，以反映故事驱动的变化同时保持身份一致性。这种检索-更新机制使得实体在远距离镜头间保持一致呈现，并支持连贯的长视频生成。为评估该设定，我们构建了一个包含54个案例的多镜头一致性基准，涵盖角色、道具和背景持久性场景。大量实验表明，VideoMemory在多样化叙事序列中实现了强实体级连贯性和高感知质量。",
+    "tldr_zh": "提出VideoMemory框架，通过动态记忆库的检索-更新机制，在多镜头叙事视频生成中实现角色、道具和背景的跨镜头身份一致性。",
+    "why_zh": "适合关注长视频生成、多镜头叙事一致性及记忆增强生成架构的研究者；其动态记忆库的检索-更新范式及54例多镜头一致性基准可为相关实验设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2601.03655",
+    "pdf_url": "https://arxiv.org/pdf/2601.03655",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ahs6vAz71V",
+    "openreview_average": null,
+    "citation_count": 41,
+    "citations_per_year": 42.9,
+    "recent_citations": 41,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2026": 41
+    },
+    "momentum": null,
+    "importance_score": 3.44,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.12,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 3.41
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.14898",
+    "arxiv_id": "2607.14898",
+    "doi": "10.1109/CVPR54509.2026.00497",
+    "title": "FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers",
+    "authors": [
+      "Minguk Kang",
+      "Suha Kwak"
+    ],
+    "affiliations": [
+      "Pohang University of Science and Technology"
+    ],
+    "published": "2026-07-16",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Real-time video generation demands fast decoding as much as fast denoising, yet current latent video diffusion models rely on 3D convolutional decoders that are slow and memory-intensive at high resolutions or for long video. We introduce FlashDecoder, a fast, memory-efficient pure-Transformer video decoder that decodes latents to pixels frame by frame. At each step, the current frame attends only to a fixed-size window of past frames through a rolling KV cache. The fixed temporal window keeps decoding fast and memory bounded regardless of video length, enabling constant-latency streaming. Because frames are processed sequentially, temporal causality is enforced without explicit attention masks, enabling training at resolutions up to 1080p and matching the reconstruction quality of convolutional decoders. On the Wan2.1 and Wan2.2 latent spaces, FlashDecoder matches each convolutional decoder in reconstruction quality (e.g., 41.55dB vs. 41.49dB PSNR at 1080p) while decoding 3.6x-4.7x faster with up to 11x less memory on a single H100 GPU. With architecture-aware inference optimizations, the speedup widens to 12x.",
+    "abstract_zh": "实时视频生成对解码速度的要求与去噪速度同等重要，然而当前的潜在视频扩散模型依赖3D卷积解码器，在高分辨率或长视频场景下速度慢且显存占用高。我们提出FlashDecoder，一种快速、显存高效的纯Transformer视频解码器，逐帧将潜在表示解码为像素。在每一步中，当前帧仅通过滚动KV缓存关注过去帧的固定大小窗口。固定的时间窗口使解码速度恒定、显存占用与视频长度无关，从而实现恒定延迟的流式解码。由于帧按顺序处理，时间因果性无需显式注意力掩码即可保证，支持在高达1080p分辨率下训练，并达到与卷积解码器相当的重建质量。在Wan2.1和Wan2.2潜在空间上，FlashDecoder在重建质量上与各自的卷积解码器持平（例如1080p下PSNR为41.55dB vs. 41.49dB），同时在单张H100 GPU上解码速度快3.6至4.7倍、显存占用最多减少11倍。结合架构感知的推理优化，加速比可进一步提升至12倍。",
+    "tldr_zh": "提出纯Transformer逐帧流式视频解码器FlashDecoder，以滚动KV缓存固定窗口实现恒定延迟，匹配卷积解码器质量同时提速至12倍、显存降至1/11。",
+    "why_zh": "适合关注实时视频生成与高效解码架构的研究者；其纯Transformer替代3D卷积的设计思路、滚动KV缓存的流式推理机制及架构感知优化策略，对长视频流式生成系统有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2607.14898",
+    "pdf_url": "https://arxiv.org/pdf/2607.14898",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=F2iAjltPZV",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.42,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.01784",
+    "arxiv_id": "2510.01784",
+    "doi": "10.48550/arXiv.2510.01784",
+    "title": "Pack and Force Your Memory: Long-form and Consistent Video Generation",
+    "authors": [
+      "Xiaofei Wu",
+      "Guozhen Zhang",
+      "Zhiyong Xu",
+      "Yuan Zhou",
+      "Qinglin Lu",
+      "Xuming He"
+    ],
+    "affiliations": [],
+    "published": "2025-10-02",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Long-form video generation presents a dual challenge: models must capture long-range dependencies while preventing the error accumulation inherent in autoregressive decoding. To address these challenges, we make two contributions. First, for dynamic context modeling, we propose MemoryPack, a learnable context-retrieval mechanism that leverages both textual and image information as global guidance to jointly model short- and long-term dependencies, achieving minute-level temporal consistency. This design scales gracefully with video length, preserves computational efficiency, and maintains linear complexity. Second, to mitigate error accumulation, we introduce Direct Forcing, an efficient single-step approximating strategy that improves training-inference alignment and thereby curtails error propagation during inference. Together, MemoryPack and Direct Forcing substantially enhance the context consistency and reliability of long-form video generation, advancing the practical usability of autoregressive video models.",
+    "abstract_zh": "长视频生成面临双重挑战：模型既要捕捉长程依赖关系，又要防止自回归解码中固有的误差累积。为应对这些挑战，我们做出两项贡献。第一，针对动态上下文建模，我们提出MemoryPack，一种可学习的上下文检索机制，利用文本和图像信息作为全局引导，联合建模短期与长期依赖关系，实现分钟级时间一致性。该设计随视频长度优雅扩展，保持计算效率，并维持线性复杂度。第二，为缓解误差累积，我们引入Direct Forcing，一种高效的单步近似策略，改善训练与推理的对齐，从而抑制推理过程中的误差传播。MemoryPack与Direct Forcing协同作用，显著提升了长视频生成的上下文一致性与可靠性，推动了自回归视频模型的实际可用性。",
+    "tldr_zh": "提出MemoryPack上下文检索与Direct Forcing单步近似策略，联合解决长视频生成中长程依赖建模与自回归误差累积，实现分钟级时间一致性。",
+    "why_zh": "适合关注自回归视频生成、长程时序建模及训练-推理对齐的研究者；MemoryPack的线性复杂度设计与Direct Forcing的单步近似思路对高效长视频生成有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2510.01784",
+    "pdf_url": "https://arxiv.org/pdf/2510.01784",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 45,
+    "citations_per_year": 36.9,
+    "recent_citations": 45,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 43
+    },
+    "momentum": null,
+    "importance_score": 3.4,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.19,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 3.49
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.04515",
+    "arxiv_id": "2512.04515",
+    "doi": "10.48550/arXiv.2512.04515",
+    "title": "EgoLCD: Egocentric Video Generation with Long Context Diffusion",
+    "authors": [
+      "Liuzhou Zhang",
+      "Jiarui Ye",
+      "Yuanlei Wang",
+      "Ming Zhong",
+      "Mingju Cao",
+      "Wanke Xia",
+      "Bowen Zeng",
+      "Zeyu Zhang",
+      "Hao Tang"
+    ],
+    "affiliations": [],
+    "published": "2025-12-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generating long, coherent egocentric videos is difficult, as hand-object interactions and procedural tasks require reliable long-term memory. Existing autoregressive models suffer from content drift, where object identity and scene semantics degrade over time. To address this challenge, we introduce EgoLCD, an end-to-end framework for egocentric long-context video generation that treats long video synthesis as a problem of efficient and stable memory management. EgoLCD combines a Long-Term Sparse KV Cache for stable global context with an attention-based short-term memory, extended by LoRA for local adaptation. A Memory Regulation Loss enforces consistent memory usage, and Structured Narrative Prompting provides explicit temporal guidance. Extensive experiments on the EgoVid-5M benchmark demonstrate that EgoLCD achieves state-of-the-art performance in both perceptual quality and temporal consistency, effectively mitigating generative forgetting and representing a significant step toward building scalable world models for embodied AI. Code: https://github.com/AIGeeksGroup/EgoLCD. Website: https://aigeeksgroup.github.io/EgoLCD.",
+    "abstract_zh": "生成长且连贯的第一人称视频具有挑战性，因为手-物交互和程序性任务需要可靠的长期记忆。现有自回归模型存在内容漂移问题，即物体身份和场景语义随时间退化。为解决这一挑战，我们提出EgoLCD，一个端到端的第一人称长上下文视频生成框架，将长视频合成视为高效且稳定的记忆管理问题。EgoLCD结合长期稀疏KV Cache以维持稳定的全局上下文，以及由LoRA扩展的基于注意力的短期记忆以实现局部适配。Memory Regulation Loss强制一致的内存使用，Structured Narrative Prompting提供显式的时间引导。在EgoVid-5M基准上的大量实验表明，EgoLCD在感知质量和时间一致性方面均达到最先进性能，有效缓解了生成性遗忘，是构建面向具身智能的可扩展世界模型的重要一步。代码：https://github.com/AIGeeksGroup/EgoLCD。项目主页：https://aigeeksgroup.github.io/EgoLCD。",
+    "tldr_zh": "提出EgoLCD框架，通过长期稀疏KV Cache与LoRA扩展的短期记忆协同管理，实现第一人称长视频生成的SOTA感知质量与时间一致性。",
+    "why_zh": "适合关注第一人称视频生成、长序列记忆建模及具身智能世界模型的研究者；其稀疏KV Cache与Memory Regulation Loss的设计思路可迁移至其他长上下文生成任务。",
+    "abs_url": "https://arxiv.org/abs/2512.04515",
+    "pdf_url": "https://arxiv.org/pdf/2512.04515",
+    "github_repo": "AIGeeksGroup/EgoLCD",
+    "github_stars": 9,
+    "hf_repo": null,
+    "hf_likes": 6,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=RGjnLbBUwC",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 12.4,
+    "recent_citations": 13,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.39,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 1.99,
+      "huggingface_downloads": 1.14,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 2.41
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.03849",
+    "arxiv_id": "2605.03849",
+    "doi": "10.48550/arXiv.2605.03849",
+    "title": "Stream-R1: Reliability-Perplexity Aware Reward Distillation for Streaming Video Generation",
+    "authors": [
+      "Bin Wu",
+      "Mengqi Huang",
+      "Shaojin Wu",
+      "Weinan Jia",
+      "Yuxin Wang",
+      "Zhendong Mao",
+      "Yongdong Zhang"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "published": "2026-05-05",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Distillation-based acceleration has become foundational for making autoregressive streaming video diffusion models practical, with distribution matching distillation (DMD) as the de facto choice. Existing methods, however, train the student to match the teacher's output indiscriminately, treating every rollout, frame, and pixel as equally reliable supervision. We argue that this caps distilled quality, since it overlooks two complementary axes of variance in DMD supervision: Inter-Reliability across student rollouts whose supervision varies in reliability, and Intra-Perplexity across spatial regions and temporal frames that contribute unequally to where quality can still be improved. The objective thus conflates two questions under a uniform weight: whether to learn from each rollout, and where to concentrate optimization within it. To address this, we propose Stream-R1, a Reliability-Perplexity Aware Reward Distillation framework that adaptively reweights the distillation objective at both rollout and spatiotemporal-element levels through a single shared reward-guided mechanism. At the Inter-Reliability level, Stream-R1 rescales each rollout's loss by an exponential of a pretrained video reward score, so that rollouts with reliable supervision dominate optimization. At the Intra-Perplexity level, it back-propagates the same reward model to extract per-pixel gradient saliency, which is factored into spatial and temporal weights that concentrate optimization pressure on regions and frames where refinement yields the largest expected gain. An adaptive balancing mechanism prevents any single quality axis from dominating across visual quality, motion quality, and text alignment. Stream-R1 attains consistent improvements on all three dimensions over distillation baselines on standard streaming video generation benchmarks, without architectural modification or additional inference cost.",
+    "abstract_zh": "基于蒸馏的加速方法已成为使自回归流式视频扩散模型实用化的基础，其中分布匹配蒸馏（DMD）是事实上的首选方案。然而，现有方法训练学生模型不加区分地匹配教师输出，将每个rollout、每一帧和每个像素视为同等可靠的监督信号。我们认为这限制了蒸馏质量的上限，因为它忽略了DMD监督中两个互补的方差轴：跨学生rollout的Inter-Reliability（不同rollout的监督可靠性各异），以及跨空间区域和时间帧的Intra-Perplexity（不同区域和帧对质量提升的贡献不均等）。因此，该目标函数在统一权重下混淆了两个问题：是否应从每个rollout中学习，以及应在rollout内部何处集中优化。为此，我们提出Stream-R1，一个可靠性-困惑度感知的奖励蒸馏框架，通过单一共享的奖励引导机制，在rollout级别和时空元素级别自适应地重新加权蒸馏目标。在Inter-Reliability层面，Stream-R1通过预训练视频奖励分数的指数来重新缩放每个rollout的损失，使监督可靠的rollout主导优化。在Intra-Perplexity层面，它反向传播同一奖励模型以提取逐像素梯度显著性，并将其分解为空间权重和时间权重，将优化压力集中在精化能带来最大预期增益的区域和帧上。一个自适应平衡机制防止任何单一质量维度在视觉质量、运动质量和文本对齐之间占据主导地位。Stream-R1在标准流式视频生成基准上，在全部三个维度上均取得了一致性提升，且无需架构修改或额外推理开销。",
+    "tldr_zh": "Stream-R1通过单一奖励引导机制在rollout级和时空像素级自适应重加权DMD蒸馏目标，三维度质量均获一致提升且无额外推理开销。",
+    "why_zh": "适合关注流式视频生成加速与蒸馏优化的研究者；其将奖励信号同时用于rollout级可靠性筛选和像素级梯度显著性分解的思路，可迁移至其他蒸馏场景。",
+    "abs_url": "https://arxiv.org/abs/2605.03849",
+    "pdf_url": "https://arxiv.org/pdf/2605.03849",
+    "github_repo": "FrameX-AI/Stream-R1",
+    "github_stars": 58,
+    "hf_repo": null,
+    "hf_likes": 127,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 4.7,
+    "recent_citations": 3,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 3.35,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 3.53,
+      "huggingface_downloads": 2.83,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 1.26
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.25041",
+    "arxiv_id": "2606.25041",
+    "doi": "10.48550/arXiv.2606.25041",
+    "title": "Wan-Streamer v0.1: End-to-end Real-time Interactive Foundation Models",
+    "authors": [
+      "Lianghua Huang",
+      "Zhi-Fan Wu",
+      "Wei Wang",
+      "Yupeng Shi",
+      "Mengyang Feng",
+      "Junjie He",
+      "Chen-Wei Xie",
+      "Yu Liu",
+      "Jingren Zhou",
+      "Ang Wang",
+      "Bang Zhang",
+      "Baole Ai"
+    ],
+    "affiliations": [],
+    "published": "2026-06-23",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.SD"
+    ],
+    "abstract": "We present Wan-Streamer, a native-streaming, end-to-end interactive foundation model designed from the ground up for real-time, low-latency, full-duplex audio-visual interaction. Wan-Streamer seamlessly models language, audio, and video as both input and output within a single Transformer, where the sequence is represented as interleaved visual, audio, and text input tokens together with visual, audio, and text output tokens, coordinated by block-causal attention for incremental streaming. Unlike cascaded interactive systems that rely on separate VAD, ASR, language, TTS, audio-driven animation, or video-generation modules, Wan-Streamer does not rely on external language, speech, avatar, or video-generation modules: perception, reasoning, generation, response timing, turn management, and cross-modal synchronization are learned jointly within one unified model, reducing pipeline latency and error accumulation. To support natural audio-visual responsiveness, we redesign the entire stack around streamability, including causal encoders, causal decoders, block-causal attention, and low-latency multimodal token scheduling, enabling streaming units as short as 160 ms at 25 fps. Wan-Streamer achieves approximately 200 ms model-side response latency and approximately 550 ms total interaction latency when combined with 350 ms bidirectional network latency, supporting sub-second duplex audio-visual communication. These results position Wan-Streamer as a unified, end-to-end, multimodal interactive foundation model for low-latency streaming interaction.",
+    "abstract_zh": "我们提出 Wan-Streamer，一种原生流式、端到端的交互式基础模型，从底层设计即面向实时、低延迟、全双工音视频交互。Wan-Streamer 在单一 Transformer 中将语言、音频和视频同时作为输入与输出进行统一建模，其序列由交错的视觉、音频、文本输入 token 与视觉、音频、文本输出 token 组成，并通过块因果注意力（block-causal attention）实现增量流式生成。与依赖独立 VAD、ASR、语言模型、TTS、音频驱动动画或视频生成模块的级联式交互系统不同，Wan-Streamer 不依赖任何外部语言、语音、数字人或视频生成模块：感知、推理、生成、响应时序、轮次管理及跨模态同步均在单一统一模型中联合学习，从而降低流水线延迟与误差累积。为支持自然的音视频响应能力，我们围绕可流式性重新设计了整个技术栈，包括因果编码器、因果解码器、块因果注意力及低延迟多模态 token 调度，使流式单元短至 160 ms（25 fps）。Wan-Streamer 实现约 200 ms 的模型侧响应延迟；结合 350 ms 双向网络延迟后，总交互延迟约为 550 ms，支持亚秒级全双工音视频通信。上述结果将 Wan-Streamer 定位为面向低延迟流式交互的统一端到端多模态交互式基础模型。",
+    "tldr_zh": "Wan-Streamer 在单一 Transformer 中统一建模音视频与语言的输入输出，借助块因果注意力实现全双工流式交互，模型侧延迟约 200 ms、总交互延迟约 550 ms。",
+    "why_zh": "适合关注多模态实时交互、流式生成架构及端到端语音-视频对话系统的研究者；其块因果注意力与低延迟多模态 token 调度设计可为构建亚秒级全双工交互系统提供架构参考。",
+    "abs_url": "https://arxiv.org/abs/2606.25041",
+    "pdf_url": "https://arxiv.org/pdf/2606.25041",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 122,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 30.0,
+    "recent_citations": 15,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 15
+    },
+    "momentum": null,
+    "importance_score": 3.31,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.81,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.23413",
+    "arxiv_id": "2603.23413",
+    "doi": "10.48550/arXiv.2603.23413",
+    "title": "I3DM: Implicit 3D-aware Memory Retrieval and Injection for Consistent Video Scene Generation",
+    "authors": [
+      "Jia Li",
+      "Han Yan",
+      "Yihang Chen",
+      "Siqi Li",
+      "Xibin Song",
+      "Yifu Wang",
+      "Jianfei Cai",
+      "Tien-Tsin Wong",
+      "Pan Ji"
+    ],
+    "affiliations": [],
+    "published": "2026-03-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Despite remarkable progress in video generation, maintaining long-term scene consistency upon revisiting previously explored areas remains challenging. Existing solutions rely either on explicitly constructing 3D geometry, which suffers from error accumulation and scale ambiguity, or on naive camera Field-of-View (FoV) retrieval, which typically fails under complex occlusions. To overcome these limitations, we propose I3DM, a novel implicit 3D-aware memory mechanism for consistent video scene generation that bypasses explicit 3D reconstruction. At the core of our approach is a 3D-aware memory retrieval strategy, which leverages the intermediate features of a pre-trained Feed-Forward Novel View Synthesis (FF-NVS) model to score view relevance, enabling robust retrieval even in highly occluded scenarios. Furthermore, to fully utilize the retrieved historical frames, we introduce a 3D-aligned memory injection module. This module implicitly warps historical content to the target view and adaptively conditions the generation on reliable warping regions, leading to improved revisit consistency and accurate camera control. Extensive experiments demonstrate that our method outperforms state-of-the-art approaches, achieving superior revisit consistency, generation fidelity, and camera control precision.",
+    "abstract_zh": "尽管视频生成取得了显著进展，但在重新访问先前探索过的区域时维持长期场景一致性仍然具有挑战性。现有方案要么依赖显式构建三维几何，存在误差累积和尺度模糊问题；要么依赖朴素的相机视场（FoV）检索，在复杂遮挡条件下通常失效。为克服这些局限，我们提出I3DM，一种面向一致视频场景生成的新型隐式三维感知记忆机制，无需显式三维重建。该方法的核心是一种三维感知记忆检索策略，利用预训练的前馈新视角合成（FF-NVS）模型的中间特征来评估视角相关性，从而在高度遮挡场景下实现鲁棒检索。此外，为充分利用检索到的历史帧，我们引入了三维对齐记忆注入模块，该模块将历史内容隐式扭曲至目标视角，并自适应地基于可靠扭曲区域对生成过程进行条件约束，从而提升重访一致性并实现精确的相机控制。大量实验表明，我们的方法优于当前最先进方法，在重访一致性、生成保真度和相机控制精度方面均取得了更优表现。",
+    "tldr_zh": "提出I3DM，利用FF-NVS中间特征实现隐式三维感知记忆检索与注入，无需显式三维重建即可提升视频场景重访一致性。",
+    "why_zh": "适合关注视频生成中场景一致性与相机控制的研究者；其利用FF-NVS中间特征替代显式三维重建的思路，可为遮挡场景下的记忆检索提供新参考。",
+    "abs_url": "https://arxiv.org/abs/2603.23413",
+    "pdf_url": "https://arxiv.org/pdf/2603.23413",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Riga27527/I3DM",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=44rRdWM2uK",
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 9.4,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 2.78,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 1.9
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
+  }
+]

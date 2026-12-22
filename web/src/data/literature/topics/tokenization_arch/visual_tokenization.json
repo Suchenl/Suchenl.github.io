@@ -1,0 +1,2086 @@
+[
+  {
+    "id": "2309.15505",
+    "arxiv_id": "2309.15505",
+    "doi": "10.48550/arXiv.2309.15505",
+    "title": "Finite Scalar Quantization: VQ-VAE Made Simple",
+    "authors": [
+      "Fabian Mentzer",
+      "David Minnen",
+      "Eirikur Agustsson",
+      "Michael Tschannen"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2023-09-27",
+    "venue": "ICLR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We propose to replace vector quantization (VQ) in the latent representation of VQ-VAEs with a simple scheme termed finite scalar quantization (FSQ), where we project the VAE representation down to a few dimensions (typically less than 10). Each dimension is quantized to a small set of fixed values, leading to an (implicit) codebook given by the product of these sets. By appropriately choosing the number of dimensions and values each dimension can take, we obtain the same codebook size as in VQ. On top of such discrete representations, we can train the same models that have been trained on VQ-VAE representations. For example, autoregressive and masked transformer models for image generation, multimodal generation, and dense prediction computer vision tasks. Concretely, we employ FSQ with MaskGIT for image generation, and with UViM for depth estimation, colorization, and panoptic segmentation. Despite the much simpler design of FSQ, we obtain competitive performance in all these tasks. We emphasize that FSQ does not suffer from codebook collapse and does not need the complex machinery employed in VQ (commitment losses, codebook reseeding, code splitting, entropy penalties, etc.) to learn expressive discrete representations.",
+    "abstract_zh": "我们提出用一种称为有限标量量化（FSQ）的简单方案替代VQ-VAE潜在表示中的向量量化（VQ），该方案将VAE表示投影到少数几个维度（通常少于10个）。每个维度被量化为一小组固定值，从而由这些集合的笛卡尔积构成一个（隐式）码本。通过适当选择维度数量及每个维度可取的值的数量，可获得与VQ相同的码本大小。在此类离散表示之上，可以训练与VQ-VAE表示上训练过的相同模型，例如用于图像生成、多模态生成和密集预测计算机视觉任务的自回归及掩码Transformer模型。具体而言，我们将FSQ与MaskGIT结合用于图像生成，与UViM结合用于深度估计、上色和全景分割。尽管FSQ的设计要简单得多，我们在所有这些任务上都获得了具有竞争力的性能。我们强调，FSQ不会出现码本坍塌问题，也不需要VQ中用于学习表达性离散表示的复杂机制（承诺损失、码本重播种、码本分裂、熵惩罚等）。",
+    "tldr_zh": "提出有限标量量化（FSQ），将VQ-VAE的向量量化替换为低维标量量化，无需码本坍塌修复机制即可在图像生成与密集预测任务上取得竞争力性能。",
+    "why_zh": "适合从事离散表示学习、图像生成及密集预测任务的研究者阅读；FSQ以极简设计替代VQ的复杂训练技巧，可作为VQ-VAE的即插即用替代方案参考。",
+    "abs_url": "https://arxiv.org/abs/2309.15505",
+    "pdf_url": "https://arxiv.org/pdf/2309.15505",
+    "github_repo": "google-research/google-research",
+    "github_stars": 39865,
+    "hf_repo": "nineninesix/gepard-1.0",
+    "hf_likes": 24,
+    "hf_downloads": 184574,
+    "openreview_url": "https://openreview.net/forum?id=8ishA3LxN8",
+    "openreview_average": null,
+    "citation_count": 793,
+    "citations_per_year": 245.0,
+    "recent_citations": 720,
+    "influential_citations": 106,
+    "counts_by_year": {
+      "2024": 73,
+      "2025": 232,
+      "2026": 488
+    },
+    "momentum": 3.18,
+    "importance_score": 7.07,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.57,
+      "github_star": 9.16,
+      "huggingface_downloads": 7.08,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.0
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.11690",
+    "arxiv_id": "2510.11690",
+    "doi": "10.48550/arXiv.2510.11690",
+    "title": "Diffusion Transformers with Representation Autoencoders",
+    "authors": [
+      "Boyang Zheng",
+      "Nanye Ma",
+      "Shengbang Tong",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "New York University"
+    ],
+    "published": "2025-10-13",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Latent generative modeling, where a pretrained autoencoder maps pixels into a latent space for the diffusion process, has become the standard strategy for Diffusion Transformers (DiT); however, the autoencoder component has barely evolved. Most DiTs continue to rely on the original VAE encoder, which introduces several limitations: outdated backbones that compromise architectural simplicity, low-dimensional latent spaces that restrict information capacity, and weak representations that result from purely reconstruction-based training and ultimately limit generative quality. In this work, we explore replacing the VAE with pretrained representation encoders (e.g., DINO, SigLIP, MAE) paired with trained decoders, forming what we term Representation Autoencoders (RAEs). These models provide both high-quality reconstructions and semantically rich latent spaces, while allowing for a scalable transformer-based architecture. Since these latent spaces are typically high-dimensional, a key challenge is enabling diffusion transformers to operate effectively within them. We analyze the sources of this difficulty, propose theoretically motivated solutions, and validate them empirically. Our approach achieves faster convergence without auxiliary representation alignment losses. Using a DiT variant equipped with a lightweight, wide DDT head, we achieve strong image generation results on ImageNet: 1.51 FID at 256x256 (no guidance) and 1.13 at both 256x256 and 512x512 (with guidance). RAE offers clear advantages and should be the new default for diffusion transformer training.",
+    "abstract_zh": "潜在生成建模——即利用预训练自编码器将像素映射到潜在空间以供扩散过程使用——已成为扩散Transformer（DiT）的标准策略；然而，自编码器组件几乎没有演进。大多数DiT仍依赖原始的VAE编码器，这带来了若干局限：过时的骨干网络损害了架构简洁性、低维潜在空间限制了信息容量、以及纯重建训练导致的弱表征最终制约了生成质量。在本工作中，我们探索用预训练表征编码器（如DINO、SigLIP、MAE）搭配训练得到的解码器来替代VAE，形成我们称之为表征自编码器（Representation Autoencoders, RAEs）的模型。这些模型既能提供高质量重建，又具备语义丰富的潜在空间，同时允许采用可扩展的基于Transformer的架构。由于这些潜在空间通常是高维的，一个关键挑战在于使扩散Transformer能够在其中有效运行。我们分析了这一困难的来源，提出了有理论依据的解决方案，并通过实验加以验证。我们的方法无需辅助表征对齐损失即可实现更快的收敛。使用配备轻量级宽DDT头的DiT变体，我们在ImageNet上取得了强图像生成结果：256×256分辨率下无引导FID为1.51，有引导时256×256和512×512分辨率下FID均为1.13。RAE具有明显优势，应成为扩散Transformer训练的新默认选择。",
+    "tldr_zh": "提出以预训练表征编码器替代VAE构建表征自编码器（RAE），使DiT在高维语义潜在空间中高效训练，ImageNet FID达1.13。",
+    "why_zh": "适合关注扩散模型架构设计与潜在空间表征的研究者。论文系统分析了高维潜在空间中DiT训练困难的根源并给出理论解法，对设计下一代生成模型自编码器有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2510.11690",
+    "pdf_url": "https://arxiv.org/pdf/2510.11690",
+    "github_repo": "bytetriper/RAE",
+    "github_stars": 2119,
+    "hf_repo": "nyu-visionx/RAE-collections",
+    "hf_likes": 170,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=0u1LigJaab",
+    "openreview_average": null,
+    "citation_count": 517,
+    "citations_per_year": 434.1,
+    "recent_citations": 517,
+    "influential_citations": 88,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 498
+    },
+    "momentum": null,
+    "importance_score": 6.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.21,
+      "github_star": 6.62,
+      "huggingface_downloads": 3.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 5.7
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2203.01941",
+    "arxiv_id": "2203.01941",
+    "doi": "10.1109/CVPR52688.2022.01123",
+    "title": "Autoregressive Image Generation using Residual Quantization",
+    "authors": [
+      "Doyup Lee",
+      "Chiheon Kim",
+      "Saehoon Kim",
+      "Minsu Cho",
+      "Wook-Shin Han"
+    ],
+    "affiliations": [
+      "Pohang University of Science and Technology",
+      "Kakao Brain (South Korea)"
+    ],
+    "published": "2022-03-03",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "For autoregressive (AR) modeling of high-resolution images, vector quantization (VQ) represents an image as a sequence of discrete codes. A short sequence length is important for an AR model to reduce its computational costs to consider long-range interactions of codes. However, we postulate that previous VQ cannot shorten the code sequence and generate high-fidelity images together in terms of the rate-distortion trade-off. In this study, we propose the two-stage framework, which consists of Residual-Quantized VAE (RQ-VAE) and RQ-Transformer, to effectively generate high-resolution images. Given a fixed codebook size, RQ-VAE can precisely approximate a feature map of an image and represent the image as a stacked map of discrete codes. Then, RQ-Transformer learns to predict the quantized feature vector at the next position by predicting the next stack of codes. Thanks to the precise approximation of RQ-VAE, we can represent a 256$\\times$256 image as 8$\\times$8 resolution of the feature map, and RQ-Transformer can efficiently reduce the computational costs. Consequently, our framework outperforms the existing AR models on various benchmarks of unconditional and conditional image generation. Our approach also has a significantly faster sampling speed than previous AR models to generate high-quality images.",
+    "abstract_zh": "在高分辨率图像的自回归（AR）建模中，向量量化（VQ）将图像表示为离散编码序列。较短的序列长度对于AR模型降低计算成本以考虑编码间的长程交互至关重要。然而，我们认为以往的VQ方法在率失真权衡下无法同时缩短编码序列并生成高保真图像。本研究提出了一个两阶段框架，由残差量化VAE（RQ-VAE）和RQ-Transformer组成，以有效生成高分辨率图像。在固定码本大小的条件下，RQ-VAE能够精确近似图像的特征图，并将图像表示为离散编码的堆叠图。随后，RQ-Transformer通过预测下一组堆叠编码来学习预测下一位置的量化特征向量。得益于RQ-VAE的精确近似，我们可以将256×256图像表示为8×8分辨率的特征图，RQ-Transformer从而能有效降低计算成本。最终，我们的框架在无条件与条件图像生成的多个基准测试上优于现有AR模型，且在生成高质量图像时采样速度显著快于先前的AR模型。",
+    "tldr_zh": "提出RQ-VAE与RQ-Transformer两阶段框架，利用残差量化将256×256图像压缩至8×8编码序列，兼顾高保真与低计算成本。",
+    "why_zh": "适合关注自回归图像生成中效率与质量权衡的研究者；其残差量化压缩编码序列的思路可迁移至其他离散表示学习场景，两阶段解耦设计亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2203.01941",
+    "pdf_url": "https://arxiv.org/pdf/2203.01941",
+    "github_repo": "kakaobrain/rq-vae-transformer",
+    "github_stars": 1039,
+    "hf_repo": "nineninesix/diamond-1.0",
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1329,
+    "citations_per_year": 276.6,
+    "recent_citations": 1117,
+    "influential_citations": 148,
+    "counts_by_year": {
+      "2022": 7,
+      "2023": 60,
+      "2024": 145,
+      "2025": 377,
+      "2026": 740
+    },
+    "momentum": 5.0,
+    "importance_score": 6.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.0,
+      "github_star": 6.01,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 6.4
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.01423",
+    "arxiv_id": "2501.01423",
+    "doi": "10.1109/CVPR52734.2025.01464",
+    "title": "Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models",
+    "authors": [
+      "Jingfeng Yao",
+      "Bin Yang",
+      "Xinggang Wang"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology"
+    ],
+    "published": "2025-01-02",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Latent diffusion models with Transformer architectures excel at generating high-fidelity images. However, recent studies reveal an optimization dilemma in this two-stage design: while increasing the per-token feature dimension in visual tokenizers improves reconstruction quality, it requires substantially larger diffusion models and more training iterations to achieve comparable generation performance. Consequently, existing systems often settle for sub-optimal solutions, either producing visual artifacts due to information loss within tokenizers or failing to converge fully due to expensive computation costs. We argue that this dilemma stems from the inherent difficulty in learning unconstrained high-dimensional latent spaces. To address this, we propose aligning the latent space with pre-trained vision foundation models when training the visual tokenizers. Our proposed VA-VAE (Vision foundation model Aligned Variational AutoEncoder) significantly expands the reconstruction-generation frontier of latent diffusion models, enabling faster convergence of Diffusion Transformers (DiT) in high-dimensional latent spaces. To exploit the full potential of VA-VAE, we build an enhanced DiT baseline with improved training strategies and architecture designs, termed LightningDiT. The integrated system achieves state-of-the-art (SOTA) performance on ImageNet 256x256 generation with an FID score of 1.35 while demonstrating remarkable training efficiency by reaching an FID score of 2.11 in just 64 epochs--representing an over 21 times convergence speedup compared to the original DiT. Models and codes are available at: https://github.com/hustvl/LightningDiT.",
+    "abstract_zh": "基于Transformer架构的潜在扩散模型在生成高保真图像方面表现出色。然而，近期研究揭示了这种两阶段设计中的优化困境：虽然增大视觉分词器中每个token的特征维度可以提升重建质量，但这需要显著更大的扩散模型和更多的训练迭代才能达到相当的生成性能。因此，现有系统往往只能接受次优方案——要么因分词器中的信息损失而产生视觉伪影，要么因计算成本过高而无法完全收敛。我们认为，这一困境源于学习无约束高维潜在空间的固有难度。为解决这一问题，我们提出在训练视觉分词器时将潜在空间与预训练视觉基础模型对齐。所提出的VA-VAE（视觉基础模型对齐的变分自编码器）显著拓展了潜在扩散模型的重建-生成前沿，使Diffusion Transformer（DiT）在高维潜在空间中实现更快的收敛。为充分发挥VA-VAE的潜力，我们构建了具有改进训练策略和架构设计的增强DiT基线，称为LightningDiT。该集成系统在ImageNet 256×256生成任务上取得了FID 1.35的最先进（SOTA）性能，同时在仅64个epoch内达到FID 2.11，相比原始DiT实现了超过21倍的收敛加速。模型和代码可在以下地址获取：https://github.com/hustvl/LightningDiT。",
+    "tldr_zh": "提出VA-VAE将潜在空间与视觉基础模型对齐以缓解重建-生成优化困境，配合LightningDiT实现FID 1.35的SOTA性能及超21倍收敛加速。",
+    "why_zh": "适合关注扩散模型训练效率与潜在空间设计的读者。VA-VAE的对齐思路可迁移至其他生成模型的tokenizer设计，LightningDiT的训练策略对加速DiT收敛有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2501.01423",
+    "pdf_url": "https://arxiv.org/pdf/2501.01423",
+    "github_repo": "hustvl/LightningDiT",
+    "github_stars": 1560,
+    "hf_repo": "hustvl/vavae-imagenet256-f16d32-dinov2",
+    "hf_likes": 43,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 634,
+    "citations_per_year": 322.1,
+    "recent_citations": 633,
+    "influential_citations": 108,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 97,
+      "2026": 536
+    },
+    "momentum": 5.0,
+    "importance_score": 6.09,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.38,
+      "github_star": 6.36,
+      "huggingface_downloads": 2.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 5.88
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1711.00937",
+    "arxiv_id": "1711.00937",
+    "doi": "10.48550/arXiv.1711.00937",
+    "title": "Neural Discrete Representation Learning",
+    "authors": [
+      "Aaron van den Oord",
+      "Oriol Vinyals",
+      "Koray Kavukcuoglu"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2017-11-02",
+    "venue": "NeurIPS 2017",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Learning useful representations without supervision remains a key challenge in machine learning. In this paper, we propose a simple yet powerful generative model that learns such discrete representations. Our model, the Vector Quantised-Variational AutoEncoder (VQ-VAE), differs from VAEs in two key ways: the encoder network outputs discrete, rather than continuous, codes; and the prior is learnt rather than static. In order to learn a discrete latent representation, we incorporate ideas from vector quantisation (VQ). Using the VQ method allows the model to circumvent issues of \"posterior collapse\" -- where the latents are ignored when they are paired with a powerful autoregressive decoder -- typically observed in the VAE framework. Pairing these representations with an autoregressive prior, the model can generate high quality images, videos, and speech as well as doing high quality speaker conversion and unsupervised learning of phonemes, providing further evidence of the utility of the learnt representations.",
+    "abstract_zh": "无监督地学习有用表示仍是机器学习中的关键挑战。本文提出一种简单而强大的生成模型来学习此类离散表示。我们的模型——向量量化变分自编码器（VQ-VAE）——与VAE有两个关键区别：编码器网络输出离散编码而非连续编码；先验是学习得到的而非静态的。为了学习离散潜在表示，我们引入了向量量化（VQ）的思想。使用VQ方法使模型能够规避“后验坍塌”问题——即当潜在变量与强大的自回归解码器配对时被忽略，这一问题通常在VAE框架中观察到。将这些表示与自回归先验配对后，该模型能够生成高质量的图像、视频和语音，并能进行高质量的说话人转换和音素的无监督学习，进一步证明了所学表示的实用性。",
+    "tldr_zh": "提出VQ-VAE，以向量量化学习离散潜在表示并学习先验，缓解后验坍塌，可生成图像、视频和语音并用于说话人转换与音素无监督学习。",
+    "why_zh": "适合关注无监督表示学习、生成模型与离散潜变量的研究者阅读；可借鉴其用向量量化避免后验坍塌的思路，以及将离散表示与自回归先验结合用于多模态生成和音素发现的实验设计。",
+    "abs_url": "https://arxiv.org/abs/1711.00937",
+    "pdf_url": "https://arxiv.org/pdf/1711.00937",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "taresh18/nano-codec",
+    "hf_likes": 0,
+    "hf_downloads": 118,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8298,
+    "citations_per_year": 908.3,
+    "recent_citations": 4644,
+    "influential_citations": 1095,
+    "counts_by_year": {
+      "2012": 1,
+      "2017": 3,
+      "2018": 51,
+      "2019": 89,
+      "2020": 249,
+      "2021": 334,
+      "2022": 575,
+      "2023": 912,
+      "2024": 1439,
+      "2025": 2082,
+      "2026": 2562
+    },
+    "momentum": 5.0,
+    "importance_score": 5.99,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.52,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.79,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 7.7
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.07550",
+    "arxiv_id": "2406.07550",
+    "doi": "10.48550/arXiv.2406.07550",
+    "title": "An Image is Worth 32 Tokens for Reconstruction and Generation",
+    "authors": [
+      "Qihang Yu",
+      "Mark Weber",
+      "Xueqing Deng",
+      "Xiaohui Shen",
+      "Daniel Cremers",
+      "Liang-Chieh Chen"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "Technical University of Munich"
+    ],
+    "published": "2024-06-11",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in generative models have highlighted the crucial role of image tokenization in the efficient synthesis of high-resolution images. Tokenization, which transforms images into latent representations, reduces computational demands compared to directly processing pixels and enhances the effectiveness and efficiency of the generation process. Prior methods, such as VQGAN, typically utilize 2D latent grids with fixed downsampling factors. However, these 2D tokenizations face challenges in managing the inherent redundancies present in images, where adjacent regions frequently display similarities. To overcome this issue, we introduce Transformer-based 1-Dimensional Tokenizer (TiTok), an innovative approach that tokenizes images into 1D latent sequences. TiTok provides a more compact latent representation, yielding substantially more efficient and effective representations than conventional techniques. For example, a 256 x 256 x 3 image can be reduced to just 32 discrete tokens, a significant reduction from the 256 or 1024 tokens obtained by prior methods. Despite its compact nature, TiTok achieves competitive performance to state-of-the-art approaches. Specifically, using the same generator framework, TiTok attains 1.97 gFID, outperforming MaskGIT baseline significantly by 4.21 at ImageNet 256 x 256 benchmark. The advantages of TiTok become even more significant when it comes to higher resolution. At ImageNet 512 x 512 benchmark, TiTok not only outperforms state-of-the-art diffusion model DiT-XL/2 (gFID 2.74 vs. 3.04), but also reduces the image tokens by 64x, leading to 410x faster generation process. Our best-performing variant can significantly surpasses DiT-XL/2 (gFID 2.13 vs. 3.04) while still generating high-quality samples 74x faster.",
+    "abstract_zh": "近期生成模型的进展凸显了图像分词（tokenization）在高效合成高分辨率图像中的关键作用。分词将图像转化为潜在表示，相比直接处理像素降低了计算需求，并提升了生成过程的有效性与效率。以往方法（如VQGAN）通常采用具有固定下采样因子的二维潜在网格。然而，这些二维分词方法在管理图像中固有的冗余性方面面临挑战，因为相邻区域往往呈现相似性。为解决这一问题，我们提出了基于Transformer的一维分词器（TiTok），这是一种将图像分词为一维潜在序列的创新方法。TiTok提供了更紧凑的潜在表示，相比传统技术产生了显著更高效、更有效的表示。例如，一张256×256×3的图像可被压缩为仅32个离散token，相比以往方法获得的256或1024个token大幅减少。尽管具有紧凑性，TiTok仍达到了与最先进方法相当的性能。具体而言，在相同生成器框架下，TiTok在ImageNet 256×256基准上达到1.97 gFID，较MaskGIT基线显著提升了4.21。在更高分辨率下，TiTok的优势更加显著。在ImageNet 512×512基准上，TiTok不仅超越了最先进扩散模型DiT-XL/2（gFID 2.74 vs. 3.04），还将图像token减少了64倍，使生成过程加速410倍。我们性能最优的变体可显著超越DiT-XL/2（gFID 2.13 vs. 3.04），同时仍以74倍的速度生成高质量样本。",
+    "tldr_zh": "提出TiTok一维图像分词器，将256×256图像压缩至32个token，在ImageNet上以远超DiT-XL/2的速度达到更优gFID。",
+    "why_zh": "适合关注图像生成效率与token压缩的研究者。其将二维分词转为一维序列的思路可迁移至视频、音频等多模态压缩场景，对设计高效生成架构有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2406.07550",
+    "pdf_url": "https://arxiv.org/pdf/2406.07550",
+    "github_repo": "bytedance/1d-tokenizer",
+    "github_stars": 1181,
+    "hf_repo": "fun-research/TiTok",
+    "hf_likes": 59,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=tOXoQPRzPL",
+    "openreview_average": null,
+    "citation_count": 423,
+    "citations_per_year": 167.2,
+    "recent_citations": 402,
+    "influential_citations": 61,
+    "counts_by_year": {
+      "2024": 21,
+      "2025": 146,
+      "2026": 256
+    },
+    "momentum": 5.0,
+    "importance_score": 5.92,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.04,
+      "github_star": 6.12,
+      "huggingface_downloads": 2.39,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 5.47
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.10483",
+    "arxiv_id": "2504.10483",
+    "doi": "10.1109/ICCV51701.2025.01697",
+    "title": "REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion Transformers",
+    "authors": [
+      "Xingjian Leng",
+      "Jaskirat Singh",
+      "Yunzhong Hou",
+      "Zhenchang Xing",
+      "Saining Xie",
+      "Liang Zheng"
+    ],
+    "affiliations": [
+      "Australian National University",
+      "Commonwealth Scientific and Industrial Research Organisation",
+      "Data61",
+      "New York University"
+    ],
+    "published": "2025-04-14",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "In this paper we tackle a fundamental question: \"Can we train latent diffusion models together with the variational auto-encoder (VAE) tokenizer in an end-to-end manner?\" Traditional deep-learning wisdom dictates that end-to-end training is often preferable when possible. However, for latent diffusion transformers, it is observed that end-to-end training both VAE and diffusion-model using standard diffusion-loss is ineffective, even causing a degradation in final performance. We show that while diffusion loss is ineffective, end-to-end training can be unlocked through the representation-alignment (REPA) loss -- allowing both VAE and diffusion model to be jointly tuned during the training process. Despite its simplicity, the proposed training recipe (REPA-E) shows remarkable performance; speeding up diffusion model training by over 17x and 45x over REPA and vanilla training recipes, respectively. Interestingly, we observe that end-to-end tuning with REPA-E also improves the VAE itself; leading to improved latent space structure and downstream generation performance. In terms of final performance, our approach sets a new state-of-the-art; achieving FID of 1.12 and 1.69 with and without classifier-free guidance on ImageNet 256 x 256. Code is available at https://end2end-diffusion.github.io.",
+    "abstract_zh": "本文探讨一个基本问题：“我们能否以端到端方式联合训练潜在扩散模型与变分自编码器（VAE）分词器？”传统深度学习经验认为，只要可行，端到端训练通常更可取。然而，对于潜在扩散Transformer，观察到使用标准扩散损失对VAE和扩散模型进行端到端训练均无效，甚至导致最终性能下降。我们表明，虽然扩散损失无效，但端到端训练可以通过表征对齐（REPA）损失解锁——允许VAE和扩散模型在训练过程中联合调优。尽管该方法简单，所提出的训练配方（REPA-E）表现出显著性能：相比REPA和原始训练配方，分别将扩散模型训练加速超过17倍和45倍。有趣的是，我们观察到使用REPA-E进行端到端调优也改善了VAE本身，带来潜在空间结构的改善和下游生成性能的提升。在最终性能方面，我们的方法达到了新的最先进水平：在ImageNet 256 x 256上，使用和不使用无分类器引导时分别达到FID 1.12和1.69。代码见 https://end2end-diffusion.github.io。",
+    "tldr_zh": "提出REPA-E，用表征对齐损失实现VAE与潜在扩散Transformer端到端联合训练，较原始配方加速45倍并刷新ImageNet 256×256 FID。",
+    "why_zh": "适合关注潜在扩散模型、VAE联合训练与训练加速的研究者阅读；其核心价值在于揭示标准扩散损失难以端到端训练，而REPA损失可解锁联合调优，并同时改善VAE潜在空间与生成性能。",
+    "abs_url": "https://arxiv.org/abs/2504.10483",
+    "pdf_url": "https://arxiv.org/pdf/2504.10483",
+    "github_repo": "End2End-Diffusion/REPA-E",
+    "github_stars": 530,
+    "hf_repo": "REPA-E/e2e-flux-vae",
+    "hf_likes": 22,
+    "hf_downloads": 186,
+    "openreview_url": "https://openreview.net/forum?id=PO8qq6fbnF",
+    "openreview_average": null,
+    "citation_count": 319,
+    "citations_per_year": 188.8,
+    "recent_citations": 319,
+    "influential_citations": 45,
+    "counts_by_year": {
+      "2025": 29,
+      "2026": 290
+    },
+    "momentum": null,
+    "importance_score": 5.8,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.81,
+      "github_star": 5.43,
+      "huggingface_downloads": 3.05,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 5.26
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.20321",
+    "arxiv_id": "2502.20321",
+    "doi": "10.48550/arXiv.2502.20321",
+    "title": "UniTok: A Unified Tokenizer for Visual Generation and Understanding",
+    "authors": [
+      "Chuofan Ma",
+      "Yi Jiang",
+      "Junfeng Wu",
+      "Jihan Yang",
+      "Xin Yu",
+      "Zehuan Yuan",
+      "Bingyue Peng",
+      "Xiaojuan Qi"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "ByteDance (China)",
+      "Huazhong University of Science and Technology",
+      "Pennsylvania State University"
+    ],
+    "published": "2025-02-27",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Visual generative and understanding models typically rely on distinct tokenizers to process images, presenting a key challenge for unifying them within a single framework. Recent studies attempt to address this by connecting the training of VQVAE (for autoregressive generation) and CLIP (for understanding) to build a unified tokenizer. However, directly combining these training objectives has been observed to cause severe loss conflicts. In this paper, we show that reconstruction and semantic supervision do not inherently conflict. Instead, the underlying bottleneck stems from limited representational capacity of discrete token space. Building on these insights, we introduce UniTok, a unified tokenizer featuring a novel multi-codebook quantization mechanism that effectively scales up the vocabulary size and bottleneck dimension. In terms of final performance, UniTok sets a new record of 0.38 rFID and 78.6% zero-shot accuracy on ImageNet. Besides, UniTok can be seamlessly integrated into MLLMs to unlock native visual generation capability, without compromising the understanding performance. Additionally, we show that UniTok favors cfg-free generation, reducing gFID from 14.6 to 2.5 on ImageNet 256$\\times$256 benchmark. GitHub: https://github.com/FoundationVision/UniTok.",
+    "abstract_zh": "视觉生成与理解模型通常依赖不同的分词器（tokenizer）来处理图像，这为在单一框架中统一二者带来了关键挑战。近期研究尝试通过联合训练VQVAE（用于自回归生成）和CLIP（用于理解）来构建统一分词器，但直接组合这些训练目标已被观察到会导致严重的损失冲突。本文表明，重建监督与语义监督本质上并不冲突，其根本瓶颈在于离散token空间的表征容量有限。基于上述洞察，我们提出UniTok，一种采用新型多码本量化机制的统一分词器，有效扩展了词表大小与瓶颈维度。在最终性能方面，UniTok在ImageNet上取得了0.38 rFID和78.6%零样本准确率的新纪录。此外，UniTok可无缝集成至多模态大语言模型（MLLM）中以解锁原生视觉生成能力，且不损害理解性能。我们还表明，UniTok有利于无CFG生成，在ImageNet 256×256基准上将gFID从14.6降至2.5。",
+    "tldr_zh": "提出UniTok统一分词器，以多码本量化扩展离散token容量，在ImageNet达0.38 rFID与78.6%零样本准确率，并赋能MLLM原生视觉生成。",
+    "why_zh": "适合关注视觉生成与理解统一建模的研究者；其对损失冲突根源的分析及多码本量化设计，可为构建统一tokenizer或改进MLLM视觉模块提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2502.20321",
+    "pdf_url": "https://arxiv.org/pdf/2502.20321",
+    "github_repo": "FoundationVision/UniTok",
+    "github_stars": 541,
+    "hf_repo": "FoundationVision/unitok_tokenizer",
+    "hf_likes": 30,
+    "hf_downloads": 88,
+    "openreview_url": "https://openreview.net/forum?id=f6aOPkGE8L",
+    "openreview_average": null,
+    "citation_count": 205,
+    "citations_per_year": 112.9,
+    "recent_citations": 205,
+    "influential_citations": 41,
+    "counts_by_year": {
+      "2025": 40,
+      "2026": 165
+    },
+    "momentum": null,
+    "importance_score": 5.71,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 4.44,
+      "github_star": 5.44,
+      "huggingface_downloads": 2.62,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.67,
+      "velocity": 4.86
+    },
+    "tags": [
+      "Spotlight",
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1808.10805",
+    "arxiv_id": "1808.10805",
+    "doi": "10.18653/v1/D18-1480",
+    "title": "Spherical Latent Spaces for Stable Variational Autoencoders",
+    "authors": [
+      "Jiacheng Xu",
+      "Greg Durrett"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin"
+    ],
+    "published": "2018-08-31",
+    "venue": "EMNLP 2018",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "A hallmark of variational autoencoders (VAEs) for text processing is their combination of powerful encoder-decoder models, such as LSTMs, with simple latent distributions, typically multivariate Gaussians. These models pose a difficult optimization problem: there is an especially bad local optimum where the variational posterior always equals the prior and the model does not use the latent variable at all, a kind of \"collapse\" which is encouraged by the KL divergence term of the objective. In this work, we experiment with another choice of latent distribution, namely the von Mises-Fisher (vMF) distribution, which places mass on the surface of the unit hypersphere. With this choice of prior and posterior, the KL divergence term now only depends on the variance of the vMF distribution, giving us the ability to treat it as a fixed hyperparameter. We show that doing so not only averts the KL collapse, but consistently gives better likelihoods than Gaussians across a range of modeling conditions, including recurrent language modeling and bag-of-words document modeling. An analysis of the properties of our vMF representations shows that they learn richer and more nuanced structures in their latent representations than their Gaussian counterparts.",
+    "abstract_zh": "文本处理中变分自编码器（VAE）的一个标志是强大的编码器-解码器模型（如LSTM）与简单潜在分布（通常为多元高斯分布）的结合。这些模型带来了困难的优化问题：存在一种特别糟糕的局部最优，其中变分后验始终等于先验，模型完全不使用潜在变量；目标函数中的KL散度项会鼓励这种“坍缩”。本文实验了另一种潜在分布选择，即von Mises-Fisher（vMF）分布，该分布将质量置于单位超球面表面。采用这种先验和后验后，KL散度项仅取决于vMF分布的方差，使我们能够将其视为固定超参数。我们表明，这样做不仅避免了KL坍缩，而且在包括循环语言建模和词袋文档建模在内的一系列建模条件下，始终比高斯分布获得更好的似然。对vMF表示性质的分析表明，其潜在表示学到了比高斯对应物更丰富、更细致的结构。",
+    "tldr_zh": "采用单位超球面上的vMF分布替代高斯潜在分布，将KL项转为固定超参数，避免KL坍缩并提升文本建模似然。",
+    "why_zh": "适合关注VAE文本建模、潜在变量坍缩与表示学习的研究者阅读；可借鉴其用vMF先验/后验将KL项固定为超参数的做法，以及循环语言建模和词袋文档建模上的对比分析。",
+    "abs_url": "https://arxiv.org/abs/1808.10805",
+    "pdf_url": "https://arxiv.org/pdf/1808.10805",
+    "github_repo": "jiacheng-xu/vmf_vae_nlp",
+    "github_stars": 172,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 268,
+    "citations_per_year": 32.3,
+    "recent_citations": 71,
+    "influential_citations": 15,
+    "counts_by_year": {
+      "2018": 5,
+      "2019": 41,
+      "2020": 36,
+      "2021": 35,
+      "2022": 23,
+      "2023": 32,
+      "2024": 25,
+      "2025": 31,
+      "2026": 40
+    },
+    "momentum": 1.1,
+    "importance_score": 5.0,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.66,
+      "github_star": 4.46,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 3.9
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.13967",
+    "arxiv_id": "2502.13967",
+    "doi": "10.48550/arXiv.2502.13967",
+    "title": "FlexTok: Resampling Images into 1D Token Sequences of Flexible Length",
+    "authors": [
+      "Roman Bachmann",
+      "Jesse Allardice",
+      "David Mizrahi",
+      "Enrico Fini",
+      "Oğuzhan Fatih Kar",
+      "Elmira Amirloo",
+      "Alaaeldin El-Nouby",
+      "Amir Zamir",
+      "Afshin Dehghan"
+    ],
+    "affiliations": [
+      "Apple (United States)",
+      "École Polytechnique Fédérale de Lausanne"
+    ],
+    "published": "2025-02-19",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Image tokenization has enabled major advances in autoregressive image generation by providing compressed, discrete representations that are more efficient to process than raw pixels. While traditional approaches use 2D grid tokenization, recent methods like TiTok have shown that 1D tokenization can achieve high generation quality by eliminating grid redundancies. However, these methods typically use a fixed number of tokens and thus cannot adapt to an image's inherent complexity. We introduce FlexTok, a tokenizer that projects 2D images into variable-length, ordered 1D token sequences. For example, a 256x256 image can be resampled into anywhere from 1 to 256 discrete tokens, hierarchically and semantically compressing its information. By training a rectified flow model as the decoder and using nested dropout, FlexTok produces plausible reconstructions regardless of the chosen token sequence length. We evaluate our approach in an autoregressive generation setting using a simple GPT-style Transformer. On ImageNet, this approach achieves an FID<2 across 8 to 128 tokens, outperforming TiTok and matching state-of-the-art methods with far fewer tokens. We further extend the model to support to text-conditioned image generation and examine how FlexTok relates to traditional 2D tokenization. A key finding is that FlexTok enables next-token prediction to describe images in a coarse-to-fine \"visual vocabulary\", and that the number of tokens to generate depends on the complexity of the generation task.",
+    "abstract_zh": "图像 tokenization 通过提供比原始像素更高效处理的压缩离散表示，推动了自回归图像生成的重大进展。传统方法使用 2D 网格 tokenization，而 TiTok 等近期方法表明，通过消除网格冗余，1D tokenization 可以实现高生成质量。然而，这些方法通常使用固定数量的 token，因而无法适应图像固有复杂度。我们提出 FlexTok，一种将 2D 图像投影为可变长度、有序 1D token 序列的 tokenizer。例如，一张 256x256 图像可以被重采样为 1 到 256 个离散 token 中的任意长度，并以分层且语义化的方式压缩其信息。通过训练 rectified flow 模型作为解码器并使用 nested dropout，FlexTok 在任意所选 token 序列长度下都能产生合理的重建。我们使用简单的 GPT 风格 Transformer 在自回归生成设置中评估该方法。在 ImageNet 上，该方法在 8 到 128 个 token 范围内达到 FID<2，优于 TiTok，并以远少 token 匹配最先进方法。我们进一步扩展模型以支持文本条件图像生成，并考察 FlexTok 与传统 2D tokenization 的关系。一个关键发现是，FlexTok 使 next-token prediction 能够以由粗到细的“视觉词汇”描述图像，并且需要生成的 token 数量取决于生成任务的复杂度。",
+    "tldr_zh": "提出 FlexTok，将图像重采样为可变长度有序 1D token 序列，在 8–128 token 下实现 FID<2 并支持文本条件生成。",
+    "why_zh": "适合关注图像 tokenization 与自回归生成的研究者阅读。其可变长度 1D 序列、rectified flow 解码与 nested dropout 设计，以及由粗到细的视觉词汇分析，可为高效生成和自适应 token 预算提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2502.13967",
+    "pdf_url": "https://arxiv.org/pdf/2502.13967",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "EPFL-VILAB/flextok_vae_c8",
+    "hf_likes": 1,
+    "hf_downloads": 199,
+    "openreview_url": "https://openreview.net/forum?id=DgdOkUUBzf",
+    "openreview_average": null,
+    "citation_count": 156,
+    "citations_per_year": 84.9,
+    "recent_citations": 156,
+    "influential_citations": 24,
+    "counts_by_year": {
+      "2025": 25,
+      "2026": 131
+    },
+    "momentum": null,
+    "importance_score": 4.74,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.22,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.09,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 4.61
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.12887",
+    "arxiv_id": "2604.12887",
+    "doi": "10.48550/arXiv.2604.12887",
+    "title": "VideoFlexTok: Flexible-Length Coarse-to-Fine Video Tokenization",
+    "authors": [
+      "Andrei Atanov",
+      "Jesse Allardice",
+      "Roman Bachmann",
+      "Oğuzhan Fatih Kar",
+      "R Devon Hjelm",
+      "David Griffiths",
+      "Peter Fu",
+      "Afshin Dehghan",
+      "Amir Zamir"
+    ],
+    "affiliations": [
+      "Apple (United States)",
+      "École Polytechnique Fédérale de Lausanne"
+    ],
+    "published": "2026-04-14",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Visual tokenizers map high-dimensional raw pixels into a compressed representation for downstream modeling. Beyond compression, tokenizers dictate what information is preserved and how it is organized. A de facto standard approach to video tokenization is to represent a video as a spatiotemporal 3D grid of tokens, each capturing the corresponding local information in the original signal. This requires the downstream model that consumes the tokens, e.g., a text-to-video model, to learn to predict all low-level details \"pixel-by-pixel\" irrespective of the video's inherent complexity, leading to high learning complexity. We present VideoFlexTok, which represents videos with a variable-length sequence of tokens structured in a coarse-to-fine manner -- where the first tokens (emergently) capture abstract information, such as semantics and motion, and later tokens add fine-grained details. The generative flow decoder enables realistic video reconstructions from any token count. This representation structure allows adapting the token count according to downstream needs and encoding videos longer than the baselines with the same budget. We evaluate VideoFlexTok on class- and text-to-video generative tasks and show that it leads to more efficient training compared to 3D grid tokens, e.g., achieving comparable generation quality (gFVD and ViCLIP Score) with a 5x smaller model (1.1B vs 5.2B). Finally, we demonstrate how VideoFlexTok can enable long video generation without prohibitive computational cost by training a text-to-video model on 10-second 81-frame videos with only 672 tokens, 8x fewer than a comparable 3D grid tokenizer.",
+    "abstract_zh": "视觉 tokenizer 将高维原始像素映射为压缩表示，以供下游建模使用。除压缩之外，tokenizer 还决定保留哪些信息以及如何组织这些信息。视频 token 化的事实标准方法是将视频表示为时空三维 token 网格，每个 token 捕获原始信号中对应的局部信息。这要求消费这些 token 的下游模型（例如文本到视频模型）学习预测所有低层细节，即逐像素预测，而不考虑视频本身的固有复杂度，从而导致较高的学习复杂度。我们提出 VideoFlexTok，它以由粗到细方式组织的可变长度 token 序列表示视频——其中前序 token（涌现地）捕获语义和运动等抽象信息，后续 token 再补充细粒度细节。生成流解码器能够从任意 token 数量实现逼真的视频重建。这种表示结构允许根据下游需求调整 token 数量，并在相同预算下编码比基线更长的视频。我们在类别到视频和文本到视频生成任务上评估 VideoFlexTok，并表明相比三维网格 token，它能带来更高效的训练，例如以 5 倍更小的模型（1.1B 对 5.2B）达到可比的生成质量（gFVD 和 ViCLIP Score）。最后，我们展示 VideoFlexTok 如何通过仅在 10 秒、81 帧视频上以 672 个 token 训练文本到视频模型，实现无需过高计算成本的长视频生成，其 token 数量仅为可比三维网格 tokenizer 的 1/8。",
+    "tldr_zh": "提出可变长度由粗到细的视频 token 化方法 VideoFlexTok，以生成流解码器支持任意 token 数重建，并用更小模型实现高效视频生成。",
+    "why_zh": "适合关注视频 tokenizer、生成式视频建模与长视频生成的读者。其由粗到细的可变长度表示和任意 token 数解码机制，可为降低训练复杂度、按需分配 token 预算提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2604.12887",
+    "pdf_url": "https://arxiv.org/pdf/2604.12887",
+    "github_repo": "apple/ml-videoflextok",
+    "github_stars": 58,
+    "hf_repo": "EPFL-VILAB/videoflextok_d18_d18_k600",
+    "hf_likes": 5,
+    "hf_downloads": 386,
+    "openreview_url": "https://openreview.net/forum?id=KyVlaw4BxE",
+    "openreview_average": null,
+    "citation_count": 19,
+    "citations_per_year": 27.5,
+    "recent_citations": 19,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 19
+    },
+    "momentum": null,
+    "importance_score": 4.67,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 2.5,
+      "github_star": 3.53,
+      "huggingface_downloads": 3.48,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.6,
+      "velocity": 2.73
+    },
+    "tags": [
+      "Spotlight",
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.13687",
+    "arxiv_id": "2512.13687",
+    "doi": "10.48550/arXiv.2512.13687",
+    "title": "Towards Scalable Pre-training of Visual Tokenizers for Generation",
+    "authors": [
+      "Jingfeng Yao",
+      "Yuda Song",
+      "Yucong Zhou",
+      "Xinggang Wang"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology",
+      "MiniMax (People's Republic of China)"
+    ],
+    "published": "2025-12-15",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The quality of the latent space in visual tokenizers (e.g., VAEs) is crucial for modern generative models. However, the standard reconstruction-based training paradigm produces a latent space that is biased towards low-level information, leading to a foundation flaw: better pixel-level accuracy does not lead to higher-quality generation. This implies that pouring extensive compute into visual tokenizer pre-training translates poorly to improved performance in generation. We identify this as the ``pre-training scaling problem`` and suggest a necessary shift: to be effective for generation, a latent space must concisely represent high-level semantics. We present VTP, a unified visual tokenizer pre-training framework, pioneering the joint optimization of image-text contrastive, self-supervised, and reconstruction losses. Our large-scale study reveals two principal findings: (1) understanding is a key driver of generation, and (2) much better scaling properties, where generative performance scales effectively with compute, parameters, and data allocated to the pretraining of the visual tokenizer. After large-scale pre-training, our tokenizer delivers a competitive profile (78.2 zero-shot accuracy and 0.36 rFID on ImageNet) and 4.1 times faster convergence on generation compared to advanced distillation methods. More importantly, it scales effectively: without modifying standard DiT training specs, solely investing more FLOPS in pretraining VTP achieves 65.8\\% FID improvement in downstream generation, while conventional autoencoder stagnates very early at 1/10 FLOPS. Our pre-trained models are available at https://github.com/MiniMax-AI/VTP.",
+    "abstract_zh": "视觉分词器（如VAE）中潜空间的质量对现代生成模型至关重要。然而，标准的基于重建的训练范式会产生偏向低层信息的潜空间，从而导致一个根本性缺陷：更好的像素级精度并不能带来更高质量的生成。这意味着，将大量算力投入视觉分词器预训练，对生成性能提升的转化效果很差。我们将此识别为“预训练扩展问题”，并提出一种必要转变：要对生成有效，潜空间必须简洁地表示高层语义。我们提出VTP，一个统一的视觉分词器预训练框架，开创性地联合优化图像-文本对比损失、自监督损失和重建损失。我们的大规模研究揭示两个主要发现：（1）理解是生成的关键驱动力；（2）具有更好的扩展特性，即生成性能随分配给视觉分词器预训练的算力、参数和数据有效扩展。经过大规模预训练后，我们的分词器展现出有竞争力的表现（ImageNet上78.2零样本准确率和0.36 rFID），并且相比先进蒸馏方法，在生成上收敛速度快4.1倍。更重要的是，它能够有效扩展：在不修改标准DiT训练规格的情况下，仅向VTP预训练投入更多FLOPS，即可在下游生成中实现65.8%的FID改进，而传统自编码器在1/10 FLOPS时就很早停滞。我们的预训练模型已在https://github.com/MiniMax-AI/VTP公开。",
+    "tldr_zh": "提出VTP统一预训练框架，联合对比、自监督与重建损失，使视觉分词器生成性能随算力、参数和数据有效扩展。",
+    "why_zh": "适合关注视觉分词器、VAE与生成模型预训练扩展性的研究者阅读；文章揭示理解对生成的驱动作用，并提供联合损失设计与规模化实验证据，可借鉴其评估思路。",
+    "abs_url": "https://arxiv.org/abs/2512.13687",
+    "pdf_url": "https://arxiv.org/pdf/2512.13687",
+    "github_repo": "MiniMax-AI/VTP",
+    "github_stars": 509,
+    "hf_repo": "MiniMaxAI/VTP-Large-f16d64",
+    "hf_likes": 105,
+    "hf_downloads": 3493,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 38,
+    "citations_per_year": 37.3,
+    "recent_citations": 38,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 37
+    },
+    "momentum": null,
+    "importance_score": 4.61,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.05,
+      "github_star": 5.39,
+      "huggingface_downloads": 4.76,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.56,
+      "velocity": 3.34
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.24335",
+    "arxiv_id": "2509.24335",
+    "doi": "10.48550/arXiv.2509.24335",
+    "title": "Hyperspherical Latents Improve Continuous-Token Autoregressive Generation",
+    "authors": [
+      "Guolin Ke",
+      "Hui Xue"
+    ],
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "published": "2025-09-29",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Autoregressive (AR) models are promising for image generation, yet continuous-token AR variants often trail latent diffusion and masked-generation models. The core issue is heterogeneous variance in VAE latents, which is amplified during AR decoding, especially under classifier-free guidance (CFG), and can cause variance collapse. We propose SphereAR to address this issue. Its core design is to constrain all AR inputs and outputs -- including after CFG -- to lie on a fixed-radius hypersphere (constant $\\ell_2$ norm), leveraging hyperspherical VAEs. Our theoretical analysis shows that hyperspherical constraint removes the scale component (the primary cause of variance collapse), thereby stabilizing AR decoding. Empirically, on ImageNet generation, SphereAR-H (943M) sets a new state of the art for AR models, achieving FID 1.34. Even at smaller scales, SphereAR-L (479M) reaches FID 1.54 and SphereAR-B (208M) reaches 1.92, matching or surpassing much larger baselines such as MAR-H (943M, 1.55) and VAR-d30 (2B, 1.92). To our knowledge, this is the first time a pure next-token AR image generator with raster order surpasses diffusion and masked-generation models at comparable parameter scales.",
+    "abstract_zh": "自回归（AR）模型在图像生成领域具有前景，但连续token的AR变体通常落后于潜在扩散模型和掩码生成模型。核心问题在于VAE潜在表示中的异质方差，该方差在AR解码过程中被放大，尤其在无分类器引导（CFG）条件下，可能导致方差坍缩。我们提出SphereAR来解决这一问题。其核心设计是利用超球面VAE，将所有AR输入和输出（包括CFG之后）约束在固定半径的超球面上（恒定ℓ2范数）。我们的理论分析表明，超球面约束消除了尺度分量（方差坍缩的主要原因），从而稳定了AR解码。在ImageNet生成实验中，SphereAR-H（943M）为AR模型创造了新的最先进结果，达到FID 1.34。即使在较小规模下，SphereAR-L（479M）达到FID 1.54，SphereAR-B（208M）达到1.92，匹配或超越了参数量大得多的基线模型，如MAR-H（943M，1.55）和VAR-d30（2B，1.92）。据我们所知，这是首次纯next-token、光栅顺序的AR图像生成器在可比参数规模下超越扩散模型和掩码生成模型。",
+    "tldr_zh": "提出SphereAR，以超球面VAE将AR输入输出约束于恒定ℓ2范数消除方差坍缩，ImageNet上达FID 1.34，首次使纯AR生成器超越同规模扩散与掩码生成模型。",
+    "why_zh": "适合关注连续token自回归图像生成及VAE潜在表示方差问题的研究者；其超球面约束消除尺度分量的理论分析与CFG下稳定解码的实践方案具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2509.24335",
+    "pdf_url": "https://arxiv.org/pdf/2509.24335",
+    "github_repo": "guolinke/SphereAR",
+    "github_stars": 115,
+    "hf_repo": "guolinke/SphereAR",
+    "hf_likes": 9,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=H13wHRiL3i",
+    "openreview_average": null,
+    "citation_count": 21,
+    "citations_per_year": 17.1,
+    "recent_citations": 21,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 20
+    },
+    "momentum": null,
+    "importance_score": 4.5,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.58,
+      "github_star": 4.11,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 2.82
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.15030",
+    "arxiv_id": "2602.15030",
+    "doi": "10.48550/arXiv.2602.15030",
+    "title": "Image Generation with a Sphere Encoder",
+    "authors": [
+      "Kaiyu Yue",
+      "Menglin Jia",
+      "Ji Hou",
+      "Tom Goldstein"
+    ],
+    "affiliations": [],
+    "published": "2026-02-16",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce the Sphere Encoder, an efficient generative framework capable of producing images in a single forward pass and competing with many-step diffusion models using fewer than five steps. Our approach works by learning an encoder that maps natural images uniformly onto a spherical latent space, and a decoder that maps random latent vectors back to the image space. Trained solely through image reconstruction losses, the model generates an image by simply decoding a random point on the sphere. Our architecture naturally supports conditional generation, and looping the encoder/decoder a few times can further enhance image quality. Across several datasets, the sphere encoder approach yields performance competitive with state of the art diffusions, but with a small fraction of the inference cost. Project page is available at https://sphere-encoder.github.io .",
+    "abstract_zh": "我们提出 Sphere Encoder，一种高效的生成框架，能够在单次前向传播中生成图像，并以少于五步的推理与多步扩散模型相竞争。该方法通过学习一个将自然图像均匀映射到球面潜在空间的编码器，以及一个将随机潜在向量映射回图像空间的解码器来实现。模型仅通过图像重建损失进行训练，生成图像时只需解码球面上的一个随机点。该架构天然支持条件生成，且将编码器/解码器循环数次可进一步提升图像质量。在多个数据集上，Sphere Encoder 方法取得了与最先进扩散模型相当的性能，但推理成本仅为其一小部分。项目页面见 https://sphere-encoder.github.io。",
+    "tldr_zh": "提出Sphere Encoder，通过球面均匀映射的编码-解码架构，以单次前向传播或少于五步推理实现与多步扩散模型相当的图像生成质量。",
+    "why_zh": "适合关注高效生成模型与扩散模型替代方案的研究者；其球面均匀映射与纯重建损失训练范式为低步数生成提供了简洁思路，可借鉴其架构设计与推理加速策略。",
+    "abs_url": "https://arxiv.org/abs/2602.15030",
+    "pdf_url": "https://arxiv.org/pdf/2602.15030",
+    "github_repo": "facebookresearch/sphere-encoder",
+    "github_stars": 55,
+    "hf_repo": "kaiyuyue/sphere-encoder-fid-artifacts",
+    "hf_likes": 21,
+    "hf_downloads": 143,
+    "openreview_url": "https://openreview.net/forum?id=EVOUKJOEFW",
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 17.7,
+    "recent_citations": 15,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 4.43,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 3.48,
+      "huggingface_downloads": 2.9,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.07915",
+    "arxiv_id": "2605.07915",
+    "doi": "10.48550/arXiv.2605.07915",
+    "title": "What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion",
+    "authors": [
+      "Zhengrong Yue",
+      "Taihang Hu",
+      "Mengting Chen",
+      "Haiyu Zhang",
+      "Zihao Pan",
+      "Tao Liu",
+      "Zikang Wang",
+      "Jinsong Lan",
+      "Xiaoyong Zhu",
+      "Bo Zheng",
+      "Yali Wang"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Alibaba Group (China)",
+      "Beihang University",
+      "Sun Yat-sen University"
+    ],
+    "published": "2026-05-08",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Tokenizers are a crucial component of latent diffusion models, as they define the latent space in which diffusion models operate. However, existing tokenizers are primarily designed to improve reconstruction fidelity or inherit pretrained representations, leaving unclear what kind of latent space is truly friendly for generative modeling. In this paper, we study this question from the perspective of latent manifold organization. By constructing controlled tokenizer variants, we identify three key properties of a diffusion-friendly latent manifold: coherent spatial structure, local manifold continuity, and global manifold semantics. We find that these properties are more consistent with downstream generation quality than reconstruction fidelity. Motivated by this finding, we propose the Prior-Aligned AutoEncoder (PAE), which explicitly shapes the latent manifold instead of leaving diffusion-friendly manifold to emerge indirectly from reconstruction or inheritance. Specifically, PAE leverages refined priors derived from VFMs and perturbation-based regularization to turn spatial structure, local continuity, and global semantics into explicit training objectives. On ImageNet 256x256, PAE improves both training efficiency and generation quality over existing tokenizers, reaching performance comparable to RAE with up to 13x faster convergence under the same training setup and achieving a new state-of-the-art gFID of 1.03. These results highlight the importance of organizing the latent manifold for latent diffusion models.",
+    "abstract_zh": "分词器（Tokenizer）是潜在扩散模型的关键组件，它定义了扩散模型所运行的潜在空间。然而，现有分词器主要旨在提升重建保真度或继承预训练表征，对于何种潜在空间真正有利于生成建模仍缺乏清晰认识。本文从潜在流形组织的角度研究这一问题。通过构建受控的分词器变体，我们识别出扩散友好型潜在流形的三个关键属性：连贯的空间结构、局部流形连续性和全局流形语义。我们发现，这些属性与下游生成质量的一致性优于重建保真度。基于这一发现，我们提出了先验对齐自编码器（Prior-Aligned AutoEncoder, PAE），它显式地塑造潜在流形，而非让扩散友好的流形从重建或继承中间接涌现。具体而言，PAE利用从视觉基础模型（VFM）中提炼的先验以及基于扰动的正则化，将空间结构、局部连续性和全局语义转化为显式训练目标。在ImageNet 256×256上，PAE在训练效率和生成质量上均优于现有分词器，在相同训练设置下达到与RAE相当的性能，收敛速度最高快13倍，并取得了1.03的新SOTA gFID。这些结果凸显了为潜在扩散模型组织潜在流形的重要性。",
+    "tldr_zh": "提出先验对齐自编码器（PAE），通过显式塑造潜在流形的空间结构、局部连续性与全局语义，实现比现有分词器快13倍收敛并达到gFID 1.03的新SOTA。",
+    "why_zh": "适合关注潜在扩散模型分词器设计与潜在空间表征的研究者。论文从流形组织角度系统分析生成友好性，其显式正则化策略与VFM先验利用思路可迁移至其他生成模型的潜在空间设计。",
+    "abs_url": "https://arxiv.org/abs/2605.07915",
+    "pdf_url": "https://arxiv.org/pdf/2605.07915",
+    "github_repo": "ZhengrongYue/PAE",
+    "github_stars": 88,
+    "hf_repo": null,
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=44Ctpt6ZWD",
+    "openreview_average": null,
+    "citation_count": 20,
+    "citations_per_year": 32.0,
+    "recent_citations": 20,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 20
+    },
+    "momentum": null,
+    "importance_score": 4.43,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.54,
+      "github_star": 3.88,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 2.77
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2305.08842",
+    "arxiv_id": "2305.08842",
+    "doi": "10.48550/arXiv.2305.08842",
+    "title": "Straightening Out the Straight-Through Estimator: Overcoming Optimization Challenges in Vector Quantized Networks",
+    "authors": [
+      "Minyoung Huh",
+      "Brian Cheung",
+      "Pulkit Agrawal",
+      "Phillip Isola"
+    ],
+    "affiliations": [
+      "MIT Computer Science and Artificial Intelligence Laboratory",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2023-05-15",
+    "venue": "ICML 2023",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "This work examines the challenges of training neural networks using vector quantization using straight-through estimation. We find that a primary cause of training instability is the discrepancy between the model embedding and the code-vector distribution. We identify the factors that contribute to this issue, including the codebook gradient sparsity and the asymmetric nature of the commitment loss, which leads to misaligned code-vector assignments. We propose to address this issue via affine re-parameterization of the code vectors. Additionally, we introduce an alternating optimization to reduce the gradient error introduced by the straight-through estimation. Moreover, we propose an improvement to the commitment loss to ensure better alignment between the codebook representation and the model embedding. These optimization methods improve the mathematical approximation of the straight-through estimation and, ultimately, the model performance. We demonstrate the effectiveness of our methods on several common model architectures, such as AlexNet, ResNet, and ViT, across various tasks, including image classification and generative modeling.",
+    "abstract_zh": "本文研究了使用直通估计（straight-through estimation）训练向量量化神经网络所面临的挑战。我们发现，训练不稳定的一个主要原因是模型嵌入与码向量分布之间的差异。我们识别了导致该问题的因素，包括码本梯度稀疏性以及承诺损失（commitment loss）的非对称性，后者会导致码向量分配错位。我们提出通过对码向量进行仿射重参数化来解决这一问题。此外，我们引入交替优化策略以降低直通估计引入的梯度误差。同时，我们提出对承诺损失的改进，以确保码本表示与模型嵌入之间更好的对齐。这些优化方法改善了直通估计的数学近似精度，并最终提升了模型性能。我们在多种常见模型架构（如AlexNet、ResNet和ViT）上，针对图像分类和生成建模等多种任务验证了所提方法的有效性。",
+    "tldr_zh": "针对向量量化网络中直通估计的训练不稳定问题，提出仿射重参数化、交替优化及改进承诺损失三种方法以改善码本对齐与模型性能。",
+    "why_zh": "适合关注向量量化网络训练稳定性与量化误差优化的研究者；所提仿射重参数化与交替优化策略可迁移至其他离散化训练场景，对理解直通估计的梯度偏差机制亦有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2305.08842",
+    "pdf_url": "https://arxiv.org/pdf/2305.08842",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=LJn8O3FcTN",
+    "openreview_average": null,
+    "citation_count": 153,
+    "citations_per_year": 42.4,
+    "recent_citations": 126,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2024": 27,
+      "2025": 55,
+      "2026": 71
+    },
+    "momentum": 2.04,
+    "importance_score": 4.39,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 4.42
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.18324",
+    "arxiv_id": "2605.18324",
+    "doi": "10.48550/arXiv.2605.18324",
+    "title": "Improved Baselines with Representation Autoencoders",
+    "authors": [
+      "Jaskirat Singh",
+      "Boyang Zheng",
+      "Zongze Wu",
+      "Richard Zhang",
+      "Eli Shechtman",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "Australian National University",
+      "Adobe Systems (United States)",
+      "New York University"
+    ],
+    "published": "2026-05-18",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Representation Autoencoders (RAE) replace traditional VAE with pretrained vision encoders. In this paper, we systematically investigate several design choices and find three insights which simplify and improve RAE. First, we study a generalized formulation where the representation is defined as sum of the last k encoder layers rather than solely the final layer. This simple change greatly improves reconstruction without encoder finetuning or specialized data (e.g., text, faces). Second, we study the prevalent assumption that RAE (using pretrained representation as encoder) replaces representation alignment (REPA), which distills the same representation to intermediate layers instead. Through large-scale empirical analysis, we uncover a surprising finding: RAE and REPA exhibit complementary working mechanisms, allowing the same representation to be used as both encoder and target for intermediate diffusion layers. Finally, the original RAE struggles with classifier-free guidance (CFG) and requires training a second, weaker diffusion model for AutoGuidance (AG). We show that REPA itself can be viewed as x-prediction in RAE latent space. By simply re-parameterizing the output of the DiT model, it can provide guidance for \"free\". Overall, RAEv2 leads to more than 10x faster convergence over the original RAE, achieving a state-of-the-art gFID of 1.06 in just 80 epochs on ImageNet-256. On FDr6, RAEv2 achieves a state-of-the-art 2.17 at just 80 epochs compared to the previous best 3.26 (800 epochs) without any post-training. This motivates EPFID@k (epochs to reach unguided gFID < k) as a measure of training efficiency. RAEv2 attains an EPFID@2 of 35 epochs, versus 177 for the original RAE. We also validate our approach across diverse settings for text-to-image generation and navigation world models, showing consistent improvements. The code is available at https://raev2.github.io.",
+    "abstract_zh": "表征自编码器（Representation Autoencoders, RAE）用预训练视觉编码器替代传统 VAE。本文系统研究了若干设计选择，并发现三点可简化并改进 RAE 的洞见。首先，我们研究一种广义表述：将表征定义为编码器最后 k 层之和，而非仅使用最后一层。这一简单改动无需微调编码器或使用专门数据（如文本、人脸）即可大幅改善重建。其次，我们研究一种普遍假设：RAE（使用预训练表征作为编码器）替代了表征对齐（REPA），后者则将同一表征蒸馏到中间层。通过大规模实证分析，我们发现一个令人惊讶的结果：RAE 与 REPA 表现出互补的工作机制，使同一表征既可作编码器，也可作为中间扩散层的目标。最后，原始 RAE 难以处理无分类器引导（CFG），并需要训练第二个较弱的扩散模型以实现 AutoGuidance（AG）。我们表明，REPA 本身可视为 RAE 潜空间中的 x 预测。通过简单地对 DiT 模型输出进行重参数化，即可“免费”提供引导。总体而言，RAEv2 相比原始 RAE 实现超过 10 倍的更快收敛，在 ImageNet-256 上仅用 80 轮即达到最先进的 gFID 1.06。在 FDr6 上，RAEv2 仅用 80 轮即达到最先进的 2.17，而此前最佳为 3.26（800 轮），且无需任何后训练。这促使我们将 EPFID@k（达到无引导 gFID < k 所需轮数）作为训练效率的度量。RAEv2 的 EPFID@2 为 35 轮，而原始 RAE 为 177 轮。我们还在文本到图像生成和导航世界模型的多种设置中验证了该方法，显示出持续改进。代码见 https://raev2.github.io。",
+    "tldr_zh": "系统研究RAE设计，提出最后k层求和表征、RAE与REPA互补及重参数化免费引导，使RAEv2收敛快10倍并在ImageNet-256达gFID 1.06。",
+    "why_zh": "适合关注扩散模型、表征自编码器与训练效率的研究者阅读；可借鉴其层和表征、REPA互补机制及免额外模型引导的重参数化思路，并关注EPFID@k效率指标。",
+    "abs_url": "https://arxiv.org/abs/2605.18324",
+    "pdf_url": "https://arxiv.org/pdf/2605.18324",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
+    "hf_likes": 0,
+    "hf_downloads": 9,
+    "openreview_url": "https://openreview.net/forum?id=nikMBZQUOk",
+    "openreview_average": null,
+    "citation_count": 89,
+    "citations_per_year": 149.1,
+    "recent_citations": 89,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2026": 89
+    },
+    "momentum": null,
+    "importance_score": 4.36,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.75,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 4.1
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.12267",
+    "arxiv_id": "2603.12267",
+    "doi": "10.1109/CVPR54509.2026.02169",
+    "title": "EVATok: Adaptive Length Video Tokenization for Efficient Visual Autoregressive Generation",
+    "authors": [
+      "Tianwei Xiong",
+      "Jun Hao Liew",
+      "Zilong Huang",
+      "Zhijie Lin",
+      "Jiashi Feng",
+      "Xihui Liu"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "ByteDance (China)"
+    ],
+    "published": "2026-03-12",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive (AR) video generative models rely on video tokenizers that compress pixels into discrete token sequences. The length of these token sequences is crucial for balancing reconstruction quality against downstream generation computational cost. Traditional video tokenizers apply a uniform token assignment across temporal blocks of different videos, often wasting tokens on simple, static, or repetitive segments while underserving dynamic or complex ones. To address this inefficiency, we introduce $\\textbf{EVATok}$, a framework to produce $\\textbf{E}$fficient $\\textbf{V}$ideo $\\textbf{A}$daptive $\\textbf{Tok}$enizers. Our framework estimates optimal token assignments for each video to achieve the best quality-cost trade-off, develops lightweight routers for fast prediction of these optimal assignments, and trains adaptive tokenizers that encode videos based on the assignments predicted by routers. We demonstrate that EVATok delivers substantial improvements in efficiency and overall quality for video reconstruction and downstream AR generation. Enhanced by our advanced training recipe that integrates video semantic encoders, EVATok achieves superior reconstruction and state-of-the-art class-to-video generation on UCF-101, with at least 24.4% savings in average token usage compared to the prior state-of-the-art LARP and our fixed-length baseline.",
+    "abstract_zh": "自回归（AR）视频生成模型依赖视频分词器将像素压缩为离散token序列。token序列的长度对于平衡重建质量与下游生成计算成本至关重要。传统视频分词器对不同视频的时间块施加统一的token分配，往往在简单、静态或重复片段上浪费token，而在动态或复杂片段上分配不足。为解决这一低效问题，我们提出EVATok，一个生成高效视频自适应分词器（Efficient Video Adaptive Tokenizers）的框架。该框架为每个视频估计最优token分配以实现最佳质量-成本权衡，开发轻量级路由器以快速预测这些最优分配，并训练基于路由器预测分配进行视频编码的自适应分词器。我们证明EVATok在视频重建和下游AR生成的效率与整体质量上均取得显著提升。通过集成视频语义编码器的先进训练策略进一步增强，EVATok在UCF-101上实现了优越的重建效果和最先进的类别到视频生成，相比先前最先进方法LARP及固定长度基线，平均token使用量至少节省24.4%。",
+    "tldr_zh": "提出EVATok框架，利用轻量级路由器为每个视频自适应分配token长度，在UCF-101上实现SOTA视频生成且token用量节省至少24.4%。",
+    "why_zh": "适合关注视频生成效率与token压缩的研究者；其自适应token分配机制和轻量路由器设计可为其他模态的变长token化方案提供直接借鉴。",
+    "abs_url": "https://arxiv.org/abs/2603.12267",
+    "pdf_url": "https://arxiv.org/pdf/2603.12267",
+    "github_repo": "HKU-MMLab/EVATok",
+    "github_stars": 67,
+    "hf_repo": "YuuTennYi/EVATok",
+    "hf_likes": 13,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=tJN1GogTmR",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 16.7,
+    "recent_citations": 13,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 4.28,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 3.65,
+      "huggingface_downloads": 1.54,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 2.41
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.09755",
+    "arxiv_id": "2501.09755",
+    "doi": "10.48550/arXiv.2501.09755",
+    "title": "Learnings from Scaling Visual Tokenizers for Reconstruction and Generation",
+    "authors": [
+      "Philippe Hansen-Estruch",
+      "David Yan",
+      "Ching-Yao Chung",
+      "Orr Zohar",
+      "Jialiang Wang",
+      "Tingbo Hou",
+      "Tao Xu",
+      "Sriram Vishwanath",
+      "Peter Vajda",
+      "Xinlei Chen"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "The University of Texas at Austin",
+      "Stanford University"
+    ],
+    "published": "2025-01-16",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Visual tokenization via auto-encoding empowers state-of-the-art image and video generative models by compressing pixels into a latent space. Although scaling Transformer-based generators has been central to recent advances, the tokenizer component itself is rarely scaled, leaving open questions about how auto-encoder design choices influence both its objective of reconstruction and downstream generative performance. Our work aims to conduct an exploration of scaling in auto-encoders to fill in this blank. To facilitate this exploration, we replace the typical convolutional backbone with an enhanced Vision Transformer architecture for Tokenization (ViTok). We train ViTok on large-scale image and video datasets far exceeding ImageNet-1K, removing data constraints on tokenizer scaling. We first study how scaling the auto-encoder bottleneck affects both reconstruction and generation -- and find that while it is highly correlated with reconstruction, its relationship with generation is more complex. We next explored the effect of separately scaling the auto-encoders' encoder and decoder on reconstruction and generation performance. Crucially, we find that scaling the encoder yields minimal gains for either reconstruction or generation, while scaling the decoder boosts reconstruction but the benefits for generation are mixed. Building on our exploration, we design ViTok as a lightweight auto-encoder that achieves competitive performance with state-of-the-art auto-encoders on ImageNet-1K and COCO reconstruction tasks (256p and 512p) while outperforming existing auto-encoders on 16-frame 128p video reconstruction for UCF-101, all with 2-5x fewer FLOPs. When integrated with Diffusion Transformers, ViTok demonstrates competitive performance on image generation for ImageNet-1K and sets new state-of-the-art benchmarks for class-conditional video generation on UCF-101.",
+    "abstract_zh": "视觉分词（Visual Tokenization）通过自编码将像素压缩至潜在空间，为最先进的图像和视频生成模型提供支撑。尽管基于Transformer的生成器的规模化一直是近期进展的核心，但分词器组件本身很少被规模化，这留下了关于自编码器设计选择如何同时影响其重建目标与下游生成性能的问题。我们的工作旨在对自编码器的规模化进行探索，以填补这一空白。为便于此探索，我们将典型的卷积骨干网络替换为增强型视觉Transformer分词架构（ViTok）。我们在远超ImageNet-1K规模的大规模图像和视频数据集上训练ViTok，消除了数据对分词器规模化的约束。我们首先研究自编码器瓶颈层的规模化如何影响重建与生成——发现瓶颈层与重建高度相关，但与生成的关系更为复杂。随后我们探索了分别扩展自编码器的编码器和解码器对重建与生成性能的影响。关键发现是：扩展编码器对重建或生成均带来极小的增益，而扩展解码器能提升重建性能，但对生成的收益则喜忧参半。基于上述探索，我们将ViTok设计为一种轻量级自编码器，在ImageNet-1K和COCO重建任务（256p和512p）上达到与最先进自编码器相当的性能，同时在UCF-101的16帧128p视频重建上超越现有自编码器，且FLOPs减少2-5倍。与Diffusion Transformers集成后，ViTok在ImageNet-1K图像生成上展现出有竞争力的性能，并在UCF-101类条件视频生成上刷新了最先进基准。",
+    "tldr_zh": "提出ViTok，以增强型ViT替代卷积骨干实现视觉分词，系统探索自编码器各组件规模化对重建与生成的影响，以2-5倍更少FLOPs达到SOTA性能。",
+    "why_zh": "适合关注视觉生成模型中分词器设计与规模化策略的研究者；其关于编码器、解码器与瓶颈层扩展的实证结论可为自编码器架构设计提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2501.09755",
+    "pdf_url": "https://arxiv.org/pdf/2501.09755",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 32,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=MumOAOs9HY",
+    "openreview_average": null,
+    "citation_count": 54,
+    "citations_per_year": 28.0,
+    "recent_citations": 53,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 11,
+      "2026": 42
+    },
+    "momentum": 5.0,
+    "importance_score": 4.26,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.04,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 3.64
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.22283",
+    "arxiv_id": "2603.22283",
+    "doi": "10.48550/arXiv.2603.22283",
+    "title": "End-to-End Training for Unified Tokenization and Latent Denoising",
+    "authors": [
+      "Shivam Duggal",
+      "Xingjian Bai",
+      "Zongze Wu",
+      "Richard Zhang",
+      "Eli Shechtman",
+      "Antonio Torralba",
+      "Phillip Isola",
+      "William T. Freeman"
+    ],
+    "affiliations": [],
+    "published": "2026-03-23",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Latent diffusion models (LDMs) enable high-fidelity synthesis by operating in learned latent spaces. However, training state-of-the-art LDMs requires complex staging: a tokenizer must be trained first, before the diffusion model can be trained in the frozen latent space. We propose UNITE - an autoencoder architecture for unified tokenization and latent diffusion. UNITE consists of a Generative Encoder that serves as both image tokenizer and latent generator via weight sharing. Our key insight is that tokenization and generation can be viewed as the same latent inference problem under different conditioning regimes: tokenization infers latents from fully observed images, whereas generation infers them from noise together with text or class conditioning. Motivated by this, we introduce a single-stage training procedure that jointly optimizes both tasks via two forward passes through the same Generative Encoder. The shared parameters enable gradients to jointly shape the latent space, encouraging a \"common latent language\". Across image and molecule modalities, UNITE achieves near state of the art performance without adversarial losses or pretrained encoders (e.g., DINO), reaching FID 2.12 and 1.73 for Base and Large models on ImageNet 256 x 256. We further analyze the Generative Encoder through the lenses of representation alignment and compression. These results show that single stage joint training of tokenization & generation from scratch is feasible.",
+    "abstract_zh": "潜扩散模型（LDMs）通过在学到的潜在空间中进行操作，实现高保真合成。然而，训练最先进的LDMs需要复杂的分阶段流程：必须先训练tokenizer，之后才能在冻结的潜在空间中训练扩散模型。我们提出UNITE——一种用于统一tokenization与潜扩散的自编码器架构。UNITE包含一个生成式编码器（Generative Encoder），通过权重共享同时充当图像tokenizer和潜在生成器。我们的关键洞察是：tokenization与生成可以被视为不同条件机制下的同一潜在推断问题：tokenization从完全观测的图像中推断潜在变量，而生成则从噪声出发并结合文本或类别条件推断潜在变量。受此启发，我们引入一种单阶段训练流程，通过同一生成式编码器的两次前向传播联合优化这两项任务。共享参数使梯度能够共同塑造潜在空间，促进形成一种“共同潜在语言”。在图像和分子模态上，UNITE无需对抗损失或预训练编码器（如DINO）即可达到接近最先进的性能，在ImageNet 256 x 256上，Base和Large模型的FID分别达到2.12和1.73。我们进一步从表征对齐和压缩的角度分析生成式编码器。这些结果表明，从零开始对tokenization与生成进行单阶段联合训练是可行的。",
+    "tldr_zh": "提出UNITE，以共享权重的生成式编码器统一tokenization与潜扩散，实现单阶段联合训练，并在图像和分子模态取得接近SOTA性能。",
+    "why_zh": "适合关注潜扩散模型、tokenizer与生成模型联合训练的研究者阅读；其共享编码器与单阶段训练思路可借鉴，且对表征对齐和压缩的分析有助于理解统一潜在空间的设计。",
+    "abs_url": "https://arxiv.org/abs/2603.22283",
+    "pdf_url": "https://arxiv.org/pdf/2603.22283",
+    "github_repo": "ShivamDuggal4/UNITE-tokenization-generation",
+    "github_stars": 124,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=28rLEQtSjg",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 16.0,
+    "recent_citations": 12,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 4.17,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 4.18,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.56,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.08368",
+    "arxiv_id": "2410.08368",
+    "doi": "10.48550/arXiv.2410.08368",
+    "title": "ElasticTok: Adaptive Tokenization for Image and Video",
+    "authors": [
+      "Wilson Yan",
+      "Volodymyr Mnih",
+      "Aleksandra Faust",
+      "Matei Zaharia",
+      "Pieter Abbeel",
+      "Hao Liu"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "Google DeepMind (United Kingdom)",
+      "Carnegie Mellon University"
+    ],
+    "published": "2024-10-10",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Efficient video tokenization remains a key bottleneck in learning general purpose vision models that are capable of processing long video sequences. Prevailing approaches are restricted to encoding videos to a fixed number of tokens, where too few tokens will result in overly lossy encodings, and too many tokens will result in prohibitively long sequence lengths. In this work, we introduce ElasticTok, a method that conditions on prior frames to adaptively encode a frame into a variable number of tokens. To enable this in a computationally scalable way, we propose a masking technique that drops a random number of tokens at the end of each frames's token encoding. During inference, ElasticTok can dynamically allocate tokens when needed -- more complex data can leverage more tokens, while simpler data only needs a few tokens. Our empirical evaluations on images and video demonstrate the effectiveness of our approach in efficient token usage, paving the way for future development of more powerful multimodal models, world models, and agents.",
+    "abstract_zh": "高效的视频token化仍是训练能够处理长视频序列的通用视觉模型的关键瓶颈。现有方法将视频编码为固定数量的token，token过少会导致编码过度有损，token过多则导致序列长度不可接受。本文提出ElasticTok，一种以前序帧为条件、将当前帧自适应编码为可变数量token的方法。为实现计算上的可扩展性，我们提出一种掩码技术，在每帧token编码的末尾随机丢弃一定数量的token。在推理阶段，ElasticTok可根据需要动态分配token——复杂数据可使用更多token，而简单数据仅需少量token。在图像和视频上的实验评估验证了该方法在高效token使用方面的有效性，为未来更强大的多模态模型、世界模型和智能体的发展奠定了基础。",
+    "tldr_zh": "提出ElasticTok，以前序帧为条件并随机掩码末尾token，实现图像/视频帧的自适应可变长度编码，在保持重建质量的同时高效利用token。",
+    "why_zh": "适合关注视频理解、多模态生成及世界模型中token效率问题的研究者；其自适应token分配与随机掩码训练策略可借鉴于长序列建模及计算资源受限场景。",
+    "abs_url": "https://arxiv.org/abs/2410.08368",
+    "pdf_url": "https://arxiv.org/pdf/2410.08368",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=tFV5GrWOGm",
+    "openreview_average": null,
+    "citation_count": 71,
+    "citations_per_year": 32.3,
+    "recent_citations": 71,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 20,
+      "2026": 51
+    },
+    "momentum": null,
+    "importance_score": 4.16,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 3.9
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.17909",
+    "arxiv_id": "2512.17909",
+    "doi": "10.48550/arXiv.2512.17909",
+    "title": "Both Semantics and Reconstruction Matter: Making Representation Encoders Ready for Text-to-Image Generation and Editing",
+    "authors": [
+      "Shilong Zhang",
+      "He Zhang",
+      "Zhifei Zhang",
+      "Chongjian Ge",
+      "Shuchen Xue",
+      "Shaoteng Liu",
+      "Mengwei Ren",
+      "Soo Ye Kim",
+      "Yuqian Zhou",
+      "Qing Liu",
+      "Daniil Pakhomov",
+      "Kai Zhang"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Adobe Systems (United States)",
+      "University of Chinese Academy of Sciences"
+    ],
+    "published": "2025-12-19",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Modern Latent Diffusion Models (LDMs) typically operate in low-level Variational Autoencoder (VAE) latent spaces that are primarily optimized for pixel-level reconstruction. To unify vision generation and understanding, a burgeoning trend is to adopt high-dimensional features from representation encoders as generative latents. However, we empirically identify two fundamental obstacles in this paradigm: (1) the discriminative feature space lacks compact regularization, making diffusion models prone to off-manifold latents that lead to inaccurate object structures; and (2) the encoder's inherently weak pixel-level reconstruction hinders the generator from learning accurate fine-grained geometry and texture. In this paper, we propose a systematic framework to adapt understanding-oriented encoder features for generative tasks. We introduce a semantic-pixel reconstruction objective to regularize the latent space, enabling the compression of both semantic information and fine-grained details into a highly compact representation (96 channels with 16x16 spatial downsampling). This design ensures that the latent space remains semantically rich and achieves state-of-the-art image reconstruction, while remaining compact enough for accurate generation. Leveraging this representation, we design a unified Text-to-Image (T2I) and image editing model. Benchmarking against various feature spaces, we demonstrate that our approach achieves state-of-the-art reconstruction, faster convergence, and substantial performance gains in both T2I and editing tasks, validating that representation encoders can be effectively adapted into robust generative components.",
+    "abstract_zh": "现代潜在扩散模型（LDM）通常在低层变分自编码器（VAE）的潜在空间中运行，该空间主要针对像素级重建进行优化。为统一视觉生成与理解，一种新兴趋势是采用表征编码器的高维特征作为生成潜在表示。然而，我们通过实验发现该范式存在两个根本性障碍：（1）判别性特征空间缺乏紧凑的正则化，使扩散模型容易产生偏离流形的潜在表示，导致物体结构不准确；（2）编码器固有的弱像素级重建能力阻碍了生成器学习精确的细粒度几何与纹理。本文提出一个系统性框架，将面向理解的编码器特征适配于生成任务。我们引入语义-像素重建目标来正则化潜在空间，使语义信息与细粒度细节同时被压缩为高度紧凑的表示（96通道、16×16空间下采样）。该设计确保潜在空间在保持语义丰富性的同时实现最先进的图像重建质量，且足够紧凑以支持精确生成。基于该表示，我们设计了统一的文本到图像（T2I）与图像编辑模型。与多种特征空间的基准对比表明，我们的方法在重建质量上达到最先进水平，收敛速度更快，并在T2I和编辑任务中取得显著性能提升，验证了表征编码器可被有效适配为稳健的生成组件。",
+    "tldr_zh": "提出语义-像素重建目标将表征编码器特征适配为紧凑生成潜在空间（96通道/16×16下采样），实现统一T2I与图像编辑的SOTA性能。",
+    "why_zh": "适合关注扩散模型潜在空间设计与表征编码器生成适配的研究者；其语义-像素联合正则化思路及紧凑潜在表示设计对统一生成与理解任务具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2512.17909",
+    "pdf_url": "https://arxiv.org/pdf/2512.17909",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "lopho/Nanosaur-250M",
+    "hf_likes": 37,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=UmlXZ4t44h",
+    "openreview_average": null,
+    "citation_count": 37,
+    "citations_per_year": 36.7,
+    "recent_citations": 37,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 37
+    },
+    "momentum": null,
+    "importance_score": 4.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.03,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.12,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.32
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.11056",
+    "arxiv_id": "2503.11056",
+    "doi": "10.1109/ICCV51701.2025.01810",
+    "title": "Flow to the Mode: Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization",
+    "authors": [
+      "Kyle Sargent",
+      "Kyle Hsu",
+      "Justin Johnson",
+      "Li Fei-Fei",
+      "Jiajun Wu"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "University of Michigan"
+    ],
+    "published": "2025-03-14",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Since the advent of popular visual generation frameworks like VQGAN and latent diffusion models, state-of-the-art image generation systems have generally been two-stage systems that first tokenize or compress visual data into a lower-dimensional latent space before learning a generative model. Tokenizer training typically follows a standard recipe in which images are compressed and reconstructed subject to a combination of MSE, perceptual, and adversarial losses. Diffusion autoencoders have been proposed in prior work as a way to learn end-to-end perceptually-oriented image compression, but have not yet shown state-of-the-art performance on the competitive task of ImageNet-1K reconstruction. We propose FlowMo, a transformer-based diffusion autoencoder that achieves a new state-of-the-art for image tokenization at multiple compression rates without using convolutions, adversarial losses, spatially-aligned two-dimensional latent codes, or distilling from other tokenizers. Our key insight is that FlowMo training should be broken into a mode-matching pre-training stage and a mode-seeking post-training stage. In addition, we conduct extensive analyses and explore the training of generative models atop the FlowMo tokenizer. Our code and models will be available at http://kylesargent.github.io/flowmo .",
+    "abstract_zh": "自VQGAN和潜在扩散模型等主流视觉生成框架出现以来，最先进的图像生成系统通常采用两阶段架构：先将视觉数据分词或压缩至低维潜在空间，再学习生成模型。分词器的训练通常遵循标准流程，即在MSE损失、感知损失和对抗损失的组合约束下对图像进行压缩与重建。已有工作提出扩散自编码器以实现端到端的感知导向图像压缩，但尚未在ImageNet-1K重建这一竞争性任务上达到最先进水平。我们提出FlowMo，一种基于Transformer的扩散自编码器，在多种压缩率下实现了图像分词的新最先进性能，且无需使用卷积、对抗损失、空间对齐的二维潜在编码，也无需从其他分词器进行蒸馏。我们的核心洞察在于：FlowMo的训练应分为模式匹配（mode-matching）预训练阶段和模式寻求（mode-seeking）后训练阶段。此外，我们进行了广泛的分析，并探索了在FlowMo分词器之上训练生成模型。代码和模型将在 http://kylesargent.github.io/flowmo 公开。",
+    "tldr_zh": "提出FlowMo扩散自编码器，以模式匹配预训练加模式寻求后训练两阶段策略，在多种压缩率下实现图像分词新SOTA，无需卷积、对抗损失或蒸馏。",
+    "why_zh": "适合关注图像分词器设计与扩散模型压缩的研究者。其两阶段训练范式（mode-matching到mode-seeking）为扩散自编码器突破重建性能瓶颈提供了新思路，且完全摒弃卷积与对抗损失，对纯Transformer架构的视觉压缩有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2503.11056",
+    "pdf_url": "https://arxiv.org/pdf/2503.11056",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 49,
+    "citations_per_year": 27.6,
+    "recent_citations": 49,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 14,
+      "2026": 35
+    },
+    "momentum": null,
+    "importance_score": 4.02,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.26,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.57
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.14697",
+    "arxiv_id": "2512.14697",
+    "doi": "10.1109/CVPR54509.2026.01206",
+    "title": "Spherical Leech Quantization for Visual Tokenization and Generation",
+    "authors": [
+      "Yue Zhao",
+      "Hanwen Jiang",
+      "Zhenlin Xu",
+      "Chutong Yang",
+      "Ehsan Adeli",
+      "Philipp Krähenbühl"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Mistral AI (France)",
+      "Stanford University"
+    ],
+    "published": "2025-12-16",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "abstract": "Non-parametric quantization has received much attention due to its efficiency on parameters and scalability to a large codebook. In this paper, we present a unified formulation of different non-parametric quantization methods through the lens of lattice coding. The geometry of lattice codes explains the necessity of auxiliary loss terms when training auto-encoders with certain existing lookup-free quantization variants such as BSQ. As a step forward, we explore a few possible candidates, including random lattices, generalized Fibonacci lattices, and densest sphere packing lattices. Among all, we find the Leech lattice-based quantization method, which is dubbed as Spherical Leech Quantization ($Λ_{24}$-SQ), leads to both a simplified training recipe and an improved reconstruction-compression tradeoff thanks to its high symmetry and even distribution on the hypersphere. In image tokenization and compression tasks, this quantization approach achieves better reconstruction quality across all metrics than BSQ, the best prior art, while consuming slightly fewer bits. The improvement also extends to state-of-the-art auto-regressive image generation frameworks.",
+    "abstract_zh": "非参数量化因其参数效率和向大规模码本的可扩展性而受到广泛关注。本文从格编码的视角，提出了不同非参数量化方法的统一形式化表述。格码的几何结构解释了在使用某些现有免查表量化变体（如BSQ）训练自编码器时，辅助损失项存在的必要性。作为进一步探索，我们考察了若干候选方案，包括随机格、广义Fibonacci格以及最密球堆积格。其中，基于Leech格的量化方法（称为球面Leech量化，Λ₂₄-SQ）凭借其在超球面上的高对称性和均匀分布特性，既简化了训练流程，又改善了重建-压缩的权衡。在图像tokenization与压缩任务中，该量化方法在所有指标上均取得了优于此前最优方法BSQ的重建质量，同时消耗略少的比特数。该改进同样延伸至当前最先进的自回归图像生成框架。",
+    "tldr_zh": "本文提出基于Leech格的球面量化方法Λ₂₄-SQ，利用其高对称性与均匀分布特性，在图像tokenization和自回归生成中均优于BSQ。",
+    "why_zh": "适合关注视觉tokenization、非参数量化及自回归图像生成的研究者；其格编码统一视角与Leech格设计思路可为码本设计与训练简化提供新参考。",
+    "abs_url": "https://arxiv.org/abs/2512.14697",
+    "pdf_url": "https://arxiv.org/pdf/2512.14697",
+    "github_repo": "zhaoyue-zephyrus/InfinityCC",
+    "github_stars": 15,
+    "hf_repo": "zhaoyue-zephyrus/InfinityCC_L24SQ",
+    "hf_likes": 8,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=MJeyMzPLCF",
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 10.8,
+    "recent_citations": 11,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.01,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 2.4,
+      "huggingface_downloads": 1.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.16975",
+    "arxiv_id": "2512.16975",
+    "doi": "10.48550/arXiv.2512.16975",
+    "title": "InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression",
+    "authors": [
+      "Haotian Ye",
+      "Qiyuan He",
+      "Jiaqi Han",
+      "Puheng Li",
+      "Jiaojiao Fan",
+      "Zekun Hao",
+      "Fitsum Reda",
+      "Yogesh Balaji",
+      "Huayu Chen",
+      "Sheng Liu",
+      "Angela Yao",
+      "James Zou"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "Stanford University",
+      "National University of Singapore"
+    ],
+    "published": "2025-12-18",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Accurate and efficient discrete video tokenization is essential for long video sequences processing. Yet, the inherent complexity and variable information density of videos present a significant bottleneck for current tokenizers, which rigidly compress all content at a fixed rate, leading to redundancy or information loss. Drawing inspiration from Shannon's information theory, this paper introduces InfoTok, a principled framework for adaptive video tokenization. We rigorously prove that existing data-agnostic training methods are suboptimal in representation length, and present a novel evidence lower bound (ELBO)-based algorithm that approaches theoretical optimality. Leveraging this framework, we develop a transformer-based adaptive compressor that enables adaptive tokenization. Empirical results demonstrate state-of-the-art compression performance, saving 20% tokens without influence on performance, and achieving 2.3x compression rates while still outperforming prior heuristic adaptive approaches. By allocating tokens according to informational richness, InfoTok enables a more compressed yet accurate tokenization for video representation, offering valuable insights for future research.",
+    "abstract_zh": "准确且高效的离散视频分词对于长视频序列处理至关重要。然而，视频固有的复杂性和可变的信息密度对现有分词器构成了显著瓶颈——它们以固定速率刚性压缩所有内容，导致冗余或信息损失。受香农信息论启发，本文提出InfoTok，一种用于自适应视频分词的原则性框架。我们严格证明了现有的数据无关训练方法在表示长度上是最优性不足的，并提出了一种基于证据下界（ELBO）的新算法，逼近理论最优。基于该框架，我们开发了一种基于Transformer的自适应压缩器，实现自适应分词。实验结果表明，该方法达到了最先进的压缩性能，在不影响性能的前提下节省20%的token，并在实现2.3倍压缩率的同时仍优于先前的启发式自适应方法。通过根据信息丰富程度分配token，InfoTok实现了更为紧凑且准确的视频表示分词，为未来研究提供了有价值的见解。",
+    "tldr_zh": "提出InfoTok，基于信息论与ELBO的自适应视频分词框架，在节省20% token的同时保持性能，实现2.3倍压缩率。",
+    "why_zh": "适合关注视频表示压缩与离散token化效率的研究者；其信息论视角下的ELBO推导及自适应token分配策略可为多模态大模型的token预算优化提供理论参考。",
+    "abs_url": "https://arxiv.org/abs/2512.16975",
+    "pdf_url": "https://arxiv.org/pdf/2512.16975",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "qyoo/infotok-flex",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=JEYWpFGzvn",
+    "openreview_average": null,
+    "citation_count": 17,
+    "citations_per_year": 16.8,
+    "recent_citations": 17,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 16
+    },
+    "momentum": null,
+    "importance_score": 3.88,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 2.41,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.72,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Oral",
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.13556",
+    "arxiv_id": "2608.13556",
+    "doi": "10.48550/arXiv.2608.13556",
+    "title": "V-RAE: Rethinking Video Latent Spaces for Generation",
+    "authors": [
+      "Minghui Guo",
+      "Shengqiong Wu",
+      "Hao Fei"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "University of Oxford"
+    ],
+    "published": "2026-08-13",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Latent video generation relies on autoencoders to define a compact space in which generative models operate. Although video autoencoder architectures have evolved substantially, their latent spaces are still optimized primarily for pixel-level reconstruction and provide limited high-level semantic organization. A reconstruction-optimal latent space, however, need not be well suited to generative modeling. We propose V-RAE, a video representation autoencoder that builds compact generative latents on top of frozen vision foundation model representations. A lightweight temporal pooling module removes temporal redundancy while preserving semantic structure, and a video decoder reconstructs continuous motion from the compressed features. We evaluate V-RAE with four representative frozen encoders on video reconstruction, semantic probing, and class-conditional generation. V-RAE achieves 2.13 rFVD on K600, outperforming all evaluated large-scale pretrained video VAEs. Its latents retain substantially more semantic information than conventional video tokenizer latents. Under matched generation settings, our best variant achieves gFVD scores of 117.86 and 19.16 on UCF101 and K600, respectively, while converging up to 6x faster}. We further show that reconstruction quality alone is insufficient to characterize generative utility and introduce tFVD, a temporal-coherence diagnostic that correlates more reliably with downstream generation quality. Beyond video generation, V-RAE also improves future video prediction on Cityscapes over the Wan 2.2 VAE latent space under matched prediction settings. Taken together, the experiments show that frozen semantic representations can support video reconstruction, generation, and predictive modeling. The project page: https://v-rae.github.io/.",
+    "abstract_zh": "潜在视频生成依赖自编码器来定义生成模型运作的紧凑空间。尽管视频自编码器架构已有显著演进，其潜在空间仍主要以像素级重建为优化目标，缺乏高层语义组织。然而，重建最优的潜在空间未必适合生成建模。我们提出V-RAE，一种视频表征自编码器，在冻结的视觉基础模型表征之上构建紧凑的生成潜在空间。一个轻量级时间池化模块在去除时间冗余的同时保留语义结构，视频解码器则从压缩特征中重建连续运动。我们在视频重建、语义探测和类条件生成三项任务上，使用四种代表性冻结编码器对V-RAE进行评估。V-RAE在K600上达到2.13 rFVD，优于所有评估的大规模预训练视频VAE。其潜在空间比传统视频分词器潜在空间保留了显著更多的语义信息。在匹配的生成设置下，最佳变体在UCF101和K600上分别取得117.86和19.16的gFVD分数，同时收敛速度最高提升6倍。我们进一步表明，仅凭重建质量不足以刻画生成效用，并提出tFVD——一种与下游生成质量相关性更可靠的时间连贯性诊断指标。除视频生成外，V-RAE在匹配的预测设置下，于Cityscapes上的未来视频预测也优于Wan 2.2 VAE潜在空间。综合实验表明，冻结的语义表征能够支撑视频重建、生成与预测建模。项目主页：https://v-rae.github.io/。",
+    "tldr_zh": "V-RAE在冻结视觉基础模型表征上构建紧凑生成潜在空间，通过轻量时间池化去除冗余，K600上rFVD达2.13且收敛提速6倍。",
+    "why_zh": "适合关注视频生成潜在空间设计与VAE架构的研究者。论文揭示了重建质量与生成效用的脱节，提出的tFVD诊断指标及冻结表征加时间池化范式可迁移至视频预测等任务。",
+    "abs_url": "https://arxiv.org/abs/2608.13556",
+    "pdf_url": "https://arxiv.org/pdf/2608.13556",
+    "github_repo": "V-RAE/V-RAE",
+    "github_stars": 142,
+    "hf_repo": "Guomh0707/V-RAE-Models",
+    "hf_likes": 28,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=MWISUplWMj",
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 30.0,
+    "recent_citations": 15,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2026": 15
+    },
+    "momentum": null,
+    "importance_score": 3.86,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 4.29,
+      "huggingface_downloads": 1.97,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.08257",
+    "arxiv_id": "2506.08257",
+    "doi": "10.48550/arXiv.2506.08257",
+    "title": "Highly Compressed Tokenizer Can Generate Without Training",
+    "authors": [
+      "L. Lao Beyer",
+      "T. Li",
+      "X. Chen",
+      "S. Karaman",
+      "K. He"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "MIT Computer Science and Artificial Intelligence Laboratory"
+    ],
+    "published": "2025-06-09",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Commonly used image tokenizers produce a 2D grid of spatially arranged tokens. In contrast, so-called 1D image tokenizers represent images as highly compressed one-dimensional sequences of as few as 32 discrete tokens. We find that the high degree of compression achieved by a 1D tokenizer with vector quantization enables image editing and generative capabilities through heuristic manipulation of tokens, demonstrating that even very crude manipulations -- such as copying and replacing tokens between latent representations of images -- enable fine-grained image editing by transferring appearance and semantic attributes. Motivated by the expressivity of the 1D tokenizer's latent space, we construct an image generation pipeline leveraging gradient-based test-time optimization of tokens with plug-and-play loss functions such as reconstruction or CLIP similarity. Our approach is demonstrated for inpainting and text-guided image editing use cases, and can generate diverse and realistic samples without requiring training of any generative model.",
+    "abstract_zh": "常用的图像分词器生成空间排列的二维token网格。相比之下，所谓的一维图像分词器将图像表示为高度压缩的一维离散序列，token数量可少至32个。我们发现，采用向量量化的1D分词器所实现的高压缩率，使得通过对token进行启发式操作即可实现图像编辑与生成能力——即使是非常粗糙的操作（如在图像潜表征之间复制和替换token），也能通过迁移外观和语义属性实现细粒度图像编辑。受1D分词器潜空间表达能力的启发，我们构建了一个图像生成流程，利用基于梯度的测试时token优化，结合即插即用的损失函数（如重建损失或CLIP相似度）。该方法在图像修复和文本引导的图像编辑场景中得到了验证，且无需训练任何生成模型即可生成多样且逼真的样本。",
+    "tldr_zh": "发现高度压缩的1D图像分词器（仅32个token）通过测试时梯度优化token即可实现图像生成与编辑，无需训练任何生成模型。",
+    "why_zh": "适合关注图像分词器潜空间结构与生成机制的研究者；其无需训练生成模型、仅靠测试时优化离散token即可完成编辑与生成的思路，对探索高度压缩表征的生成潜力具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2506.08257",
+    "pdf_url": "https://arxiv.org/pdf/2506.08257",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=rcjgzbYvhF",
+    "openreview_average": null,
+    "citation_count": 25,
+    "citations_per_year": 16.3,
+    "recent_citations": 25,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 25
+    },
+    "momentum": null,
+    "importance_score": 3.8,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 2.97
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.13565",
+    "arxiv_id": "2605.13565",
+    "doi": "10.48550/arXiv.2605.13565",
+    "title": "Qwen-Image-VAE-2.0 Technical Report",
+    "authors": [
+      "Zekai Zhang",
+      "Deqing Li",
+      "Kuan Cao",
+      "Yujia Wu",
+      "Chenfei Wu",
+      "Yu Wu",
+      "Liang Peng",
+      "Hao Meng",
+      "Jiahao Li",
+      "Jie Zhang",
+      "Kaiyuan Gao",
+      "Kun Yan"
+    ],
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "published": "2026-05-13",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Qwen-Image-VAE-2.0, a suite of high-compression Variational Autoencoders (VAEs) that achieve significant advances in both reconstruction fidelity and diffusability. To address the reconstruction bottlenecks of high compression, we adopt an improved architecture featuring Global Skip Connections (GSC) and expanded latent channels. Moreover, we scale training to billions of images and incorporate a synthetic rendering engine to improve performance in text-rich scenarios. To tackle the convergence challenges of high-dimensional latent space, we implement an enhanced semantic alignment strategy to make the latent space highly amenable to diffusion modeling. To optimize computational efficiency, we leverage an asymmetric and attention-free encoder-decoder backbone to minimize encoding overhead. We present a comprehensive evaluation of Qwen-Image-VAE-2.0 on public reconstruction benchmarks. To evaluate performance in text-rich scenarios, we propose OmniDoc-TokenBench, a new benchmark comprising a diverse collection of real-world documents coupled with specialized OCR-based evaluation metrics. Qwen-Image-VAE-2.0 achieves state-of-the-art reconstruction performance, demonstrating exceptional capabilities in both general domains and text-rich scenarios at high compression ratio. Furthermore, downstream DiT experiments reveal our models possess superior diffusability, significantly accelerating convergence compared to existing high-compression baselines. These establish Qwen-Image-VAE-2.0 as a leading model with high compression, superior reconstruction, and exceptional diffusability.",
+    "abstract_zh": "我们提出 Qwen-Image-VAE-2.0，这是一套高压缩变分自编码器（VAE），在重建保真度和可扩散性方面均取得了显著进展。为应对高压缩带来的重建瓶颈，我们采用了包含全局跳跃连接（GSC）和扩展潜变量通道的改进架构。此外，我们将训练规模扩展至数十亿张图像，并引入合成渲染引擎以提升文本密集场景下的性能。为解决高维潜空间的收敛难题，我们实现了增强的语义对齐策略，使潜空间高度适配扩散建模。为优化计算效率，我们采用非对称且无注意力的编码器-解码器主干网络以最小化编码开销。我们在公开重建基准上对 Qwen-Image-VAE-2.0 进行了全面评估。为评估文本密集场景下的性能，我们提出了 OmniDoc-TokenBench，这是一个包含多样化真实文档并配有专用基于 OCR 的评估指标的新基准。Qwen-Image-VAE-2.0 在公开重建基准上取得了最先进的重建性能，在高压缩比下于通用领域和文本密集场景中均展现出卓越能力。此外，下游 DiT 实验表明我们的模型具有更优的可扩散性，与现有高压缩基线相比显著加速了收敛。这些结果确立了 Qwen-Image-VAE-2.0 作为兼具高压缩、卓越重建和出色可扩散性的领先模型的地位。",
+    "tldr_zh": "Qwen-Image-VAE-2.0 通过全局跳跃连接、扩展潜通道及增强语义对齐策略，在高压缩比下同时实现最先进重建保真度与显著加速的扩散收敛。",
+    "why_zh": "适合关注图像生成潜空间设计与扩散模型训练效率的研究者；其非对称无注意力架构、语义对齐策略及 OmniDoc-TokenBench 评测方法对高压缩 VAE 设计与文本密集场景评估均有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2605.13565",
+    "pdf_url": "https://arxiv.org/pdf/2605.13565",
+    "github_repo": "alibaba/OmniDoc-TokenBench",
+    "github_stars": 73,
+    "hf_repo": "alibabagroup/OmniDoc-TokenBench",
+    "hf_likes": 63,
+    "hf_downloads": 449,
+    "openreview_url": "https://openreview.net/forum?id=s4UwIRnv7H",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 13.1,
+    "recent_citations": 8,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.73,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 3.72,
+      "huggingface_downloads": 3.57,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.01535",
+    "arxiv_id": "2601.01535",
+    "doi": "10.48550/arXiv.2601.01535",
+    "title": "Improving Flexible Image Tokenizers for Autoregressive Image Generation",
+    "authors": [
+      "Zixuan Fu",
+      "Lanqing Guo",
+      "Chong Wang",
+      "Binbin Song",
+      "Ding Liu",
+      "Bihan Wen"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "The University of Texas at Austin",
+      "Harbin Institute of Technology",
+      "Meta (United States)"
+    ],
+    "published": "2026-01-04",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Flexible image tokenizers aim to represent an image using an ordered 1D variable-length token sequence. This flexible tokenization is typically achieved through nested dropout, where a portion of trailing tokens is randomly truncated during training, and the image is reconstructed using the remaining preceding sequence. However, this tail-truncation strategy inherently concentrates the image information in the early tokens, limiting the effectiveness of downstream AutoRegressive (AR) image generation as the token length increases. To overcome these limitations, we propose \\textbf{ReToK}, a flexible tokenizer with \\underline{Re}dundant \\underline{Tok}en Padding and Hierarchical Semantic Regularization, designed to fully exploit all tokens for enhanced latent modeling. Specifically, we introduce \\textbf{Redundant Token Padding} to activate tail tokens more frequently, thereby alleviating information over-concentration in the early tokens. In addition, we apply \\textbf{Hierarchical Semantic Regularization} to align the decoding features of earlier tokens with those from a pre-trained vision foundation model, while progressively reducing the regularization strength toward the tail to allow finer low-level detail reconstruction. Extensive experiments demonstrate the effectiveness of ReTok: on ImageNet 256$\\times$256, our method achieves superior generation performance compared with both flexible and fixed-length tokenizers. Code will be available at: \\href{https://github.com/zfu006/ReTok}{https://github.com/zfu006/ReTok}",
+    "abstract_zh": "灵活图像分词器旨在用有序的1D变长token序列表示图像。这种灵活分词通常通过嵌套dropout实现，即在训练过程中随机截断部分尾部token，并使用剩余的前置序列重建图像。然而，这种尾部截断策略本质上将图像信息集中在早期token中，随着token长度增加，限制了下游自回归（AR）图像生成的有效性。为克服这些局限，我们提出了ReToK，一种具有冗余token填充（Redundant Token Padding）和层次化语义正则化（Hierarchical Semantic Regularization）的灵活分词器，旨在充分利用所有token以增强潜在建模。具体而言，我们引入冗余token填充以更频繁地激活尾部token，从而缓解早期token中的信息过度集中问题。此外，我们应用层次化语义正则化，将早期token的解码特征与预训练视觉基础模型对齐，同时向尾部逐步降低正则化强度，以允许更精细的低层细节重建。大量实验证明了ReToK的有效性：在ImageNet 256×256上，我们的方法相比灵活分词器和固定长度分词器均取得了更优的生成性能。代码将在 https://github.com/zfu006/ReTok 公开。",
+    "tldr_zh": "提出ReToK，以冗余token填充和层次化语义正则化缓解灵活分词器信息前倾问题，在ImageNet 256×256上超越现有灵活及固定长度分词器的自回归生成性能。",
+    "why_zh": "适合关注自回归图像生成与变长token表示的研究者。其冗余填充与层次化正则化设计对缓解序列模型中信息分布不均问题有借鉴价值，实验设置可作为灵活分词器评测的参考。",
+    "abs_url": "https://arxiv.org/abs/2601.01535",
+    "pdf_url": "https://arxiv.org/pdf/2601.01535",
+    "github_repo": "zfu006/ReTok",
+    "github_stars": 5,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=neJJASNqpr",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 9.3,
+    "recent_citations": 9,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 1.55,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.17270",
+    "arxiv_id": "2602.17270",
+    "doi": "10.48550/arXiv.2602.17270",
+    "title": "Unified Latents (UL): How to train your latents",
+    "authors": [
+      "Jonathan Heek",
+      "Emiel Hoogeboom",
+      "Thomas Mensink",
+      "Tim Salimans"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2026-02-19",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "We present Unified Latents (UL), a framework for learning latent representations that are jointly regularized by a diffusion prior and decoded by a diffusion model. By linking the encoder's output noise to the prior's minimum noise level, we obtain a simple training objective that provides a tight upper bound on the latent bitrate. On ImageNet-512, our approach achieves competitive FID of 1.4, with high reconstruction quality (PSNR) while requiring fewer training FLOPs than models trained on Stable Diffusion latents. On Kinetics-600, we set a new state-of-the-art FVD of 1.3.",
+    "abstract_zh": "我们提出 Unified Latents (UL)，一种学习潜在表示的框架，该表示由扩散先验联合正则化并由扩散模型解码。通过将编码器的输出噪声与先验的最小噪声水平相关联，我们获得了一个简单的训练目标，为潜在码率提供了紧的上界。在 ImageNet-512 上，我们的方法取得了具有竞争力的 FID 1.4，同时保持高重建质量（PSNR），且训练 FLOPs 少于基于 Stable Diffusion 潜在表示训练的模型。在 Kinetics-600 上，我们创造了新的 FVD 最优结果 1.3。",
+    "tldr_zh": "提出 Unified Latents 框架，将编码器输出噪声与扩散先验最小噪声水平直接关联，以简单训练目标获得紧码率上界，在图像与视频生成上均达到 SOTA。",
+    "why_zh": "适合关注潜在空间设计与扩散模型训练效率的研究者；其将编码器噪声与先验噪声水平直接绑定的思路简洁，对降低训练开销、控制潜在码率有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2602.17270",
+    "pdf_url": "https://arxiv.org/pdf/2602.17270",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 63,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 35,
+    "citations_per_year": 41.8,
+    "recent_citations": 35,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 35
+    },
+    "momentum": null,
+    "importance_score": 3.56,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.99,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.43,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.27
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.22125",
+    "arxiv_id": "2603.22125",
+    "doi": "10.1109/CVPR54509.2026.01745",
+    "title": "DA-VAE: Plug-in Latent Compression for Diffusion via Detail Alignment",
+    "authors": [
+      "Xin Cai",
+      "Zhiyuan You",
+      "Zhoutong Zhang",
+      "Tianfan Xue"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2026-03-23",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Reducing token count is crucial for efficient training and inference of latent diffusion models, especially at high resolution. A common strategy is to build high-compression image tokenizers with more channels per token. However, when trained only for reconstruction, high-dimensional latent spaces often lose meaningful structure, making diffusion training harder. Existing methods address this with extra objectives such as semantic alignment or selective dropout, but usually require costly diffusion retraining. Pretrained diffusion models, however, already exhibit a structured, lower-dimensional latent space; thus, a simpler idea is to expand the latent dimensionality while preserving this structure. We therefore propose \\textbf{D}etail-\\textbf{A}ligned VAE, which increases the compression ratio of a pretrained VAE with only lightweight adaptation of the pretrained diffusion backbone. DA-VAE uses an explicit latent layout: the first $C$ channels come directly from the pretrained VAE at a base resolution, while an additional $D$ channels encode higher-resolution details. A simple detail-alignment mechanism encourages the expanded latent space to retain the structure of the original one. With a warm-start fine-tuning strategy, our method enables $1024 \\times 1024$ image generation with Stable Diffusion 3.5 using only $32 \\times 32$ tokens, $4\\times$ fewer than the original model, within 5 H100-days. It further unlocks $2048 \\times 2048$ generation with SD3.5, achieving a $6\\times$ speedup while preserving image quality. We also validate the method and its design choices quantitatively on ImageNet.",
+    "abstract_zh": "减少 token 数量对于潜在扩散模型的高效训练和推理至关重要，尤其在高分辨率下。常见策略是构建每个 token 具有更多通道的高压缩图像 tokenizer。然而，当仅针对重建训练时，高维潜在空间往往会丢失有意义的结构，使扩散训练更加困难。现有方法通过语义对齐或选择性 dropout 等额外目标来解决这一问题，但通常需要昂贵的扩散模型重训练。然而，预训练扩散模型已经展现出结构化的低维潜在空间；因此，一个更简单的想法是在保留这种结构的同时扩展潜在维度。为此，我们提出 Detail-Aligned VAE（DA-VAE），它仅通过对预训练扩散骨干进行轻量级适配，就提高了预训练 VAE 的压缩率。DA-VAE 采用显式的潜在布局：前 C 个通道直接来自基础分辨率下的预训练 VAE，而额外的 D 个通道编码更高分辨率的细节。一种简单的细节对齐机制促使扩展后的潜在空间保留原始潜在空间的结构。借助热启动微调策略，我们的方法仅使用 32×32 个 token，在 5 个 H100 天内即可用 Stable Diffusion 3.5 实现 1024×1024 图像生成，token 数量比原始模型少 4 倍。它进一步解锁了 SD3.5 的 2048×2048 生成，在保持图像质量的同时实现 6 倍加速。我们还在 ImageNet 上定量验证了该方法及其设计选择。",
+    "tldr_zh": "提出DA-VAE，通过细节对齐扩展预训练VAE潜在维度，以轻量适配实现高分辨率扩散生成，token减至1/4并获6倍加速。",
+    "why_zh": "适合关注高分辨率潜在扩散、token压缩与VAE-扩散联合适配的研究者阅读；重点看显式通道布局、细节对齐机制及热启动微调如何在不重训扩散模型下提升压缩率。",
+    "abs_url": "https://arxiv.org/abs/2603.22125",
+    "pdf_url": "https://arxiv.org/pdf/2603.22125",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10,
+    "citations_per_year": 13.3,
+    "recent_citations": 10,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 10
+    },
+    "momentum": null,
+    "importance_score": 3.49,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 2.19
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.05331",
+    "arxiv_id": "2605.05331",
+    "doi": "10.48550/arXiv.2605.05331",
+    "title": "ViTok-v2: Scaling Native Resolution Auto-Encoders to 5 Billion Parameters",
+    "authors": [
+      "Philippe Hansen-Estruch",
+      "Jiahui Chen",
+      "Vivek Ramanujan",
+      "Orr Zohar",
+      "Yan Ping",
+      "Animesh Sinha",
+      "Markos Georgopoulos",
+      "Edgar Schoenfeld",
+      "Ji Hou",
+      "Felix Juefei-Xu",
+      "Sriram Vishwanath",
+      "Ali Thabet"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin",
+      "University of Washington",
+      "Stanford University",
+      "Meta (United States)"
+    ],
+    "published": "2026-05-06",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Vision Transformer (ViT) autoencoders have emerged as compelling tokenizers for images, offering improved reconstruction over convolutional tokenizers. However, existing ViT tokenizers cannot explore this landscape as performance degrades outside training resolutions, and reliance on adversarial losses prevents stable scaling. ViTok (Hansen-Estruch et al., 2025) found that the compression ratio r mediates a reconstruction-generation trade-off where lower r means better reconstructions but harder generations, so improving tokenizer reconstruction is key to more Pareto-optimal tokenizers. We introduce ViTok-v2, which addresses these limitations with native resolution support via NaFlex for generalization across resolutions and aspect ratios, and a novel DINOv3 perceptual loss that replaces both LPIPS and GAN objectives for stable training at any scale. ViTok-v2 is trained on about 2B images and scaled to 5B parameters, the largest image autoencoder to date. ViTok-v2 matches or exceeds state-of-the-art reconstruction at 256p and outperforms all baselines at 512p and above. In joint scaling experiments with flow matching generators, we show that scaling both the autoencoder and the generator advances the Pareto frontier of this trade-off.",
+    "abstract_zh": "Vision Transformer (ViT) 自编码器作为图像分词器展现出优于卷积分词器的重建性能。然而，现有 ViT 分词器在训练分辨率之外性能退化，且对对抗损失的依赖阻碍了稳定扩展。ViTok（Hansen-Estruch 等，2025）发现压缩比 r 调节了重建与生成之间的权衡：较低的 r 意味着更好的重建但更难的生成，因此提升分词器的重建质量是获得更帕累托最优分词器的关键。本文提出 ViTok-v2，通过 NaFlex 实现原生分辨率支持以泛化至不同分辨率和宽高比，并引入新颖的 DINOv3 感知损失替代 LPIPS 和 GAN 目标，从而在任意规模下实现稳定训练。ViTok-v2 在约 20 亿张图像上训练，参数规模扩展至 50 亿，是目前最大的图像自编码器。ViTok-v2 在 256p 分辨率下达到或超越最先进重建水平，在 512p 及以上分辨率下优于所有基线。在与 flow matching 生成器的联合扩展实验中，我们表明同时扩展自编码器和生成器可以推进该权衡的帕累托前沿。",
+    "tldr_zh": "ViTok-v2 以 NaFlex 原生分辨率支持和 DINOv3 感知损失替代对抗目标，将 ViT 图像自编码器扩展至 50 亿参数，高分辨率重建超越所有基线。",
+    "why_zh": "适合关注图像分词器与生成模型联合扩展的研究者；可借鉴其用感知损失替代 GAN 实现稳定大规模训练的思路，以及压缩比与重建-生成帕累托前沿的分析框架。",
+    "abs_url": "https://arxiv.org/abs/2605.05331",
+    "pdf_url": "https://arxiv.org/pdf/2605.05331",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=GkNfX22VXf",
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 4.8,
+    "recent_citations": 3,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 3.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 1.26
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.22837",
+    "arxiv_id": "2601.22837",
+    "doi": "10.48550/arXiv.2601.22837",
+    "title": "NativeTok: Native Visual Tokenization for Improved Image Generation",
+    "authors": [
+      "Bin Wu",
+      "Mengqi Huang",
+      "Weinan Jia",
+      "Zhendong Mao"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "published": "2026-01-30",
+    "venue": "ICASSP 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "VQ-based image generation typically follows a two-stage pipeline: a tokenizer encodes images into discrete tokens, and a generative model learns their dependencies for reconstruction. However, improved tokenization in the first stage does not necessarily enhance the second-stage generation, as existing methods fail to constrain token dependencies. This mismatch forces the generative model to learn from unordered distributions, leading to bias and weak coherence. To address this, we propose native visual tokenization, which enforces causal dependencies during tokenization. Building on this idea, we introduce NativeTok, a framework that achieves efficient reconstruction while embedding relational constraints within token sequences. NativeTok consists of: (1) a Meta Image Transformer (MIT) for latent image modeling, and (2) a Mixture of Causal Expert Transformer (MoCET), where each lightweight expert block generates a single token conditioned on prior tokens and latent features. We further design a Hierarchical Native Training strategy that updates only new expert blocks, ensuring training efficiency. Extensive experiments demonstrate the effectiveness of NativeTok.",
+    "abstract_zh": "基于VQ的图像生成通常遵循两阶段流程：分词器将图像编码为离散token，生成模型学习其依赖关系以实现重建。然而，第一阶段分词质量的提升并不必然改善第二阶段的生成效果，因为现有方法未能约束token之间的依赖关系。这种不匹配迫使生成模型从无序分布中学习，导致偏差和弱连贯性。为解决这一问题，我们提出原生视觉分词（native visual tokenization），在分词过程中强制施加因果依赖。基于这一思想，我们引入NativeTok框架，在实现高效重建的同时将关系约束嵌入token序列中。NativeTok包含：(1) 用于潜在图像建模的Meta Image Transformer（MIT），以及(2) 混合因果专家Transformer（MoCET），其中每个轻量级专家块在先前token和潜在特征条件下生成单个token。我们进一步设计了分层原生训练策略，仅更新新增的专家块，以确保训练效率。大量实验验证了NativeTok的有效性。",
+    "tldr_zh": "NativeTok通过在视觉分词阶段引入因果依赖约束，使token序列天然具备有序结构，从而提升两阶段图像生成中生成模型的连贯性与重建质量。",
+    "why_zh": "适合关注VQ图像生成中分词与生成解耦问题的研究者；其因果依赖建模思路及分层训练策略可为token化与自回归生成的联合优化提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2601.22837",
+    "pdf_url": "https://arxiv.org/pdf/2601.22837",
+    "github_repo": "wangbei1/Nativetok",
+    "github_stars": 7,
+    "hf_repo": null,
+    "hf_likes": 9,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1,
+    "citations_per_year": 1.1,
+    "recent_citations": 1,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 1
+    },
+    "momentum": null,
+    "importance_score": 3.08,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 0.58,
+      "github_star": 1.8,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.57,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.04202",
+    "arxiv_id": "2602.04202",
+    "doi": "10.48550/arXiv.2602.04202",
+    "title": "VTok: A Unified Video Tokenizer with Decoupled Spatial-Temporal Latents",
+    "authors": [
+      "Feng Wang",
+      "Yichun Shi",
+      "Ceyuan Yang",
+      "Qiushan Guo",
+      "Jingxiang Sun",
+      "Alan Yuille",
+      "Peng Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-02-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This work presents VTok, a unified video tokenization framework that can be used for both generation and understanding tasks. Unlike the leading vision-language systems that tokenize videos through a naive frame-sampling strategy, we propose to decouple the spatial and temporal representations of videos by retaining the spatial features of a single key frame while encoding each subsequent frame into a single residual token, achieving compact yet expressive video tokenization. Our experiments suggest that VTok effectively reduces the complexity of video representation from the product of frame count and per-frame token count to their sum, while the residual tokens sufficiently capture viewpoint and motion changes relative to the key frame. Extensive evaluations demonstrate the efficacy and efficiency of VTok: it achieves notably higher performance on a range of video understanding and text-to-video generation benchmarks compared with baselines using naive tokenization, all with shorter token sequences per video (e.g., 3.4% higher accuracy on our TV-Align benchmark and 1.9% higher VBench score). Remarkably, VTok produces more coherent motion and stronger guidance following in text-to-video generation, owing to its more consistent temporal encoding. We hope VTok can serve as a standardized video tokenization paradigm for future research in video understanding and generation.",
+    "abstract_zh": "本文提出VTok，一种可同时用于生成和理解任务的统一视频分词框架。与主流视觉-语言系统通过朴素的帧采样策略对视频进行分词不同，我们提出将视频的空间表征与时间表征解耦：保留单个关键帧的空间特征，同时将每个后续帧编码为单个残差token，从而实现紧凑且富有表达力的视频分词。实验表明，VTok有效地将视频表征的复杂度从帧数与每帧token数的乘积降低为二者之和，同时残差token能够充分捕获相对于关键帧的视角和运动变化。大量评估验证了VTok的有效性与高效性：与使用朴素分词策略的基线方法相比，VTok在一系列视频理解和文本到视频生成基准上取得了显著更高的性能，且每个视频所需的token序列更短（例如，在我们的TV-Align基准上准确率提升3.4%，VBench得分提升1.9%）。值得注意的是，由于其更一致的时间编码，VTok在文本到视频生成中产生了更连贯的运动和更强的引导遵循能力。我们希望VTok能够作为未来视频理解与生成研究中标准化的视频分词范式。",
+    "tldr_zh": "VTok通过保留关键帧空间特征并将后续帧编码为单个残差token，将视频分词复杂度从乘积降为求和，在视频理解与生成基准上均取得更优性能。",
+    "why_zh": "适合关注视频分词效率与多模态统一建模的研究者；其空间-时间解耦思路及残差token设计可为视频压缩、长视频理解及生成模型中的token预算优化提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2602.04202",
+    "pdf_url": "https://arxiv.org/pdf/2602.04202",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=dEmXqr4CXn",
+    "openreview_average": null,
+    "citation_count": 4,
+    "citations_per_year": 4.6,
+    "recent_citations": 4,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 4
+    },
+    "momentum": null,
+    "importance_score": 2.65,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 1.47
+    },
+    "tags": [
+      "Visual Tokenizers & VAEs"
+    ],
+    "note_href": null
+  }
+]

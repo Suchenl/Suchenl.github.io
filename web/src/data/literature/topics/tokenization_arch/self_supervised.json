@@ -1,0 +1,929 @@
+[
+  {
+    "id": "2002.05709",
+    "arxiv_id": "2002.05709",
+    "doi": "10.48550/arXiv.2002.05709",
+    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "authors": [
+      "Ting Chen",
+      "Simon Kornblith",
+      "Mohammad Norouzi",
+      "Geoffrey Hinton"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2020-02-13",
+    "venue": "ICML 2020",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "abstract": "This paper presents SimCLR: a simple framework for contrastive learning of visual representations. We simplify recently proposed contrastive self-supervised learning algorithms without requiring specialized architectures or a memory bank. In order to understand what enables the contrastive prediction tasks to learn useful representations, we systematically study the major components of our framework. We show that (1) composition of data augmentations plays a critical role in defining effective predictive tasks, (2) introducing a learnable nonlinear transformation between the representation and the contrastive loss substantially improves the quality of the learned representations, and (3) contrastive learning benefits from larger batch sizes and more training steps compared to supervised learning. By combining these findings, we are able to considerably outperform previous methods for self-supervised and semi-supervised learning on ImageNet. A linear classifier trained on self-supervised representations learned by SimCLR achieves 76.5% top-1 accuracy, which is a 7% relative improvement over previous state-of-the-art, matching the performance of a supervised ResNet-50. When fine-tuned on only 1% of the labels, we achieve 85.8% top-5 accuracy, outperforming AlexNet with 100X fewer labels.",
+    "abstract_zh": "本文提出 SimCLR：一种用于视觉表征对比学习的简洁框架。我们简化了近期提出的对比自监督学习算法，无需专用架构或记忆库。为理解对比预测任务学习有效表征的关键因素，我们系统研究了框架的主要组件。结果表明：(1) 数据增强的组合在定义有效预测任务中起关键作用；(2) 在表征与对比损失之间引入可学习的非线性变换可显著提升所学表征的质量；(3) 与监督学习相比，对比学习受益于更大的批量大小和更多的训练步数。综合这些发现，我们在 ImageNet 上的自监督和半监督学习性能大幅超越先前方法。基于 SimCLR 自监督表征训练的线性分类器达到 76.5% 的 top-1 准确率，较先前最优方法相对提升 7%，与监督训练的 ResNet-50 性能相当。仅在 1% 标签上微调时，我们达到 85.8% 的 top-5 准确率，以少 100 倍的标签超越 AlexNet。",
+    "tldr_zh": "提出 SimCLR 框架，简化对比自监督学习并系统研究数据增强、非线性投影与大批量训练等关键组件，在 ImageNet 上以 76.5% top-1 准确率超越先前自监督方法。",
+    "why_zh": "适合关注自监督视觉表征学习的研究者。论文对对比学习中数据增强组合、投影头设计及批量规模等组件的消融分析具有直接参考价值，实验设置可作为后续工作的基线。",
+    "abs_url": "https://arxiv.org/abs/2002.05709",
+    "pdf_url": "https://arxiv.org/pdf/2002.05709",
+    "github_repo": "google-research/simclr",
+    "github_stars": 4502,
+    "hf_repo": "microsoft/BiomedVLP-CXR-BERT-specialized",
+    "hf_likes": 2,
+    "hf_downloads": 42154,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 17794,
+    "citations_per_year": 2595.6,
+    "recent_citations": 6810,
+    "influential_citations": 4381,
+    "counts_by_year": {
+      "2016": 1,
+      "2018": 2,
+      "2019": 2,
+      "2020": 390,
+      "2021": 1571,
+      "2022": 2383,
+      "2023": 3365,
+      "2024": 3265,
+      "2025": 3437,
+      "2026": 3373
+    },
+    "momentum": 2.5,
+    "importance_score": 7.6,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.16,
+      "github_star": 7.28,
+      "huggingface_downloads": 6.22,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 8.04
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.10104",
+    "arxiv_id": "2508.10104",
+    "doi": "10.48550/arXiv.2508.10104",
+    "title": "DINOv3",
+    "authors": [
+      "Oriane Siméoni",
+      "Huy V. Vo",
+      "Maximilian Seitzer",
+      "Federico Baldassarre",
+      "Maxime Oquab",
+      "Cijo Jose",
+      "Vasil Khalidov",
+      "Marc Szafraniec",
+      "Seungeun Yi",
+      "Michaël Ramamonjisoa",
+      "Francisco Massa",
+      "Daniel Haziza"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "Institut national de recherche en sciences et technologies du numérique"
+    ],
+    "published": "2025-08-13",
+    "venue": "TMLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Self-supervised learning holds the promise of eliminating the need for manual data annotation, enabling models to scale effortlessly to massive datasets and larger architectures. By not being tailored to specific tasks or domains, this training paradigm has the potential to learn visual representations from diverse sources, ranging from natural to aerial images -- using a single algorithm. This technical report introduces DINOv3, a major milestone toward realizing this vision by leveraging simple yet effective strategies. First, we leverage the benefit of scaling both dataset and model size by careful data preparation, design, and optimization. Second, we introduce a new method called Gram anchoring, which effectively addresses the known yet unsolved issue of dense feature maps degrading during long training schedules. Finally, we apply post-hoc strategies that further enhance our models' flexibility with respect to resolution, model size, and alignment with text. As a result, we present a versatile vision foundation model that outperforms the specialized state of the art across a broad range of settings, without fine-tuning. DINOv3 produces high-quality dense features that achieve outstanding performance on various vision tasks, significantly surpassing previous self- and weakly-supervised foundation models. We also share the DINOv3 suite of vision models, designed to advance the state of the art on a wide spectrum of tasks and data by providing scalable solutions for diverse resource constraints and deployment scenarios.",
+    "abstract_zh": "自监督学习有望消除对人工数据标注的需求，使模型能够轻松扩展到大规模数据集和更大架构。由于不针对特定任务或领域进行定制，这一训练范式有潜力使用单一算法从多样化来源（从自然图像到航拍图像）中学习视觉表征。本技术报告介绍了DINOv3，通过采用简单而有效的策略，迈向实现这一愿景的重要里程碑。首先，我们通过精心的数据准备、设计与优化，充分利用数据集和模型规模扩展带来的收益。其次，我们引入了一种名为Gram anchoring的新方法，有效解决了密集特征图在长训练周期中退化这一已知但未解决的问题。最后，我们应用了事后策略，进一步提升模型在分辨率、模型规模及文本对齐方面的灵活性。由此，我们提出了一个通用视觉基础模型，在无需微调的情况下，在广泛场景中超越了专用领域的最先进方法。DINOv3生成高质量的密集特征，在多种视觉任务上取得卓越性能，显著超越先前的自监督和弱监督基础模型。我们还发布了DINOv3视觉模型套件，旨在通过为不同资源约束和部署场景提供可扩展方案，推动广泛任务和数据上的最先进水平。",
+    "tldr_zh": "DINOv3通过数据与模型规模扩展、Gram anchoring方法及事后策略，构建了无需微调即可超越专用SOTA的通用视觉基础模型。",
+    "why_zh": "适合关注自监督视觉表征学习与基础模型扩展的研究者；Gram anchoring对密集特征退化的解决方案及多分辨率、多规模适配策略具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2508.10104",
+    "pdf_url": "https://arxiv.org/pdf/2508.10104",
+    "github_repo": "facebookresearch/dinov3",
+    "github_stars": 11959,
+    "hf_repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+    "hf_likes": 334,
+    "hf_downloads": 588893,
+    "openreview_url": "https://openreview.net/forum?id=2NlGyqNjns",
+    "openreview_average": null,
+    "citation_count": 3863,
+    "citations_per_year": 2844.7,
+    "recent_citations": 3854,
+    "influential_citations": 441,
+    "counts_by_year": {
+      "2017": 1,
+      "2023": 2,
+      "2024": 3,
+      "2025": 205,
+      "2026": 3649
+    },
+    "momentum": 5.0,
+    "importance_score": 7.14,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.89,
+      "github_star": 8.12,
+      "huggingface_downloads": 7.76,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.56,
+      "velocity": 7.53
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2203.12602",
+    "arxiv_id": "2203.12602",
+    "doi": "10.48550/arXiv.2203.12602",
+    "title": "VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training",
+    "authors": [
+      "Zhan Tong",
+      "Yibing Song",
+      "Jue Wang",
+      "Limin Wang"
+    ],
+    "affiliations": [
+      "Tencent (China)",
+      "State Key Laboratory of New Technology of Computer Software",
+      "Nanjing University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "published": "2022-03-23",
+    "venue": "NeurIPS 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Pre-training video transformers on extra large-scale datasets is generally required to achieve premier performance on relatively small datasets. In this paper, we show that video masked autoencoders (VideoMAE) are data-efficient learners for self-supervised video pre-training (SSVP). We are inspired by the recent ImageMAE and propose customized video tube masking with an extremely high ratio. This simple design makes video reconstruction a more challenging self-supervision task, thus encouraging extracting more effective video representations during this pre-training process. We obtain three important findings on SSVP: (1) An extremely high proportion of masking ratio (i.e., 90% to 95%) still yields favorable performance of VideoMAE. The temporally redundant video content enables a higher masking ratio than that of images. (2) VideoMAE achieves impressive results on very small datasets (i.e., around 3k-4k videos) without using any extra data. (3) VideoMAE shows that data quality is more important than data quantity for SSVP. Domain shift between pre-training and target datasets is an important issue. Notably, our VideoMAE with the vanilla ViT can achieve 87.4% on Kinetics-400, 75.4% on Something-Something V2, 91.3% on UCF101, and 62.6% on HMDB51, without using any extra data. Code is available at https://github.com/MCG-NJU/VideoMAE.",
+    "abstract_zh": "在超大规模数据集上预训练视频 Transformer 通常是在相对较小数据集上取得最佳性能所必需的。本文表明，视频掩码自编码器（VideoMAE）是用于自监督视频预训练（SSVP）的数据高效学习器。受近期 ImageMAE 启发，我们提出定制化的视频管状掩码（video tube masking），并采用极高掩码比例。这一简单设计使视频重建成为更具挑战性的自监督任务，从而促使在预训练过程中提取更有效的视频表征。我们在 SSVP 上获得三项重要发现：（1）极高的掩码比例（即 90% 至 95%）仍能使 VideoMAE 取得良好性能。视频内容的时间冗余使其能够采用高于图像的掩码比例。（2）VideoMAE 在非常小的数据集（即约 3k–4k 个视频）上无需使用任何额外数据即可取得令人印象深刻的结果。（3）VideoMAE 表明，对于 SSVP，数据质量比数据数量更重要。预训练数据集与目标数据集之间的域偏移是一个重要问题。值得注意的是，我们的 VideoMAE 使用普通 ViT 即可在 Kinetics-400 上达到 87.4%，在 Something-Something V2 上达到 75.4%，在 UCF101 上达到 91.3%，在 HMDB51 上达到 62.6%，且不使用任何额外数据。代码见 https://github.com/MCG-NJU/VideoMAE。",
+    "tldr_zh": "提出采用极高比例视频管状掩码的 VideoMAE，实现数据高效的自监督视频预训练，并在多个小数据集上无需额外数据取得优异结果。",
+    "why_zh": "适合关注自监督视频预训练与视频 Transformer 的研究者阅读；文章清晰展示高掩码比例、数据质量与域偏移等关键发现，并可借鉴其在小规模数据上的预训练与评测思路。",
+    "abs_url": "https://arxiv.org/abs/2203.12602",
+    "pdf_url": "https://arxiv.org/pdf/2203.12602",
+    "github_repo": "MCG-NJU/VideoMAE",
+    "github_stars": 1824,
+    "hf_repo": "MCG-NJU/videomae-base-finetuned-kinetics",
+    "hf_likes": 6,
+    "hf_downloads": 114597,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3056,
+    "citations_per_year": 643.3,
+    "recent_citations": 2127,
+    "influential_citations": 375,
+    "counts_by_year": {
+      "2021": 1,
+      "2022": 45,
+      "2023": 303,
+      "2024": 577,
+      "2025": 798,
+      "2026": 1329
+    },
+    "momentum": 3.45,
+    "importance_score": 7.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.69,
+      "github_star": 6.49,
+      "huggingface_downloads": 6.8,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.98
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2104.14294",
+    "arxiv_id": "2104.14294",
+    "doi": "10.1109/ICCV48922.2021.00951",
+    "title": "Emerging Properties in Self-Supervised Vision Transformers",
+    "authors": [
+      "Mathilde Caron",
+      "Hugo Touvron",
+      "Ishan Misra",
+      "Hervé Jégou",
+      "Julien Mairal",
+      "Piotr Bojanowski",
+      "Armand Joulin"
+    ],
+    "affiliations": [
+      "Centre National de la Recherche Scientifique",
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Centre Inria de l'Université Grenoble Alpes",
+      "Meta (United States)"
+    ],
+    "published": "2021-04-29",
+    "venue": "ICCV 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In this paper, we question if self-supervised learning provides new properties to Vision Transformer (ViT) that stand out compared to convolutional networks (convnets). Beyond the fact that adapting self-supervised methods to this architecture works particularly well, we make the following observations: first, self-supervised ViT features contain explicit information about the semantic segmentation of an image, which does not emerge as clearly with supervised ViTs, nor with convnets. Second, these features are also excellent k-NN classifiers, reaching 78.3% top-1 on ImageNet with a small ViT. Our study also underlines the importance of momentum encoder, multi-crop training, and the use of small patches with ViTs. We implement our findings into a simple self-supervised method, called DINO, which we interpret as a form of self-distillation with no labels. We show the synergy between DINO and ViTs by achieving 80.1% top-1 on ImageNet in linear evaluation with ViT-Base.",
+    "abstract_zh": "本文探讨自监督学习是否为视觉Transformer（ViT）带来了相较于卷积网络（convnets）的突出新特性。除了自监督方法在该架构上适配效果尤为出色这一事实外，我们做出以下观察：第一，自监督ViT特征包含关于图像语义分割的显式信息，这在有监督ViT或卷积网络中并未如此清晰地涌现。第二，这些特征同时也是优秀的k-NN分类器，使用小型ViT即可在ImageNet上达到78.3%的top-1准确率。本研究还强调了动量编码器（momentum encoder）、多裁剪（multi-crop）训练以及ViT中使用小尺寸图像块的重要性。我们将上述发现实现为一种简单的自监督方法，称为DINO，并将其解释为一种无标签的自蒸馏形式。我们展示了DINO与ViT之间的协同效应，使用ViT-Base在ImageNet线性评估中达到了80.1%的top-1准确率。",
+    "tldr_zh": "提出DINO（无标签自蒸馏）方法，揭示自监督ViT特征中语义分割信息的涌现，并在ImageNet线性评估中达到80.1% top-1。",
+    "why_zh": "适合关注自监督表征学习与ViT架构的研究者；其关于动量编码器、多裁剪训练及小图像块对ViT影响的消融分析，以及自监督特征中语义分割信息涌现的发现，对设计视觉预训练策略具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2104.14294",
+    "pdf_url": "https://arxiv.org/pdf/2104.14294",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "facebook/dino-vitb16",
+    "hf_likes": 4,
+    "hf_downloads": 779594,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 13500,
+    "citations_per_year": 2390.1,
+    "recent_citations": 8526,
+    "influential_citations": 1857,
+    "counts_by_year": {
+      "2017": 1,
+      "2020": 1,
+      "2021": 132,
+      "2022": 691,
+      "2023": 1549,
+      "2024": 2591,
+      "2025": 3517,
+      "2026": 5009
+    },
+    "momentum": 4.25,
+    "importance_score": 6.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.93,
+      "github_star": 0.0,
+      "huggingface_downloads": 7.92,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 8.25
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2111.06377",
+    "arxiv_id": "2111.06377",
+    "doi": "10.1109/CVPR52688.2022.01553",
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "authors": [
+      "Kaiming He",
+      "Xinlei Chen",
+      "Saining Xie",
+      "Yanghao Li",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "affiliations": [
+      "Meta (United States)"
+    ],
+    "published": "2021-11-11",
+    "venue": "CVPR 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This paper shows that masked autoencoders (MAE) are scalable self-supervised learners for computer vision. Our MAE approach is simple: we mask random patches of the input image and reconstruct the missing pixels. It is based on two core designs. First, we develop an asymmetric encoder-decoder architecture, with an encoder that operates only on the visible subset of patches (without mask tokens), along with a lightweight decoder that reconstructs the original image from the latent representation and mask tokens. Second, we find that masking a high proportion of the input image, e.g., 75%, yields a nontrivial and meaningful self-supervisory task. Coupling these two designs enables us to train large models efficiently and effectively: we accelerate training (by 3x or more) and improve accuracy. Our scalable approach allows for learning high-capacity models that generalize well: e.g., a vanilla ViT-Huge model achieves the best accuracy (87.8%) among methods that use only ImageNet-1K data. Transfer performance in downstream tasks outperforms supervised pre-training and shows promising scaling behavior.",
+    "abstract_zh": "本文表明掩码自编码器（MAE）是计算机视觉中可扩展的自监督学习器。我们的MAE方法很简单：对输入图像的随机图块进行掩码，然后重建缺失的像素。该方法基于两个核心设计。第一，我们提出了一种非对称的编码器-解码器架构，其中编码器仅在可见图块子集上运行（不使用掩码标记），同时配合一个轻量级解码器，从潜在表示和掩码标记重建原始图像。第二，我们发现对输入图像掩码较高比例（例如75%）能够产生一个非平凡且有意义的自监督任务。将这两个设计相结合，使我们能够高效且有效地训练大型模型：我们加速了训练（3倍或更多）并提高了精度。这种可扩展方法使得学习高容量模型并具有良好的泛化能力成为可能：例如，一个原始的ViT-Huge模型在仅使用ImageNet-1K数据的方法中取得了最佳精度（87.8%）。在下游任务上的迁移性能优于有监督预训练，并展现出有前景的扩展行为。",
+    "tldr_zh": "提出非对称编解码架构与75%高掩码率策略，使MAE实现3倍以上训练加速，ViT-Huge在ImageNet-1K达87.8%精度。",
+    "why_zh": "适合关注视觉自监督预训练与大规模模型训练效率的研究者；其非对称架构设计与高掩码率策略对降低预训练计算开销、提升下游迁移性能具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2111.06377",
+    "pdf_url": "https://arxiv.org/pdf/2111.06377",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "MCG-NJU/videomae-base-finetuned-kinetics",
+    "hf_likes": 6,
+    "hf_downloads": 114597,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 17587,
+    "citations_per_year": 3440.6,
+    "recent_citations": 10653,
+    "influential_citations": 2264,
+    "counts_by_year": {
+      "2013": 1,
+      "2019": 1,
+      "2021": 20,
+      "2022": 742,
+      "2023": 2411,
+      "2024": 3749,
+      "2025": 4663,
+      "2026": 5990
+    },
+    "momentum": 4.04,
+    "importance_score": 6.66,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.15,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.8,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 8.45
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2303.16727",
+    "arxiv_id": "2303.16727",
+    "doi": "10.1109/CVPR52729.2023.01398",
+    "title": "VideoMAE V2: Scaling Video Masked Autoencoders with Dual Masking",
+    "authors": [
+      "Limin Wang",
+      "Bingkun Huang",
+      "Zhiyu Zhao",
+      "Zhan Tong",
+      "Yinan He",
+      "Yi Wang",
+      "Yali Wang",
+      "Yu Qiao"
+    ],
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Nanjing University",
+      "Chinese Academy of Sciences",
+      "Shenzhen Institutes of Advanced Technology"
+    ],
+    "published": "2023-03-29",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Scale is the primary factor for building a powerful foundation model that could well generalize to a variety of downstream tasks. However, it is still challenging to train video foundation models with billions of parameters. This paper shows that video masked autoencoder (VideoMAE) is a scalable and general self-supervised pre-trainer for building video foundation models. We scale the VideoMAE in both model and data with a core design. Specifically, we present a dual masking strategy for efficient pre-training, with an encoder operating on a subset of video tokens and a decoder processing another subset of video tokens. Although VideoMAE is very efficient due to high masking ratio in encoder, masking decoder can still further reduce the overall computational cost. This enables the efficient pre-training of billion-level models in video. We also use a progressive training paradigm that involves an initial pre-training on a diverse multi-sourced unlabeled dataset, followed by a post-pre-training on a mixed labeled dataset. Finally, we successfully train a video ViT model with a billion parameters, which achieves a new state-of-the-art performance on the datasets of Kinetics (90.0% on K400 and 89.9% on K600) and Something-Something (68.7% on V1 and 77.0% on V2). In addition, we extensively verify the pre-trained video ViT models on a variety of downstream tasks, demonstrating its effectiveness as a general video representation learner. The code and model is available at \\url{https://github.com/OpenGVLab/VideoMAEv2}.",
+    "abstract_zh": "规模是构建能够良好泛化到多种下游任务的强大基础模型的首要因素。然而，训练具有数十亿参数的视频基础模型仍具挑战性。本文表明，视频掩码自编码器（VideoMAE）是一种可扩展且通用的自监督预训练器，可用于构建视频基础模型。我们通过一个核心设计在模型和数据两个维度上扩展了VideoMAE。具体而言，我们提出了一种用于高效预训练的双重掩码策略，其中编码器在视频token的一个子集上运行，解码器处理另一个子集的视频token。尽管VideoMAE由于编码器中的高掩码比例已经非常高效，但对解码器进行掩码仍可进一步降低整体计算成本。这使得在视频领域高效预训练十亿级参数模型成为可能。我们还采用了一种渐进式训练范式，包括在多样化的多源无标注数据集上进行初始预训练，随后在混合标注数据集上进行后预训练。最终，我们成功训练了一个具有十亿参数的视频ViT模型，在Kinetics（K400上90.0%，K600上89.9%）和Something-Something（V1上68.7%，V2上77.0%）数据集上取得了新的最先进性能。此外，我们在多种下游任务上广泛验证了预训练的视频ViT模型，证明了其作为通用视频表征学习器的有效性。代码和模型可在 https://github.com/OpenGVLab/VideoMAEv2 获取。",
+    "tldr_zh": "提出双重掩码策略与渐进式训练范式，成功将VideoMAE扩展至十亿参数视频ViT，在Kinetics和Something-Something上刷新SOTA。",
+    "why_zh": "适合关注视频自监督预训练与大规模模型扩展的研究者；双重掩码的编码器-解码器设计及渐进式训练策略对降低大模型预训练成本具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2303.16727",
+    "pdf_url": "https://arxiv.org/pdf/2303.16727",
+    "github_repo": "OpenGVLab/VideoMAEv2",
+    "github_stars": 842,
+    "hf_repo": "OpenGVLab/VideoMAEv2-Base",
+    "hf_likes": 2,
+    "hf_downloads": 15324,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1246,
+    "citations_per_year": 333.7,
+    "recent_citations": 940,
+    "influential_citations": 134,
+    "counts_by_year": {
+      "2023": 48,
+      "2024": 256,
+      "2025": 344,
+      "2026": 596
+    },
+    "momentum": 2.26,
+    "importance_score": 6.53,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.94,
+      "github_star": 5.83,
+      "huggingface_downloads": 5.63,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 6.24
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2304.07193",
+    "arxiv_id": "2304.07193",
+    "doi": "10.48550/arXiv.2304.07193",
+    "title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "authors": [
+      "Maxime Oquab",
+      "Timothée Darcet",
+      "Théo Moutakanni",
+      "Huy Vo",
+      "Marc Szafraniec",
+      "Vasil Khalidov",
+      "Pierre Fernandez",
+      "Daniel Haziza",
+      "Francisco Massa",
+      "Alaaeldin El-Nouby",
+      "Mahmoud Assran",
+      "Nicolas Ballas"
+    ],
+    "affiliations": [
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Université Paris-Saclay",
+      "Meta (United States)",
+      "Université Paris Sciences et Lettres"
+    ],
+    "published": "2023-04-14",
+    "venue": "TMLR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enough curated data from diverse sources. We revisit existing approaches and combine different techniques to scale our pretraining in terms of data and model size. Most of the technical contributions aim at accelerating and stabilizing the training at scale. In terms of data, we propose an automatic pipeline to build a dedicated, diverse, and curated image dataset instead of uncurated data, as typically done in the self-supervised literature. In terms of models, we train a ViT model (Dosovitskiy et al., 2020) with 1B parameters and distill it into a series of smaller models that surpass the best available all-purpose features, OpenCLIP (Ilharco et al., 2021) on most of the benchmarks at image and pixel levels.",
+    "abstract_zh": "自然语言处理领域在大规模数据上进行模型预训练的最新突破，为计算机视觉中类似基础模型的发展开辟了道路。这些模型能够通过生成通用视觉特征——即无需微调即可跨图像分布和任务工作的特征——极大地简化图像在任何系统中的使用。本研究表明，现有的预训练方法，尤其是自监督方法，在足够多来自多样化来源的精选数据上训练后，即可产生此类特征。我们重新审视现有方法，并组合不同技术以在数据和模型规模上扩展预训练。大部分技术贡献旨在加速和稳定大规模训练。在数据方面，我们提出一个自动化流程来构建专用的、多样化的、经过精选的图像数据集，而非自监督文献中通常使用的未经筛选的数据。在模型方面，我们训练了一个具有10亿参数的ViT模型（Dosovitskiy et al., 2020），并将其蒸馏为一系列更小的模型，这些模型在图像级和像素级的大多数基准测试上超越了目前可用的最佳通用特征OpenCLIP（Ilharco et al., 2021）。",
+    "tldr_zh": "DINOv2通过自监督预训练1B参数ViT并蒸馏为小模型，生成无需微调的通用视觉特征，在多数图像与像素级基准上超越OpenCLIP。",
+    "why_zh": "适合关注视觉基础模型、自监督预训练及大规模训练工程的研究者；其数据自动筛选流程、训练稳定性技巧及模型蒸馏策略对构建通用视觉表征有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2304.07193",
+    "pdf_url": "https://arxiv.org/pdf/2304.07193",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "facebook/dinov2-base",
+    "hf_likes": 13,
+    "hf_downloads": 4671882,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 16651,
+    "citations_per_year": 4511.7,
+    "recent_citations": 14620,
+    "influential_citations": 1936,
+    "counts_by_year": {
+      "2013": 2,
+      "2019": 1,
+      "2022": 2,
+      "2023": 266,
+      "2024": 1754,
+      "2025": 4608,
+      "2026": 10012
+    },
+    "momentum": 5.0,
+    "importance_score": 6.53,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 8.1,
+      "github_star": 0.0,
+      "huggingface_downloads": 8.97,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.58,
+      "velocity": 8.74
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.09985",
+    "arxiv_id": "2506.09985",
+    "doi": "10.48550/arXiv.2506.09985",
+    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "authors": [
+      "Mido Assran",
+      "Adrien Bardes",
+      "David Fan",
+      "Quentin Garrido",
+      "Russell Howes",
+      "Mojtaba",
+      "Komeili",
+      "Matthew Muckley",
+      "Ammar Rizvi",
+      "Claire Roberts",
+      "Koustuv Sinha",
+      "Artem Zholus"
+    ],
+    "affiliations": [
+      "Mila - Quebec Artificial Intelligence Institute",
+      "Polytechnique Montréal"
+    ],
+    "published": "2025-06-11",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "A major challenge for modern AI is to learn to understand the world and learn to act largely by observation. This paper explores a self-supervised approach that combines internet-scale video data with a small amount of interaction data (robot trajectories), to develop models capable of understanding, predicting, and planning in the physical world. We first pre-train an action-free joint-embedding-predictive architecture, V-JEPA 2, on a video and image dataset comprising over 1 million hours of internet video. V-JEPA 2 achieves strong performance on motion understanding (77.3 top-1 accuracy on Something-Something v2) and state-of-the-art performance on human action anticipation (39.7 recall-at-5 on Epic-Kitchens-100) surpassing previous task-specific models. Additionally, after aligning V-JEPA 2 with a large language model, we demonstrate state-of-the-art performance on multiple video question-answering tasks at the 8 billion parameter scale (e.g., 84.0 on PerceptionTest, 76.9 on TempCompass). Finally, we show how self-supervised learning can be applied to robotic planning tasks by post-training a latent action-conditioned world model, V-JEPA 2-AC, using less than 62 hours of unlabeled robot videos from the Droid dataset. We deploy V-JEPA 2-AC zero-shot on Franka arms in two different labs and enable picking and placing of objects using planning with image goals. Notably, this is achieved without collecting any data from the robots in these environments, and without any task-specific training or reward. This work demonstrates how self-supervised learning from web-scale data and a small amount of robot interaction data can yield a world model capable of planning in the physical world.",
+    "abstract_zh": "现代 AI 的一个重大挑战是主要依靠观察来学习理解世界并学会行动。本文探索一种自监督方法，将互联网规模视频数据与少量交互数据（机器人轨迹）相结合，以开发能够在物理世界中理解、预测和规划的模型。我们首先在包含超过 100 万小时互联网视频的视频和图像数据集上预训练一个无动作的联合嵌入预测架构 V-JEPA 2。V-JEPA 2 在运动理解上取得强劲性能（Something-Something v2 上 top-1 准确率 77.3），并在人类动作预期上达到最先进性能（Epic-Kitchens-100 上 recall-at-5 为 39.7），超越此前任务专用模型。此外，在将 V-JEPA 2 与大型语言模型对齐后，我们展示了在 80 亿参数规模下多个视频问答任务上的最先进性能（例如 PerceptionTest 上 84.0，TempCompass 上 76.9）。最后，我们展示如何通过使用来自 Droid 数据集的少于 62 小时未标注机器人视频，对潜在动作条件世界模型 V-JEPA 2-AC 进行后训练，将自监督学习应用于机器人规划任务。我们在两个不同实验室的 Franka 机械臂上零样本部署 V-JEPA 2-AC，并利用基于图像目标的规划实现物体的抓取和放置。值得注意的是，这无需从这些环境中的机器人收集任何数据，也无需任何任务特定训练或奖励。这项工作表明，从网络规模数据和少量机器人交互数据中进行自监督学习，可以产生能够在物理世界中进行规划的世界模型。",
+    "tldr_zh": "提出 V-JEPA 2，以互联网视频自监督预训练并结合少量机器人轨迹，实现视频理解、预测及零样本机器人规划。",
+    "why_zh": "适合关注自监督视频表征、世界模型与机器人规划的研究者阅读；可借鉴其大规模视频预训练、语言对齐及少量无标注机器人视频后训练实现零样本规划的路线。",
+    "abs_url": "https://arxiv.org/abs/2506.09985",
+    "pdf_url": "https://arxiv.org/pdf/2506.09985",
+    "github_repo": "facebookresearch/vjepa2",
+    "github_stars": 5049,
+    "hf_repo": "originlab/game-recordings-v5",
+    "hf_likes": 37,
+    "hf_downloads": 13453,
+    "openreview_url": "https://openreview.net/forum?id=XUF1MscCf7",
+    "openreview_average": null,
+    "citation_count": 1900,
+    "citations_per_year": 1241.5,
+    "recent_citations": 1895,
+    "influential_citations": 212,
+    "counts_by_year": {
+      "2018": 1,
+      "2024": 2,
+      "2025": 118,
+      "2026": 1777
+    },
+    "momentum": 5.0,
+    "importance_score": 6.37,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.29,
+      "github_star": 7.38,
+      "huggingface_downloads": 5.55,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 6.88
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1807.03748",
+    "arxiv_id": "1807.03748",
+    "doi": "10.48550/arXiv.1807.03748",
+    "title": "Representation Learning with Contrastive Predictive Coding",
+    "authors": [
+      "Aaron van den Oord",
+      "Yazhe Li",
+      "Oriol Vinyals"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2018-07-10",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "While supervised learning has enabled great progress in many applications, unsupervised learning has not seen such widespread adoption, and remains an important and challenging endeavor for artificial intelligence. In this work, we propose a universal unsupervised learning approach to extract useful representations from high-dimensional data, which we call Contrastive Predictive Coding. The key insight of our model is to learn such representations by predicting the future in latent space by using powerful autoregressive models. We use a probabilistic contrastive loss which induces the latent space to capture information that is maximally useful to predict future samples. It also makes the model tractable by using negative sampling. While most prior work has focused on evaluating representations for a particular modality, we demonstrate that our approach is able to learn useful representations achieving strong performance on four distinct domains: speech, images, text and reinforcement learning in 3D environments.",
+    "abstract_zh": "尽管监督学习已在众多应用中取得了巨大进展，但无监督学习尚未得到如此广泛的采用，仍然是人工智能领域一项重要且具有挑战性的课题。本文提出了一种通用的无监督学习方法，用于从高维数据中提取有用的表征，我们称之为对比预测编码（Contrastive Predictive Coding）。该模型的核心思想是利用强大的自回归模型在潜空间中预测未来，从而学习此类表征。我们采用概率对比损失，促使潜空间捕获对预测未来样本最有用的信息，同时通过负采样使模型在计算上可行。与以往大多数工作仅针对特定模态评估表征不同，我们证明该方法能够在四个不同领域——语音、图像、文本以及三维环境中的强化学习——上学习到有用的表征并取得强劲性能。",
+    "tldr_zh": "提出对比预测编码（CPC），利用自回归模型在潜空间预测未来，结合概率对比损失与负采样，在语音、图像、文本及强化学习四领域均表现强劲。",
+    "why_zh": "适合关注自监督表征学习与跨模态通用预训练的研究者；其概率对比损失与负采样设计对构建高效无监督目标函数具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1807.03748",
+    "pdf_url": "https://arxiv.org/pdf/1807.03748",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "ytu-ce-cosmos/modernbert-tr-embed",
+    "hf_likes": 1,
+    "hf_downloads": 612,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 18732,
+    "citations_per_year": 2216.3,
+    "recent_citations": 8585,
+    "influential_citations": 1678,
+    "counts_by_year": {
+      "2016": 1,
+      "2017": 1,
+      "2018": 21,
+      "2019": 103,
+      "2020": 480,
+      "2021": 1337,
+      "2022": 2141,
+      "2023": 2866,
+      "2024": 3187,
+      "2025": 3681,
+      "2026": 4904
+    },
+    "momentum": 3.27,
+    "importance_score": 5.72,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 8.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.75,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 8.26
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2111.07832",
+    "arxiv_id": "2111.07832",
+    "doi": "10.48550/arXiv.2111.07832",
+    "title": "iBOT: Image BERT Pre-Training with Online Tokenizer",
+    "authors": [
+      "Jinghao Zhou",
+      "Chen Wei",
+      "Huiyu Wang",
+      "Wei Shen",
+      "Cihang Xie",
+      "Alan Yuille",
+      "Tao Kong"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "Johns Hopkins University",
+      "Shanghai Jiao Tong University",
+      "University of California, Santa Cruz"
+    ],
+    "published": "2021-11-15",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The success of language Transformers is primarily attributed to the pretext task of masked language modeling (MLM), where texts are first tokenized into semantically meaningful pieces. In this work, we study masked image modeling (MIM) and indicate the advantages and challenges of using a semantically meaningful visual tokenizer. We present a self-supervised framework iBOT that can perform masked prediction with an online tokenizer. Specifically, we perform self-distillation on masked patch tokens and take the teacher network as the online tokenizer, along with self-distillation on the class token to acquire visual semantics. The online tokenizer is jointly learnable with the MIM objective and dispenses with a multi-stage training pipeline where the tokenizer needs to be pre-trained beforehand. We show the prominence of iBOT by achieving an 82.3% linear probing accuracy and an 87.8% fine-tuning accuracy evaluated on ImageNet-1K. Beyond the state-of-the-art image classification results, we underline emerging local semantic patterns, which helps the models to obtain strong robustness against common corruptions and achieve leading results on dense downstream tasks, eg., object detection, instance segmentation, and semantic segmentation.",
+    "abstract_zh": "语言Transformer的成功主要归功于掩码语言建模（MLM）这一预训练任务，其中文本首先被分词为语义上有意义的片段。本文研究掩码图像建模（MIM），并指出使用语义上有意义的视觉分词器的优势与挑战。我们提出了自监督框架iBOT，能够使用在线分词器执行掩码预测。具体而言，我们对掩码patch token进行自蒸馏，将教师网络作为在线分词器，同时对class token进行自蒸馏以获取视觉语义。在线分词器与MIM目标联合可学习，无需预先训练分词器的多阶段训练流程。我们展示了iBOT的优越性，在ImageNet-1K上取得了82.3%的线性探测准确率和87.8%的微调准确率。除最先进的图像分类结果外，我们强调了涌现的局部语义模式，这有助于模型获得对常见损坏的强鲁棒性，并在密集下游任务（如目标检测、实例分割和语义分割）上取得领先结果。",
+    "tldr_zh": "iBOT将教师网络作为在线分词器与掩码图像建模联合训练，免去预训练分词器的多阶段流程，在ImageNet-1K上达87.8%微调准确率并涌现局部语义模式。",
+    "why_zh": "适合关注自监督视觉预训练与分词器设计的读者；其在线分词器联合训练范式可简化多阶段流程，局部语义模式对鲁棒性与密集预测任务的启示值得借鉴。",
+    "abs_url": "https://arxiv.org/abs/2111.07832",
+    "pdf_url": "https://arxiv.org/pdf/2111.07832",
+    "github_repo": "bytedance/ibot",
+    "github_stars": 776,
+    "hf_repo": "birder-project/rdnet_t_ibot-bioscan5m",
+    "hf_likes": 0,
+    "hf_downloads": 225,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1581,
+    "citations_per_year": 310.0,
+    "recent_citations": 941,
+    "influential_citations": 168,
+    "counts_by_year": {
+      "2021": 3,
+      "2022": 77,
+      "2023": 245,
+      "2024": 315,
+      "2025": 388,
+      "2026": 553
+    },
+    "momentum": 2.42,
+    "importance_score": 5.72,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.14,
+      "github_star": 5.76,
+      "huggingface_downloads": 3.16,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 6.24
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.10916",
+    "arxiv_id": "2308.10916",
+    "doi": "10.1109/ICCV51070.2023.01736",
+    "title": "Diffusion Model as Representation Learner",
+    "authors": [
+      "Xingyi Yang",
+      "Xinchao Wang"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2023-08-21",
+    "venue": "ICCV 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Diffusion Probabilistic Models (DPMs) have recently demonstrated impressive results on various generative tasks.Despite its promises, the learned representations of pre-trained DPMs, however, have not been fully understood. In this paper, we conduct an in-depth investigation of the representation power of DPMs, and propose a novel knowledge transfer method that leverages the knowledge acquired by generative DPMs for recognition tasks. Our study begins by examining the feature space of DPMs, revealing that DPMs are inherently denoising autoencoders that balance the representation learning with regularizing model capacity. To this end, we introduce a novel knowledge transfer paradigm named RepFusion. Our paradigm extracts representations at different time steps from off-the-shelf DPMs and dynamically employs them as supervision for student networks, in which the optimal time is determined through reinforcement learning. We evaluate our approach on several image classification, semantic segmentation, and landmark detection benchmarks, and demonstrate that it outperforms state-of-the-art methods. Our results uncover the potential of DPMs as a powerful tool for representation learning and provide insights into the usefulness of generative models beyond sample generation. The code is available at \\url{https://github.com/Adamdad/Repfusion}.",
+    "abstract_zh": "扩散概率模型（DPMs）近期在多种生成任务上展现了出色的表现。尽管前景广阔，预训练DPMs所学到的表征尚未被充分理解。本文对DPMs的表征能力进行了深入探究，并提出了一种新颖的知识迁移方法，将生成式DPMs所获取的知识用于识别任务。我们的研究首先考察了DPMs的特征空间，揭示DPMs本质上是去噪自编码器，在表征学习与模型容量正则化之间取得平衡。为此，我们提出了一种名为RepFusion的新颖知识迁移范式。该范式从现成的DPMs中提取不同时间步的表征，并将其动态地作为学生网络的监督信号，其中最优时间步通过强化学习确定。我们在多个图像分类、语义分割和地标检测基准上评估了所提方法，结果表明其性能优于当前最先进的方法。我们的研究揭示了DPMs作为强大表征学习工具的潜力，并为生成模型在样本生成之外的实用性提供了见解。代码已开源。",
+    "tldr_zh": "提出RepFusion范式，利用强化学习从预训练扩散模型中动态选取最优时间步表征作为学生网络监督，在识别任务上超越SOTA。",
+    "why_zh": "适合关注生成模型表征能力与知识迁移的研究者。本文从去噪自编码器视角阐释DPMs的表征机制，其时间步选择与强化学习结合的设计思路可借鉴于其他生成模型的蒸馏与迁移场景。",
+    "abs_url": "https://arxiv.org/abs/2308.10916",
+    "pdf_url": "https://arxiv.org/pdf/2308.10916",
+    "github_repo": "Adamdad/Repfusion",
+    "github_stars": 60,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=eaZCYIBAUG",
+    "openreview_average": null,
+    "citation_count": 176,
+    "citations_per_year": 52.7,
+    "recent_citations": 135,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 38,
+      "2025": 58,
+      "2026": 77
+    },
+    "momentum": 2.83,
+    "importance_score": 4.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.31,
+      "github_star": 3.56,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 4.48
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1904.07846",
+    "arxiv_id": "1904.07846",
+    "doi": "10.1109/CVPR.2019.00190",
+    "title": "Temporal Cycle-Consistency Learning",
+    "authors": [
+      "Debidatta Dwibedi",
+      "Yusuf Aytar",
+      "Jonathan Tompson",
+      "Pierre Sermanet",
+      "Andrew Zisserman"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "Google DeepMind (United Kingdom)",
+      "University of Oxford"
+    ],
+    "published": "2019-04-16",
+    "venue": "CVPR 2019",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We introduce a self-supervised representation learning method based on the task of temporal alignment between videos. The method trains a network using temporal cycle consistency (TCC), a differentiable cycle-consistency loss that can be used to find correspondences across time in multiple videos. The resulting per-frame embeddings can be used to align videos by simply matching frames using the nearest-neighbors in the learned embedding space. To evaluate the power of the embeddings, we densely label the Pouring and Penn Action video datasets for action phases. We show that (i) the learned embeddings enable few-shot classification of these action phases, significantly reducing the supervised training requirements; and (ii) TCC is complementary to other methods of self-supervised learning in videos, such as Shuffle and Learn and Time-Contrastive Networks. The embeddings are also used for a number of applications based on alignment (dense temporal correspondence) between video pairs, including transfer of metadata of synchronized modalities between videos (sounds, temporal semantic labels), synchronized playback of multiple videos, and anomaly detection. Project webpage: https://sites.google.com/view/temporal-cycle-consistency .",
+    "abstract_zh": "我们提出了一种基于视频间时间对齐任务的自监督表征学习方法。该方法利用时间循环一致性（Temporal Cycle Consistency, TCC）训练网络，这是一种可微的循环一致性损失，可用于在多个视频间寻找跨时间的对应关系。所得的逐帧嵌入可通过在学习到的嵌入空间中使用最近邻匹配帧来对齐视频。为评估嵌入的表达能力，我们对 Pouring 和 Penn Action 视频数据集的动作阶段进行了密集标注。结果表明：(i) 学习到的嵌入能够对这些动作阶段进行少样本分类，显著降低了监督训练的需求；(ii) TCC 与视频中其他自监督学习方法（如 Shuffle and Learn 和 Time-Contrastive Networks）具有互补性。这些嵌入还被用于一系列基于视频对之间对齐（密集时间对应）的应用，包括视频间同步模态元数据（声音、时间语义标签）的迁移、多视频同步播放以及异常检测。项目主页：https://sites.google.com/view/temporal-cycle-consistency。",
+    "tldr_zh": "提出时间循环一致性（TCC）可微损失实现视频间自监督时间对齐，所得逐帧嵌入支持少样本动作阶段分类及多视频同步应用。",
+    "why_zh": "适合关注视频自监督学习与时间对应建模的研究者；TCC 与 Shuffle and Learn、TCN 等方法互补，其可微循环一致性设计可借鉴于跨模态对齐与少样本动作识别任务。",
+    "abs_url": "https://arxiv.org/abs/1904.07846",
+    "pdf_url": "https://arxiv.org/pdf/1904.07846",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 431,
+    "citations_per_year": 56.1,
+    "recent_citations": 148,
+    "influential_citations": 60,
+    "counts_by_year": {
+      "2019": 4,
+      "2020": 46,
+      "2021": 70,
+      "2022": 55,
+      "2023": 53,
+      "2024": 55,
+      "2025": 53,
+      "2026": 95
+    },
+    "momentum": 1.12,
+    "importance_score": 4.75,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.06,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.68,
+      "velocity": 4.56
+    },
+    "tags": [
+      "Oral",
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2105.05217",
+    "arxiv_id": "2105.05217",
+    "doi": "10.1109/CVPR46437.2021.01092",
+    "title": "Representation Learning via Global Temporal Alignment and Cycle-Consistency",
+    "authors": [
+      "Isma Hadji",
+      "Konstantinos G. Derpanis",
+      "Allan D. Jepson"
+    ],
+    "affiliations": [
+      "Samsung (South Korea)"
+    ],
+    "published": "2021-05-11",
+    "venue": "CVPR 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce a weakly supervised method for representation learning based on aligning temporal sequences (e.g., videos) of the same process (e.g., human action). The main idea is to use the global temporal ordering of latent correspondences across sequence pairs as a supervisory signal. In particular, we propose a loss based on scoring the optimal sequence alignment to train an embedding network. Our loss is based on a novel probabilistic path finding view of dynamic time warping (DTW) that contains the following three key features: (i) the local path routing decisions are contrastive and differentiable, (ii) pairwise distances are cast as probabilities that are contrastive as well, and (iii) our formulation naturally admits a global cycle consistency loss that verifies correspondences. For evaluation, we consider the tasks of fine-grained action classification, few shot learning, and video synchronization. We report significant performance increases over previous methods. In addition, we report two applications of our temporal alignment framework, namely 3D pose reconstruction and fine-grained audio/visual retrieval.",
+    "abstract_zh": "我们提出一种基于对齐同一过程（如人体动作）的时间序列（如视频）的弱监督表征学习方法。核心思想是利用序列对之间潜在对应关系的全局时间顺序作为监督信号。具体而言，我们提出一种基于对最优序列对齐进行评分的损失函数来训练嵌入网络。该损失基于动态时间规整（DTW）的一种新颖的概率路径搜索视角，包含以下三个关键特性：(i) 局部路径路由决策具有对比性且可微；(ii) 成对距离被转化为同样具有对比性的概率；(iii) 我们的公式自然支持一种验证对应关系的全局循环一致性损失。在评估方面，我们考虑细粒度动作分类、少样本学习和视频同步任务，并报告了相较于先前方法的显著提升。此外，我们还报告了时间对齐框架的两个应用，即3D姿态重建和细粒度音视频检索。",
+    "tldr_zh": "提出基于DTW概率路径搜索的弱监督表征学习方法，利用全局时间对齐与循环一致性损失训练嵌入网络，在细粒度动作分类等任务上取得显著提升。",
+    "why_zh": "适合关注弱监督视频表征学习、序列对齐及对比学习的读者；其将DTW转化为可微概率路径搜索并引入循环一致性损失的思路，对设计结构化监督信号具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2105.05217",
+    "pdf_url": "https://arxiv.org/pdf/2105.05217",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 95,
+    "citations_per_year": 16.9,
+    "recent_citations": 38,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2021": 2,
+      "2022": 13,
+      "2023": 21,
+      "2024": 21,
+      "2025": 11,
+      "2026": 27
+    },
+    "momentum": 0.77,
+    "importance_score": 4.06,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.8,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 3.34
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.07001",
+    "arxiv_id": "2502.07001",
+    "doi": "10.1109/ICCV51701.2025.01574",
+    "title": "From Image to Video: An Empirical Study of Diffusion Representations",
+    "authors": [
+      "Pedro Vélez",
+      "Luisa F. Polanía",
+      "Yi Yang",
+      "Chuhan Zhang",
+      "Rishabh Kabra",
+      "Anurag Arnab",
+      "Mehdi S. M. Sajjadi"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2025-02-10",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Diffusion models have revolutionized generative modeling, enabling unprecedented realism in image and video synthesis. This success has sparked interest in leveraging their representations for visual understanding tasks. While recent works have explored this potential for image generation, the visual understanding capabilities of video diffusion models remain largely uncharted. To address this gap, we systematically compare the same model architecture trained for video versus image generation, analyzing the performance of their latent representations on various downstream tasks including image classification, action recognition, depth estimation, and tracking. Results show that video diffusion models consistently outperform their image counterparts, though we find a striking range in the extent of this superiority. We further analyze features extracted from different layers and with varying noise levels, as well as the effect of model size and training budget on representation and generation quality. This work marks the first direct comparison of video and image diffusion objectives for visual understanding, offering insights into the role of temporal information in representation learning.",
+    "abstract_zh": "扩散模型已彻底改变了生成式建模，在图像和视频合成中实现了前所未有的真实感。这一成功激发了利用其表征进行视觉理解任务的兴趣。尽管近期工作已探索了图像生成模型的这一潜力，但视频扩散模型的视觉理解能力在很大程度上仍未被研究。为填补这一空白，我们系统性地比较了相同模型架构在视频生成与图像生成训练下的表现，分析其潜在表征在图像分类、动作识别、深度估计和跟踪等多种下游任务上的性能。结果表明，视频扩散模型在各项任务上持续优于其图像对应模型，但这一优势的程度存在显著差异。我们进一步分析了从不同层和不同噪声水平提取的特征，以及模型规模和训练预算对表征质量与生成质量的影响。本工作首次对视频与图像扩散目标在视觉理解任务上进行了直接比较，为时序信息在表征学习中的作用提供了见解。",
+    "tldr_zh": "首次系统比较视频与图像扩散模型的潜在表征在视觉理解下游任务上的表现，发现视频扩散模型持续优于图像扩散模型，但优势幅度因任务而异。",
+    "why_zh": "适合关注扩散模型表征迁移与视频理解的读者；可借鉴其同架构跨模态对比实验设计，以及按层、噪声水平、模型规模展开的消融分析思路。",
+    "abs_url": "https://arxiv.org/abs/2502.07001",
+    "pdf_url": "https://arxiv.org/pdf/2502.07001",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 22,
+    "citations_per_year": 11.8,
+    "recent_citations": 22,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 4,
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 3.75,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.61,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Self-Supervised Representation Learning"
+    ],
+    "note_href": null
+  }
+]

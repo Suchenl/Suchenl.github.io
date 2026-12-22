@@ -1,0 +1,563 @@
+[
+  {
+    "id": "2312.16812",
+    "arxiv_id": "2312.16812",
+    "doi": "10.1109/CVPR52733.2024.00813",
+    "title": "Spacetime Gaussian Feature Splatting for Real-Time Dynamic View Synthesis",
+    "authors": [
+      "Zhan Li",
+      "Zhang Chen",
+      "Zhong Li",
+      "Yi Xu"
+    ],
+    "affiliations": [
+      "Portland State University"
+    ],
+    "published": "2023-12-28",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "Novel view synthesis of dynamic scenes has been an intriguing yet challenging problem. Despite recent advancements, simultaneously achieving high-resolution photorealistic results, real-time rendering, and compact storage remains a formidable task. To address these challenges, we propose Spacetime Gaussian Feature Splatting as a novel dynamic scene representation, composed of three pivotal components. First, we formulate expressive Spacetime Gaussians by enhancing 3D Gaussians with temporal opacity and parametric motion/rotation. This enables Spacetime Gaussians to capture static, dynamic, as well as transient content within a scene. Second, we introduce splatted feature rendering, which replaces spherical harmonics with neural features. These features facilitate the modeling of view- and time-dependent appearance while maintaining small size. Third, we leverage the guidance of training error and coarse depth to sample new Gaussians in areas that are challenging to converge with existing pipelines. Experiments on several established real-world datasets demonstrate that our method achieves state-of-the-art rendering quality and speed, while retaining compact storage. At 8K resolution, our lite-version model can render at 60 FPS on an Nvidia RTX 4090 GPU. Our code is available at https://github.com/oppo-us-research/SpacetimeGaussians.",
+    "abstract_zh": "动态场景的新视角合成一直是一个引人入胜但极具挑战性的问题。尽管近年来取得了诸多进展，但同时实现高分辨率照片级真实感渲染、实时渲染和紧凑存储仍然是一项艰巨的任务。为应对这些挑战，我们提出了时空高斯特征泼溅（Spacetime Gaussian Feature Splatting）作为一种新颖的动态场景表示方法，由三个核心组件构成。首先，我们通过为3D高斯引入时间不透明度和参数化运动/旋转，构建了表达力强的时空高斯（Spacetime Gaussians），使其能够捕获场景中的静态、动态及瞬态内容。其次，我们引入了泼溅特征渲染（splatted feature rendering），用神经特征替代球谐函数，这些特征在保持较小体积的同时实现了对视角和时间依赖外观的建模。第三，我们利用训练误差和粗略深度的引导，在现有管线难以收敛的区域采样新的高斯。在多个已建立的真实世界数据集上的实验表明，我们的方法在保持紧凑存储的同时实现了最先进的渲染质量和速度。在8K分辨率下，轻量版模型可在Nvidia RTX 4090 GPU上以60 FPS进行渲染。代码已开源。",
+    "tldr_zh": "提出时空高斯特征泼溅表示，通过时间不透明度、参数化运动及神经特征渲染，实现动态场景实时高分辨率新视角合成。",
+    "why_zh": "适合从事动态场景重建与实时渲染的研究者阅读；其将3D高斯泼溅扩展至时空域并以神经特征替代球谐函数的思路，对兼顾渲染质量与存储效率的管线设计具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2312.16812",
+    "pdf_url": "https://arxiv.org/pdf/2312.16812",
+    "github_repo": "oppo-us-research/SpacetimeGaussians",
+    "github_stars": 847,
+    "hf_repo": null,
+    "hf_likes": 10,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=AAPvG3i60M",
+    "openreview_average": null,
+    "citation_count": 654,
+    "citations_per_year": 219.2,
+    "recent_citations": 590,
+    "influential_citations": 78,
+    "counts_by_year": {
+      "2024": 64,
+      "2025": 229,
+      "2026": 361
+    },
+    "momentum": 3.58,
+    "importance_score": 5.92,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.41,
+      "github_star": 5.83,
+      "huggingface_downloads": 1.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 5.82
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.14937",
+    "arxiv_id": "2312.14937",
+    "doi": "10.1109/CVPR52733.2024.00404",
+    "title": "SC-GS: Sparse-Controlled Gaussian Splatting for Editable Dynamic Scenes",
+    "authors": [
+      "Yi-Hua Huang",
+      "Yang-Tian Sun",
+      "Ziyi Yang",
+      "Xiaoyang Lyu",
+      "Yan-Pei Cao",
+      "Xiaojuan Qi"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Zhejiang University",
+      "Vietnam Academy of Science and Technology"
+    ],
+    "published": "2023-12-04",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "Novel view synthesis for dynamic scenes is still a challenging problem in computer vision and graphics. Recently, Gaussian splatting has emerged as a robust technique to represent static scenes and enable high-quality and real-time novel view synthesis. Building upon this technique, we propose a new representation that explicitly decomposes the motion and appearance of dynamic scenes into sparse control points and dense Gaussians, respectively. Our key idea is to use sparse control points, significantly fewer in number than the Gaussians, to learn compact 6 DoF transformation bases, which can be locally interpolated through learned interpolation weights to yield the motion field of 3D Gaussians. We employ a deformation MLP to predict time-varying 6 DoF transformations for each control point, which reduces learning complexities, enhances learning abilities, and facilitates obtaining temporal and spatial coherent motion patterns. Then, we jointly learn the 3D Gaussians, the canonical space locations of control points, and the deformation MLP to reconstruct the appearance, geometry, and dynamics of 3D scenes. During learning, the location and number of control points are adaptively adjusted to accommodate varying motion complexities in different regions, and an ARAP loss following the principle of as rigid as possible is developed to enforce spatial continuity and local rigidity of learned motions. Finally, thanks to the explicit sparse motion representation and its decomposition from appearance, our method can enable user-controlled motion editing while retaining high-fidelity appearances. Extensive experiments demonstrate that our approach outperforms existing approaches on novel view synthesis with a high rendering speed and enables novel appearance-preserved motion editing applications. Project page: https://yihua7.github.io/SC-GS-web/",
+    "abstract_zh": "动态场景的新视角合成在计算机视觉与图形学中仍是一个具有挑战性的问题。近年来，高斯泼溅（Gaussian splatting）已成为一种稳健的技术，可用于表示静态场景并实现高质量、实时的 新视角合成。在此技术基础上，我们提出一种新的表示方法，将动态场景的运动和外观分别显式分解为稀疏控制点和稠密高斯。我们的核心思想是使用数量显著少于高斯的稀疏控制点来学习紧凑的 6 DoF 变换基，这些变换基可通过学习到的插值权重进行局部插值，从而得到 3D 高斯的运动场。我们采用变形 MLP 为每个控制点预测随时间变化的 6 DoF 变换，这降低了学习复杂度、增强了学习能力，并有助于获得时空一致的运动模式。随后，我们联合学习 3D 高斯、控制点的规范空间位置以及变形 MLP，以重建 3D 场景的外观、几何和动态。在学习过程中，控制点的位置和数量会被自适应调整，以适应不同区域中变化的运动复杂度；同时，我们遵循尽可能刚性（as rigid as possible）原则提出 ARAP 损失，以约束所学运动的空间连续性和局部刚性。最后，得益于显式的稀疏运动表示及其与外观的分解，我们的方法能够在保留高保真外观的同时实现用户控制的运动编辑。大量实验表明，我们的方法在新视角合成上优于现有方法，并具有高渲染速度，同时支持新的保留外观的运动编辑应用。项目页面：https://yihua7.github.io/SC-GS-web/",
+    "tldr_zh": "提出 SC-GS，将动态场景的运动与外观分解为稀疏控制点和稠密高斯，借助变形 MLP 和 ARAP 损失学习运动场，实现高保真新视角合成与运动编辑。",
+    "why_zh": "适合关注动态场景新视角合成、高斯表示与可编辑重建的研究者阅读；其稀疏控制点分解、变形 MLP 和 ARAP 约束为兼顾渲染速度、运动一致性与外观保持的编辑提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2312.14937",
+    "pdf_url": "https://arxiv.org/pdf/2312.14937",
+    "github_repo": "yihua7/SC-GS",
+    "github_stars": 662,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=IQyB8c8Yu3",
+    "openreview_average": null,
+    "citation_count": 605,
+    "citations_per_year": 198.4,
+    "recent_citations": 540,
+    "influential_citations": 80,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 64,
+      "2025": 221,
+      "2026": 319
+    },
+    "momentum": 5.0,
+    "importance_score": 5.77,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.34,
+      "github_star": 5.62,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.74
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2310.08528",
+    "arxiv_id": "2310.08528",
+    "doi": "10.1109/CVPR52733.2024.01920",
+    "title": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
+    "authors": [
+      "Guanjun Wu",
+      "Taoran Yi",
+      "Jiemin Fang",
+      "Lingxi Xie",
+      "Xiaopeng Zhang",
+      "Wei Wei",
+      "Wenyu Liu",
+      "Qi Tian",
+      "Xinggang Wang"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology",
+      "Huawei Technologies (China)"
+    ],
+    "published": "2023-10-12",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "Representing and rendering dynamic scenes has been an important but challenging task. Especially, to accurately model complex motions, high efficiency is usually hard to guarantee. To achieve real-time dynamic scene rendering while also enjoying high training and storage efficiency, we propose 4D Gaussian Splatting (4D-GS) as a holistic representation for dynamic scenes rather than applying 3D-GS for each individual frame. In 4D-GS, a novel explicit representation containing both 3D Gaussians and 4D neural voxels is proposed. A decomposed neural voxel encoding algorithm inspired by HexPlane is proposed to efficiently build Gaussian features from 4D neural voxels and then a lightweight MLP is applied to predict Gaussian deformations at novel timestamps. Our 4D-GS method achieves real-time rendering under high resolutions, 82 FPS at an 800$\\times$800 resolution on an RTX 3090 GPU while maintaining comparable or better quality than previous state-of-the-art methods. More demos and code are available at https://guanjunwu.github.io/4dgs/.",
+    "abstract_zh": "动态场景的表示与渲染是一项重要但具有挑战性的任务，尤其是在精确建模复杂运动时，高效率通常难以保证。为实现实时动态场景渲染，同时兼顾高效的训练与存储，本文提出4D Gaussian Splatting（4D-GS）作为动态场景的整体表示方法，而非对每一帧单独应用3D-GS。在4D-GS中，提出了一种包含3D高斯和4D神经体素的新型显式表示。受HexPlane启发，提出了一种分解式神经体素编码算法，以高效地从4D神经体素构建高斯特征，随后通过一个轻量级MLP预测新时间戳下的高斯形变。4D-GS方法在高分辨率下实现了实时渲染，在RTX 3090 GPU上以800×800分辨率达到82 FPS，同时保持与先前最先进方法相当或更优的质量。更多演示和代码可在 https://guanjunwu.github.io/4dgs/ 获取。",
+    "tldr_zh": "提出4D-GS，以3D高斯与4D神经体素的联合显式表示实现动态场景实时渲染，在RTX 3090上达82 FPS（800×800）。",
+    "why_zh": "适合关注动态场景重建与实时渲染的研究者。其分解式神经体素编码与高斯形变预测的设计思路，可为4D场景表示与高效渲染提供可借鉴的技术路线。",
+    "abs_url": "https://arxiv.org/abs/2310.08528",
+    "pdf_url": "https://arxiv.org/pdf/2310.08528",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=dbyp28gUMo",
+    "openreview_average": null,
+    "citation_count": 2260,
+    "citations_per_year": 707.3,
+    "recent_citations": 1971,
+    "influential_citations": 291,
+    "counts_by_year": {
+      "2016": 1,
+      "2023": 9,
+      "2024": 279,
+      "2025": 758,
+      "2026": 1213
+    },
+    "momentum": 5.0,
+    "importance_score": 5.41,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.44,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 6.91
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2309.13101",
+    "arxiv_id": "2309.13101",
+    "doi": "10.1109/CVPR52733.2024.01922",
+    "title": "Deformable 3D Gaussians for High-Fidelity Monocular Dynamic Scene Reconstruction",
+    "authors": [
+      "Ziyi Yang",
+      "Xinyu Gao",
+      "Wen Zhou",
+      "Shaohui Jiao",
+      "Yuqing Zhang",
+      "Xiaogang Jin"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "Zhejiang University"
+    ],
+    "published": "2023-09-22",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Implicit neural representation has paved the way for new approaches to dynamic scene reconstruction and rendering. Nonetheless, cutting-edge dynamic neural rendering methods rely heavily on these implicit representations, which frequently struggle to capture the intricate details of objects in the scene. Furthermore, implicit methods have difficulty achieving real-time rendering in general dynamic scenes, limiting their use in a variety of tasks. To address the issues, we propose a deformable 3D Gaussians Splatting method that reconstructs scenes using 3D Gaussians and learns them in canonical space with a deformation field to model monocular dynamic scenes. We also introduce an annealing smoothing training mechanism with no extra overhead, which can mitigate the impact of inaccurate poses on the smoothness of time interpolation tasks in real-world datasets. Through a differential Gaussian rasterizer, the deformable 3D Gaussians not only achieve higher rendering quality but also real-time rendering speed. Experiments show that our method outperforms existing methods significantly in terms of both rendering quality and speed, making it well-suited for tasks such as novel-view synthesis, time interpolation, and real-time rendering.",
+    "abstract_zh": "隐式神经表示为动态场景重建与渲染开辟了新的途径。然而，前沿的动态神经渲染方法严重依赖这些隐式表示，而隐式表示往往难以捕捉场景中物体的精细细节。此外，隐式方法在一般动态场景中难以实现实时渲染，限制了其在多种任务中的应用。为解决上述问题，我们提出了一种可变形3D高斯泼溅（Deformable 3D Gaussians Splatting）方法，利用3D高斯重建场景，并在规范空间中结合形变场学习以建模单目动态场景。我们还引入了一种无额外开销的退火平滑训练机制，可缓解真实世界数据集中不精确位姿对时间插值任务平滑性的影响。通过可微高斯光栅化器，可变形3D高斯不仅实现了更高的渲染质量，还达到了实时渲染速度。实验表明，我们的方法在渲染质量和速度两方面均显著优于现有方法，适用于新视角合成、时间插值和实时渲染等任务。",
+    "tldr_zh": "提出可变形3D高斯泼溅方法，在规范空间中结合形变场建模单目动态场景，兼顾高保真渲染质量与实时渲染速度。",
+    "why_zh": "适合关注动态场景重建与实时渲染的研究者；其退火平滑训练机制和可微高斯光栅化器设计对处理真实世界不精确位姿问题具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2309.13101",
+    "pdf_url": "https://arxiv.org/pdf/2309.13101",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Sl2hkqH4OC",
+    "openreview_average": null,
+    "citation_count": 1356,
+    "citations_per_year": 417.3,
+    "recent_citations": 1175,
+    "influential_citations": 174,
+    "counts_by_year": {
+      "2023": 7,
+      "2024": 174,
+      "2025": 472,
+      "2026": 703
+    },
+    "momentum": 5.0,
+    "importance_score": 5.22,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.01,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 6.44
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.10065",
+    "arxiv_id": "2507.10065",
+    "doi": "10.1109/CVPR54509.2026.00036",
+    "title": "MoVieS: Motion-Aware 4D Dynamic View Synthesis in One Second",
+    "authors": [
+      "Chenguo Lin",
+      "Yuchen Lin",
+      "Panwang Pan",
+      "Yifan Yu",
+      "Tao Hu",
+      "Honglei Yan",
+      "Katerina Fragkiadaki",
+      "Yadong Mu"
+    ],
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)",
+      "Carnegie Mellon University"
+    ],
+    "published": "2025-07-14",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present MoVieS, a Motion-aware View Synthesis model that reconstructs 4D dynamic scenes from monocular videos in one second. It represents dynamic 3D scenes with pixel-aligned Gaussian primitives and explicitly supervises their time-varying motions. This allows, for the first time, the unified modeling of appearance, geometry and motion from monocular videos, and enables reconstruction, view synthesis and 3D point tracking within a single learning-based framework. By bridging view synthesis with geometry reconstruction, MoVieS enables large-scale training on diverse datasets with minimal dependence on task-specific supervision. As a result, it also naturally supports a wide range of zero-shot applications, such as scene flow estimation and moving object segmentation. Extensive experiments validate the effectiveness and efficiency of MoVieS across multiple tasks, achieving competitive performance while offering several orders of magnitude speedups.",
+    "abstract_zh": "我们提出MoVieS，一种运动感知视图合成模型，能够在1秒内从单目视频重建4D动态场景。该模型使用像素对齐的高斯基元表示动态3D场景，并显式监督其时变运动。这使得从单目视频中统一建模外观、几何和运动成为可能（首次实现），并在单一基于学习的框架内同时实现重建、视图合成和3D点跟踪。通过将视图合成与几何重建相桥接，MoVieS能够在多样化数据集上进行大规模训练，且对任务特定监督的依赖极小。因此，它自然支持广泛的零样本应用，如场景流估计和运动目标分割。大量实验验证了MoVieS在多个任务上的有效性和高效性，在取得有竞争力性能的同时实现了数个数量级的加速。",
+    "tldr_zh": "MoVieS利用像素对齐高斯基元显式监督时变运动，首次实现单目视频下外观、几何与运动的统一建模，1秒内完成4D动态场景重建。",
+    "why_zh": "适合从事动态场景重建、4D高斯表示及单目视频理解的研究者阅读；其将视图合成与几何重建统一建模的思路，以及低监督大规模训练范式，可为多任务联合学习提供设计参考。",
+    "abs_url": "https://arxiv.org/abs/2507.10065",
+    "pdf_url": "https://arxiv.org/pdf/2507.10065",
+    "github_repo": "chenguolin/MoVieS",
+    "github_stars": 492,
+    "hf_repo": "chenguolin/MoVieS",
+    "hf_likes": 24,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=B1Zn2v2oXX",
+    "openreview_average": null,
+    "citation_count": 42,
+    "citations_per_year": 29.2,
+    "recent_citations": 42,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 41
+    },
+    "momentum": null,
+    "importance_score": 4.96,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.14,
+      "github_star": 5.36,
+      "huggingface_downloads": 1.88,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.43
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.19971",
+    "arxiv_id": "2511.19971",
+    "doi": "10.1109/CVPRF71909.2026.00044",
+    "title": "VGGT4D: Mining Motion Cues in Visual Geometry Transformers for 4D Scene Reconstruction",
+    "authors": [
+      "Yu Hu",
+      "Chong Cheng",
+      "Sicheng Yu",
+      "Xiaoyang Guo",
+      "Hao Wang"
+    ],
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Horizon Robotics (China)"
+    ],
+    "published": "2025-11-25",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Reconstructing dynamic 4D scenes is challenging, as it requires robust disentanglement of dynamic objects from the static background. While 3D foundation models like VGGT provide accurate 3D geometry, their performance drops markedly when moving objects dominate. Existing 4D approaches often rely on external priors, heavy post-optimization, or require fine-tuning on 4D datasets. In this paper, we propose VGGT4D, a training-free framework that extends the 3D foundation model VGGT for robust 4D scene reconstruction. Our approach is motivated by the key finding that VGGT's global attention layers already implicitly encode rich, layer-wise dynamic cues. To obtain masks that decouple static and dynamic elements, we mine and amplify global dynamic cues via gram similarity and aggregate them across a temporal window. To further sharpen mask boundaries, we introduce a refinement strategy driven by projection gradient. We then integrate these precise masks into VGGT's early-stage inference, effectively mitigating motion interference in both pose estimation and geometric reconstruction. Across six datasets, our method achieves superior performance in dynamic object segmentation, camera pose estimation, and dense reconstruction. It also supports single-pass inference on sequences longer than 500 frames.",
+    "abstract_zh": "动态4D场景重建具有挑战性，因为它要求将动态物体与静态背景进行鲁棒解耦。以VGGT为代表的3D基础模型虽能提供精确的3D几何，但当运动物体占主导时其性能显著下降。现有4D方法通常依赖外部先验、繁重的后优化，或需要在4D数据集上进行微调。本文提出VGGT4D，一种免训练框架，将3D基础模型VGGT扩展用于鲁棒的4D场景重建。我们的方法基于一个关键发现：VGGT的全局注意力层已隐式编码了丰富的逐层动态线索。为获取解耦静态与动态元素的掩码，我们通过gram相似度挖掘并放大全局动态线索，并在时间窗口上进行聚合。为进一步锐化掩码边界，我们引入了一种由投影梯度驱动的细化策略。随后，将这些精确掩码集成到VGGT的早期推理阶段，有效缓解位姿估计和几何重建中的运动干扰。在六个数据集上，我们的方法在动态物体分割、相机位姿估计和稠密重建方面均取得了优越性能，并支持超过500帧序列的单次推理。",
+    "tldr_zh": "提出VGGT4D免训练框架，通过挖掘VGGT全局注意力层中的隐式动态线索生成静态/动态掩码，实现鲁棒4D场景重建。",
+    "why_zh": "适合关注4D重建与3D基础模型免训练扩展的研究者；其利用注意力层隐式动态线索、以gram相似度聚合时序信息的思路，可为无需微调的时序几何任务提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2511.19971",
+    "pdf_url": "https://arxiv.org/pdf/2511.19971",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=lG0MLyS9f7",
+    "openreview_average": null,
+    "citation_count": 54,
+    "citations_per_year": 50.3,
+    "recent_citations": 54,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2026": 54
+    },
+    "momentum": null,
+    "importance_score": 4.12,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 3.65
+    },
+    "tags": [
+      "Findings",
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.03004",
+    "arxiv_id": "2512.03004",
+    "doi": "10.48550/arXiv.2512.03004",
+    "title": "DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes using Unposed Images",
+    "authors": [
+      "Xiaoxue Chen",
+      "Ziyi Xiong",
+      "Yuantao Chen",
+      "Gen Li",
+      "Nan Wang",
+      "Hongcheng Luo",
+      "Long Chen",
+      "Haiyang Sun",
+      "Bing Wang",
+      "Guang Chen",
+      "Hangjun Ye",
+      "Hongyang Li"
+    ],
+    "affiliations": [
+      "Xiaomi (China)",
+      "Tsinghua University",
+      "Chinese Academy of Sciences",
+      "Institute of Automation"
+    ],
+    "published": "2025-12-02",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autonomous driving needs fast, scalable 4D reconstruction and re-simulation for training and evaluation, yet most methods for dynamic driving scenes still rely on per-scene optimization, known camera calibration, or short frame windows, making them slow and impractical. We revisit this problem from a feedforward perspective and introduce \\textbf{Driving Gaussian Grounded Transformer (DGGT)}, a unified framework for pose-free dynamic scene reconstruction. We note that the existing formulations, treating camera pose as a required input, limit flexibility and scalability. Instead, we reformulate pose as an output of the model, enabling reconstruction directly from sparse, unposed images and supporting an arbitrary number of views for long sequences. Our approach jointly predicts per-frame 3D Gaussian maps and camera parameters, disentangles dynamics with a lightweight dynamic head, and preserves temporal consistency with a lifespan head that modulates visibility over time. A diffusion-based rendering refinement further reduces motion/interpolation artifacts and improves novel-view quality under sparse inputs. The result is a single-pass, pose-free algorithm that achieves state-of-the-art performance and speed. Trained and evaluated on large-scale driving benchmarks (Waymo, nuScenes, Argoverse2), our method outperforms prior work both when trained on each dataset and in zero-shot transfer across datasets, and it scales well as the number of input frames increases.",
+    "abstract_zh": "自动驾驶需要快速、可扩展的4D重建与重仿真以用于训练和评估，然而大多数面向动态驾驶场景的方法仍依赖逐场景优化、已知相机标定或短帧窗口，导致速度慢且不实用。我们从无位姿前馈（feedforward）视角重新审视这一问题，提出了Driving Gaussian Grounded Transformer（DGGT），一个用于无位姿动态场景重建的统一框架。我们指出，现有方法将相机位姿作为必需输入，限制了灵活性与可扩展性。相反，我们将位姿重新定义为模型的输出，从而能够直接从稀疏、无位姿图像进行重建，并支持任意数量的视图以处理长序列。我们的方法联合预测逐帧3D高斯图与相机参数，通过轻量级动态头解耦动态信息，并通过一个寿命头（lifespan head）调制时间上的可见性以保持时序一致性。基于扩散的渲染精修进一步减少了运动/插值伪影，提升了稀疏输入下的新视角质量。最终，我们得到了一个单次前向、无位姿的算法，在性能与速度上均达到最先进水平。在大规模驾驶基准（Waymo、nuScenes、Argoverse2）上训练与评估，我们的方法在逐数据集训练和跨数据集零样本迁移中均优于先前工作，且随输入帧数增加表现出良好的可扩展性。",
+    "tldr_zh": "提出DGGT框架，将相机位姿从输入改为模型输出，联合预测逐帧3D高斯图与位姿，实现单次前馈、无位姿的动态驾驶场景4D重建，在Waymo等基准上达到SOTA。",
+    "why_zh": "适合关注前馈式3D/4D重建、高斯泼溅及自动驾驶场景建模的研究者；其将位姿建模为输出的范式及动态头、寿命头设计可为无标定多视角重建提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2512.03004",
+    "pdf_url": "https://arxiv.org/pdf/2512.03004",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jStVJKx41y",
+    "openreview_average": null,
+    "citation_count": 64,
+    "citations_per_year": 60.7,
+    "recent_citations": 64,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2026": 64
+    },
+    "momentum": null,
+    "importance_score": 4.11,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.48,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 3.8
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.05348",
+    "arxiv_id": "2506.05348",
+    "doi": "10.48550/arXiv.2506.05348",
+    "title": "FreeTimeGS: Free Gaussian Primitives at Anytime and Anywhere for Dynamic Scene Reconstruction",
+    "authors": [
+      "Yifan Wang",
+      "Peishan Yang",
+      "Zhen Xu",
+      "Jiaming Sun",
+      "Zhanhua Zhang",
+      "Yong Chen",
+      "Hujun Bao",
+      "Sida Peng",
+      "Xiaowei Zhou"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Geely (China)"
+    ],
+    "published": "2025-06-05",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This paper addresses the challenge of reconstructing dynamic 3D scenes with complex motions. Some recent works define 3D Gaussian primitives in the canonical space and use deformation fields to map canonical primitives to observation spaces, achieving real-time dynamic view synthesis. However, these methods often struggle to handle scenes with complex motions due to the difficulty of optimizing deformation fields. To overcome this problem, we propose FreeTimeGS, a novel 4D representation that allows Gaussian primitives to appear at arbitrary time and locations. In contrast to canonical Gaussian primitives, our representation possesses the strong flexibility, thus improving the ability to model dynamic 3D scenes. In addition, we endow each Gaussian primitive with an motion function, allowing it to move to neighboring regions over time, which reduces the temporal redundancy. Experiments results on several datasets show that the rendering quality of our method outperforms recent methods by a large margin. Project page: https://zju3dv.github.io/freetimegs/ .",
+    "abstract_zh": "本文针对具有复杂运动的动态三维场景重建问题展开研究。近期一些工作在规范空间（canonical space）中定义三维高斯基元，并利用形变场将规范基元映射至观测空间，从而实现实时动态视角合成。然而，由于形变场优化困难，这些方法往往难以处理具有复杂运动的场景。为解决这一问题，我们提出FreeTimeGS，一种新颖的4D表示方法，允许高斯基元在任意时间和任意位置出现。与规范高斯基元相比，该表示具有更强的灵活性，从而提升了动态三维场景的建模能力。此外，我们为每个高斯基元赋予一个运动函数，使其能够随时间移动至邻近区域，从而减少时间冗余。在多个数据集上的实验结果表明，本方法的渲染质量大幅优于近期方法。项目主页：https://zju3dv.github.io/freetimegs/。",
+    "tldr_zh": "提出FreeTimeGS，允许高斯基元在任意时空位置出现并赋予运动函数以减少时间冗余，大幅提升复杂动态场景的重建质量。",
+    "why_zh": "适合关注动态场景重建与高斯泼溅方法的研究者；其自由时空基元设计与运动函数机制可为处理复杂运动场景提供可借鉴的新思路。",
+    "abs_url": "https://arxiv.org/abs/2506.05348",
+    "pdf_url": "https://arxiv.org/pdf/2506.05348",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 6,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=6smIMSnOB7",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 5.2,
+    "recent_citations": 8,
+    "influential_citations": 22,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 3.54,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.14,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.19584",
+    "arxiv_id": "2412.19584",
+    "doi": "10.48550/arXiv.2412.19584",
+    "title": "DAS3R: Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction",
+    "authors": [
+      "Kai Xu",
+      "Tze Ho Elden Tse",
+      "Jizong Peng",
+      "Angela Yao"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2024-12-27",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We propose a novel framework for scene decomposition and static background reconstruction from everyday videos. By integrating the trained motion masks and modeling the static scene as Gaussian splats with dynamics-aware optimization, our method achieves more accurate background reconstruction results than previous works. Our proposed method is termed DAS3R, an abbreviation for Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction. Compared to existing methods, DAS3R is more robust in complex motion scenarios, capable of handling videos where dynamic objects occupy a significant portion of the scene, and does not require camera pose inputs or point cloud data from SLAM-based methods. We compared DAS3R against recent distractor-free approaches on the DAVIS and Sintel datasets; DAS3R demonstrates enhanced performance and robustness with a margin of more than 2 dB in PSNR. The project's webpage can be accessed via \\url{https://kai422.github.io/DAS3R/}",
+    "abstract_zh": "我们提出一种从日常视频中进行场景分解和静态背景重建的新框架。通过整合训练好的运动掩码，并将静态场景建模为具有动态感知优化的高斯泼溅，我们的方法比先前工作获得更准确的背景重建结果。我们提出的方法称为 DAS3R，是 Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction 的缩写。与现有方法相比，DAS3R 在复杂运动场景中更稳健，能够处理动态物体占据场景显著部分的视频，并且不需要相机位姿输入或来自基于 SLAM 方法的点云数据。我们在 DAVIS 和 Sintel 数据集上将 DAS3R 与近期无干扰物方法进行比较；DAS3R 表现出增强的性能和稳健性，PSNR 领先超过 2 dB。项目网页可通过 https://kai422.github.io/DAS3R/ 访问。",
+    "tldr_zh": "提出 DAS3R，结合运动掩码与动态感知高斯泼溅优化，从日常视频分解场景并重建静态背景，在 DAVIS 和 Sintel 上 PSNR 领先超 2 dB。",
+    "why_zh": "适合关注视频场景分解、动态物体剔除和静态背景重建的研究者阅读；其结合运动掩码与动态感知高斯泼溅优化的思路，以及在复杂运动、动态物体占比较大场景下无需相机位姿输入的鲁棒性，可供相关方法借鉴。",
+    "abs_url": "https://arxiv.org/abs/2412.19584",
+    "pdf_url": "https://arxiv.org/pdf/2412.19584",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 47,
+    "citations_per_year": 23.7,
+    "recent_citations": 47,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2025": 10,
+      "2026": 37
+    },
+    "momentum": null,
+    "importance_score": 3.42,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.23,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.53
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "2010.11929",
+    "arxiv_id": "2010.11929",
+    "doi": "10.48550/arXiv.2010.11929",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "authors": [
+      "Alexey Dosovitskiy",
+      "Lucas Beyer",
+      "Alexander Kolesnikov",
+      "Dirk Weissenborn",
+      "Xiaohua Zhai",
+      "Thomas Unterthiner",
+      "Mostafa Dehghani",
+      "Matthias Minderer",
+      "Georg Heigold",
+      "Sylvain Gelly",
+      "Jakob Uszkoreit",
+      "Neil Houlsby"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "German Research Centre for Artificial Intelligence"
+    ],
+    "published": "2020-10-22",
+    "venue": "ICLR 2020",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional networks while keeping their overall structure in place. We show that this reliance on CNNs is not necessary and a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data and transferred to multiple mid-sized or small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
+    "abstract_zh": "尽管 Transformer 架构已成为自然语言处理任务的事实标准，但其在计算机视觉中的应用仍然有限。在视觉领域，注意力机制要么与卷积网络结合使用，要么用于替换卷积网络中的某些组件，同时保留其整体结构。我们表明，这种对 CNN 的依赖并非必要，直接将纯 Transformer 应用于图像块序列即可在图像分类任务上取得优异表现。在大规模数据上进行预训练并迁移至多个中等规模或小型图像识别基准（ImageNet、CIFAR-100、VTAB 等）后，Vision Transformer（ViT）相较于最先进的卷积网络取得了出色的结果，同时所需训练计算资源大幅减少。",
+    "tldr_zh": "提出 ViT，将纯 Transformer 直接作用于图像块序列，大规模预训练后在多个基准上以更低计算成本超越 SOTA 卷积网络。",
+    "why_zh": "适合关注 Transformer 在视觉领域应用及模型架构设计的读者；ViT 的图像分块编码与预训练迁移策略对多模态及视觉基础模型研究有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2010.11929",
+    "pdf_url": "https://arxiv.org/pdf/2010.11929",
+    "github_repo": "google-research/vision_transformer",
+    "github_stars": 12799,
+    "hf_repo": "google/vit-base-patch16-224",
+    "hf_likes": 26,
+    "hf_downloads": 3612510,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 74604,
+    "citations_per_year": 12100.0,
+    "recent_citations": 38434,
+    "influential_citations": 8139,
+    "counts_by_year": {
+      "2012": 3,
+      "2013": 2,
+      "2014": 2,
+      "2015": 1,
+      "2017": 1,
+      "2018": 1,
+      "2019": 2,
+      "2020": 24,
+      "2021": 1275,
+      "2022": 5545,
+      "2023": 11692,
+      "2024": 17594,
+      "2025": 21046,
+      "2026": 17388
+    },
+    "momentum": 5.0,
+    "importance_score": 8.56,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 9.35,
+      "github_star": 8.18,
+      "huggingface_downloads": 8.82,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 9.62
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1706.03762",
+    "arxiv_id": "1706.03762",
+    "doi": "10.48550/arXiv.1706.03762",
+    "title": "Attention Is All You Need",
+    "authors": [
+      "Ashish Vaswani",
+      "Noam Shazeer",
+      "Niki Parmar",
+      "Jakob Uszkoreit",
+      "Llion Jones",
+      "Aidan N. Gomez",
+      "Lukasz Kaiser",
+      "Illia Polosukhin"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "University of Southern California",
+      "University of Toronto"
+    ],
+    "published": "2017-06-12",
+    "venue": "NeurIPS 2017",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+    "abstract_zh": "主流的序列转换模型基于编码器-解码器架构中的复杂循环或卷积神经网络，性能最优的模型还通过注意力机制连接编码器与解码器。我们提出了一种全新的简洁网络架构——Transformer，完全基于注意力机制，彻底摒弃了循环和卷积结构。在两项机器翻译任务上的实验表明，该模型在翻译质量上更优，同时具有更高的并行性，且训练时间显著减少。我们的模型在 WMT 2014 英德翻译任务上取得了 28.4 BLEU 的成绩，较现有最佳结果（包括集成模型）提升了超过 2 个 BLEU 点。在 WMT 2014 英法翻译任务上，我们的模型在八块 GPU 上训练 3.5 天后，取得了 41.8 的单模型最优 BLEU 分数，仅为文献中最佳模型训练成本的一小部分。我们通过在大规模和有限训练数据下成功将 Transformer 应用于英语成分句法分析，证明了其在其他任务上的良好泛化能力。",
+    "tldr_zh": "提出完全基于注意力机制的 Transformer 架构，摒弃循环与卷积，在机器翻译任务上以更低训练成本取得 SOTA 结果。",
+    "why_zh": "作为 Transformer 架构的奠基之作，适合从事 NLP、序列建模及注意力机制研究的读者，可借鉴其多头注意力设计与并行化训练思路。",
+    "abs_url": "https://arxiv.org/abs/1706.03762",
+    "pdf_url": "https://arxiv.org/pdf/1706.03762",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "nvidia/canary-1b-v2",
+    "hf_likes": 154,
+    "hf_downloads": 237205,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 136912,
+    "citations_per_year": 14369.9,
+    "recent_citations": 56763,
+    "influential_citations": 22070,
+    "counts_by_year": {
+      "2012": 1,
+      "2013": 4,
+      "2014": 2,
+      "2015": 1,
+      "2016": 37,
+      "2017": 92,
+      "2018": 430,
+      "2019": 1930,
+      "2020": 4092,
+      "2021": 8913,
+      "2022": 13482,
+      "2023": 21673,
+      "2024": 29389,
+      "2025": 30802,
+      "2026": 25961
+    },
+    "momentum": 5.0,
+    "importance_score": 7.34,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 9.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 7.23,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 9.98
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2309.16588",
+    "arxiv_id": "2309.16588",
+    "doi": "10.48550/arXiv.2309.16588",
+    "title": "Vision Transformers Need Registers",
+    "authors": [
+      "Timothée Darcet",
+      "Maxime Oquab",
+      "Julien Mairal",
+      "Piotr Bojanowski"
+    ],
+    "affiliations": [
+      "Institut polytechnique de Grenoble",
+      "Centre National de la Recherche Scientifique",
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Meta (United States)"
+    ],
+    "published": "2023-09-28",
+    "venue": "ICLR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Transformers have recently emerged as a powerful tool for learning visual representations. In this paper, we identify and characterize artifacts in feature maps of both supervised and self-supervised ViT networks. The artifacts correspond to high-norm tokens appearing during inference primarily in low-informative background areas of images, that are repurposed for internal computations. We propose a simple yet effective solution based on providing additional tokens to the input sequence of the Vision Transformer to fill that role. We show that this solution fixes that problem entirely for both supervised and self-supervised models, sets a new state of the art for self-supervised visual models on dense visual prediction tasks, enables object discovery methods with larger models, and most importantly leads to smoother feature maps and attention maps for downstream visual processing.",
+    "abstract_zh": "Transformer 近期已成为学习视觉表征的有力工具。本文识别并刻画了有监督与自监督 ViT 网络特征图中的伪影（artifacts）。这些伪影对应于推理过程中主要出现在图像低信息量背景区域的高范数 token，它们被重新用于内部计算。我们提出了一种简单而有效的解决方案，即在 Vision Transformer 的输入序列中提供额外的 token 来承担该角色。我们证明该方案完全解决了有监督和自监督模型中的这一问题，在密集视觉预测任务上为自监督视觉模型设立了新的最优性能，使更大规模的物体发现方法成为可能，最重要的是，它使特征图和注意力图更加平滑，有利于下游视觉处理。",
+    "tldr_zh": "本文发现 ViT 特征图中高范数 token 伪影问题，提出在输入序列中添加额外 register token 的方案，完全消除伪影并提升密集预测与物体发现性能。",
+    "why_zh": "适合关注 ViT 内部机制与特征图质量的视觉研究者；register token 设计简洁，可直接迁移至自监督预训练与密集预测任务，对理解注意力机制中 token 的利用方式亦有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2309.16588",
+    "pdf_url": "https://arxiv.org/pdf/2309.16588",
+    "github_repo": "facebookresearch/dinov2",
+    "github_stars": 13652,
+    "hf_repo": "timm/vit_base_patch14_reg4_dinov2.lvd142m",
+    "hf_likes": 82,
+    "hf_downloads": 1134826,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1672,
+    "citations_per_year": 517.1,
+    "recent_citations": 1476,
+    "influential_citations": 169,
+    "counts_by_year": {
+      "2023": 4,
+      "2024": 192,
+      "2025": 484,
+      "2026": 992
+    },
+    "momentum": 4.94,
+    "importance_score": 7.29,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.19,
+      "github_star": 8.24,
+      "huggingface_downloads": 8.14,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 6.65
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1512.03385",
+    "arxiv_id": "1512.03385",
+    "doi": "10.1109/cvpr.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+      "Kaiming He",
+      "Xiangyu Zhang",
+      "Shaoqing Ren",
+      "Jian Sun"
+    ],
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "published": "2015-12-10",
+    "venue": "CVPR 2015",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers---8x deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
+    "abstract_zh": "更深的神经网络更难训练。我们提出了一种残差学习框架，以缓解训练比先前使用的网络深得多的网络。我们将各层显式地重新表述为相对于层输入学习残差函数，而非学习无参照的函数。我们提供了全面的实验证据，表明这些残差网络更易于优化，并且能够从显著增加的深度中获得精度提升。在 ImageNet 数据集上，我们评估了深度达 152 层的残差网络——比 VGG 网络深 8 倍，但复杂度更低。这些残差网络的集成在 ImageNet 测试集上达到了 3.57% 的错误率。该结果在 ILSVRC 2015 分类任务中获得第一名。我们还展示了在 CIFAR-10 上使用 100 层和 1000 层的分析。表示的深度对许多视觉识别任务至关重要。仅凭借我们极深的表示，我们在 COCO 目标检测数据集上获得了 28% 的相对提升。深度残差网络是我们提交至 ILSVRC 与 COCO 2015 竞赛的基础，我们在 ImageNet 检测、ImageNet 定位、COCO 检测和 COCO 分割任务中也均获得了第一名。",
+    "tldr_zh": "提出残差学习框架，让网络学习相对于输入的残差函数，使152层网络更易训练并在ImageNet上达到3.57%错误率，获ILSVRC 2015分类冠军。",
+    "why_zh": "残差连接已成为现代深度网络的标准组件，本文对梯度退化问题的分析及残差模块设计对网络架构研究者具有直接参考价值，实验设置亦为深度网络评估提供了经典基准。",
+    "abs_url": "https://arxiv.org/abs/1512.03385",
+    "pdf_url": "https://arxiv.org/pdf/1512.03385",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "timm/resnet50.a1_in1k",
+    "hf_likes": 18,
+    "hf_downloads": 1552737,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 18740,
+    "citations_per_year": 1698.5,
+    "recent_citations": 5301,
+    "influential_citations": 33791,
+    "counts_by_year": {
+      "2012": 1,
+      "2013": 1,
+      "2015": 10,
+      "2016": 466,
+      "2017": 945,
+      "2018": 1156,
+      "2019": 1382,
+      "2020": 1539,
+      "2021": 1704,
+      "2022": 1651,
+      "2023": 2177,
+      "2024": 2384,
+      "2025": 2777,
+      "2026": 2524
+    },
+    "momentum": 2.48,
+    "importance_score": 6.66,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 8.32,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 7.82
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_01",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "authors": [
+      "Alex Krizhevsky",
+      "Ilya Sutskever",
+      "Geoffrey E. Hinton"
+    ],
+    "affiliations": [
+      "University of Toronto"
+    ],
+    "published": "2012-01-01",
+    "venue": "NeurIPS 2012",
+    "categories": [],
+    "abstract": "We trained a large, deep convolutional neural network to classify the 1.2 million high-resolution images in the ImageNet LSVRC-2010 contest into the 1000 different classes. On the test data, we achieved top-1 and top-5 error rates of 37.5% and 17.0% which is considerably better than the previous state-of-the-art. The neural network, which has 60 million parameters and 650,000 neurons, consists of five convolutional layers, some of which are followed by max-pooling layers, and three fully-connected layers with a final 1000-way softmax. To make training faster, we used non-saturating neurons and a very efficient GPU implementation of the convolution operation. To reduce overfitting in the fully-connected layers we employed a recently-developed regularization method called \"dropout\" that proved to be very effective. We also entered a variant of this model in the ILSVRC-2012 competition and achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry.",
+    "abstract_zh": "我们训练了一个大型深度卷积神经网络，将ImageNet LSVRC-2010竞赛中的120万张高分辨率图像分类到1000个不同类别。在测试数据上，我们取得了37.5%的top-1和17.0%的top-5错误率，显著优于此前最先进水平。该神经网络有6000万个参数和65万个神经元，由五个卷积层（其中一些后接最大池化层）和三个全连接层组成，最后是一个1000路softmax。为了加快训练，我们使用了非饱和神经元以及非常高效的卷积操作GPU实现。为了减少全连接层中的过拟合，我们采用了一种最近开发的名为“dropout”的正则化方法，该方法被证明非常有效。我们还将该模型的一个变体提交到ILSVRC-2012竞赛，取得了15.3%的获胜top-5测试错误率，而第二名参赛者为26.2%。",
+    "tldr_zh": "训练大型深度卷积网络用于ImageNet分类，借助GPU、非饱和神经元和dropout，显著降低错误率并赢得ILSVRC-2012。",
+    "why_zh": "适合计算机视觉与深度学习研究者阅读，可了解深度CNN的基本架构、GPU加速训练和dropout正则化等关键设计，以及其在ImageNet竞赛中的实证结果与影响。",
+    "abs_url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "pdf_url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 57872,
+    "citations_per_year": 3865.0,
+    "recent_citations": 12031,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 7,
+      "2013": 101,
+      "2014": 315,
+      "2015": 1012,
+      "2016": 2101,
+      "2017": 3721,
+      "2018": 5575,
+      "2019": 6681,
+      "2020": 6666,
+      "2021": 5799,
+      "2022": 5281,
+      "2023": 4154,
+      "2024": 4371,
+      "2025": 5664,
+      "2026": 6367
+    },
+    "momentum": 1.61,
+    "importance_score": 6.17,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 9.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 8.56
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2012.12877",
+    "arxiv_id": "2012.12877",
+    "doi": "10.48550/arXiv.2012.12877",
+    "title": "Training data-efficient image transformers & distillation through attention",
+    "authors": [
+      "Hugo Touvron",
+      "Matthieu Cord",
+      "Matthijs Douze",
+      "Francisco Massa",
+      "Alexandre Sablayrolles",
+      "Hervé Jégou"
+    ],
+    "affiliations": [
+      "Sorbonne Université",
+      "Meta (United States)"
+    ],
+    "published": "2020-12-23",
+    "venue": "ICML 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recently, neural networks purely based on attention were shown to address image understanding tasks such as image classification. However, these visual transformers are pre-trained with hundreds of millions of images using an expensive infrastructure, thereby limiting their adoption. In this work, we produce a competitive convolution-free transformer by training on Imagenet only. We train them on a single computer in less than 3 days. Our reference vision transformer (86M parameters) achieves top-1 accuracy of 83.1% (single-crop evaluation) on ImageNet with no external data. More importantly, we introduce a teacher-student strategy specific to transformers. It relies on a distillation token ensuring that the student learns from the teacher through attention. We show the interest of this token-based distillation, especially when using a convnet as a teacher. This leads us to report results competitive with convnets for both Imagenet (where we obtain up to 85.2% accuracy) and when transferring to other tasks. We share our code and models.",
+    "abstract_zh": "近期研究表明，纯基于注意力机制的神经网络能够解决图像分类等图像理解任务。然而，这些视觉Transformer通常需要使用数亿张图像和昂贵的计算基础设施进行预训练，从而限制了其推广应用。本工作仅使用ImageNet数据集训练，得到了一个具有竞争力的无卷积Transformer。我们在单台计算机上不到3天即可完成训练。我们的参考视觉Transformer（86M参数）在ImageNet上（单裁剪评估）达到了83.1%的top-1准确率，且未使用任何外部数据。更重要的是，我们提出了一种专用于Transformer的师生策略，该策略依赖一个蒸馏token，确保学生模型通过注意力机制从教师模型中学习。我们展示了这种基于token的蒸馏的优势，尤其是在使用卷积网络作为教师模型时。这使我们在ImageNet（最高达到85.2%的准确率）以及迁移到其他任务时，均取得了与卷积网络相当的结果。我们公开了代码和模型。",
+    "tldr_zh": "提出仅用ImageNet训练的高效视觉Transformer，引入蒸馏token实现师生知识蒸馏，86M参数模型达83.1%–85.2%准确率。",
+    "why_zh": "适合关注视觉Transformer训练效率与知识蒸馏的研究者。其蒸馏token机制为跨架构（卷积→Transformer）知识迁移提供了简洁方案，可借鉴于资源受限场景下的模型压缩与迁移。",
+    "abs_url": "https://arxiv.org/abs/2012.12877",
+    "pdf_url": "https://arxiv.org/pdf/2012.12877",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "facebook/deit-tiny-patch16-224",
+    "hf_likes": 2,
+    "hf_downloads": 87705,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 6101,
+    "citations_per_year": 1017.5,
+    "recent_citations": 2254,
+    "influential_citations": 1335,
+    "counts_by_year": {
+      "2013": 1,
+      "2014": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 330,
+      "2022": 788,
+      "2023": 1360,
+      "2024": 1363,
+      "2025": 1346,
+      "2026": 908
+    },
+    "momentum": 2.8,
+    "importance_score": 6.15,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.27,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 7.04
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1505.04597",
+    "arxiv_id": "1505.04597",
+    "doi": "10.48550/arXiv.1505.04597",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "authors": [
+      "Olaf Ronneberger",
+      "Philipp Fischer",
+      "Thomas Brox"
+    ],
+    "affiliations": [
+      "University of Freiburg"
+    ],
+    "published": "2015-05-18",
+    "venue": "MICCAI 2015",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "There is large consent that successful training of deep networks requires many thousand annotated training samples. In this paper, we present a network and training strategy that relies on the strong use of data augmentation to use the available annotated samples more efficiently. The architecture consists of a contracting path to capture context and a symmetric expanding path that enables precise localization. We show that such a network can be trained end-to-end from very few images and outperforms the prior best method (a sliding-window convolutional network) on the ISBI challenge for segmentation of neuronal structures in electron microscopic stacks. Using the same network trained on transmitted light microscopy images (phase contrast and DIC) we won the ISBI cell tracking challenge 2015 in these categories by a large margin. Moreover, the network is fast. Segmentation of a 512x512 image takes less than a second on a recent GPU. The full implementation (based on Caffe) and the trained networks are available at http://lmb.informatik.uni-freiburg.de/people/ronneber/u-net .",
+    "abstract_zh": "业界普遍认为，成功训练深度网络需要数千个标注训练样本。本文提出了一种网络及训练策略，通过强数据增强来更高效地利用有限的标注样本。该架构由一条用于捕获上下文的收缩路径和一条对称的、用于实现精确定位的扩展路径组成。我们证明，该网络能够从极少量图像进行端到端训练，并在ISBI电子显微镜堆叠中神经元结构分割挑战赛上超越了此前最优方法（滑动窗口卷积网络）。使用同一网络在透射光显微镜图像（相差和DIC）上训练后，我们在ISBI细胞追踪挑战赛2015的相应类别中以大幅优势获胜。此外，该网络速度很快，在近期GPU上对512×512图像的分割耗时不到一秒。完整实现（基于Caffe）及训练好的网络可在 http://lmb.informatik.uni-freiburg.de/people/ronneber/u-net 获取。",
+    "tldr_zh": "提出U-Net架构，以收缩-对称扩展路径结合强数据增强，在极少标注样本下实现端到端生物医学图像分割，大幅超越先前最优方法。",
+    "why_zh": "U-Net是生物医学图像分割的里程碑架构，其编码器-解码器加跳跃连接的设计被广泛沿用；适合从事医学影像、细胞分割及小样本分割任务的研究者参考其数据增强与端到端训练策略。",
+    "abs_url": "https://arxiv.org/abs/1505.04597",
+    "pdf_url": "https://arxiv.org/pdf/1505.04597",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "keras-io/denoising-diffusion-implicit-models",
+    "hf_likes": 19,
+    "hf_downloads": 170,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 19898,
+    "citations_per_year": 1715.7,
+    "recent_citations": 10665,
+    "influential_citations": 12179,
+    "counts_by_year": {
+      "2012": 2,
+      "2016": 14,
+      "2017": 71,
+      "2018": 331,
+      "2019": 669,
+      "2020": 1005,
+      "2021": 1327,
+      "2022": 1740,
+      "2023": 2029,
+      "2024": 2036,
+      "2025": 3922,
+      "2026": 6743
+    },
+    "momentum": 4.25,
+    "importance_score": 5.92,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 8.25,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.76,
+      "velocity": 8.45
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1409.5185",
+    "arxiv_id": "1409.5185",
+    "doi": "10.48550/arXiv.1409.5185",
+    "title": "Deeply-Supervised Nets",
+    "authors": [
+      "Chen-Yu Lee",
+      "Saining Xie",
+      "Patrick Gallagher",
+      "Zhengyou Zhang",
+      "Zhuowen Tu"
+    ],
+    "affiliations": [
+      "University of California San Diego",
+      "Microsoft (United States)"
+    ],
+    "published": "2014-09-18",
+    "venue": "AISTATS 2014",
+    "categories": [
+      "stat.ML",
+      "cs.CV",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Our proposed deeply-supervised nets (DSN) method simultaneously minimizes classification error while making the learning process of hidden layers direct and transparent. We make an attempt to boost the classification performance by studying a new formulation in deep networks. Three aspects in convolutional neural networks (CNN) style architectures are being looked at: (1) transparency of the intermediate layers to the overall classification; (2) discriminativeness and robustness of learned features, especially in the early layers; (3) effectiveness in training due to the presence of the exploding and vanishing gradients. We introduce \"companion objective\" to the individual hidden layers, in addition to the overall objective at the output layer (a different strategy to layer-wise pre-training). We extend techniques from stochastic gradient methods to analyze our algorithm. The advantage of our method is evident and our experimental result on benchmark datasets shows significant performance gain over existing methods (e.g. all state-of-the-art results on MNIST, CIFAR-10, CIFAR-100, and SVHN).",
+    "abstract_zh": "我们提出的深度监督网络（DSN）方法在最小化分类误差的同时，使隐藏层的学习过程直接且透明。我们尝试通过研究深度网络中的一种新表述来提升分类性能。考察卷积神经网络（CNN）风格架构中的三个方面：（1）中间层对整体分类的透明度；（2）所学特征的判别性和鲁棒性，尤其是在早期层；（3）由于梯度爆炸和消失问题的存在，训练的有效性。除输出层的整体目标外，我们还为各个隐藏层引入“伴随目标”（companion objective）（一种不同于逐层预训练的策略）。我们扩展随机梯度方法中的技术来分析我们的算法。我们方法的优势明显，在基准数据集上的实验结果表明，相较于现有方法有显著性能提升（例如在 MNIST、CIFAR-10、CIFAR-100 和 SVHN 上均达到当时最先进水平）。",
+    "tldr_zh": "提出深度监督网络DSN，为各隐藏层引入伴随目标，使中间层学习直接透明，并在多个基准数据集上显著提升分类性能。",
+    "why_zh": "适合关注深度网络训练机制与卷积架构的研究者阅读；其隐藏层伴随目标的设计为改善早期特征判别性、缓解梯度问题提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/1409.5185",
+    "pdf_url": "https://arxiv.org/pdf/1409.5185",
+    "github_repo": "ellisdg/3DUnetCNN",
+    "github_stars": 2242,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1704,
+    "citations_per_year": 139.0,
+    "recent_citations": 221,
+    "influential_citations": 186,
+    "counts_by_year": {
+      "2014": 7,
+      "2015": 61,
+      "2016": 97,
+      "2017": 151,
+      "2018": 147,
+      "2019": 189,
+      "2020": 161,
+      "2021": 172,
+      "2022": 156,
+      "2023": 182,
+      "2024": 159,
+      "2025": 105,
+      "2026": 116
+    },
+    "momentum": 0.78,
+    "importance_score": 5.61,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 6.2,
+      "github_star": 6.67,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.66,
+      "velocity": 4.92
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2103.03404",
+    "arxiv_id": "2103.03404",
+    "doi": "10.48550/arXiv.2103.03404",
+    "title": "Attention is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth",
+    "authors": [
+      "Yihe Dong",
+      "Jean-Baptiste Cordonnier",
+      "Andreas Loukas"
+    ],
+    "affiliations": [
+      "Google (United States)",
+      "École Polytechnique Fédérale de Lausanne"
+    ],
+    "published": "2021-03-05",
+    "venue": "ICML 2021",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Attention-based architectures have become ubiquitous in machine learning, yet our understanding of the reasons for their effectiveness remains limited. This work proposes a new way to understand self-attention networks: we show that their output can be decomposed into a sum of smaller terms, each involving the operation of a sequence of attention heads across layers. Using this decomposition, we prove that self-attention possesses a strong inductive bias towards \"token uniformity\". Specifically, without skip connections or multi-layer perceptrons (MLPs), the output converges doubly exponentially to a rank-1 matrix. On the other hand, skip connections and MLPs stop the output from degeneration. Our experiments verify the identified convergence phenomena on different variants of standard transformer architectures.",
+    "abstract_zh": "基于注意力的架构已在机器学习中无处不在，但对其有效性原因的理解仍然有限。本工作提出一种理解自注意力网络的新方法：我们表明其输出可以分解为若干较小项之和，每一项涉及跨层一系列注意力头的操作。利用这一分解，我们证明自注意力对“token均匀性”具有强归纳偏置。具体而言，在没有跳跃连接或多层感知机（MLP）的情况下，输出会双指数收敛到秩1矩阵。另一方面，跳跃连接和MLP会阻止输出退化。我们的实验在不同标准Transformer架构变体上验证了所发现的收敛现象。",
+    "tldr_zh": "将自注意力输出分解为跨层注意力头序列项之和，证明无跳跃连接或MLP时输出双指数收敛至秩1矩阵，而二者可阻止退化。",
+    "why_zh": "适合关注Transformer表达力与退化机制的研究者阅读；其分解视角和收敛证明有助于理解跳跃连接与MLP为何必要，并可借鉴到架构分析与理论研究中。",
+    "abs_url": "https://arxiv.org/abs/2103.03404",
+    "pdf_url": "https://arxiv.org/pdf/2103.03404",
+    "github_repo": "twistedcubic/attention-rank-collapse",
+    "github_stars": 173,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 711,
+    "citations_per_year": 122.6,
+    "recent_citations": 400,
+    "influential_citations": 67,
+    "counts_by_year": {
+      "2020": 1,
+      "2021": 28,
+      "2022": 66,
+      "2023": 95,
+      "2024": 121,
+      "2025": 139,
+      "2026": 261
+    },
+    "momentum": 2.23,
+    "importance_score": 5.58,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.48,
+      "github_star": 4.46,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 5.46
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.15031",
+    "arxiv_id": "2603.15031",
+    "doi": "10.48550/arXiv.2603.15031",
+    "title": "Attention Residuals",
+    "authors": [
+      "Kimi Team",
+      "Guangyu Chen",
+      "Yu Zhang",
+      "Jianlin Su",
+      "Weixin Xu",
+      "Siyuan Pan",
+      "Yaoyu Wang",
+      "Yucheng Wang",
+      "Guanduo Chen",
+      "Bohong Yin",
+      "Yutian Chen",
+      "Junjie Yan"
+    ],
+    "affiliations": [],
+    "published": "2026-03-16",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Residual connections with PreNorm are standard in modern LLMs, yet they accumulate all layer outputs with fixed unit weights. This uniform aggregation causes uncontrolled hidden-state growth with depth, progressively diluting each layer's contribution. We propose Attention Residuals (AttnRes), which replaces this fixed accumulation with softmax attention over preceding layer outputs, allowing each layer to selectively aggregate earlier representations with learned, input-dependent weights. To address the memory and communication overhead of attending over all preceding layer outputs for large-scale model training, we introduce Block AttnRes, which partitions layers into blocks and attends over block-level representations, reducing the memory footprint while preserving most of the gains of full AttnRes. Combined with cache-based pipeline communication and a two-phase computation strategy, Block AttnRes becomes a practical drop-in replacement for standard residual connections with minimal overhead. Scaling law experiments confirm that the improvement is consistent across model sizes, and ablations validate the benefit of content-dependent depth-wise selection. We further integrate AttnRes into the Kimi Linear architecture (48B total / 3B activated parameters) and pre-train on 1.4T tokens, where AttnRes mitigates PreNorm dilution, yielding more uniform output magnitudes and gradient distribution across depth, and improves downstream performance across all evaluated tasks.",
+    "abstract_zh": "带PreNorm的残差连接是现代LLM的标准配置，但其以固定单位权重累加所有层输出。这种均匀聚合导致隐藏状态随深度不可控增长，逐步稀释每层的贡献。我们提出注意力残差（AttnRes），用对前序层输出的softmax注意力替代固定累加，使每层能以学习到的、输入相关的权重选择性地聚合早期表示。为解决大规模模型训练中注意力覆盖所有前序层输出带来的显存与通信开销，我们引入Block AttnRes，将层划分为块并对块级表示进行注意力计算，在保留完整AttnRes大部分收益的同时降低显存占用。结合基于缓存的流水线通信和两阶段计算策略，Block AttnRes成为标准残差连接的实用即插即用替代方案，开销极小。缩放定律实验证实该改进在不同模型规模上具有一致性，消融实验验证了内容依赖的深度选择带来的收益。我们进一步将AttnRes集成到Kimi Linear架构（总参数48B/激活参数3B）中，在1.4T tokens上进行预训练，AttnRes缓解了PreNorm稀释问题，使各深度的输出幅度和梯度分布更加均匀，并在所有评测任务上提升了下游性能。",
+    "tldr_zh": "提出AttnRes，以softmax注意力替代固定权重残差累加，使每层可选择性聚合前序表示，缓解PreNorm稀释并提升LLM性能。",
+    "why_zh": "适合关注LLM架构改进与训练效率的研究者；Block AttnRes的块级注意力设计与两阶段计算策略对大规模分布式训练中的显存优化有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.15031",
+    "pdf_url": "https://arxiv.org/pdf/2603.15031",
+    "github_repo": "MoonshotAI/Attention-Residuals",
+    "github_stars": 3592,
+    "hf_repo": "MinimaLabs/KLM-1.6-Chat",
+    "hf_likes": 202,
+    "hf_downloads": 3736,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 209,
+    "citations_per_year": 271.7,
+    "recent_citations": 209,
+    "influential_citations": 32,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 207
+    },
+    "momentum": null,
+    "importance_score": 5.48,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.46,
+      "github_star": 7.08,
+      "huggingface_downloads": 4.8,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 4.87
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.04996",
+    "arxiv_id": "2411.04996",
+    "doi": "10.48550/arXiv.2411.04996",
+    "title": "Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models",
+    "authors": [
+      "Weixin Liang",
+      "Lili Yu",
+      "Liang Luo",
+      "Srinivasan Iyer",
+      "Ning Dong",
+      "Chunting Zhou",
+      "Gargi Ghosh",
+      "Mike Lewis",
+      "Wen-tau Yih",
+      "Luke Zettlemoyer",
+      "Xi Victoria Lin"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Meta (United States)"
+    ],
+    "published": "2024-11-07",
+    "venue": "TMLR 2024",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "The development of large language models (LLMs) has expanded to multi-modal systems capable of processing text, images, and speech within a unified framework. Training these models demands significantly larger datasets and computational resources compared to text-only LLMs. To address the scaling challenges, we introduce Mixture-of-Transformers (MoT), a sparse multi-modal transformer architecture that significantly reduces pretraining computational costs. MoT decouples non-embedding parameters of the model by modality -- including feed-forward networks, attention matrices, and layer normalization -- enabling modality-specific processing with global self-attention over the full input sequence. We evaluate MoT across multiple settings and model scales. In the Chameleon 7B setting (autoregressive text-and-image generation), MoT matches the dense baseline's performance using only 55.8\\% of the FLOPs. When extended to include speech, MoT reaches speech performance comparable to the dense baseline with only 37.2\\% of the FLOPs. In the Transfusion setting, where text and image are trained with different objectives, a 7B MoT model matches the image modality performance of the dense baseline with one third of the FLOPs, and a 760M MoT model outperforms a 1.4B dense baseline across key image generation metrics. System profiling further highlights MoT's practical benefits, achieving dense baseline image quality in 47.2\\% of the wall-clock time and text quality in 75.6\\% of the wall-clock time (measured on AWS p4de.24xlarge instances with NVIDIA A100 GPUs).",
+    "abstract_zh": "大语言模型（LLMs）的发展已扩展到能够在统一框架内处理文本、图像和语音的多模态系统。与纯文本LLM相比，训练这些模型需要显著更大的数据集和计算资源。为应对扩展挑战，我们提出Mixture-of-Transformers（MoT），一种稀疏多模态Transformer架构，可显著降低预训练计算成本。MoT按模态解耦模型的非嵌入参数——包括前馈网络、注意力矩阵和层归一化——从而在完整输入序列上进行全局自注意力的同时实现模态特定处理。我们在多种设置和模型规模下评估MoT。在Chameleon 7B设置（自回归文本与图像生成）中，MoT仅使用55.8%的FLOPs即可达到稠密基线的性能。当扩展到包含语音时，MoT仅使用37.2%的FLOPs即可达到与稠密基线相当的语音性能。在文本和图像采用不同目标训练的Transfusion设置中，7B MoT模型以三分之一的FLOPs达到稠密基线的图像模态性能，而760M MoT模型在关键图像生成指标上优于1.4B稠密基线。系统性能分析进一步凸显MoT的实际优势：在AWS p4de.24xlarge实例（配备NVIDIA A100 GPU）上测量，MoT以47.2%的挂钟时间达到稠密基线的图像质量，并以75.6%的挂钟时间达到文本质量。",
+    "tldr_zh": "提出稀疏多模态Transformer架构MoT，按模态解耦非嵌入参数，在多项任务中以显著更少FLOPs和实际耗时匹配或超越稠密基线。",
+    "why_zh": "适合关注多模态基础模型预训练效率与稀疏架构的研究者阅读；可借鉴其按模态解耦参数的设计、跨设置评估方式及FLOPs与实际耗时分析。",
+    "abs_url": "https://arxiv.org/abs/2411.04996",
+    "pdf_url": "https://arxiv.org/pdf/2411.04996",
+    "github_repo": "allenzren/open-pi-zero",
+    "github_stars": 1542,
+    "hf_repo": null,
+    "hf_likes": 47,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Nu6N69i8SB",
+    "openreview_average": null,
+    "citation_count": 313,
+    "citations_per_year": 147.5,
+    "recent_citations": 313,
+    "influential_citations": 43,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 294
+    },
+    "momentum": null,
+    "importance_score": 5.45,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 4.79,
+      "github_star": 6.35,
+      "huggingface_downloads": 2.26,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.6,
+      "velocity": 5.24
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_04",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Deep Sparse Rectifier Neural Networks",
+    "authors": [
+      "Xavier Glorot",
+      "Antoine Bordes",
+      "Yoshua Bengio"
+    ],
+    "affiliations": [
+      "Université de Montréal",
+      "Heuristics and Diagnostics for Complex Systems"
+    ],
+    "published": "2011-04-11",
+    "venue": "AISTATS 2011",
+    "categories": [],
+    "abstract": "While logistic sigmoid neurons are more biologically plausible than hyperbolic tangent neurons, the latter work better for training multi-layer neural networks. This paper shows that rectifying neurons are an even better model of biological neurons and yield equal or better performance than hyperbolic tangent networks in spite of the hard non-linearity and non-differentiability at zero, creating sparse representations with true zeros which seem remarkably suitable for naturally sparse data. Even though they can take advantage of semi-supervised setups with extra-unlabeled data, deep rectifier networks can reach their best performance without requiring any unsupervised pre-training on purely supervised tasks with large labeled datasets. Hence, these results can be seen as a new milestone in the attempts at understanding the difficulty in training deep but purely supervised neural networks, and closing the performance gap between neural networks learnt with and without unsupervised pre-training.",
+    "abstract_zh": "尽管 logistic sigmoid 神经元比双曲正切（tanh）神经元更具生物合理性，但后者在训练多层神经网络时表现更优。本文表明，整流（rectifier）神经元是更优的生物神经元模型，尽管存在硬非线性及零点不可微性，其性能仍等于或优于 tanh 网络，并能产生含真实零值的稀疏表示，这与天然稀疏数据高度契合。尽管整流网络可以利用额外无标签数据的半监督设置，但在大规模标注数据集上的纯监督任务中，深层整流网络无需任何无监督预训练即可达到最佳性能。因此，这些结果可视为理解深层纯监督神经网络训练难度方面的一个新里程碑，并缩小了使用与不使用无监督预训练的网络之间的性能差距。",
+    "tldr_zh": "提出整流神经元作为更优的生物神经元模型，在深层网络中产生含真实零值的稀疏表示，无需无监督预训练即可在大规模纯监督任务上达到最优性能。",
+    "why_zh": "适合关注深层网络训练与激活函数设计的读者；本文从生物合理性、稀疏性与纯监督训练三个角度论证 ReLU 的优势，为理解深层网络训练难点提供了经典参考。",
+    "abs_url": "https://proceedings.mlr.press/v15/glorot11a.html",
+    "pdf_url": "https://proceedings.mlr.press/v15/glorot11a/glorot11a.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 12381,
+    "citations_per_year": 788.7,
+    "recent_citations": 2002,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 7,
+      "2013": 45,
+      "2014": 92,
+      "2015": 174,
+      "2016": 312,
+      "2017": 617,
+      "2018": 1027,
+      "2019": 1322,
+      "2020": 1458,
+      "2021": 1468,
+      "2022": 1336,
+      "2023": 1293,
+      "2024": 1209,
+      "2025": 1149,
+      "2026": 853
+    },
+    "momentum": 1.44,
+    "importance_score": 5.38,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 7.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.8,
+      "velocity": 6.93
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1162_neco.1991.3.1.79",
+    "arxiv_id": "",
+    "doi": "10.1162/neco.1991.3.1.79",
+    "title": "Adaptive Mixtures of Local Experts",
+    "authors": [
+      "Robert A. Jacobs",
+      "Michael I. Jordan",
+      "Steven J. Nowlan",
+      "Geoffrey E. Hinton"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "University of Toronto"
+    ],
+    "published": "1991-02-01",
+    "venue": "Neural Computation 1991",
+    "categories": [],
+    "abstract": "We present a new supervised learning procedure for systems composed of many separate networks, each of which learns to handle a subset of the complete set of training cases. The new procedure can be viewed either as a modular version of a multilayer supervised network, or as an associative version of competitive learning. It therefore provides a new link between these two apparently different approaches. We demonstrate that the learning procedure divides up a vowel discrimination task into appropriate subtasks, each of which can be solved by a very simple expert network.",
+    "abstract_zh": "我们提出了一种新的监督学习过程，适用于由多个独立网络组成的系统，其中每个网络学习处理完整训练样本集的一个子集。该过程既可视为多层监督网络的模块化版本，也可视为竞争学习的联想版本，从而为这两种看似不同的方法建立了新的联系。我们证明，该学习过程能够将一个元音辨别任务划分为若干适当的子任务，每个子任务均可由一个非常简单的专家网络解决。",
+    "tldr_zh": "提出一种统一多层监督网络与竞争学习的模块化监督学习过程，由多个简单专家网络分工处理训练子集，并在元音辨别任务上验证了自动任务分解能力。",
+    "why_zh": "适合关注模块化神经网络与混合专家模型的研究者；其将监督学习与竞争学习建立理论联系的分析框架，以及任务自动分解的实验设计，对设计可扩展的专家系统具有参考价值。",
+    "abs_url": "https://doi.org/10.1162/neco.1991.3.1.79",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8415,
+    "citations_per_year": 234.5,
+    "recent_citations": 3398,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 134,
+      "2013": 134,
+      "2014": 110,
+      "2015": 126,
+      "2016": 134,
+      "2017": 140,
+      "2018": 172,
+      "2019": 211,
+      "2020": 215,
+      "2021": 282,
+      "2022": 275,
+      "2023": 339,
+      "2024": 578,
+      "2025": 1173,
+      "2026": 2225
+    },
+    "momentum": 5.0,
+    "importance_score": 5.28,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 7.53,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 10.0,
+      "velocity": 7.41
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1312.4400",
+    "arxiv_id": "1312.4400",
+    "doi": "10.48550/arXiv.1312.4400",
+    "title": "Network In Network",
+    "authors": [
+      "Min Lin",
+      "Qiang Chen",
+      "Shuicheng Yan"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2013-12-16",
+    "venue": "ICLR 2013",
+    "categories": [
+      "cs.NE",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We propose a novel deep network structure called \"Network In Network\" (NIN) to enhance model discriminability for local patches within the receptive field. The conventional convolutional layer uses linear filters followed by a nonlinear activation function to scan the input. Instead, we build micro neural networks with more complex structures to abstract the data within the receptive field. We instantiate the micro neural network with a multilayer perceptron, which is a potent function approximator. The feature maps are obtained by sliding the micro networks over the input in a similar manner as CNN; they are then fed into the next layer. Deep NIN can be implemented by stacking mutiple of the above described structure. With enhanced local modeling via the micro network, we are able to utilize global average pooling over feature maps in the classification layer, which is easier to interpret and less prone to overfitting than traditional fully connected layers. We demonstrated the state-of-the-art classification performances with NIN on CIFAR-10 and CIFAR-100, and reasonable performances on SVHN and MNIST datasets.",
+    "abstract_zh": "我们提出一种新颖的深度网络结构，称为“Network In Network”（NIN），以增强模型对感受野内局部块的判别能力。传统卷积层使用线性滤波器后接非线性激活函数来扫描输入。相反，我们构建具有更复杂结构的微型神经网络，以对感受野内的数据进行抽象。我们用多层感知机来实例化该微型神经网络，它是一种强函数近似器。特征图通过以类似CNN的方式在输入上滑动微型网络而获得；随后被送入下一层。深度NIN可通过堆叠多个上述结构来实现。借助微型网络增强的局部建模，我们能够在分类层对特征图使用全局平均池化，这比传统全连接层更易于解释且更不易过拟合。我们展示了NIN在CIFAR-10和CIFAR-100上的最先进分类性能，以及在SVHN和MNIST数据集上的合理性能。",
+    "tldr_zh": "提出NIN，用MLP微型网络增强局部特征建模，并以全局平均池化替代全连接层，在CIFAR-10/100上取得先进分类性能。",
+    "why_zh": "适合关注卷积网络结构设计与可解释性的研究者阅读；可借鉴其以微型网络增强局部建模、用全局平均池化减少过拟合的思路，并了解NIN在多个图像分类数据集上的表现。",
+    "abs_url": "https://arxiv.org/abs/1312.4400",
+    "pdf_url": "https://arxiv.org/pdf/1312.4400",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4903,
+    "citations_per_year": 376.7,
+    "recent_citations": 766,
+    "influential_citations": 620,
+    "counts_by_year": {
+      "2012": 2,
+      "2013": 1,
+      "2014": 23,
+      "2015": 73,
+      "2016": 154,
+      "2017": 262,
+      "2018": 424,
+      "2019": 512,
+      "2020": 494,
+      "2021": 589,
+      "2022": 554,
+      "2023": 559,
+      "2024": 486,
+      "2025": 379,
+      "2026": 387
+    },
+    "momentum": 1.19,
+    "importance_score": 5.28,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.08,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 6.05
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1810.00825",
+    "arxiv_id": "1810.00825",
+    "doi": "10.48550/arXiv.1810.00825",
+    "title": "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks",
+    "authors": [
+      "Juho Lee",
+      "Yoonho Lee",
+      "Jungtaek Kim",
+      "Adam R. Kosiorek",
+      "Seungjin Choi",
+      "Yee Whye Teh"
+    ],
+    "affiliations": [
+      "University of Oxford",
+      "Pohang University of Science and Technology"
+    ],
+    "published": "2018-10-01",
+    "venue": "ICML 2019",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Many machine learning tasks such as multiple instance learning, 3D shape recognition, and few-shot image classification are defined on sets of instances. Since solutions to such problems do not depend on the order of elements of the set, models used to address them should be permutation invariant. We present an attention-based neural network module, the Set Transformer, specifically designed to model interactions among elements in the input set. The model consists of an encoder and a decoder, both of which rely on attention mechanisms. In an effort to reduce computational complexity, we introduce an attention scheme inspired by inducing point methods from sparse Gaussian process literature. It reduces the computation time of self-attention from quadratic to linear in the number of elements in the set. We show that our model is theoretically attractive and we evaluate it on a range of tasks, demonstrating the state-of-the-art performance compared to recent methods for set-structured data.",
+    "abstract_zh": "许多机器学习任务，如多示例学习、三维形状识别和少样本图像分类，都是在实例集合上定义的。由于此类问题的解不依赖于集合中元素的顺序，用于解决这些问题的模型应当具有置换不变性。我们提出了一种基于注意力的神经网络模块——Set Transformer，专门用于建模输入集合中元素之间的交互。该模型由编码器和解码器组成，二者均依赖注意力机制。为降低计算复杂度，我们引入了一种受稀疏高斯过程文献中诱导点方法启发的注意力方案，将自注意力的计算时间从关于集合元素数量的二次方降低为线性。我们证明了该模型在理论上具有吸引力，并在一系列任务上进行了评估，展示了相较于近期面向集合结构数据的方法的领先性能。",
+    "tldr_zh": "提出Set Transformer，基于注意力机制建模集合元素交互，利用诱导点方法将自注意力复杂度从二次降至线性，在集合数据任务上达到SOTA。",
+    "why_zh": "适合关注置换不变网络设计与高效注意力机制的研究者；其诱导点注意力方案为处理大规模集合输入提供了可借鉴的复杂度优化思路。",
+    "abs_url": "https://arxiv.org/abs/1810.00825",
+    "pdf_url": "https://arxiv.org/pdf/1810.00825",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "mrjackspade/s2srec2-booru-tags",
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1976,
+    "citations_per_year": 240.3,
+    "recent_citations": 1041,
+    "influential_citations": 51,
+    "counts_by_year": {
+      "2019": 25,
+      "2020": 67,
+      "2021": 151,
+      "2022": 200,
+      "2023": 233,
+      "2024": 259,
+      "2025": 316,
+      "2026": 725
+    },
+    "momentum": 2.03,
+    "importance_score": 5.21,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.33,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 6.33
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2307.06304",
+    "arxiv_id": "2307.06304",
+    "doi": "10.48550/arXiv.2307.06304",
+    "title": "Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution",
+    "authors": [
+      "Mostafa Dehghani",
+      "Basil Mustafa",
+      "Josip Djolonga",
+      "Jonathan Heek",
+      "Matthias Minderer",
+      "Mathilde Caron",
+      "Andreas Steiner",
+      "Joan Puigcerver",
+      "Robert Geirhos",
+      "Ibrahim Alabdulmohsin",
+      "Avital Oliver",
+      "Piotr Padlewski"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2023-07-12",
+    "venue": "NeurIPS 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "The ubiquitous and demonstrably suboptimal choice of resizing images to a fixed resolution before processing them with computer vision models has not yet been successfully challenged. However, models such as the Vision Transformer (ViT) offer flexible sequence-based modeling, and hence varying input sequence lengths. We take advantage of this with NaViT (Native Resolution ViT) which uses sequence packing during training to process inputs of arbitrary resolutions and aspect ratios. Alongside flexible model usage, we demonstrate improved training efficiency for large-scale supervised and contrastive image-text pretraining. NaViT can be efficiently transferred to standard tasks such as image and video classification, object detection, and semantic segmentation and leads to improved results on robustness and fairness benchmarks. At inference time, the input resolution flexibility can be used to smoothly navigate the test-time cost-performance trade-off. We believe that NaViT marks a departure from the standard, CNN-designed, input and modelling pipeline used by most computer vision models, and represents a promising direction for ViTs.",
+    "abstract_zh": "将图像调整至固定分辨率后再输入计算机视觉模型，这一普遍存在且已被证明次优的做法尚未被成功挑战。然而，Vision Transformer（ViT）等模型提供了灵活的基于序列的建模能力，从而支持可变的输入序列长度。我们利用这一特性提出了 NaViT（Native Resolution ViT），在训练过程中采用序列打包（sequence packing）技术来处理任意分辨率和宽高比的输入。除了灵活的模型使用方式外，我们还展示了在大规模监督预训练和对比式图文预训练中训练效率的提升。NaViT 可以高效迁移至图像与视频分类、目标检测、语义分割等标准任务，并在鲁棒性和公平性基准上取得了更好的结果。在推理阶段，输入分辨率的灵活性可用于平滑地权衡测试时的成本与性能。我们认为，NaViT 标志着对大多数计算机视觉模型所采用的、为 CNN 设计的标准输入与建模流程的突破，代表了 ViT 的一个有前景的发展方向。",
+    "tldr_zh": "提出 NaViT，利用序列打包使 ViT 原生支持任意分辨率与宽高比输入，提升训练效率并改善下游任务及鲁棒性表现。",
+    "why_zh": "适合关注 ViT 架构设计与多分辨率训练的研究者；序列打包策略及分辨率-性能权衡机制对大规模预训练和推理部署优化均有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2307.06304",
+    "pdf_url": "https://arxiv.org/pdf/2307.06304",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "HuggingFaceM4/idefics2-8b",
+    "hf_likes": 36,
+    "hf_downloads": 3776,
+    "openreview_url": "https://openreview.net/forum?id=VpGFHmI7e5",
+    "openreview_average": null,
+    "citation_count": 377,
+    "citations_per_year": 109.4,
+    "recent_citations": 320,
+    "influential_citations": 21,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 55,
+      "2025": 123,
+      "2026": 197
+    },
+    "momentum": 4.32,
+    "importance_score": 5.19,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.95,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.81,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 5.26
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.24880",
+    "arxiv_id": "2512.24880",
+    "doi": "10.48550/arXiv.2512.24880",
+    "title": "mHC: Manifold-Constrained Hyper-Connections",
+    "authors": [
+      "Zhenda Xie",
+      "Yixuan Wei",
+      "Huanqi Cao",
+      "Chenggang Zhao",
+      "Chengqi Deng",
+      "Jiashi Li",
+      "Damai Dai",
+      "Huazuo Gao",
+      "Jiang Chang",
+      "Kuai Yu",
+      "Liang Zhao",
+      "Shangyan Zhou"
+    ],
+    "affiliations": [
+      "DeepSeek (China)",
+      "Peking University"
+    ],
+    "published": "2025-12-31",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Recently, studies exemplified by Hyper-Connections (HC) have extended the ubiquitous residual connection paradigm established over the past decade by expanding the residual stream width and diversifying connectivity patterns. While yielding substantial performance gains, this diversification fundamentally compromises the identity mapping property intrinsic to the residual connection, which causes severe training instability and restricted scalability, and additionally incurs notable memory access overhead. To address these challenges, we propose Manifold-Constrained Hyper-Connections (mHC), a general framework that projects the residual connection space of HC onto a specific manifold to restore the identity mapping property, while incorporating rigorous infrastructure optimization to ensure efficiency. Empirical experiments demonstrate that mHC is effective for training at scale, offering tangible performance improvements and superior scalability. We anticipate that mHC, as a flexible and practical extension of HC, will contribute to a deeper understanding of topological architecture design and suggest promising directions for the evolution of foundational models.",
+    "abstract_zh": "近期，以 Hyper-Connections (HC) 为代表的研究通过扩展残差流宽度并多样化连接模式，拓展了过去十年确立的普遍残差连接范式。尽管这种多样化带来了显著的性能提升，但它从根本上破坏了残差连接固有的恒等映射特性，导致严重的训练不稳定性和受限的可扩展性，同时还引入了显著的内存访问开销。为解决这些挑战，我们提出了 Manifold-Constrained Hyper-Connections (mHC)，这是一个通用框架，将 HC 的残差连接空间投影到特定流形上以恢复恒等映射特性，同时结合严格的基础设施优化以确保效率。实验表明，mHC 在大规模训练中有效，提供了切实的性能改进和更优的可扩展性。我们预期，mHC 作为 HC 的灵活且实用的扩展，将有助于更深入地理解拓扑架构设计，并为基础模型的演进指明有前景的方向。",
+    "tldr_zh": "提出mHC框架，将Hyper-Connections残差连接空间投影至流形以恢复恒等映射，兼顾效率与大规模可扩展性。",
+    "why_zh": "适合关注Transformer架构改进与残差连接设计的读者；其流形约束思路可借鉴于其他连接拓扑的稳定性优化，对大规模模型训练的工程实践亦有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2512.24880",
+    "pdf_url": "https://arxiv.org/pdf/2512.24880",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF",
+    "hf_likes": 335,
+    "hf_downloads": 977,
+    "openreview_url": "https://openreview.net/forum?id=mDhyxu8WRb",
+    "openreview_average": null,
+    "citation_count": 249,
+    "citations_per_year": 255.5,
+    "recent_citations": 247,
+    "influential_citations": 30,
+    "counts_by_year": {
+      "2021": 1,
+      "2025": 1,
+      "2026": 246
+    },
+    "momentum": 1.0,
+    "importance_score": 5.12,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 4.6,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.02,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.78,
+      "velocity": 5.03
+    },
+    "tags": [
+      "Spotlight",
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1609.09106",
+    "arxiv_id": "1609.09106",
+    "doi": "10.48550/arXiv.1609.09106",
+    "title": "HyperNetworks",
+    "authors": [
+      "David Ha",
+      "Andrew Dai",
+      "Quoc V. Le"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2016-09-27",
+    "venue": "ICLR 2016",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "This work explores hypernetworks: an approach of using a one network, also known as a hypernetwork, to generate the weights for another network. Hypernetworks provide an abstraction that is similar to what is found in nature: the relationship between a genotype - the hypernetwork - and a phenotype - the main network. Though they are also reminiscent of HyperNEAT in evolution, our hypernetworks are trained end-to-end with backpropagation and thus are usually faster. The focus of this work is to make hypernetworks useful for deep convolutional networks and long recurrent networks, where hypernetworks can be viewed as relaxed form of weight-sharing across layers. Our main result is that hypernetworks can generate non-shared weights for LSTM and achieve near state-of-the-art results on a variety of sequence modelling tasks including character-level language modelling, handwriting generation and neural machine translation, challenging the weight-sharing paradigm for recurrent networks. Our results also show that hypernetworks applied to convolutional networks still achieve respectable results for image recognition tasks compared to state-of-the-art baseline models while requiring fewer learnable parameters.",
+    "abstract_zh": "本文探索超网络（hypernetworks）：一种利用一个网络（称为超网络）为另一个网络生成权重的方法。超网络提供了一种类似于自然界的抽象：基因型（超网络）与表型（主网络）之间的关系。尽管它们也让人联想到进化算法中的HyperNEAT，但我们的超网络通过反向传播进行端到端训练，因此通常更快。本文的重点是使超网络适用于深度卷积网络和长循环网络，其中超网络可被视为跨层权重共享的松弛形式。我们的主要结果是，超网络可以为LSTM生成非共享权重，并在包括字符级语言建模、手写生成和神经机器翻译在内的多种序列建模任务上取得接近最先进的结果，挑战了循环网络的权重共享范式。我们的结果还表明，将超网络应用于卷积网络时，与最先进的基线模型相比，在图像识别任务上仍能取得可观的结果，同时需要更少的可学习参数。",
+    "tldr_zh": "提出超网络方法，用一个网络为LSTM和卷积网络生成非共享权重，在多种序列建模任务上接近SOTA且可学习参数更少。",
+    "why_zh": "适合关注循环网络权重共享范式与参数效率的研究者；超网络作为跨层权重共享的松弛形式，为LSTM和CNN的轻量化设计提供了可借鉴的新思路。",
+    "abs_url": "https://arxiv.org/abs/1609.09106",
+    "pdf_url": "https://arxiv.org/pdf/1609.09106",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "LatentWraith/Puppet-166M",
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=dCXD9BnVcC",
+    "openreview_average": null,
+    "citation_count": 1666,
+    "citations_per_year": 162.8,
+    "recent_citations": 533,
+    "influential_citations": 185,
+    "counts_by_year": {
+      "2016": 11,
+      "2017": 37,
+      "2018": 69,
+      "2019": 78,
+      "2020": 107,
+      "2021": 159,
+      "2022": 168,
+      "2023": 276,
+      "2024": 226,
+      "2025": 228,
+      "2026": 305
+    },
+    "momentum": 1.81,
+    "importance_score": 5.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.18,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 5.72
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2203.09795",
+    "arxiv_id": "2203.09795",
+    "doi": "10.48550/arXiv.2203.09795",
+    "title": "Three things everyone should know about Vision Transformers",
+    "authors": [
+      "Hugo Touvron",
+      "Matthieu Cord",
+      "Alaaeldin El-Nouby",
+      "Jakob Verbeek",
+      "Hervé Jégou"
+    ],
+    "affiliations": [
+      "Sorbonne Université",
+      "Institut national de recherche en sciences et technologies du numérique"
+    ],
+    "published": "2022-03-18",
+    "venue": "ECCV 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "After their initial success in natural language processing, transformer architectures have rapidly gained traction in computer vision, providing state-of-the-art results for tasks such as image classification, detection, segmentation, and video analysis. We offer three insights based on simple and easy to implement variants of vision transformers. (1) The residual layers of vision transformers, which are usually processed sequentially, can to some extent be processed efficiently in parallel without noticeably affecting the accuracy. (2) Fine-tuning the weights of the attention layers is sufficient to adapt vision transformers to a higher resolution and to other classification tasks. This saves compute, reduces the peak memory consumption at fine-tuning time, and allows sharing the majority of weights across tasks. (3) Adding MLP-based patch pre-processing layers improves Bert-like self-supervised training based on patch masking. We evaluate the impact of these design choices using the ImageNet-1k dataset, and confirm our findings on the ImageNet-v2 test set. Transfer performance is measured across six smaller datasets.",
+    "abstract_zh": "在自然语言处理领域取得初步成功后，Transformer架构迅速在计算机视觉领域获得关注，在图像分类、目标检测、语义分割和视频分析等任务上提供了最先进的结果。我们基于视觉Transformer的简单且易于实现的变体，提出三点见解。（1）视觉Transformer中通常按顺序处理的残差层，在一定程度上可以高效地并行处理，而不会明显影响精度。（2）仅微调注意力层的权重就足以将视觉Transformer适配到更高分辨率和其他分类任务，这节省了计算量，降低了微调时的峰值内存消耗，并允许跨任务共享大部分权重。（3）添加基于MLP的图像块预处理层，能够改善基于图像块掩码的类BERT自监督训练。我们使用ImageNet-1k数据集评估了这些设计选择的影响，并在ImageNet-v2测试集上验证了发现。迁移性能在六个较小的数据集上进行了测量。",
+    "tldr_zh": "提出视觉Transformer的三项简化设计：残差层并行化、仅微调注意力层权重、MLP图像块预处理层，并在ImageNet上验证有效。",
+    "why_zh": "适合关注视觉Transformer部署效率与微调策略的研究者；三项发现均基于简单变体，易于复现，可为模型轻量化和跨任务迁移提供实用参考。",
+    "abs_url": "https://arxiv.org/abs/2203.09795",
+    "pdf_url": "https://arxiv.org/pdf/2203.09795",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
+    "hf_likes": 1,
+    "hf_downloads": 151,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 236,
+    "citations_per_year": 49.5,
+    "recent_citations": 120,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2022": 8,
+      "2023": 51,
+      "2024": 57,
+      "2025": 68,
+      "2026": 52
+    },
+    "momentum": 1.76,
+    "importance_score": 4.72,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.56,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.93,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 4.37
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2004.10102",
+    "arxiv_id": "2004.10102",
+    "doi": "10.48550/arXiv.2004.10102",
+    "title": "Attention is Not Only a Weight: Analyzing Transformers with Vector Norms",
+    "authors": [
+      "Goro Kobayashi",
+      "Tatsuki Kuribayashi",
+      "Sho Yokoi",
+      "Kentaro Inui"
+    ],
+    "affiliations": [],
+    "published": "2020-04-21",
+    "venue": "EMNLP 2020",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Attention is a key component of Transformers, which have recently achieved considerable success in natural language processing. Hence, attention is being extensively studied to investigate various linguistic capabilities of Transformers, focusing on analyzing the parallels between attention weights and specific linguistic phenomena. This paper shows that attention weights alone are only one of the two factors that determine the output of attention and proposes a norm-based analysis that incorporates the second factor, the norm of the transformed input vectors. The findings of our norm-based analyses of BERT and a Transformer-based neural machine translation system include the following: (i) contrary to previous studies, BERT pays poor attention to special tokens, and (ii) reasonable word alignment can be extracted from attention mechanisms of Transformer. These findings provide insights into the inner workings of Transformers.",
+    "abstract_zh": "注意力机制是 Transformer 的核心组件，而 Transformer 近年来在自然语言处理领域取得了显著成功。因此，注意力机制被广泛研究，以探究 Transformer 的各种语言能力，重点关注注意力权重与特定语言现象之间的对应关系。本文指出，注意力权重仅是决定注意力输出的两个因素之一，并提出了一种基于范数的分析方法，将第二个因素——变换后输入向量的范数——纳入分析。我们对 BERT 和一个基于 Transformer 的神经机器翻译系统进行基于范数的分析，主要发现包括：(i) 与以往研究不同，BERT 对特殊标记的注意力分配较差；(ii) 可以从 Transformer 的注意力机制中提取出合理的词对齐。这些发现为理解 Transformer 的内部运作机制提供了新的见解。",
+    "tldr_zh": "提出基于向量范数的注意力分析方法，揭示注意力权重并非唯一决定因素，并修正了BERT特殊标记注意力与Transformer词对齐的既有结论。",
+    "why_zh": "适合关注 Transformer 可解释性与注意力机制分析的研究者。其将向量范数纳入注意力分析框架的思路，可为后续模型内部机制研究提供方法论参考。",
+    "abs_url": "https://arxiv.org/abs/2004.10102",
+    "pdf_url": "https://arxiv.org/pdf/2004.10102",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 415,
+    "citations_per_year": 62.2,
+    "recent_citations": 191,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2020": 5,
+      "2021": 44,
+      "2022": 55,
+      "2023": 55,
+      "2024": 65,
+      "2025": 63,
+      "2026": 128
+    },
+    "momentum": 1.41,
+    "importance_score": 4.62,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.03,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.77,
+      "velocity": 4.79
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.02512",
+    "arxiv_id": "2607.02512",
+    "doi": "10.48550/arXiv.2607.02512",
+    "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+    "authors": [
+      "Wentao Zhang",
+      "Liliana Hotsko",
+      "Woojeong Kim",
+      "Pengyu Nie",
+      "Stuart Shieber",
+      "Yuntian Deng"
+    ],
+    "affiliations": [
+      "University of Waterloo",
+      "Cornell University",
+      "Harvard University"
+    ],
+    "published": "2026-07-02",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Many everyday programming tasks resist clean rule-based implementation, such as alerting on important log lines, repairing malformed JSON, or ranking search results by intent, and are increasingly outsourced to large language model APIs at the cost of locality, reproducibility, and price. We propose fuzzy-function programming: compiling such a function from a natural-language specification into a compact, locally executable neural artifact. We instantiate this paradigm with Program-as-Weights (PAW), in which a 4B compiler trained on FuzzyBench, a 10M-example dataset we release, emits parameter-efficient adapters for a frozen, lightweight interpreter. A 0.6B Qwen3 interpreter executing PAW programs matches the performance of direct prompting of Qwen3-32B, while using roughly one fiftieth of the inference memory and running at 30 tokens/s on a MacBook M3. PAW reframes the foundation model from a per-input problem solver into a tool builder: invoked once per function definition, it produces a small reusable artifact whose subsequent calls per function application are cheap and offline.",
+    "abstract_zh": "许多日常编程任务难以用清晰的规则实现，例如对重要日志行告警、修复格式错误的 JSON，或按意图对搜索结果排序；这些任务正越来越多地外包给大语言模型 API，但代价是局部性、可复现性和价格。我们提出模糊函数编程：将此类函数从自然语言规格编译为紧凑、可在本地执行的神经产物。我们以 Program-as-Weights（PAW）实例化这一范式，其中经过 FuzzyBench（我们发布的包含 1000 万样本的数据集）训练的 4B 编译器，为冻结的轻量级解释器生成参数高效适配器。执行 PAW 程序的 0.6B Qwen3 解释器可达到直接提示 Qwen3-32B 的性能，同时推理内存约为其五十分之一，并在 MacBook M3 上以 30 tokens/s 运行。PAW 将基础模型从逐输入的问题求解器重新定位为工具构建器：每个函数定义调用一次，生成一个小型可复用产物，其后续每次函数应用的调用成本低且可离线进行。",
+    "tldr_zh": "提出“程序即权重”范式，将自然语言函数规格编译为轻量适配器，由0.6B解释器离线执行，性能媲美32B直接提示。",
+    "why_zh": "适合关注大模型本地部署、推理成本与可复现性的研究者阅读；可借鉴其将基础模型用作一次性工具构建器而非逐输入求解器的思路，以及编译产物复用和轻量解释器执行的方案。",
+    "abs_url": "https://arxiv.org/abs/2607.02512",
+    "pdf_url": "https://arxiv.org/pdf/2607.02512",
+    "github_repo": "programasweights/programasweights-python",
+    "github_stars": 382,
+    "hf_repo": "yuntian-deng/fuzzy_bench_verified",
+    "hf_likes": 89,
+    "hf_downloads": 107,
+    "openreview_url": "https://openreview.net/forum?id=ppCD0mb6ty",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 18.0,
+    "recent_citations": 9,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 4.53,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 5.14,
+      "huggingface_downloads": 2.73,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.81,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.05340",
+    "arxiv_id": "2506.05340",
+    "doi": "10.48550/arXiv.2506.05340",
+    "title": "Exploring Diffusion Transformer Designs via Grafting",
+    "authors": [
+      "Keshigeyan Chandrasegaran",
+      "Michael Poli",
+      "Daniel Y. Fu",
+      "Dongjun Kim",
+      "Lea M. Hadzic",
+      "Manling Li",
+      "Agrim Gupta",
+      "Stefano Massaroli",
+      "Azalia Mirhoseini",
+      "Juan Carlos Niebles",
+      "Stefano Ermon",
+      "Li Fei-Fei"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "University of California San Diego",
+      "Northwestern University",
+      "RIKEN"
+    ],
+    "published": "2025-06-05",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Designing model architectures requires decisions such as selecting operators (e.g., attention, convolution) and configurations (e.g., depth, width). However, evaluating the impact of these decisions on model quality requires costly pretraining, limiting architectural investigation. Inspired by how new software is built on existing code, we ask: can new architecture designs be studied using pretrained models? To this end, we present grafting, a simple approach for editing pretrained diffusion transformers (DiTs) to materialize new architectures under small compute budgets. Informed by our analysis of activation behavior and attention locality, we construct a testbed based on the DiT-XL/2 design to study the impact of grafting on model quality. Using this testbed, we develop a family of hybrid designs via grafting: replacing softmax attention with gated convolution, local attention, and linear attention, and replacing MLPs with variable expansion ratio and convolutional variants. Notably, many hybrid designs achieve good quality (FID: 2.38-2.64 vs. 2.27 for DiT-XL/2) using <2% pretraining compute. We then graft a text-to-image model (PixArt-Sigma), achieving a 1.43x speedup with less than a 2% drop in GenEval score. Finally, we present a case study that restructures DiT-XL/2 by converting every pair of sequential transformer blocks into parallel blocks via grafting. This reduces model depth by 2x and yields better quality (FID: 2.77) than other models of comparable depth. Together, we show that new diffusion model designs can be explored by grafting pretrained DiTs, with edits ranging from operator replacement to architecture restructuring. Code and grafted models: https://grafting.stanford.edu",
+    "abstract_zh": "设计模型架构需要做出诸如选择算子（如注意力、卷积）和配置（如深度、宽度）等决策。然而，评估这些决策对模型质量的影响需要昂贵的预训练，这限制了架构研究的开展。受新软件在现有代码基础上构建的启发，我们提出一个问题：能否利用预训练模型来研究新的架构设计？为此，我们提出了 grafting（嫁接）方法，这是一种在较小计算预算下编辑预训练扩散 Transformer（DiT）以实现新架构的简单方法。基于我们对激活行为和注意力局部性的分析，我们构建了基于 DiT-XL/2 设计的测试平台，以研究 grafting 对模型质量的影响。利用该测试平台，我们通过 grafting 开发了一系列混合设计：将 softmax 注意力替换为门控卷积、局部注意力和线性注意力，将 MLP 替换为可变扩展比和卷积变体。值得注意的是，许多混合设计仅使用不到 2% 的预训练计算量即可达到较好的质量（FID：2.38–2.64，而 DiT-XL/2 为 2.27）。随后，我们对文生图模型 PixArt-Sigma 进行了 grafting，在 GenEval 分数下降不到 2% 的情况下实现了 1.43 倍的加速。最后，我们展示了一个案例研究，通过 grafting 将 DiT-XL/2 中每对顺序 Transformer 块转换为并行块，从而将模型深度减半，并获得了优于同等深度其他模型的质量（FID：2.77）。综上，我们表明可以通过 grafting 预训练 DiT 来探索新的扩散模型设计，编辑范围涵盖从算子替换到架构重构。代码与嫁接模型：https://grafting.stanford.edu",
+    "tldr_zh": "提出 grafting 方法，通过编辑预训练 DiT 在不到 2% 计算量下探索混合算子替换与并行化等架构设计，FID 接近原始模型。",
+    "why_zh": "适合关注扩散模型架构设计与高效预训练的研究者；可借鉴其以预训练模型为基座低成本评估架构变体的思路，以及注意力与 MLP 替换的具体实验设计。",
+    "abs_url": "https://arxiv.org/abs/2506.05340",
+    "pdf_url": "https://arxiv.org/pdf/2506.05340",
+    "github_repo": "keshik6/grafting",
+    "github_stars": 76,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=CaSQgef484",
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 11.6,
+    "recent_citations": 18,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 16
+    },
+    "momentum": null,
+    "importance_score": 4.46,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 3.76,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.7,
+      "velocity": 2.68
+    },
+    "tags": [
+      "Oral",
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2309.01826",
+    "arxiv_id": "2309.01826",
+    "doi": "10.48550/arXiv.2309.01826",
+    "title": "One Wide Feedforward is All You Need",
+    "authors": [
+      "Telmo Pessoa Pires",
+      "António V. Lopes",
+      "Yannick Assogba",
+      "Hendra Setiawan"
+    ],
+    "affiliations": [
+      "Apple (United States)"
+    ],
+    "published": "2023-09-04",
+    "venue": "EMNLP 2023",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "The Transformer architecture has two main non-embedding components: Attention and the Feed Forward Network (FFN). Attention captures interdependencies between words regardless of their position, while the FFN non-linearly transforms each input token independently. In this work we explore the role of the FFN, and find that despite taking up a significant fraction of the model's parameters, it is highly redundant. Concretely, we are able to substantially reduce the number of parameters with only a modest drop in accuracy by removing the FFN on the decoder layers and sharing a single FFN across the encoder. Finally we scale this architecture back to its original size by increasing the hidden dimension of the shared FFN, achieving substantial gains in both accuracy and latency with respect to the original Transformer Big.",
+    "abstract_zh": "Transformer架构有两个主要的非嵌入组件：注意力机制和前馈网络（FFN）。注意力机制捕获词之间的相互依赖关系，而不论其位置；FFN则独立地对每个输入token进行非线性变换。在本工作中，我们探讨了FFN的作用，并发现尽管它占据了模型参数的很大一部分，但高度冗余。具体而言，我们通过移除解码器层上的FFN并在编码器上共享单个FFN，能够大幅减少参数量，而准确率仅略有下降。最后，我们通过增加共享FFN的隐藏维度将该架构扩展回原始规模，相对于原始Transformer Big，在准确率和延迟方面均取得了显著改善。",
+    "tldr_zh": "发现FFN高度冗余，移除解码器FFN并让编码器共享单个FFN，再扩大共享FFN隐藏维度，以更少参数获得更优准确率与延迟。",
+    "why_zh": "适合关注Transformer效率与参数冗余的研究者。文章用移除和共享FFN的简洁实验揭示FFN冗余，并展示扩大共享FFN可兼顾准确率与延迟，可为模型压缩和架构设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2309.01826",
+    "pdf_url": "https://arxiv.org/pdf/2309.01826",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 34,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=t3JSQlcGLk",
+    "openreview_average": null,
+    "citation_count": 46,
+    "citations_per_year": 13.9,
+    "recent_citations": 34,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 11,
+      "2025": 13,
+      "2026": 21
+    },
+    "momentum": 2.17,
+    "importance_score": 4.15,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.21,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.08,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 3.24
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.15275",
+    "arxiv_id": "2601.15275",
+    "doi": "10.48550/arXiv.2601.15275",
+    "title": "RayRoPE: Projective Ray Positional Encoding for Multi-view Attention",
+    "authors": [
+      "Yu Wu",
+      "Minsik Jeon",
+      "Jen-Hao Rick Chang",
+      "Oncel Tuzel",
+      "Shubham Tulsiani"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Apple (United States)"
+    ],
+    "published": "2026-01-21",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We study positional encodings for multi-view transformers that process tokens from a set of posed input images, and seek a mechanism that encodes patches uniquely, allows SE(3)-invariant attention with multi-frequency similarity, and can adapt to the geometry of the underlying 3D scene. We find that prior (absolute or relative) encoding schemes for multi-view attention do not meet these desiderata, and present RayRoPE to address this gap. RayRoPE represents patch positions based on associated rays and computes query-frame projective coordinates to ensure SE(3) invariance. To adapt to scene geometry, RayRoPE predicts (without direct supervision) a per-token depth to obtain its position along the corresponding ray, while also modeling uncertainty and analytically computing the expected positional encoding. We validate our method on the tasks of novel-view synthesis, stereo depth estimation, and feed-forward 3DGS reconstruction. While remaining efficient, RayRoPE consistently improves over alternate position encoding schemes (e.g., 24% relative improvement on LPIPS in RE10K).",
+    "abstract_zh": "我们研究了多视角 Transformer 的位置编码问题，该模型处理来自一组已标定输入图像的 token，并寻求一种机制：能够唯一编码图像块（patch）、支持具有多频率相似性的 SE(3) 不变注意力，并能适应底层 3D 场景的几何结构。我们发现，先前用于多视角注意力的（绝对或相对）编码方案无法满足上述需求，因此提出 RayRoPE 以弥补这一空白。RayRoPE 基于关联射线表示图像块位置，并计算查询帧下的投影坐标以确保 SE(3) 不变性。为适应场景几何，RayRoPE 预测（无需直接监督）每个 token 的深度以获得其沿对应射线的位置，同时对不确定性进行建模并解析计算期望位置编码。我们在新视角合成、立体深度估计和前馈 3DGS 重建任务上验证了该方法。在保持高效的同时，RayRoPE 相较于其他位置编码方案持续取得改进（例如在 RE10K 上 LPIPS 指标相对提升 24%）。",
+    "tldr_zh": "提出 RayRoPE，基于关联射线与查询帧投影坐标实现 SE(3) 不变的多视角注意力位置编码，并通过无监督深度预测自适应场景几何。",
+    "why_zh": "适合关注多视角 Transformer 位置编码设计的研究者；其射线参数化与不确定性建模思路可迁移至其他 3D 感知任务，实验覆盖新视角合成与 3DGS 重建，具有较强参考价值。",
+    "abs_url": "https://arxiv.org/abs/2601.15275",
+    "pdf_url": "https://arxiv.org/pdf/2601.15275",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Lucas7W7/RayRoPE",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 41,
+    "citations_per_year": 44.7,
+    "recent_citations": 41,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2026": 41
+    },
+    "momentum": null,
+    "importance_score": 3.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.12,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 3.41
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.24333",
+    "arxiv_id": "2505.24333",
+    "doi": "10.48550/arXiv.2505.24333",
+    "title": "Two failure modes of deep transformers and how to avoid them: a unified theory of signal propagation at initialisation",
+    "authors": [
+      "Alessio Giorlandino",
+      "Sebastian Goldt"
+    ],
+    "affiliations": [
+      "Scuola Internazionale Superiore di Studi Avanzati"
+    ],
+    "published": "2025-05-30",
+    "venue": "ICLR 2026",
+    "categories": [
+      "stat.ML",
+      "cond-mat.dis-nn",
+      "cond-mat.stat-mech",
+      "cs.LG"
+    ],
+    "abstract": "Finding the right initialisation for neural networks is crucial to ensure smooth training and good performance. In transformers, the wrong initialisation can lead to one of two failure modes of self-attention layers: rank collapse, where all tokens collapse into similar representations, and entropy collapse, where highly concentrated attention scores lead to training instability. While previous work has studied different scaling regimes for transformers, an asymptotically exact, down-to-the constant prescription for how to initialise transformers has so far been lacking. Here, we provide an analytical theory of signal propagation through deep transformers with self-attention, layer normalisation, skip connections and MLP. Our theory yields a simple algorithm to compute trainability diagrams that identify the correct choice of initialisation hyper-parameters for a given architecture. We overcome the key challenge, an exact treatment of the self-attention layer, by establishing a formal parallel with the Random Energy Model from statistical physics. We also analyse gradients in the backward path and determine the regime where gradients vanish at initialisation. We demonstrate the versatility of our framework through three case studies. Our theoretical framework gives a unified perspective on the two failure modes of self-attention and gives quantitative predictions on the scale of both weights and residual connections that guarantee smooth training.",
+    "abstract_zh": "为神经网络找到合适的初始化方案对于确保训练平稳和良好性能至关重要。在 Transformer 中，错误的初始化可能导致自注意力层的两种失效模式之一：秩坍缩（rank collapse），即所有 token 坍缩为相似的表示；以及熵坍缩（entropy collapse），即高度集中的注意力分数导致训练不稳定。尽管已有工作研究了 Transformer 的不同缩放区间，但此前仍缺乏一个渐近精确、精确到常数项的 Transformer 初始化方案。本文提出了一种解析理论，描述信号在包含自注意力、层归一化、跳跃连接和 MLP 的深层 Transformer 中的传播。该理论给出了一个简单算法来计算可训练性图（trainability diagrams），从而为给定架构确定正确的初始化超参数选择。我们通过与统计物理中的随机能量模型（Random Energy Model）建立形式上的平行关系，克服了自注意力层的精确处理这一关键挑战。我们还分析了反向传播路径中的梯度，确定了初始化时梯度消失的区间。我们通过三个案例研究展示了该框架的通用性。我们的理论框架为自注意力的两种失效模式提供了统一视角，并对权重和残差连接的尺度给出了定量预测，以保证训练平稳。",
+    "tldr_zh": "本文借助随机能量模型的形式平行，给出深层Transformer信号传播解析理论，统一解释秩坍缩与熵坍缩并给出精确到常数项的初始化方案。",
+    "why_zh": "适合关注Transformer初始化、训练稳定性及信号传播理论的研究者；其将自注意力与统计物理随机能量模型建立映射的方法，以及可训练性图算法，对设计新架构的初始化策略有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2505.24333",
+    "pdf_url": "https://arxiv.org/pdf/2505.24333",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=utSqpxQHXq",
+    "openreview_average": null,
+    "citation_count": 28,
+    "citations_per_year": 17.9,
+    "recent_citations": 28,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 27
+    },
+    "momentum": null,
+    "importance_score": 3.85,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.81,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 3.07
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.27102",
+    "arxiv_id": "2605.27102",
+    "doi": "10.48550/arXiv.2605.27102",
+    "title": "Equivalent Flows, Unequal Learning: Clean-Latent Prediction in Transformers",
+    "authors": [
+      "Funing Fu",
+      "Tenghui Wang",
+      "Guanyu Zhou",
+      "Junyong Cen",
+      "Qichao Zhu"
+    ],
+    "affiliations": [
+      "Wuhan University of Technology"
+    ],
+    "published": "2026-05-26",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Flow samplers consume velocity, but the neural network can predict the clean endpoint and convert it to velocity through a fixed affine readout. We study this choice with JLT, a latent Transformer in a frozen variational autoencoder (VAE) representation. For squared error, the optimal clean and velocity predictors are algebraically equivalent; a finite Transformer assigns different computation to its learned output under the two interfaces. A local Gaussian analysis identifies a known residual response supplied by the readout and isotropic target variance added by velocity prediction. Measured FLUX.2 channel spectra support this geometric distinction: 90% of target variance occupies 83 of 128 clean directions versus 109 velocity directions. Under a matched velocity objective, clean prediction improves ImageNet FID-50K from 6.56 to 2.70 at Base scale and from 2.12 to 1.47 at Large scale, with lower FID at every measured Large checkpoint. Scaling clean prediction to 951M parameters reaches FID-50K 1.19 and IS 271.96. In addition, an objective ablation at Base scale shows that direct clean regression reaches FID-50K 2.38 without time-dependent error weighting. These results show how moving known computation outside the network changes learning under algebraically equivalent flow interfaces. Code: https://github.com/akatsuki-neo/JLT/blob/main/README.md",
+    "abstract_zh": "Flow采样器消费速度场，但神经网络可以预测干净端点并通过固定仿射读出将其转换为速度。本文以JLT（冻结变分自编码器表示中的潜空间Transformer）为研究对象探讨这一选择。对于平方误差损失，最优干净预测器与速度预测器在代数上等价；然而有限容量的Transformer在两种接口下会为其学习输出分配不同的计算量。局部高斯分析识别出由读出层提供的已知残差响应以及由速度预测引入的各向同性目标方差。FLUX.2的通道频谱测量支持这一几何区分：90%的目标方差占据128个干净方向中的83个，而速度方向则需要109个。在匹配的速度目标下，干净预测将ImageNet FID-50K从Base规模的6.56提升至2.70，从Large规模的2.12提升至1.47，且在所有测量的Large检查点上FID均更低。将干净预测扩展至951M参数时达到FID-50K 1.19和IS 271.96。此外，Base规模下的目标函数消融实验表明，直接干净回归在无需时间依赖误差加权的情况下即可达到FID-50K 2.38。这些结果揭示了在代数等价的流接口下，将已知计算移至网络外部如何改变学习过程。",
+    "tldr_zh": "本文证明在代数等价的流接口下，让Transformer预测干净潜变量而非速度场可显著降低FID，并给出几何解释。",
+    "why_zh": "适合关注流匹配或扩散模型训练目标设计的读者；可借鉴其将已知计算外移至读出层的思路及FLUX.2频谱分析方法，理解接口选择对有限容量网络学习的影响。",
+    "abs_url": "https://arxiv.org/abs/2605.27102",
+    "pdf_url": "https://arxiv.org/pdf/2605.27102",
+    "github_repo": "akatsuki-neo/JLT",
+    "github_stars": 52,
+    "hf_repo": "BiliSakura/JLT-diffusers",
+    "hf_likes": 28,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Ei6W7EmO05",
+    "openreview_average": null,
+    "citation_count": 6,
+    "citations_per_year": 10.4,
+    "recent_citations": 6,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 6
+    },
+    "momentum": null,
+    "importance_score": 3.46,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.62,
+      "github_star": 3.43,
+      "huggingface_downloads": 1.97,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.75,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.01711",
+    "arxiv_id": "2605.01711",
+    "doi": "10.48550/arXiv.2605.01711",
+    "title": "Linear-Time Global Visual Modeling without Explicit Attention",
+    "authors": [
+      "Ruize He",
+      "Dongchen Han",
+      "Gao Huang"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2026-05-03",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Existing research largely attributes the global sequence modeling capability of Transformers to the explicit computation of attention weights, a process that inherently incurs quadratic computational complexity. In this work, we offer a novel perspective: we demonstrate that attention can be mathematically reframed as a Multi-Layer Perceptron (MLP) equipped with dynamically predicted parameters. Through this lens, we explain attention's global modeling power not as explicit token-wise aggregation, but as an implicit process where dynamically generated parameters act as a compressed representation of the global context. Inspired by this insight, we investigate a fundamental question: can we achieve Transformer-level sequence global modeling entirely through dynamic parameterization while maintaining linear complexity, effectively replacing explicit attention? To explore this, we design various dynamic parameter prediction strategies and integrate them into standard network layers. Extensive empirical studies on vision models demonstrate that dynamic parameterization can indeed serve as a highly effective, linear-complexity alternative to explicit attention, opening new pathways for efficient sequence modeling. Code is available at https://github.com/LeapLabTHU/WeightFormer.",
+    "abstract_zh": "现有研究大多将Transformer的全局序列建模能力归因于注意力权重的显式计算，而该过程本质上具有二次计算复杂度。本文提出一种新视角：我们证明注意力可以被数学上重新表述为配备动态预测参数的多层感知机（MLP）。通过这一视角，我们将注意力的全局建模能力解释为并非显式的逐token聚合，而是一个隐式过程——动态生成的参数充当全局上下文的压缩表示。受此启发，我们探讨一个根本性问题：能否完全通过动态参数化实现Transformer级别的全局序列建模，同时保持线性复杂度，从而有效替代显式注意力？为探索这一问题，我们设计了多种动态参数预测策略，并将其集成到标准网络层中。在视觉模型上的大量实证研究表明，动态参数化确实可以作为显式注意力的高效线性复杂度替代方案，为高效序列建模开辟了新路径。代码已开源：https://github.com/LeapLabTHU/WeightFormer。",
+    "tldr_zh": "将注意力重新表述为动态参数化MLP，提出线性复杂度的动态参数预测策略替代显式注意力，实现Transformer级全局视觉建模。",
+    "why_zh": "适合关注高效视觉Transformer与线性复杂度序列建模的研究者；其将注意力解耦为动态参数化的理论视角及多种参数预测策略的设计，可为替代显式注意力的架构设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2605.01711",
+    "pdf_url": "https://arxiv.org/pdf/2605.01711",
+    "github_repo": "LeapLabTHU/WeightFormer",
+    "github_stars": 23,
+    "hf_repo": "RuizeHe/weightformer-t",
+    "hf_likes": 6,
+    "hf_downloads": 11,
+    "openreview_url": "https://openreview.net/forum?id=KGft5lIHeq",
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 3.1,
+    "recent_citations": 2,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 2.99,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 2.75,
+      "huggingface_downloads": 1.45,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Transformer & Attention Architectures"
+    ],
+    "note_href": null
+  }
+]

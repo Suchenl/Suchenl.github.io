@@ -1,0 +1,426 @@
+[
+  {
+    "id": "2310.17274",
+    "arxiv_id": "2310.17274",
+    "doi": "10.48550/arXiv.2310.17274",
+    "title": "cuRobo: Parallelized Collision-Free Minimum-Jerk Robot Motion Generation",
+    "authors": [
+      "Balakumar Sundaralingam",
+      "Siva Kumar Sastry Hari",
+      "Adam Fishman",
+      "Caelan Garrett",
+      "Karl Van Wyk",
+      "Valts Blukis",
+      "Alexander Millane",
+      "Helen Oleynikova",
+      "Ankur Handa",
+      "Fabio Ramos",
+      "Nathan Ratliff",
+      "Dieter Fox"
+    ],
+    "affiliations": [],
+    "published": "2023-10-26",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AR",
+      "cs.DC"
+    ],
+    "abstract": "This paper explores the problem of collision-free motion generation for manipulators by formulating it as a global motion optimization problem. We develop a parallel optimization technique to solve this problem and demonstrate its effectiveness on massively parallel GPUs. We show that combining simple optimization techniques with many parallel seeds leads to solving difficult motion generation problems within 50ms on average, 60x faster than state-of-the-art (SOTA) trajectory optimization methods. We achieve SOTA performance by combining L-BFGS step direction estimation with a novel parallel noisy line search scheme and a particle-based optimization solver. To further aid trajectory optimization, we develop a parallel geometric planner that plans within 20ms and also introduce a collision-free IK solver that can solve over 7000 queries/s. We package our contributions into a state of the art GPU accelerated motion generation library, cuRobo and release it to enrich the robotics community. Additional details are available at https://curobo.org",
+    "abstract_zh": "本文研究机械臂无碰撞运动生成问题，将其建模为全局运动优化问题。我们开发了一种并行优化技术来求解该问题，并在大规模并行GPU上验证了其有效性。我们表明，将简单的优化技术与大量并行种子相结合，能够在平均50ms内求解困难的运动生成问题，比最先进的（SOTA）轨迹优化方法快60倍。通过将L-BFGS步方向估计与一种新颖的并行噪声线搜索方案及基于粒子的优化求解器相结合，我们达到了SOTA性能。为进一步辅助轨迹优化，我们开发了一种并行几何规划器，可在20ms内完成规划，并引入了一个无碰撞逆运动学（IK）求解器，可处理超过7000次查询/秒。我们将上述贡献封装为一个最先进的GPU加速运动生成库cuRobo，并开源发布以丰富机器人学社区。更多细节可访问 https://curobo.org。",
+    "tldr_zh": "提出cuRobo库，结合L-BFGS、并行噪声线搜索与粒子优化，在GPU上实现平均50ms无碰撞运动生成，较SOTA快60倍。",
+    "why_zh": "适合从事机器人运动规划与GPU并行计算的研究者。其将简单优化策略与大规模并行种子结合的思路，以及并行几何规划器和无碰撞IK求解器的设计，对实时运动规划系统开发有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2310.17274",
+    "pdf_url": "https://arxiv.org/pdf/2310.17274",
+    "github_repo": "nvlabs/curobo",
+    "github_stars": 2101,
+    "hf_repo": "JiayiChenPKU/BODex_lfs",
+    "hf_likes": 0,
+    "hf_downloads": 198,
+    "openreview_url": "https://openreview.net/forum?id=RhI19q2KAu",
+    "openreview_average": null,
+    "citation_count": 209,
+    "citations_per_year": 66.2,
+    "recent_citations": 201,
+    "influential_citations": 19,
+    "counts_by_year": {
+      "2024": 8,
+      "2025": 50,
+      "2026": 151
+    },
+    "momentum": 5.0,
+    "importance_score": 5.25,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.46,
+      "github_star": 6.62,
+      "huggingface_downloads": 3.09,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.78,
+      "velocity": 4.84
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.05493",
+    "arxiv_id": "2603.05493",
+    "doi": "10.48550/arXiv.2603.05493",
+    "title": "cuRoboV2: Dynamics-Aware Motion Generation with Depth-Fused Distance Fields for High-DoF Robots",
+    "authors": [
+      "Balakumar Sundaralingam",
+      "Adithyavairavan Murali",
+      "Stan Birchfield"
+    ],
+    "affiliations": [],
+    "published": "2026-03-05",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Effective robot autonomy requires motion generation that is safe, feasible, and reactive. Current methods are fragmented: fast planners output physically unexecutable trajectories, reactive controllers struggle with high-fidelity perception, and existing solvers fail on high-DoF systems. We present cuRoboV2, a unified framework with three key innovations: (1) B-spline trajectory optimization that enforces smoothness and torque limits; (2) a GPU-native TSDF/ESDF perception pipeline that generates dense signed distance fields covering the full workspace, unlike existing methods that only provide distances within sparsely allocated blocks, up to 10x faster and in 8x less memory than the state-of-the-art at manipulation scale, with up to 99% collision recall; and (3) scalable GPU-native whole-body computation, namely topology-aware kinematics, differentiable inverse dynamics, and map-reduce self-collision, that achieves up to 61x speedup while also extending to high-DoF humanoids (where previous GPU implementations fail). On benchmarks, cuRoboV2 achieves 99.7% success under 3kg payload (where baselines achieve only 72--77%), 99.6% collision-free IK on a 48-DoF humanoid (where prior methods fail entirely), and 89.5% retargeting constraint satisfaction (vs. 61% for PyRoki); these collision-free motions yield locomotion policies with 21% lower tracking error than PyRoki and 12x lower cross-seed variance than GMR. A ground-up codebase redesign for discoverability enabled LLM coding assistants to author up to 73% of new modules, including hand-optimized CUDA kernels, demonstrating that well-structured robotics code can unlock productive human-LLM collaboration. Together, these advances provide a unified, dynamics-aware motion generation stack that scales from single-arm manipulators to full humanoids. Code is available at https://github.com/NVlabs/curobo.",
+    "abstract_zh": "有效的机器人自主性需要安全、可行且反应灵敏的运动生成。现有方法是碎片化的：快速规划器输出物理上不可执行的轨迹，反应式控制器难以处理高保真感知，现有求解器在高自由度系统上失效。我们提出 cuRoboV2，一个具有三项关键创新的统一框架：(1) B 样条轨迹优化，强制平滑性和力矩限制；(2) GPU 原生的 TSDF/ESDF 感知管线，生成覆盖完整工作空间的稠密有符号距离场，不同于现有方法仅在稀疏分配的块内提供距离，在操作尺度上比最先进方法快至 10 倍、内存占用减少至 1/8，碰撞召回率高达 99%；(3) 可扩展的 GPU 原生全身计算，即拓扑感知运动学、可微逆动力学和 map-reduce 自碰撞检测，实现高达 61 倍加速，同时扩展到高自由度人形机器人（此前 GPU 实现在此失效）。在基准测试中，cuRoboV2 在 3 kg 负载下达到 99.7% 成功率（基线仅为 72–77%），在 48 自由度人形机器人上实现 99.6% 无碰撞逆运动学（先前方法完全失败），以及 89.5% 重定向约束满足率（PyRoki 为 61%）；这些无碰撞运动产生的运动策略比 PyRoki 跟踪误差低 21%，比 GMR 跨种子方差低 12 倍。为可发现性而进行的底层代码库重构使 LLM 编码助手能够编写高达 73% 的新模块（包括手工优化的 CUDA 内核），表明结构良好的机器人代码可以释放高效的人-LLM 协作。这些进展共同提供了一个统一的、动力学感知的运动生成栈，从单臂操作臂扩展到完整人形机器人。代码开源地址：https://github.com/NVlabs/curobo。",
+    "tldr_zh": "cuRoboV2 通过 GPU 原生稠密距离场、B 样条轨迹优化与可微全身动力学，实现从单臂到 48 自由度人形机器人的统一无碰撞运动生成。",
+    "why_zh": "适合从事机器人运动规划、全身控制及 GPU 加速计算的研究者；其 TSDF/ESDF 感知管线与可微逆动力学设计对高自由度系统建模有直接借鉴价值，代码库结构亦为 LLM 辅助开发提供参考。",
+    "abs_url": "https://arxiv.org/abs/2603.05493",
+    "pdf_url": "https://arxiv.org/pdf/2603.05493",
+    "github_repo": "NVlabs/curobo",
+    "github_stars": 2101,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 35,
+    "citations_per_year": 43.8,
+    "recent_citations": 35,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2026": 35
+    },
+    "momentum": null,
+    "importance_score": 4.31,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.99,
+      "github_star": 6.62,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 3.27
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.03728",
+    "arxiv_id": "2505.03728",
+    "doi": "10.1109/IROS60139.2025.11246651",
+    "title": "PyRoki: A Modular Toolkit for Robot Kinematic Optimization",
+    "authors": [
+      "Chung Min Kim",
+      "Brent Yi",
+      "Hongsuk Choi",
+      "Yi Ma",
+      "Ken Goldberg",
+      "Angjoo Kanazawa"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2025-05-06",
+    "venue": "IROS 2025",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Robot motion can have many goals. Depending on the task, we might optimize for pose error, speed, collision, or similarity to a human demonstration. Motivated by this, we present PyRoki: a modular, extensible, and cross-platform toolkit for solving kinematic optimization problems. PyRoki couples an interface for specifying kinematic variables and costs with an efficient nonlinear least squares optimizer. Unlike existing tools, it is also cross-platform: optimization runs natively on CPU, GPU, and TPU. In this paper, we present (i) the design and implementation of PyRoki, (ii) motion retargeting and planning case studies that highlight the advantages of PyRoki's modularity, and (iii) optimization benchmarking, where PyRoki can be 1.4-1.7x faster and converges to lower errors than cuRobo, an existing GPU-accelerated inverse kinematics library.",
+    "abstract_zh": "机器人运动可服务于多种目标。根据任务不同，可能需要优化位姿误差、速度、碰撞或与人演示的相似度。受此启发，我们提出 PyRoki：一个模块化、可扩展且跨平台的运动学优化工具包。PyRoki 将用于指定运动学变量和代价函数的接口与高效的非线性最小二乘优化器相结合。与现有工具不同，PyRoki 具有跨平台能力：优化可原生运行于 CPU、GPU 和 TPU 上。本文介绍了（i）PyRoki 的设计与实现，（ii）突出 PyRoki 模块化优势的运动重定向与规划案例研究，以及（iii）优化基准测试，其中 PyRoki 相比现有 GPU 加速逆运动学库 cuRobo 可快 1.4–1.7 倍，且收敛至更低的误差。",
+    "tldr_zh": "提出 PyRoki：跨 CPU/GPU/TPU 的模块化运动学优化工具包，基于非线性最小二乘求解器，比 cuRobo 快 1.4–1.7 倍且收敛误差更低。",
+    "why_zh": "适合从事机器人运动规划、逆运动学求解或运动重定向的研究者。其模块化代价函数设计与跨平台优化架构可作为构建自定义运动学优化流水线的参考。",
+    "abs_url": "https://arxiv.org/abs/2505.03728",
+    "pdf_url": "https://arxiv.org/pdf/2505.03728",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=SvXHPLcL3p",
+    "openreview_average": null,
+    "citation_count": 88,
+    "citations_per_year": 54.0,
+    "recent_citations": 88,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2025": 6,
+      "2026": 82
+    },
+    "momentum": null,
+    "importance_score": 4.06,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 3.74,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.85,
+      "velocity": 4.09
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.00965",
+    "arxiv_id": "2411.00965",
+    "doi": "10.1109/ICRA55743.2025.11127562",
+    "title": "SPOT: SE(3) Pose Trajectory Diffusion for Object-Centric Manipulation",
+    "authors": [
+      "Cheng-Chun Hsu",
+      "Bowen Wen",
+      "Jie Xu",
+      "Yashraj Narang",
+      "Xiaolong Wang",
+      "Yuke Zhu",
+      "Joydeep Biswas",
+      "Stan Birchfield"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "The University of Texas at Austin",
+      "University of California San Diego"
+    ],
+    "published": "2024-11-01",
+    "venue": "ICRA 2025",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "We introduce SPOT, an object-centric imitation learning framework. The key idea is to capture each task by an object-centric representation, specifically the SE(3) object pose trajectory relative to the target. This approach decouples embodiment actions from sensory inputs, facilitating learning from various demonstration types, including both action-based and action-less human hand demonstrations, as well as cross-embodiment generalization. Additionally, object pose trajectories inherently capture planning constraints from demonstrations without the need for manually-crafted rules. To guide the robot in executing the task, the object trajectory is used to condition a diffusion policy. We systematically evaluate our method on simulation and real-world tasks. In real-world evaluation, using only eight demonstrations shot on an iPhone, our approach completed all tasks while fully complying with task constraints. Project page: https://nvlabs.github.io/object_centric_diffusion",
+    "abstract_zh": "我们提出 SPOT，一种以物体为中心的模仿学习框架。其核心思想是用以物体为中心的表征来捕捉每个任务，具体而言是相对于目标的 SE(3) 物体位姿轨迹。该方法将具身动作与感知输入解耦，从而支持从多种演示类型中学习，包括基于动作的演示和无动作的人类手部演示，以及跨具身泛化。此外，物体位姿轨迹本身即可从演示中捕捉规划约束，无需手工设计规则。为引导机器人执行任务，物体轨迹被用作条件来驱动扩散策略。我们在仿真和真实世界任务上系统评估了该方法。在真实世界评估中，仅使用八段在 iPhone 上拍摄的演示，我们的方法完成了所有任务并完全满足任务约束。项目主页：https://nvlabs.github.io/object_centric_diffusion",
+    "tldr_zh": "SPOT 以 SE(3) 物体位姿轨迹为表征，结合扩散策略实现以物体为中心的模仿学习，支持跨具身泛化且仅需少量演示即可满足任务约束。",
+    "why_zh": "适合关注机器人模仿学习与扩散策略的研究者。其将动作与感知解耦、利用物体位姿轨迹隐式编码规划约束的思路，对少样本跨具身操作学习有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2411.00965",
+    "pdf_url": "https://arxiv.org/pdf/2411.00965",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2hNwwP32gk",
+    "openreview_average": null,
+    "citation_count": 76,
+    "citations_per_year": 35.5,
+    "recent_citations": 76,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 18,
+      "2026": 58
+    },
+    "momentum": null,
+    "importance_score": 3.99,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 3.62,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.72,
+      "velocity": 3.96
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.18259",
+    "arxiv_id": "2403.18259",
+    "doi": "10.1109/ICRA57147.2024.10611423",
+    "title": "RoboKeyGen: Robot Pose and Joint Angles Estimation via Diffusion-based 3D Keypoint Generation",
+    "authors": [
+      "Yang Tian",
+      "Jiyao Zhang",
+      "Guowei Huang",
+      "Bin Wang",
+      "Ping Wang",
+      "Jiangmiao Pang",
+      "Hao Dong"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Huawei Technologies (China)",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2024-03-27",
+    "venue": "ICRA 2024",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Estimating robot pose and joint angles is significant in advanced robotics, enabling applications like robot collaboration and online hand-eye calibration.However, the introduction of unknown joint angles makes prediction more complex than simple robot pose estimation, due to its higher dimensionality.Previous methods either regress 3D keypoints directly or utilise a render&compare strategy. These approaches often falter in terms of performance or efficiency and grapple with the cross-camera gap problem.This paper presents a novel framework that bifurcates the high-dimensional prediction task into two manageable subtasks: 2D keypoints detection and lifting 2D keypoints to 3D. This separation promises enhanced performance without sacrificing the efficiency innate to keypoint-based techniques.A vital component of our method is the lifting of 2D keypoints to 3D keypoints. Common deterministic regression methods may falter when faced with uncertainties from 2D detection errors or self-occlusions.Leveraging the robust modeling potential of diffusion models, we reframe this issue as a conditional 3D keypoints generation task. To bolster cross-camera adaptability, we introduce theNormalised Camera Coordinate Space (NCCS), ensuring alignment of estimated 2D keypoints across varying camera intrinsics.Experimental results demonstrate that the proposed method outperforms the state-of-the-art render\\&compare method and achieves higher inference speed.Furthermore, the tests accentuate our method's robust cross-camera generalisation capabilities.We intend to release both the dataset and code in https://nimolty.github.io/Robokeygen/",
+    "abstract_zh": "估计机器人位姿和关节角度对先进机器人学具有重要意义，可支持机器人协作和在线手眼标定等应用。然而，未知关节角度的引入使得预测比简单的机器人位姿估计更为复杂，因为其维度更高。以往方法要么直接回归3D关键点，要么采用渲染与比较（render&compare）策略，这些方法在性能或效率上往往表现不佳，且面临跨相机差异问题。本文提出了一种新颖的框架，将高维预测任务分解为两个可管理的子任务：2D关键点检测和将2D关键点提升至3D。这种分离有望在不牺牲基于关键点方法固有效率的前提下提升性能。本方法的一个关键组件是将2D关键点提升至3D关键点。常见的确定性回归方法在面对2D检测误差或自遮挡带来的不确定性时可能表现不佳。我们利用扩散模型的强大建模能力，将该问题重新表述为条件3D关键点生成任务。为增强跨相机适应性，我们引入了归一化相机坐标空间（Normalised Camera Coordinate Space, NCCS），确保在不同相机内参下估计的2D关键点对齐。实验结果表明，所提方法优于最先进的渲染与比较方法，并实现了更高的推理速度。此外，测试凸显了本方法稳健的跨相机泛化能力。我们计划在 https://nimolty.github.io/Robokeygen/ 发布数据集和代码。",
+    "tldr_zh": "将机器人位姿与关节角估计分解为2D检测与扩散模型驱动的3D关键点生成，引入NCCS实现跨相机泛化，性能与速度均优于渲染比较方法。",
+    "why_zh": "适合从事机器人视觉感知、手眼标定及关键点估计的研究者；其将高维回归拆解为2D检测加扩散生成的思路，以及NCCS跨相机对齐设计，可为类似高维姿态估计任务提供可借鉴的框架。",
+    "abs_url": "https://arxiv.org/abs/2403.18259",
+    "pdf_url": "https://arxiv.org/pdf/2403.18259",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "dccc2025/ovok_experimental_datasets",
+    "hf_likes": 0,
+    "hf_downloads": 202,
+    "openreview_url": "https://openreview.net/forum?id=JD3gsqn0js",
+    "openreview_average": null,
+    "citation_count": 27,
+    "citations_per_year": 9.9,
+    "recent_citations": 25,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 9,
+      "2026": 16
+    },
+    "momentum": 5.0,
+    "importance_score": 3.92,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 2.78,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.1,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.68,
+      "velocity": 2.97
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.20703",
+    "arxiv_id": "2509.20703",
+    "doi": "10.1109/ICRA57385.2026.11695781",
+    "title": "Joint Flow Trajectory Optimization For Feasible Robot Motion Generation from Video Demonstrations",
+    "authors": [
+      "Xiaoxiang Dong",
+      "Matthew Johnson-Roberson",
+      "Weiming Zhi"
+    ],
+    "affiliations": [
+      "Vanderbilt University",
+      "Carnegie Mellon University",
+      "The University of Sydney"
+    ],
+    "published": "2025-09-25",
+    "venue": "ICRA 2025",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Learning from human video demonstrations offers a scalable alternative to teleoperation or kinesthetic teaching, but poses challenges for robot manipulators due to embodiment differences and joint feasibility constraints. We address this problem by proposing the Joint Flow Trajectory Optimization (JFTO) framework for grasp pose generation and object trajectory imitation under the video-based Learning-from-Demonstration (LfD) paradigm. Rather than directly imitating human hand motions, our method treats demonstrations as object-centric guides, balancing three objectives: (i) selecting a feasible grasp pose, (ii) generating object trajectories consistent with demonstrated motions, and (iii) ensuring collision-free execution within robot kinematics. To capture the multimodal nature of demonstrations, we extend flow matching to $\\SE(3)$ for probabilistic modeling of object trajectories, enabling density-aware imitation that avoids mode collapse. The resulting optimization integrates grasp similarity, trajectory likelihood, and collision penalties into a unified differentiable objective. We validate our approach in both simulation and real-world experiments across diverse real-world manipulation tasks.",
+    "abstract_zh": "从人类视频演示中学习为遥操作或示教编程提供了一种可扩展的替代方案，但由于具身差异和关节可行性约束，这对机器人操作臂提出了挑战。本文提出了关节流轨迹优化（Joint Flow Trajectory Optimization, JFTO）框架，用于基于视频的从演示中学习（LfD）范式下的抓取位姿生成与物体轨迹模仿。该方法不直接模仿人手运动，而是将演示视为以物体为中心的引导，平衡三个目标：(i) 选择可行的抓取位姿；(ii) 生成与演示运动一致的物体轨迹；(iii) 在机器人运动学约束下确保无碰撞执行。为捕捉演示的多模态特性，我们将流匹配（flow matching）扩展至 SE(3) 空间，对物体轨迹进行概率建模，实现密度感知的模仿以避免模式坍塌。最终优化将抓取相似度、轨迹似然和碰撞惩罚整合为统一的可微目标函数。我们在仿真和真实世界的多种操作任务中验证了该方法的有效性。",
+    "tldr_zh": "提出JFTO框架，将流匹配扩展至SE(3)空间，以物体为中心联合优化抓取位姿与轨迹，实现从视频演示生成可行机器人运动。",
+    "why_zh": "适合关注视频演示学习、流匹配建模及机器人抓取规划的研究者；其将多模态概率建模与运动学可行性约束统一为可微目标的设计思路，对解决具身差异下的模仿学习问题具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2509.20703",
+    "pdf_url": "https://arxiv.org/pdf/2509.20703",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=De5yaGXDjF",
+    "openreview_average": null,
+    "citation_count": 6,
+    "citations_per_year": 4.8,
+    "recent_citations": 6,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 6
+    },
+    "momentum": null,
+    "importance_score": 3.15,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 1.62,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.74,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2408.03131",
+    "arxiv_id": "2408.03131",
+    "doi": "10.1109/LRA.2025.3564208",
+    "title": "Stochastic Trajectory Optimization for Robotic Skill Acquisition From a Suboptimal Demonstration",
+    "authors": [
+      "Chenlin Ming",
+      "Zitong Wang",
+      "Boxuan Zhang",
+      "Zhanxiang Cao",
+      "Xiaoming Duan",
+      "Jianping He"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Technical University of Munich"
+    ],
+    "published": "2024-08-06",
+    "venue": "RA-L 2025",
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "abstract": "Learning from Demonstration (LfD) has emerged as a crucial method for robots to acquire new skills. However, when given suboptimal task trajectory demonstrations with shape characteristics reflecting human preferences but subpar dynamic attributes such as slow motion, robots not only need to mimic the behaviors but also optimize the dynamic performance. In this work, we leverage optimization-based methods to search for a superior-performing trajectory whose shape is similar to that of the demonstrated trajectory. Specifically, we use Dynamic Time Warping (DTW) to quantify the difference between two trajectories and combine it with additional performance metrics, such as collision cost, to construct the cost function. Moreover, we develop a multi-policy version of the Stochastic Trajectory Optimization for Motion Planning (STOMP), called MSTOMP, which is more stable and robust to parameter changes. To deal with the jitter in the demonstrated trajectory, we further utilize the gain-controlling method in the frequency domain to denoise the demonstration and propose a computationally more efficient metric, called Mean Square Error in the Spectrum (MSES), that measures the trajectories' differences in the frequency domain. We also theoretically highlight the connections between the time domain and the frequency domain methods. Finally, we verify our method in both simulation experiments and real-world experiments, showcasing its improved optimization performance and stability compared to existing methods.",
+    "abstract_zh": "从示教中学习（LfD）已成为机器人获取新技能的关键方法。然而，当面对具有反映人类偏好的形状特征但动态属性欠佳（如运动缓慢）的次优任务轨迹示教时，机器人不仅需要模仿示教行为，还需优化动态性能。本文利用基于优化的方法搜索一条形状与示教轨迹相似但性能更优的轨迹。具体而言，我们使用动态时间规整（DTW）量化两条轨迹之间的差异，并将其与碰撞代价等额外性能指标相结合以构建代价函数。此外，我们开发了随机轨迹优化运动规划（STOMP）的多策略版本——MSTOMP，使其对参数变化具有更高的稳定性和鲁棒性。针对示教轨迹中的抖动问题，我们进一步利用频域中的增益控制方法对示教进行去噪，并提出一种计算效率更高的频域轨迹差异度量指标——频谱均方误差（MSES）。我们还从理论上阐明了时域方法与频域方法之间的联系。最后，我们在仿真实验和真实世界实验中验证了所提方法，展示了其相较于现有方法在优化性能和稳定性方面的提升。",
+    "tldr_zh": "提出MSTOMP多策略随机轨迹优化方法，结合DTW代价函数与频域去噪指标MSES，从次优示教中获取形状相似但动态性能更优的机器人轨迹。",
+    "why_zh": "适合关注机器人示教学习与轨迹优化的研究者；其将DTW与频域去噪结合构建代价函数的思路，以及MSTOMP对参数鲁棒性的改进，可为类似优化框架设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2408.03131",
+    "pdf_url": "https://arxiv.org/pdf/2408.03131",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=fXPQWOQHLq",
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 1.3,
+    "recent_citations": 3,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 2.74,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.69,
+      "velocity": 1.26
+    },
+    "tags": [
+      "Motion Planning & Control"
+    ],
+    "note_href": null
+  }
+]

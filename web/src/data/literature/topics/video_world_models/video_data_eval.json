@@ -1,0 +1,520 @@
+[
+  {
+    "id": "2311.17982",
+    "arxiv_id": "2311.17982",
+    "doi": "10.1109/CVPR52733.2024.02060",
+    "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+    "authors": [
+      "Ziqi Huang",
+      "Yinan He",
+      "Jiashuo Yu",
+      "Fan Zhang",
+      "Chenyang Si",
+      "Yuming Jiang",
+      "Yuanhan Zhang",
+      "Tianxing Wu",
+      "Qingyang Jin",
+      "Nattapol Chanpaisit",
+      "Yaohui Wang",
+      "Xinyuan Chen"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Nanjing University",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2023-11-29",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation has witnessed significant advancements, yet evaluating these models remains a challenge. A comprehensive evaluation benchmark for video generation is indispensable for two reasons: 1) Existing metrics do not fully align with human perceptions; 2) An ideal evaluation system should provide insights to inform future developments of video generation. To this end, we present VBench, a comprehensive benchmark suite that dissects \"video generation quality\" into specific, hierarchical, and disentangled dimensions, each with tailored prompts and evaluation methods. VBench has three appealing properties: 1) Comprehensive Dimensions: VBench comprises 16 dimensions in video generation (e.g., subject identity inconsistency, motion smoothness, temporal flickering, and spatial relationship, etc). The evaluation metrics with fine-grained levels reveal individual models' strengths and weaknesses. 2) Human Alignment: We also provide a dataset of human preference annotations to validate our benchmarks' alignment with human perception, for each evaluation dimension respectively. 3) Valuable Insights: We look into current models' ability across various evaluation dimensions, and various content types. We also investigate the gaps between video and image generation models. We will open-source VBench, including all prompts, evaluation methods, generated videos, and human preference annotations, and also include more video generation models in VBench to drive forward the field of video generation.",
+    "abstract_zh": "视频生成已取得显著进展，但评估这些模型仍是一项挑战。一个全面的视频生成评估基准不可或缺，原因有二：1）现有指标未能完全与人类感知对齐；2）理想的评估体系应提供洞见，以指导视频生成的未来发展。为此，我们提出 VBench，一个全面的基准套件，将“视频生成质量”分解为具体、分层且解耦的维度，每个维度均配有定制提示词和评估方法。VBench 具有三个吸引人的特性：1）全面维度：VBench 包含视频生成中的 16 个维度（例如主体身份不一致、运动平滑度、时间闪烁和空间关系等）。细粒度层面的评估指标揭示了各个模型的优势与劣势。2）人类对齐：我们还提供了人类偏好标注数据集，以分别验证我们的基准在每个评估维度上与人类感知的对齐程度。3）有价值的洞见：我们考察了当前模型在各个评估维度和各种内容类型上的能力。我们还研究了视频生成模型与图像生成模型之间的差距。我们将开源 VBench，包括所有提示词、评估方法、生成的视频和人类偏好标注，并将在 VBench 中纳入更多视频生成模型，以推动视频生成领域的发展。",
+    "tldr_zh": "提出 VBench 视频生成基准，将质量拆解为 16 个分层解耦维度，结合定制提示与人类偏好验证，揭示模型优劣及视频与图像生成差距。",
+    "why_zh": "适合视频生成与多模态评估研究者阅读；其分层维度设计、定制提示及人类偏好对齐验证，可为构建更贴近人类感知的评测体系提供参考，并帮助定位模型短板。",
+    "abs_url": "https://arxiv.org/abs/2311.17982",
+    "pdf_url": "https://arxiv.org/pdf/2311.17982",
+    "github_repo": "Vchitect/VBench",
+    "github_stars": 1883,
+    "hf_repo": "Vchitect/VBench_sampled_video",
+    "hf_likes": 9,
+    "hf_downloads": 3684,
+    "openreview_url": "https://openreview.net/forum?id=kFCQpe3UyB",
+    "openreview_average": null,
+    "citation_count": 2947,
+    "citations_per_year": 961.9,
+    "recent_citations": 2844,
+    "influential_citations": 470,
+    "counts_by_year": {
+      "2013": 1,
+      "2023": 1,
+      "2024": 100,
+      "2025": 683,
+      "2026": 2161
+    },
+    "momentum": 5.0,
+    "importance_score": 6.92,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.66,
+      "github_star": 6.52,
+      "huggingface_downloads": 4.79,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 7.25
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2310.11440",
+    "arxiv_id": "2310.11440",
+    "doi": "10.1109/CVPR52733.2024.02090",
+    "title": "EvalCrafter: Benchmarking and Evaluating Large Video Generation Models",
+    "authors": [
+      "Yaofang Liu",
+      "Xiaodong Cun",
+      "Xuebo Liu",
+      "Xintao Wang",
+      "Yong Zhang",
+      "Haoxin Chen",
+      "Yang Liu",
+      "Tieyong Zeng",
+      "Raymond Chan",
+      "Ying Shan"
+    ],
+    "affiliations": [
+      "City University of Hong Kong",
+      "Tencent (China)",
+      "University of Macau",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2023-10-17",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The vision and language generative models have been overgrown in recent years. For video generation, various open-sourced models and public-available services have been developed to generate high-quality videos. However, these methods often use a few metrics, e.g., FVD or IS, to evaluate the performance. We argue that it is hard to judge the large conditional generative models from the simple metrics since these models are often trained on very large datasets with multi-aspect abilities. Thus, we propose a novel framework and pipeline for exhaustively evaluating the performance of the generated videos. Our approach involves generating a diverse and comprehensive list of 700 prompts for text-to-video generation, which is based on an analysis of real-world user data and generated with the assistance of a large language model. Then, we evaluate the state-of-the-art video generative models on our carefully designed benchmark, in terms of visual qualities, content qualities, motion qualities, and text-video alignment with 17 well-selected objective metrics. To obtain the final leaderboard of the models, we further fit a series of coefficients to align the objective metrics to the users' opinions. Based on the proposed human alignment method, our final score shows a higher correlation than simply averaging the metrics, showing the effectiveness of the proposed evaluation method.",
+    "abstract_zh": "近年来，视觉与语言生成模型发展迅猛。在视频生成领域，已涌现出多种开源模型和公开可用的服务，用于生成高质量视频。然而，这些方法通常仅使用少量指标（如FVD或IS）来评估性能。我们认为，由于这些大型条件生成模型往往在超大规模数据集上训练并具备多方面能力，仅凭简单指标难以对其进行全面评判。因此，我们提出了一种新颖的框架与流程，用于对生成视频的性能进行全面评估。我们的方法包括：基于对真实用户数据的分析，并借助大语言模型辅助，生成一份涵盖700条提示词的多样化、全面的文本到视频生成列表。随后，我们在精心设计的基准上，从视觉质量、内容质量、运动质量以及文本-视频对齐四个维度，使用17个精心挑选的客观指标对最先进的视频生成模型进行评估。为获得模型的最终排行榜，我们进一步拟合了一系列系数，将客观指标与用户主观意见进行对齐。基于所提出的人类对齐方法，我们的最终得分相较于简单平均各指标表现出更高的相关性，验证了所提评估方法的有效性。",
+    "tldr_zh": "提出EvalCrafter框架，基于700条提示词和17个客观指标，通过拟合系数对齐用户主观评价，全面评估文本到视频生成模型。",
+    "why_zh": "适合关注视频生成模型评估的研究者。其多维度指标体系与人类偏好对齐方法可为设计新基准或改进现有评估流程提供参考。",
+    "abs_url": "https://arxiv.org/abs/2310.11440",
+    "pdf_url": "https://arxiv.org/pdf/2310.11440",
+    "github_repo": "EvalCrafter/EvalCrafter",
+    "github_stars": 197,
+    "hf_repo": "RaphaelLiu/EvalCrafter_T2V_Dataset",
+    "hf_likes": 16,
+    "hf_downloads": 938,
+    "openreview_url": "https://openreview.net/forum?id=PTOubazzGg",
+    "openreview_average": null,
+    "citation_count": 595,
+    "citations_per_year": 187.0,
+    "recent_citations": 532,
+    "influential_citations": 48,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 62,
+      "2025": 169,
+      "2026": 363
+    },
+    "momentum": 5.0,
+    "importance_score": 5.96,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.33,
+      "github_star": 4.57,
+      "huggingface_downloads": 4.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 5.72
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.12201",
+    "arxiv_id": "2509.12201",
+    "doi": "10.48550/arXiv.2509.12201",
+    "title": "OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling",
+    "authors": [
+      "Yang Zhou",
+      "Yifan Wang",
+      "Jianjun Zhou",
+      "Wenzheng Chang",
+      "Haoyu Guo",
+      "Zizun Li",
+      "Kaijing Ma",
+      "Xinyue Li",
+      "Yating Wang",
+      "Haoyi Zhu",
+      "Mingyu Liu",
+      "Dingning Liu"
+    ],
+    "affiliations": [
+      "Fudan University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai Innovation Institute",
+      "Zhejiang University"
+    ],
+    "published": "2025-09-15",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The field of 4D world modeling - aiming to jointly capture spatial geometry and temporal dynamics - has witnessed remarkable progress in recent years, driven by advances in large-scale generative models and multimodal learning. However, the development of truly general 4D world models remains fundamentally constrained by the availability of high-quality data. Existing datasets and benchmarks often lack the dynamic complexity, multi-domain diversity, and spatial-temporal annotations required to support key tasks such as 4D geometric reconstruction, future prediction, and camera-control video generation. To address this gap, we introduce OmniWorld, a large-scale, multi-domain, multi-modal dataset specifically designed for 4D world modeling. OmniWorld consists of a newly collected OmniWorld-Game dataset and several curated public datasets spanning diverse domains. Compared with existing synthetic datasets, OmniWorld-Game provides richer modality coverage, larger scale, and more realistic dynamic interactions. Based on this dataset, we establish a challenging benchmark that exposes the limitations of current state-of-the-art (SOTA) approaches in modeling complex 4D environments. Moreover, fine-tuning existing SOTA methods on OmniWorld leads to significant performance gains across 4D reconstruction and video generation tasks, strongly validating OmniWorld as a powerful resource for training and evaluation. We envision OmniWorld as a catalyst for accelerating the development of general-purpose 4D world models, ultimately advancing machines' holistic understanding of the physical world.",
+    "abstract_zh": "4D世界建模领域——旨在联合捕捉空间几何与时间动态——近年来在大尺度生成模型和多模态学习的推动下取得了显著进展。然而，真正通用的4D世界模型的发展仍从根本上受制于高质量数据的可用性。现有数据集和基准测试往往缺乏支持4D几何重建、未来预测和相机控制视频生成等关键任务所需的动态复杂性、多域多样性和时空标注。为弥补这一空白，我们提出了OmniWorld，一个专为4D世界建模设计的大规模、多域、多模态数据集。OmniWorld由新采集的OmniWorld-Game数据集和若干精选公开数据集组成，涵盖多种领域。与现有合成数据集相比，OmniWorld-Game提供了更丰富的模态覆盖、更大的规模和更真实的动态交互。基于该数据集，我们建立了一个具有挑战性的基准，揭示了当前最先进（SOTA）方法在建模复杂4D环境方面的局限性。此外，在OmniWorld上对现有SOTA方法进行微调，可在4D重建和视频生成任务上带来显著的性能提升，有力验证了OmniWorld作为训练与评估资源的强大价值。我们期望OmniWorld能成为加速通用4D世界模型发展的催化剂，最终推动机器对物理世界的整体理解。",
+    "tldr_zh": "提出OmniWorld多域多模态4D世界建模数据集及基准，微调SOTA方法在4D重建与视频生成上取得显著提升。",
+    "why_zh": "适合从事4D重建、视频生成及世界模型研究的读者；可借鉴其多域数据构建策略与基准设计思路，评估现有方法在复杂动态场景中的不足。",
+    "abs_url": "https://arxiv.org/abs/2509.12201",
+    "pdf_url": "https://arxiv.org/pdf/2509.12201",
+    "github_repo": "yangzhou24/OmniWorld",
+    "github_stars": 506,
+    "hf_repo": "originlab/game-recordings-v4",
+    "hf_likes": 107,
+    "hf_downloads": 64420,
+    "openreview_url": "https://openreview.net/forum?id=1y1YFKb9pp",
+    "openreview_average": null,
+    "citation_count": 127,
+    "citations_per_year": 100.2,
+    "recent_citations": 127,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 126
+    },
+    "momentum": null,
+    "importance_score": 5.8,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.04,
+      "github_star": 5.39,
+      "huggingface_downloads": 6.46,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 4.42
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2007.10937",
+    "arxiv_id": "2007.10937",
+    "doi": "10.48550/arXiv.2007.10937",
+    "title": "MovieNet: A Holistic Dataset for Movie Understanding",
+    "authors": [
+      "Qingqiu Huang",
+      "Yu Xiong",
+      "Anyi Rao",
+      "Jiaze Wang",
+      "Dahua Lin"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Sensetime (China)"
+    ],
+    "published": "2020-07-21",
+    "venue": "ECCV 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent years have seen remarkable advances in visual understanding. However, how to understand a story-based long video with artistic styles, e.g. movie, remains challenging. In this paper, we introduce MovieNet -- a holistic dataset for movie understanding. MovieNet contains 1,100 movies with a large amount of multi-modal data, e.g. trailers, photos, plot descriptions, etc. Besides, different aspects of manual annotations are provided in MovieNet, including 1.1M characters with bounding boxes and identities, 42K scene boundaries, 2.5K aligned description sentences, 65K tags of place and action, and 92K tags of cinematic style. To the best of our knowledge, MovieNet is the largest dataset with richest annotations for comprehensive movie understanding. Based on MovieNet, we set up several benchmarks for movie understanding from different angles. Extensive experiments are executed on these benchmarks to show the immeasurable value of MovieNet and the gap of current approaches towards comprehensive movie understanding. We believe that such a holistic dataset would promote the researches on story-based long video understanding and beyond. MovieNet will be published in compliance with regulations at https://movienet.github.io.",
+    "abstract_zh": "近年来，视觉理解领域取得了显著进展。然而，如何理解具有艺术风格的叙事型长视频（如电影）仍然是一个挑战。本文提出了 MovieNet——一个面向电影理解的整体性数据集。MovieNet 包含 1,100 部电影及大量多模态数据，例如预告片、剧照、剧情描述等。此外，MovieNet 提供了多维度的手动标注，包括 110 万个带有边界框和身份标识的角色、4.2 万个场景边界、2,500 条对齐的描述句子、6.5 万个场景与动作标签，以及 9.2 万个电影风格标签。据我们所知，MovieNet 是目前规模最大、标注最丰富的面向全面电影理解的数据集。基于 MovieNet，我们从不同角度设置了多个电影理解基准。在这些基准上进行了大量实验，以展示 MovieNet 的不可估量价值以及当前方法在全面电影理解方面的差距。我们相信，这样一个整体性数据集将推动叙事型长视频理解及相关领域的研究。MovieNet 将按照相关法规在 https://movienet.github.io 发布。",
+    "tldr_zh": "提出包含1100部电影、多模态数据及多维度精细标注（角色、场景、描述、风格标签等）的电影理解整体性数据集MovieNet，并建立多基准评测。",
+    "why_zh": "适合从事长视频理解、多模态学习及电影分析的研究者；其多粒度标注体系与多基准设计可为叙事视频建模、角色跟踪及风格识别等任务提供数据支撑与评测参照。",
+    "abs_url": "https://arxiv.org/abs/2007.10937",
+    "pdf_url": "https://arxiv.org/pdf/2007.10937",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "g2zr004/MovieCharacterNaming",
+    "hf_likes": 0,
+    "hf_downloads": 772,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 397,
+    "citations_per_year": 61.8,
+    "recent_citations": 210,
+    "influential_citations": 65,
+    "counts_by_year": {
+      "2020": 7,
+      "2021": 23,
+      "2022": 35,
+      "2023": 55,
+      "2024": 67,
+      "2025": 96,
+      "2026": 114
+    },
+    "momentum": 2.57,
+    "importance_score": 5.03,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.99,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.88,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.8,
+      "velocity": 4.88
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.15262",
+    "arxiv_id": "2411.15262",
+    "doi": "10.1109/CVPR52734.2025.02699",
+    "title": "MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation",
+    "authors": [
+      "Weijia Wu",
+      "Mingyu Liu",
+      "Zeyu Zhu",
+      "Xi Xia",
+      "Haoen Feng",
+      "Wen Wang",
+      "Kevin Qinghong Lin",
+      "Chunhua Shen",
+      "Mike Zheng Shou"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "Zhejiang University"
+    ],
+    "published": "2024-11-22",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in video generation models, like Stable Video Diffusion, show promising results, but primarily focus on short, single-scene videos. These models struggle with generating long videos that involve multiple scenes, coherent narratives, and consistent characters. Furthermore, there is no publicly available dataset tailored for the analysis, evaluation, and training of long video generation models. In this paper, we present MovieBench: A Hierarchical Movie-Level Dataset for Long Video Generation, which addresses these challenges by providing unique contributions: (1) movie-length videos featuring rich, coherent storylines and multi-scene narratives, (2) consistency of character appearance and audio across scenes, and (3) hierarchical data structure contains high-level movie information and detailed shot-level descriptions. Experiments demonstrate that MovieBench brings some new insights and challenges, such as maintaining character ID consistency across multiple scenes for various characters. The dataset will be public and continuously maintained, aiming to advance the field of long video generation. Data can be found at: https://weijiawu.github.io/MovieBench/.",
+    "abstract_zh": "近期视频生成模型（如 Stable Video Diffusion）取得了令人鼓舞的进展，但主要聚焦于短时长、单场景视频。这些模型在生成涉及多场景、连贯叙事和角色一致性的长视频方面存在困难。此外，目前尚无专门面向长视频生成模型分析、评估与训练的公开数据集。本文提出 MovieBench：一个面向长视频生成的层级化电影级数据集，通过以下独特贡献应对上述挑战：（1）包含丰富连贯故事线与多场景叙事的电影时长视频；（2）跨场景的角色外观与音频一致性；（3）包含高层电影信息与详细镜头级描述的层级化数据结构。实验表明，MovieBench 带来了新的见解与挑战，例如在多场景中维持多个角色的身份一致性。该数据集将公开并持续维护，旨在推动长视频生成领域的发展。数据地址：https://weijiawu.github.io/MovieBench/。",
+    "tldr_zh": "提出 MovieBench 层级化电影级数据集，提供多场景连贯叙事、跨场景角色与音频一致性及镜头级描述，为长视频生成提供评估与训练基准。",
+    "why_zh": "适合关注长视频生成、多角色一致性及视频评估的研究者；其层级化标注结构与跨场景一致性指标可为长视频生成模型的评测与数据构建提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2411.15262",
+    "pdf_url": "https://arxiv.org/pdf/2411.15262",
+    "github_repo": "showlab/MovieBecnh",
+    "github_stars": 106,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Plf3vZv6Oq",
+    "openreview_average": null,
+    "citation_count": 63,
+    "citations_per_year": 30.3,
+    "recent_citations": 63,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 8,
+      "2026": 55
+    },
+    "momentum": null,
+    "importance_score": 4.73,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.47,
+      "github_star": 4.04,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 3.79
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.04709",
+    "arxiv_id": "2411.04709",
+    "doi": "10.1109/ICCV51701.2025.01382",
+    "title": "TIP-I2V: A Million-Scale Real Text and Image Prompt Dataset for Image-to-Video Generation",
+    "authors": [
+      "Wenhao Wang",
+      "Yi Yang"
+    ],
+    "affiliations": [
+      "University of Technology Sydney",
+      "Zhejiang University"
+    ],
+    "published": "2024-11-05",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation models are revolutionizing content creation, with image-to-video models drawing increasing attention due to their enhanced controllability, visual consistency, and practical applications. However, despite their popularity, these models rely on user-provided text and image prompts, and there is currently no dedicated dataset for studying these prompts. In this paper, we introduce TIP-I2V, the first large-scale dataset of over 1.70 million unique user-provided Text and Image Prompts specifically for Image-to-Video generation. Additionally, we provide the corresponding generated videos from five state-of-the-art image-to-video models. We begin by outlining the time-consuming and costly process of curating this large-scale dataset. Next, we compare TIP-I2V to two popular prompt datasets, VidProM (text-to-video) and DiffusionDB (text-to-image), highlighting differences in both basic and semantic information. This dataset enables advancements in image-to-video research. For instance, to develop better models, researchers can use the prompts in TIP-I2V to analyze user preferences and evaluate the multi-dimensional performance of their trained models; and to enhance model safety, they may focus on addressing the misinformation issue caused by image-to-video models. The new research inspired by TIP-I2V and the differences with existing datasets emphasize the importance of a specialized image-to-video prompt dataset. The project is available at https://tip-i2v.github.io.",
+    "abstract_zh": "视频生成模型正在革新内容创作，其中图像到视频（Image-to-Video）模型因其更强的可控性、视觉一致性和实际应用价值而受到越来越多的关注。然而，尽管这些模型广受欢迎，它们依赖用户提供的文本和图像提示，目前尚无专门用于研究这些提示的数据集。本文提出TIP-I2V，这是首个大规模数据集，包含超过170万条专用于图像到视频生成的用户提供的文本与图像提示（Text and Image Prompts）。此外，我们还提供了由五个最先进的图像到视频模型生成的对应视频。我们首先概述了构建这一大规模数据集所涉及的耗时且昂贵的流程。随后，我们将TIP-I2V与两个流行的提示数据集——VidProM（文本到视频）和DiffusionDB（文本到图像）——进行比较，突出其在基本信息和语义信息方面的差异。该数据集能够推动图像到视频研究的进展。例如，为开发更好的模型，研究人员可以利用TIP-I2V中的提示来分析用户偏好并评估其训练模型的多维度性能；为提升模型安全性，他们可重点关注图像到视频模型引发的虚假信息问题。受TIP-I2V启发以及其与现有数据集的差异所催生的新研究，凸显了专用图像到视频提示数据集的重要性。项目地址：https://tip-i2v.github.io。",
+    "tldr_zh": "提出首个百万级图像到视频用户提示数据集TIP-I2V（超170万条），并对比现有文本/图像提示数据集，为I2V模型评估与安全研究提供数据基础。",
+    "why_zh": "适合从事图像到视频生成、用户提示分析或生成模型安全研究的学者；可借鉴其数据构建流程及与VidProM、DiffusionDB的对比方法，用于设计领域专用提示数据集。",
+    "abs_url": "https://arxiv.org/abs/2411.04709",
+    "pdf_url": "https://arxiv.org/pdf/2411.04709",
+    "github_repo": "WangWenhao0716/TIP-I2V",
+    "github_stars": 42,
+    "hf_repo": "WenhaoWang/TIP-I2V",
+    "hf_likes": 21,
+    "hf_downloads": 10432,
+    "openreview_url": "https://openreview.net/forum?id=Ztj2PtpydL",
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 7.1,
+    "recent_citations": 15,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 4,
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 3.25,
+      "huggingface_downloads": 5.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.18851",
+    "arxiv_id": "2506.18851",
+    "doi": "10.48550/arXiv.2506.18851",
+    "title": "Phantom-Data : Towards a General Subject-Consistent Video Generation Dataset",
+    "authors": [
+      "Zhuowei Chen",
+      "Bingchuan Li",
+      "Tianxiang Ma",
+      "Lijie Liu",
+      "Mingcong Liu",
+      "Yi Zhang",
+      "Gen Li",
+      "Xinghui Li",
+      "Siyu Zhou",
+      "Qian He",
+      "Xinglong Wu"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2025-06-23",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Subject-to-video generation has witnessed substantial progress in recent years. However, existing models still face significant challenges in faithfully following textual instructions. This limitation, commonly known as the copy-paste problem, arises from the widely used in-pair training paradigm. This approach inherently entangles subject identity with background and contextual attributes by sampling reference images from the same scene as the target video. To address this issue, we introduce \\textbf{Phantom-Data, the first general-purpose cross-pair subject-to-video consistency dataset}, containing approximately one million identity-consistent pairs across diverse categories. Our dataset is constructed via a three-stage pipeline: (1) a general and input-aligned subject detection module, (2) large-scale cross-context subject retrieval from more than 53 million videos and 3 billion images, and (3) prior-guided identity verification to ensure visual consistency under contextual variation. Comprehensive experiments show that training with Phantom-Data significantly improves prompt alignment and visual quality while preserving identity consistency on par with in-pair baselines.",
+    "abstract_zh": "主体到视频生成近年来取得了显著进展。然而，现有模型在忠实遵循文本指令方面仍面临重大挑战。这一局限通常被称为复制粘贴问题，源于广泛使用的配对内训练范式。该方法通过从与目标视频相同的场景中采样参考图像，本质上将主体身份与背景和上下文属性纠缠在一起。为解决这一问题，我们提出 Phantom-Data，首个通用跨配对主体到视频一致性数据集，包含约一百万个跨多样类别的身份一致配对。该数据集通过三阶段流程构建：(1) 通用且与输入对齐的主体检测模块，(2) 从超过 5300 万个视频和 30 亿张图像中进行大规模跨上下文主体检索，(3) 先验引导的身份验证，以确保上下文变化下的视觉一致性。综合实验表明，使用 Phantom-Data 训练可显著提升提示对齐和视觉质量，同时保持与配对内基线相当的身份一致性。",
+    "tldr_zh": "提出首个通用跨配对主体到视频一致性数据集 Phantom-Data，含约百万身份一致配对，缓解复制粘贴问题并提升提示对齐与视觉质量。",
+    "why_zh": "适合关注主体一致性视频生成与数据构建的研究者阅读；其跨上下文检索与身份验证流程可借鉴，用于缓解复制粘贴问题并评估提示对齐与视觉质量。",
+    "abs_url": "https://arxiv.org/abs/2506.18851",
+    "pdf_url": "https://arxiv.org/pdf/2506.18851",
+    "github_repo": "Phantom-video/Phantom-Data",
+    "github_stars": 123,
+    "hf_repo": null,
+    "hf_likes": 28,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=IjqKXnzUXx",
+    "openreview_average": null,
+    "citation_count": 28,
+    "citations_per_year": 18.7,
+    "recent_citations": 28,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 26
+    },
+    "momentum": null,
+    "importance_score": 4.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.81,
+      "github_star": 4.17,
+      "huggingface_downloads": 1.97,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.07
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": "/research/papers/2025/phantom-data/"
+  },
+  {
+    "id": "2606.08091",
+    "arxiv_id": "2606.08091",
+    "doi": "10.48550/arXiv.2606.08091",
+    "title": "VideoWeaver: Evaluating and Evolving Skills for Agentic Long Video Generation",
+    "authors": [
+      "Jianhui Wei",
+      "Yan Zhang",
+      "Jie Tan",
+      "Hengchuan Zhu",
+      "Xiaotian Zhang",
+      "Ziyi Chen",
+      "Daoan Zhang",
+      "Wei Xu",
+      "Yeying Jin",
+      "Zuozhu Liu"
+    ],
+    "affiliations": [
+      "ByteDance (China)",
+      "Zhejiang University",
+      "National University of Singapore"
+    ],
+    "published": "2026-06-06",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Agentic long video generation requires planning, tool orchestration, and cross-clip coordination over a long horizon. Most existing video agents either rely on static, human-crafted workflows, which require substantial manual effort and poorly adapt across tasks, or iteratively refine the output of the current task without persistently distilling execution experience into reusable skills for future tasks. We introduce VideoWeaver, an agent harness and benchmark that evaluates and evolves skills for long video generation. Given a single high-level instruction, an agent dynamically composes foundation skills into its own workflow rather than following a predefined pipeline. We construct a benchmark of 16 task categories and 285 cases, with references spanning text, image, audio, video, and their combinations. We further propose an evidence-grounded agent-as-judge that inspects both the execution trace and the final video to diagnose process and output failures. Based on this feedback, our evolution algorithm progressively refines category-level composition and creator skills, allowing recurring experience to guide dynamically constructed workflows for unseen cases. Experiments show that explicit composition skills improve the generation process over foundation skills alone, while skill evolution further improves output quality and generalizes to unseen cases. Incorporating judge feedback yields additional gains, especially on output metrics, and the agent-as-judge aligns well with human, particularly on process metrics. Code is available at https://github.com/JianhuiWei7/VideoWeaver.",
+    "abstract_zh": "智能体驱动的长视频生成需要在长时间跨度上进行规划、工具编排和跨片段协调。现有视频智能体大多依赖静态的人工设计工作流，需要大量人工投入且跨任务适应性差；或者仅对当前任务的输出进行迭代优化，而未能将执行经验持续蒸馏为可复用的技能以供未来任务使用。我们提出VideoWeaver，一个用于评估和进化长视频生成技能的智能体框架与基准。给定一条高层指令，智能体动态地将基础技能组合为自身工作流，而非遵循预定义流水线。我们构建了一个包含16个任务类别、285个案例的基准，参考材料涵盖文本、图像、音频、视频及其组合。我们进一步提出一种基于证据的智能体评判器（agent-as-judge），同时检查执行轨迹和最终视频，以诊断过程与输出层面的失败。基于该反馈，我们的进化算法逐步优化类别级组合技能与创作者技能，使反复出现的经验能够指导针对未见案例动态构建的工作流。实验表明，显式组合技能相较于仅使用基础技能能改善生成过程，技能进化进一步提升输出质量并泛化至未见案例。引入评判器反馈可带来额外增益，尤其在输出指标上，且智能体评判器与人类判断高度一致，尤其在过程指标上。代码已开源。",
+    "tldr_zh": "VideoWeaver提出智能体框架与基准，通过动态组合技能构建工作流，并以智能体评判器反馈驱动技能进化，提升长视频生成质量与泛化性。",
+    "why_zh": "适合关注智能体工作流编排与长视频生成的研究者；其技能进化机制与agent-as-judge评估范式可迁移至其他多模态智能体任务，基准设计亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.08091",
+    "pdf_url": "https://arxiv.org/pdf/2606.08091",
+    "github_repo": "JianhuiWei7/VideoWeaver",
+    "github_stars": 52,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=xgvtY7U2Rn",
+    "openreview_average": null,
+    "citation_count": 26,
+    "citations_per_year": 47.7,
+    "recent_citations": 26,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 26
+    },
+    "momentum": null,
+    "importance_score": 3.73,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.75,
+      "github_star": 3.43,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 3.0
+    },
+    "tags": [
+      "Video Datasets & Benchmarks"
+    ],
+    "note_href": null
+  }
+]

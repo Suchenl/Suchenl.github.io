@@ -1,0 +1,585 @@
+[
+  {
+    "id": "2106.09685",
+    "arxiv_id": "2106.09685",
+    "doi": "10.48550/arXiv.2106.09685",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": [
+      "Edward J. Hu",
+      "Yelong Shen",
+      "Phillip Wallis",
+      "Zeyuan Allen-Zhu",
+      "Yuanzhi Li",
+      "Shean Wang",
+      "Lu Wang",
+      "Weizhu Chen"
+    ],
+    "affiliations": [
+      "Microsoft (United States)",
+      "Microsoft (Finland)"
+    ],
+    "published": "2021-06-17",
+    "venue": "ICLR 2021",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. We also provide an empirical investigation into rank-deficiency in language model adaptation, which sheds light on the efficacy of LoRA. We release a package that facilitates the integration of LoRA with PyTorch models and provide our implementations and model checkpoints for RoBERTa, DeBERTa, and GPT-2 at https://github.com/microsoft/LoRA.",
+    "abstract_zh": "自然语言处理的一个重要范式是在通用领域数据上进行大规模预训练，再适配到特定任务或领域。随着预训练模型规模不断增大，重新训练所有模型参数的全量微调变得越来越不可行。以 GPT-3 175B 为例，部署多个独立的微调模型实例（每个包含 175B 参数）的成本高得令人望而却步。我们提出了低秩适配（Low-Rank Adaptation，LoRA），该方法冻结预训练模型权重，并在 Transformer 架构的每一层中注入可训练的低秩分解矩阵，从而大幅减少下游任务中可训练参数的数量。与使用 Adam 优化器微调的 GPT-3 175B 相比，LoRA 可将可训练参数量减少 10,000 倍，GPU 显存需求降低 3 倍。在 RoBERTa、DeBERTa、GPT-2 和 GPT-3 上，尽管可训练参数更少、训练吞吐量更高，且与 adapter 方法不同不引入额外推理延迟，LoRA 的模型质量与全量微调持平甚至更优。我们还对语言模型适配中的秩亏缺现象进行了实证研究，揭示了 LoRA 有效性的内在原因。我们发布了一个便于将 LoRA 集成到 PyTorch 模型中的工具包，并在 https://github.com/microsoft/LoRA 提供了 RoBERTa、DeBERTa 和 GPT-2 的实现与模型检查点。",
+    "tldr_zh": "提出LoRA方法，冻结预训练权重并在Transformer各层注入低秩分解矩阵，将可训练参数减少万倍，模型质量与全量微调持平或更优。",
+    "why_zh": "适合关注大模型高效微调与参数高效迁移的研究者；LoRA的低秩分解机制、与adapter的对比分析及秩亏缺实证研究对设计轻量适配方案有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2106.09685",
+    "pdf_url": "https://arxiv.org/pdf/2106.09685",
+    "github_repo": "microsoft/LoRA",
+    "github_stars": 13981,
+    "hf_repo": "yyyzzzzyyy/MGM-DPO_VCIP",
+    "hf_likes": 69,
+    "hf_downloads": 99915,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 43915,
+    "citations_per_year": 7964.2,
+    "recent_citations": 35038,
+    "influential_citations": 3852,
+    "counts_by_year": {
+      "2012": 1,
+      "2018": 1,
+      "2019": 1,
+      "2020": 4,
+      "2021": 5,
+      "2022": 143,
+      "2023": 1458,
+      "2024": 7235,
+      "2025": 13052,
+      "2026": 21986
+    },
+    "momentum": 5.0,
+    "importance_score": 8.29,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.91,
+      "github_star": 8.26,
+      "huggingface_downloads": 6.72,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 9.54
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1503.02531",
+    "arxiv_id": "1503.02531",
+    "doi": "10.48550/arXiv.1503.02531",
+    "title": "Distilling the Knowledge in a Neural Network",
+    "authors": [
+      "Geoffrey Hinton",
+      "Oriol Vinyals",
+      "Jeff Dean"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2015-03-09",
+    "venue": "",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "A very simple way to improve the performance of almost any machine learning algorithm is to train many different models on the same data and then to average their predictions. Unfortunately, making predictions using a whole ensemble of models is cumbersome and may be too computationally expensive to allow deployment to a large number of users, especially if the individual models are large neural nets. Caruana and his collaborators have shown that it is possible to compress the knowledge in an ensemble into a single model which is much easier to deploy and we develop this approach further using a different compression technique. We achieve some surprising results on MNIST and we show that we can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model. We also introduce a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse. Unlike a mixture of experts, these specialist models can be trained rapidly and in parallel.",
+    "abstract_zh": "提升几乎任何机器学习算法性能的一种非常简单的方法是在相同数据上训练多个不同的模型，然后对其预测结果取平均。然而，使用整个模型集成进行预测十分繁琐，且计算开销可能过大，难以部署给大量用户，尤其是当单个模型是大型神经网络时。Caruana 及其合作者已经证明，可以将集成模型中的知识压缩到一个更易于部署的单一模型中，我们采用一种不同的压缩技术进一步发展了这一方法。我们在 MNIST 上取得了一些令人意外的结果，并表明通过将模型集成中的知识蒸馏到单一模型中，可以显著提升一个广泛使用的商用系统的声学模型。我们还引入了一种新型集成，由一个或多个完整模型和许多专家模型组成，后者学习区分完整模型容易混淆的细粒度类别。与混合专家模型不同，这些专家模型可以快速且并行地训练。",
+    "tldr_zh": "提出一种将模型集成知识蒸馏至单一模型的压缩技术，在MNIST和商用语音声学模型上显著提升性能，并引入可并行训练的专家模型集成。",
+    "why_zh": "知识蒸馏领域的奠基性工作，适合关注模型压缩、集成学习及工业部署的研究者阅读；其软标签蒸馏思路与专家模型并行训练机制对后续蒸馏方法设计有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/1503.02531",
+    "pdf_url": "https://arxiv.org/pdf/1503.02531",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "distilbert/distilgpt2",
+    "hf_likes": 1,
+    "hf_downloads": 1334877,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 33054,
+    "citations_per_year": 2803.8,
+    "recent_citations": 13801,
+    "influential_citations": 3079,
+    "counts_by_year": {
+      "2013": 1,
+      "2014": 8,
+      "2015": 53,
+      "2016": 141,
+      "2017": 316,
+      "2018": 634,
+      "2019": 1150,
+      "2020": 1997,
+      "2021": 2857,
+      "2022": 3234,
+      "2023": 4165,
+      "2024": 4673,
+      "2025": 5583,
+      "2026": 8218
+    },
+    "momentum": 3.48,
+    "importance_score": 6.34,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 8.67,
+      "github_star": 0.0,
+      "huggingface_downloads": 8.23,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 8.69
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1909.08053",
+    "arxiv_id": "1909.08053",
+    "doi": "10.48550/arXiv.1909.08053",
+    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+    "authors": [
+      "Mohammad Shoeybi",
+      "Mostofa Patwary",
+      "Raul Puri",
+      "Patrick LeGresley",
+      "Jared Casper",
+      "Bryan Catanzaro"
+    ],
+    "affiliations": [
+      "Nvidia (United States)"
+    ],
+    "published": "2019-09-17",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Recent work in language modeling demonstrates that training large transformer models advances the state of the art in Natural Language Processing applications. However, very large models can be quite difficult to train due to memory constraints. In this work, we present our techniques for training very large transformer models and implement a simple, efficient intra-layer model parallel approach that enables training transformer models with billions of parameters. Our approach does not require a new compiler or library changes, is orthogonal and complimentary to pipeline model parallelism, and can be fully implemented with the insertion of a few communication operations in native PyTorch. We illustrate this approach by converging transformer based models up to 8.3 billion parameters using 512 GPUs. We sustain 15.1 PetaFLOPs across the entire application with 76% scaling efficiency when compared to a strong single GPU baseline that sustains 39 TeraFLOPs, which is 30% of peak FLOPs. To demonstrate that large language models can further advance the state of the art (SOTA), we train an 8.3 billion parameter transformer language model similar to GPT-2 and a 3.9 billion parameter model similar to BERT. We show that careful attention to the placement of layer normalization in BERT-like models is critical to achieving increased performance as the model size grows. Using the GPT-2 model we achieve SOTA results on the WikiText103 (10.8 compared to SOTA perplexity of 15.8) and LAMBADA (66.5% compared to SOTA accuracy of 63.2%) datasets. Our BERT model achieves SOTA results on the RACE dataset (90.9% compared to SOTA accuracy of 89.4%).",
+    "abstract_zh": "近期语言建模研究表明，训练大规模 Transformer 模型能够推动自然语言处理应用的最先进水平。然而，由于显存限制，超大模型的训练十分困难。本文提出了训练超大规模 Transformer 模型的技术，并实现了一种简单高效的层内模型并行方法，使得训练数十亿参数的 Transformer 模型成为可能。该方法无需新的编译器或库的修改，与流水线模型并行正交互补，且仅需在原生 PyTorch 中插入少量通信操作即可完整实现。我们使用 512 块 GPU 将基于 Transformer 的模型收敛至 83 亿参数，在整个应用中维持了 15.1 PetaFLOPs 的算力，相较于维持 39 TeraFLOPs（峰值算力的 30%）的强单 GPU 基线，扩展效率达 76%。为证明大规模语言模型能进一步推动最先进水平（SOTA），我们训练了一个类似 GPT-2 的 83 亿参数 Transformer 语言模型和一个类似 BERT 的 39 亿参数模型。我们表明，在类 BERT 模型中仔细关注层归一化（Layer Normalization）的放置位置，对于随模型规模增大而提升性能至关重要。使用 GPT-2 模型，我们在 WikiText103（困惑度 10.8，对比 SOTA 的 15.8）和 LAMBADA（准确率 66.5%，对比 SOTA 的 63.2%）数据集上取得了 SOTA 结果。我们的 BERT 模型在 RACE 数据集上取得了 SOTA 结果（准确率 90.9%，对比 SOTA 的 89.4%）。",
+    "tldr_zh": "提出层内模型并行方法，仅需少量 PyTorch 通信操作即可在 512 块 GPU 上训练 83 亿参数 Transformer，扩展效率达 76% 并刷新多项 NLP SOTA。",
+    "why_zh": "适合关注大规模模型分布式训练与工程实现的读者。其层内并行设计简洁、无需修改编译器或库，对理解张量并行与流水线并行的组合策略及大规模训练中的通信开销优化具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1909.08053",
+    "pdf_url": "https://arxiv.org/pdf/1909.08053",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "bigscience/bloom-560m",
+    "hf_likes": 5,
+    "hf_downloads": 433199,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4312,
+    "citations_per_year": 593.7,
+    "recent_citations": 2550,
+    "influential_citations": 446,
+    "counts_by_year": {
+      "2017": 1,
+      "2019": 11,
+      "2020": 137,
+      "2021": 212,
+      "2022": 253,
+      "2023": 428,
+      "2024": 716,
+      "2025": 1029,
+      "2026": 1521
+    },
+    "momentum": 4.1,
+    "importance_score": 5.65,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.98,
+      "github_star": 0.0,
+      "huggingface_downloads": 7.58,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 7.15
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.06105",
+    "arxiv_id": "2506.06105",
+    "doi": "10.48550/arXiv.2506.06105",
+    "title": "Text-to-LoRA: Instant Transformer Adaption",
+    "authors": [
+      "Rujikorn Charakorn",
+      "Edoardo Cetin",
+      "Yujin Tang",
+      "Robert Tjarko Lange"
+    ],
+    "affiliations": [
+      "Sakana AI (Japan)"
+    ],
+    "published": "2025-06-06",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "While Foundation Models provide a general tool for rapid content creation, they regularly require task-specific adaptation. Traditionally, this exercise involves careful curation of datasets and repeated fine-tuning of the underlying model. Fine-tuning techniques enable practitioners to adapt foundation models for many new applications but require expensive and lengthy training while being notably sensitive to hyperparameter choices. To overcome these limitations, we introduce Text-to-LoRA (T2L), a model capable of adapting large language models (LLMs) on the fly solely based on a natural language description of the target task. T2L is a hypernetwork trained to construct LoRAs in a single inexpensive forward pass. After training T2L on a suite of 9 pre-trained LoRA adapters (GSM8K, Arc, etc.), we show that the ad-hoc reconstructed LoRA instances match the performance of task-specific adapters across the corresponding test sets. Furthermore, T2L can compress hundreds of LoRA instances and zero-shot generalize to entirely unseen tasks. This approach provides a significant step towards democratizing the specialization of foundation models and enables language-based adaptation with minimal compute requirements. Our code is available at https://github.com/SakanaAI/text-to-lora",
+    "abstract_zh": "基础模型为快速内容生成提供了通用工具，但通常需要针对特定任务进行适配。传统上，这一过程需要精心策划数据集并对底层模型进行反复微调。微调技术使从业者能够将基础模型适配到许多新应用，但需要昂贵且耗时的训练，且对超参数选择非常敏感。为克服这些局限，我们提出了 Text-to-LoRA（T2L），一种仅基于目标任务的自然语言描述即可即时适配大语言模型（LLM）的模型。T2L 是一个超网络（hypernetwork），通过单次低成本前向传播即可构建 LoRA。在 9 个预训练 LoRA 适配器（GSM8K、Arc 等）的集合上训练 T2L 后，我们表明临时重建的 LoRA 实例在对应测试集上的性能与任务专用适配器相当。此外，T2L 能够压缩数百个 LoRA 实例，并对完全未见过的任务实现零样本泛化。该方法为降低基础模型专用化的门槛迈出了重要一步，并以极低的计算需求实现了基于语言的模型适配。代码已开源：https://github.com/SakanaAI/text-to-lora",
+    "tldr_zh": "提出 Text-to-LoRA（T2L），一个超网络通过单次前向传播根据自然语言任务描述即时生成 LoRA 适配器，并可零样本泛化至未见任务。",
+    "why_zh": "适合关注参数高效微调与多任务模型压缩的研究者；其超网络即时生成 LoRA 的范式可借鉴于低算力即时适配场景，显著降低传统微调的时间与超参调优成本。",
+    "abs_url": "https://arxiv.org/abs/2506.06105",
+    "pdf_url": "https://arxiv.org/pdf/2506.06105",
+    "github_repo": "SakanaAI/text-to-lora",
+    "github_stars": 1351,
+    "hf_repo": "olzhasAl/adilet-legal-qa-kz",
+    "hf_likes": 5,
+    "hf_downloads": 55,
+    "openreview_url": "https://openreview.net/forum?id=zWskCdu3QA",
+    "openreview_average": null,
+    "citation_count": 137,
+    "citations_per_year": 88.7,
+    "recent_citations": 137,
+    "influential_citations": 14,
+    "counts_by_year": {
+      "2025": 6,
+      "2026": 131
+    },
+    "momentum": null,
+    "importance_score": 5.56,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.11,
+      "github_star": 6.24,
+      "huggingface_downloads": 2.35,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 4.49
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.11089",
+    "arxiv_id": "2502.11089",
+    "doi": "10.48550/arXiv.2502.11089",
+    "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+    "authors": [
+      "Jingyang Yuan",
+      "Huazuo Gao",
+      "Damai Dai",
+      "Junyu Luo",
+      "Liang Zhao",
+      "Zhengyan Zhang",
+      "Zhenda Xie",
+      "Y. X. Wei",
+      "Lean Wang",
+      "Zhiping Xiao",
+      "Yuqing Wang",
+      "Chong Ruan"
+    ],
+    "affiliations": [
+      "Peking University",
+      "DeepSeek (China)",
+      "University of Washington"
+    ],
+    "published": "2025-02-16",
+    "venue": "ACL 2025",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Long-context modeling is crucial for next-generation language models, yet the high computational cost of standard attention mechanisms poses significant computational challenges. Sparse attention offers a promising direction for improving efficiency while maintaining model capabilities. We present NSA, a Natively trainable Sparse Attention mechanism that integrates algorithmic innovations with hardware-aligned optimizations to achieve efficient long-context modeling. NSA employs a dynamic hierarchical sparse strategy, combining coarse-grained token compression with fine-grained token selection to preserve both global context awareness and local precision. Our approach advances sparse attention design with two key innovations: (1) We achieve substantial speedups through arithmetic intensity-balanced algorithm design, with implementation optimizations for modern hardware. (2) We enable end-to-end training, reducing pretraining computation without sacrificing model performance. As shown in Figure 1, experiments show the model pretrained with NSA maintains or exceeds Full Attention models across general benchmarks, long-context tasks, and instruction-based reasoning. Meanwhile, NSA achieves substantial speedups over Full Attention on 64k-length sequences across decoding, forward propagation, and backward propagation, validating its efficiency throughout the model lifecycle.",
+    "abstract_zh": "长上下文建模对下一代语言模型至关重要，但标准注意力机制的高计算成本带来了显著的计算挑战。稀疏注意力为在保持模型能力的同时提升效率提供了有前景的方向。本文提出 NSA（Native Sparse Attention），一种原生可训练的稀疏注意力机制，将算法创新与硬件对齐优化相结合，以实现高效的长上下文建模。NSA 采用动态层次化稀疏策略，将粗粒度 token 压缩与细粒度 token 选择相结合，以同时保留全局上下文感知能力和局部精度。该方法在稀疏注意力设计上实现了两项关键创新：（1）通过算术强度均衡的算法设计实现显著加速，并针对现代硬件进行实现层面的优化；（2）支持端到端训练，在降低预训练计算量的同时不牺牲模型性能。如图 1 所示，实验表明使用 NSA 预训练的模型在通用基准、长上下文任务和指令推理任务上均达到或超过 Full Attention 模型的表现。同时，NSA 在 64k 长度序列的解码、前向传播和反向传播上均相比 Full Attention 实现了显著加速，验证了其在模型全生命周期中的效率优势。",
+    "tldr_zh": "提出原生可训练的稀疏注意力机制 NSA，通过动态层次化稀疏策略与硬件对齐优化，在 64k 长序列上实现显著加速且不损失模型性能。",
+    "why_zh": "适合关注长上下文建模效率与稀疏注意力设计的 NLP 及系统方向研究者；其算术强度均衡的算法-硬件协同设计思路及端到端可训练范式对高效 Transformer 架构设计有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2502.11089",
+    "pdf_url": "https://arxiv.org/pdf/2502.11089",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "huaXiaKyrie/up",
+    "hf_likes": 168,
+    "hf_downloads": 2323,
+    "openreview_url": "https://openreview.net/forum?id=hCGiywUfgW",
+    "openreview_average": null,
+    "citation_count": 829,
+    "citations_per_year": 449.2,
+    "recent_citations": 829,
+    "influential_citations": 59,
+    "counts_by_year": {
+      "2025": 181,
+      "2026": 648
+    },
+    "momentum": null,
+    "importance_score": 5.47,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.6,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.52,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.13
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2609.19969",
+    "arxiv_id": "2609.19969",
+    "doi": "10.48550/arXiv.2609.19969",
+    "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+    "authors": [
+      "DeepSeek-AI",
+      ":",
+      "Anyi Xu",
+      "B. Li",
+      "Bangcai Lin",
+      "Bing Xue",
+      "BingCheng Xian",
+      "Bingzheng Xu",
+      "Bochao Wu",
+      "Bowei Zhang",
+      "Boyi Deng",
+      "C. C. Yu"
+    ],
+    "affiliations": [],
+    "published": "2026-09-17",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "The widespread adoption of long-horizon agents has made model workloads increasingly input-heavy. Although prior work has substantially reduced the cost of long-context computation, prefill remains computationally expensive, and large KV caches continue to strain HBM and SSD capacity and data-transfer bandwidth. Together, these compute, storage, and bandwidth demands constitute the primary bottleneck to further lowering deployment costs. To address this challenge, we introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. With its Causal Encoder-Decoder (CED) architecture, the model activates 16B parameters per token during decode but only 8B parameters during prefill, substantially improving cost efficiency for agentic workloads. To push the limits of KV cache compression, DeepSeek-V4.1-Flash combines cross-layer KV cache reuse in Compressed Sparse Attention 2 (CSA2) with FP4 KV caching. These designs reduce its global KV cache footprint (always in HBM) to 890 bytes per token, roughly 1/4 of the corresponding footprint of DeepSeek-V4-Flash. Further, through a dedicated deployment optimization known as SWA Bounded Replay, DeepSeek-V4.1-Flash reduces its persistent KV cache footprint (always on SSD or in host memory) to roughly 1/8 of that of DeepSeek-V4-Flash. Despite its much smaller KV cache footprint, the model delivers substantially better performance than the baseline. In addition, we streamline the DeepSeek-V4 architecture and introduce several efficient architectural extensions. We pretrain DeepSeek-V4.1-Flash on a multimodal corpus comprising 45T tokens and conduct comprehensive post-training, yielding strong performance across diverse text-based and multimodal agentic scenarios. Model checkpoints are available at https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash.",
+    "abstract_zh": "长程智能体的广泛采用使得模型工作负载日益偏向输入密集型。尽管已有工作大幅降低了长上下文计算成本，但预填充（prefill）阶段的计算开销仍然高昂，大规模 KV 缓存持续对 HBM 和 SSD 容量及数据传输带宽构成压力。计算、存储与带宽三方面的需求共同构成了进一步降低部署成本的主要瓶颈。为应对这一挑战，我们提出 DeepSeek-V4.1-Flash，一个拥有 552B 骨干参数的多模态混合专家（MoE）模型，支持最长一百万 token 的上下文。借助其因果编码器-解码器（CED）架构，模型在解码阶段每 token 激活 16B 参数，而在预填充阶段仅激活 8B 参数，显著提升了智能体工作负载的成本效率。为突破 KV 缓存压缩的极限，DeepSeek-V4.1-Flash 将压缩稀疏注意力 2（CSA2）中的跨层 KV 缓存复用与 FP4 KV 缓存相结合，将其全局 KV 缓存占用（始终驻留于 HBM）降至每 token 890 字节，约为 DeepSeek-V4-Flash 对应占用的 1/4。此外，通过一项名为 SWA Bounded Replay 的专用部署优化，DeepSeek-V4.1-Flash 将其持久化 KV 缓存占用（始终位于 SSD 或主机内存）降至 DeepSeek-V4-Flash 的约 1/8。尽管 KV 缓存占用大幅缩减，模型仍取得了显著优于基线的性能。此外，我们精简了 DeepSeek-V4 架构并引入了若干高效架构扩展。我们在包含 45T token 的多模态语料上对 DeepSeek-V4.1-Flash 进行预训练，并开展全面的后训练，使其在多样化的文本及多模态智能体场景中均展现出强劲性能。模型权重可在 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash 获取。",
+    "tldr_zh": "提出 DeepSeek-V4.1-Flash（552B MoE），通过 CED 非对称激活、CSA2 跨层 KV 复用与 FP4 缓存将 KV 占用降至基线约 1/4，同时保持更优性能。",
+    "why_zh": "适合关注大模型推理成本优化与 KV 缓存压缩的研究者；其 CED 架构的 prefill/decode 非对称激活设计及 CSA2+FP4 组合方案对长上下文部署有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2609.19969",
+    "pdf_url": "https://arxiv.org/pdf/2609.19969",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "hf_likes": 220,
+    "hf_downloads": 934142,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 506,
+    "citations_per_year": 1012.0,
+    "recent_citations": 506,
+    "influential_citations": 35,
+    "counts_by_year": {
+      "2026": 506
+    },
+    "momentum": null,
+    "importance_score": 5.05,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.19,
+      "github_star": 0.0,
+      "huggingface_downloads": 8.03,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 5.68
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2309.14509",
+    "arxiv_id": "2309.14509",
+    "doi": "10.48550/arXiv.2309.14509",
+    "title": "DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
+    "authors": [
+      "Sam Ade Jacobs",
+      "Masahiro Tanaka",
+      "Chengming Zhang",
+      "Minjia Zhang",
+      "Shuaiwen Leon Song",
+      "Samyam Rajbhandari",
+      "Yuxiong He"
+    ],
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "published": "2023-09-25",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.DC"
+    ],
+    "abstract": "Computation in a typical Transformer-based large language model (LLM) can be characterized by batch size, hidden dimension, number of layers, and sequence length. Until now, system works for accelerating LLM training have focused on the first three dimensions: data parallelism for batch size, tensor parallelism for hidden size and pipeline parallelism for model depth or layers. These widely studied forms of parallelism are not targeted or optimized for long sequence Transformer models. Given practical application needs for long sequence LLM, renewed attentions are being drawn to sequence parallelism. However, existing works in sequence parallelism are constrained by memory-communication inefficiency, limiting their scalability to long sequence large models. In this work, we introduce DeepSpeed-Ulysses, a novel, portable and effective methodology for enabling highly efficient and scalable LLM training with extremely long sequence length. DeepSpeed-Ulysses at its core partitions input data along the sequence dimension and employs an efficient all-to-all collective communication for attention computation. Theoretical communication analysis shows that whereas other methods incur communication overhead as sequence length increases, DeepSpeed-Ulysses maintains constant communication volume when sequence length and compute devices are increased proportionally. Furthermore, experimental evaluations show that DeepSpeed-Ulysses trains 2.5x faster with 4x longer sequence length than the existing method SOTA baseline.",
+    "abstract_zh": "典型基于Transformer的大语言模型（LLM）的计算可由批大小、隐藏维度、层数和序列长度四个维度刻画。迄今为止，加速LLM训练的系统工作主要聚焦于前三个维度：针对批大小的数据并行、针对隐藏维度的张量并行、针对模型深度或层数的流水线并行。这些被广泛研究的并行方式并非面向长序列Transformer模型设计或优化。鉴于长序列LLM的实际应用需求，序列并行重新受到关注。然而，现有序列并行工作受限于内存-通信效率不足，难以扩展至长序列大模型。本文提出DeepSpeed-Ulysses，一种新颖、可移植且高效的方法论，用于实现极长序列LLM的高效可扩展训练。DeepSpeed-Ulysses的核心思想是沿序列维度切分输入数据，并在注意力计算中采用高效的all-to-all集合通信。理论通信分析表明，其他方法随序列长度增加会产生通信开销，而DeepSpeed-Ulysses在序列长度与计算设备数量按比例增长时保持通信量恒定。实验评估显示，相比现有SOTA基线方法，DeepSpeed-Ulysses在序列长度延长4倍的情况下训练速度提升2.5倍。",
+    "tldr_zh": "提出DeepSpeed-Ulysses，通过沿序列维度切分数据并结合all-to-all集合通信实现注意力计算，在序列长度与设备数等比扩展时保持通信量恒定，较SOTA基线在4倍序列长度下训练提速2.5倍。",
+    "why_zh": "适合关注大模型长序列训练系统优化的研究者。其all-to-all通信方案与恒定通信量的理论分析可为设计新型序列并行策略提供直接参考，实验数据亦具对比价值。",
+    "abs_url": "https://arxiv.org/abs/2309.14509",
+    "pdf_url": "https://arxiv.org/pdf/2309.14509",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Wan-AI/Wan2.1-VACE-14B",
+    "hf_likes": 22,
+    "hf_downloads": 129003,
+    "openreview_url": "https://openreview.net/forum?id=jvR5TqkGlW",
+    "openreview_average": null,
+    "citation_count": 439,
+    "citations_per_year": 135.4,
+    "recent_citations": 402,
+    "influential_citations": 43,
+    "counts_by_year": {
+      "2024": 37,
+      "2025": 144,
+      "2026": 258
+    },
+    "momentum": 3.89,
+    "importance_score": 4.87,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.87,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 5.47
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.12335",
+    "arxiv_id": "2406.12335",
+    "doi": "10.48550/arXiv.2406.12335",
+    "title": "Attention Score is not All You Need for Token Importance Indicator in KV Cache Reduction: Value Also Matters",
+    "authors": [
+      "Zhiyu Guo",
+      "Hidetaka Kamigaito",
+      "Taro Watanabe"
+    ],
+    "affiliations": [
+      "Nara Institute of Science and Technology"
+    ],
+    "published": "2024-06-18",
+    "venue": "EMNLP 2024",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "Scaling the context size of large language models (LLMs) enables them to perform various new tasks, e.g., book summarization. However, the memory cost of the Key and Value (KV) cache in attention significantly limits the practical applications of LLMs. Recent works have explored token pruning for KV cache reduction in LLMs, relying solely on attention scores as a token importance indicator. However, our investigation into value vector norms revealed a notably non-uniform pattern questioning their reliance only on attention scores. Inspired by this, we propose a new method: Value-Aware Token Pruning (VATP) which uses both attention scores and the $ \\ell_{1} $ norm of value vectors to evaluate token importance. Extensive experiments on LLaMA2-7B-chat and Vicuna-v1.5-7B across 16 LongBench tasks demonstrate that VATP outperforms attention-score-only baselines in over 12 tasks, confirming the effectiveness of incorporating value vector norms into token importance evaluation of LLMs.",
+    "abstract_zh": "扩大大型语言模型（LLM）的上下文长度使其能够执行多种新任务，例如书籍摘要。然而，注意力机制中键值（KV）缓存的内存开销严重制约了LLM的实际应用。近期研究探索了通过token剪枝来缩减LLM的KV缓存，但仅依赖注意力分数作为token重要性指标。然而，我们对value向量范数的研究发现了一种显著的非均匀分布模式，这对其仅依赖注意力分数的做法提出了质疑。受此启发，我们提出了一种新方法：Value感知Token剪枝（VATP），该方法同时利用注意力分数和value向量的ℓ₁范数来评估token重要性。在LLaMA2-7B-chat和Vicuna-v1.5-7B上针对16项LongBench任务的大量实验表明，VATP在超过12项任务上优于仅使用注意力分数的基线方法，证实了将value向量范数纳入LLM token重要性评估的有效性。",
+    "tldr_zh": "提出VATP方法，将注意力分数与value向量ℓ₁范数联合用于token重要性评估，在16项LongBench任务中多数优于仅用注意力分数的基线。",
+    "why_zh": "适合关注LLM推理效率与KV缓存压缩的研究者；其发现value向量范数呈非均匀分布的观察角度及VATP的轻量设计，可直接借鉴于token剪枝策略的改进。",
+    "abs_url": "https://arxiv.org/abs/2406.12335",
+    "pdf_url": "https://arxiv.org/pdf/2406.12335",
+    "github_repo": "guozhiyu/vatp",
+    "github_stars": 14,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=HQxHdZomUp",
+    "openreview_average": null,
+    "citation_count": 100,
+    "citations_per_year": 39.8,
+    "recent_citations": 96,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2024": 4,
+      "2025": 27,
+      "2026": 69
+    },
+    "momentum": 5.0,
+    "importance_score": 4.67,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.85,
+      "github_star": 2.34,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 4.17
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1904.10631",
+    "arxiv_id": "1904.10631",
+    "doi": "10.48550/arXiv.1904.10631",
+    "title": "Low-Memory Neural Network Training: A Technical Report",
+    "authors": [
+      "Nimit S. Sohoni",
+      "Christopher R. Aberger",
+      "Megan Leszczynski",
+      "Jian Zhang",
+      "Christopher Ré"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2019-04-24",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Memory is increasingly often the bottleneck when training neural network models. Despite this, techniques to lower the overall memory requirements of training have been less widely studied compared to the extensive literature on reducing the memory requirements of inference. In this paper we study a fundamental question: How much memory is actually needed to train a neural network? To answer this question, we profile the overall memory usage of training on two representative deep learning benchmarks -- the WideResNet model for image classification and the DynamicConv Transformer model for machine translation -- and comprehensively evaluate four standard techniques for reducing the training memory requirements: (1) imposing sparsity on the model, (2) using low precision, (3) microbatching, and (4) gradient checkpointing. We explore how each of these techniques in isolation affects both the peak memory usage of training and the quality of the end model, and explore the memory, accuracy, and computation tradeoffs incurred when combining these techniques. Using appropriate combinations of these techniques, we show that it is possible to the reduce the memory required to train a WideResNet-28-2 on CIFAR-10 by up to 60.7x with a 0.4% loss in accuracy, and reduce the memory required to train a DynamicConv model on IWSLT'14 German to English translation by up to 8.7x with a BLEU score drop of 0.15.",
+    "abstract_zh": "内存日益成为训练神经网络模型时的瓶颈。尽管如此，与大量关于降低推理内存需求的研究相比，降低训练整体内存需求的技术研究相对较少。本文研究一个基本问题：训练一个神经网络究竟需要多少内存？为回答这一问题，我们在两个代表性深度学习基准上对训练的整体内存使用进行了性能分析——用于图像分类的 WideResNet 模型和用于机器翻译的 DynamicConv Transformer 模型——并全面评估了四种降低训练内存需求的标准技术：(1) 对模型施加稀疏性，(2) 使用低精度，(3) 微批次（microbatching），(4) 梯度检查点（gradient checkpointing）。我们分别探索了每种技术对训练峰值内存使用和最终模型质量的影响，并探索了组合使用这些技术时在内存、精度和计算量之间产生的权衡。通过适当组合这些技术，我们表明：在 CIFAR-10 上训练 WideResNet-28-2 所需的内存可减少至多 60.7 倍，精度仅损失 0.4%；在 IWSLT'14 德英翻译任务上训练 DynamicConv 模型所需的内存可减少至多 8.7 倍，BLEU 分数仅下降 0.15。",
+    "tldr_zh": "本文系统评估稀疏化、低精度、微批次和梯度检查点四种技术及其组合对训练内存的影响，在 CIFAR-10 和 IWSLT'14 上分别实现最高 60.7 倍和 8.7 倍的内存压缩。",
+    "why_zh": "适合关注训练内存优化与资源受限场景的研究者。论文对四种主流降内存技术进行了独立与组合的系统性量化对比，其内存-精度-计算量权衡分析可为实际训练配置提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/1904.10631",
+    "pdf_url": "https://arxiv.org/pdf/1904.10631",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 122,
+    "citations_per_year": 15.9,
+    "recent_citations": 27,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2019": 4,
+      "2020": 14,
+      "2021": 17,
+      "2022": 15,
+      "2023": 27,
+      "2024": 18,
+      "2025": 21,
+      "2026": 6
+    },
+    "momentum": 1.33,
+    "importance_score": 3.41,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.01,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 3.04
+    },
+    "tags": [
+      "Efficient Training & Compression"
+    ],
+    "note_href": null
+  }
+]

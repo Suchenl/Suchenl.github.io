@@ -513,6 +513,18 @@
   }
 }
 
+.lit-badge-hf {
+  background: #fff7e6;
+  color: #a35b00;
+  border: 1px solid #f3d59a;
+}
+
+[data-theme='dark'] .lit-badge-hf {
+  background: rgba(243, 181, 74, 0.12);
+  color: #f3c677;
+  border-color: rgba(243, 181, 74, 0.25);
+}
+
 .lit-badge-note {
   background: color-mix(in srgb, #0ea5e9 14%, transparent);
   color: #0369a1;
@@ -526,6 +538,11 @@
 @media (prefers-color-scheme: dark) {
   .lit-badge-note {
     color: #7dd3fc;
+  }
+  .lit-badge-hf {
+    background: rgba(243, 181, 74, 0.12);
+    color: #f3c677;
+    border-color: rgba(243, 181, 74, 0.25);
   }
 }
 
@@ -804,5 +821,67 @@
   }
   .lit-hero {
     padding: 1.35rem 0 1.5rem;
+  }
+}
+
+
+/* Literary drawer metric bars (CIS breakdown & yearly citations) */
+.lit-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.lit-bar-row {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.76rem;
+  color: var(--fg-muted);
+}
+
+.lit-bar-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lit-bar-track {
+  display: block;
+  height: 0.44rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.lit-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.85;
+}
+
+.lit-bar-fill.lit-bar-year {
+  background: #4f8cff;
+}
+
+.lit-bar-val {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--fg);
+}
+
+.lit-cis-note {
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: var(--fg-muted);
+}
+
+@media (max-width: 640px) {
+  .lit-bar-row {
+    grid-template-columns: 5.8rem minmax(0, 1fr) 3.8rem;
   }
 }

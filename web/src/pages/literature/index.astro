@@ -23,11 +23,18 @@ interface Paper {
   github_stars?: number;
   hf_repo?: string | null;
   hf_likes?: number;
+  hf_downloads?: number;
   openreview_url?: string | null;
   openreview_average?: number | null;
   citation_count?: number;
   citations_per_year?: number;
+  recent_citations?: number;
+  influential_citations?: number;
+  counts_by_year?: Record<string, number>;
+  momentum?: number | null;
   importance_score?: number;
+  venue_score?: number;
+  cis_components?: Record<string, number>;
   tags?: string[];
   note_href?: string | null;
 }
@@ -200,8 +207,10 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
                 <option value="cis">综合热度 (CIS)</option>
                 <option value="date">最新发表</option>
                 <option value="citations">引用数</option>
+                <option value="recent">近两年引用</option>
                 <option value="velocity">引用速度 (/yr)</option>
                 <option value="stars">GitHub Stars</option>
+                <option value="hf">HF 下载量</option>
                 <option value="openreview">OpenReview 评分</option>
               </select>
             </label>
@@ -355,7 +364,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const terms = q.split(/\s+/).filter(Boolean);
           items = items.filter((p) => {
             const hay = [
-              p.title, p.arxiv_id, p.venue, p.abstract, p.abstract_zh, p.tldr_zh,
+              p.title, p.arxiv_id, p.doi, p.venue, p.abstract, p.abstract_zh, p.tldr_zh, p.why_zh,
               (p.authors || []).join(' '), (p.affiliations || []).join(' '),
               (p.tags || []).join(' '), p._topicZh, p._topicEn,
             ].join(' ').toLowerCase();
@@ -367,8 +376,10 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         sorted.sort((a, b) => {
           if (state.sort === 'date') return (b.published || '').localeCompare(a.published || '');
           if (state.sort === 'citations') return (b.citation_count || 0) - (a.citation_count || 0);
+          if (state.sort === 'recent') return (b.recent_citations || 0) - (a.recent_citations || 0);
           if (state.sort === 'velocity') return (b.citations_per_year || 0) - (a.citations_per_year || 0);
           if (state.sort === 'stars') return (b.github_stars || 0) - (a.github_stars || 0);
+          if (state.sort === 'hf') return (b.hf_downloads || 0) - (a.hf_downloads || 0);
           if (state.sort === 'openreview') return (b.openreview_average ?? -1) - (a.openreview_average ?? -1);
           return (b.importance_score || 0) - (a.importance_score || 0) || (b.published || '').localeCompare(a.published || '');
         });
@@ -438,6 +449,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           }
           if (p.github_stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${p.github_stars}</span>`);
           else if (p.github_repo) badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
+          if (p.hf_downloads > 0) badges.push(`<span class="lit-badge lit-badge-hf">HF ↓ ${Number(p.hf_downloads).toLocaleString()}</span>`);
           if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
           if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
 
@@ -460,6 +472,44 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         }).join('');
       }
 
+      const CIS_LABELS = [
+        ['citation', '引用'],
+        ['github_star', 'GitHub'],
+        ['huggingface_downloads', 'HF 下载'],
+        ['openreview', 'OpenReview'],
+        ['venue', 'Venue'],
+        ['novelty', '新颖度'],
+        ['velocity', '近两年引用速度'],
+      ];
+
+      function renderCisBreakdown(p) {
+        const comps = p.cis_components || {};
+        if (!Object.keys(comps).length) return '';
+        const rows = CIS_LABELS.filter(([k]) => comps[k] != null).map(([k, label]) => {
+          const v = Number(comps[k] || 0);
+          const pct = Math.max(0, Math.min(100, v * 10));
+          return `<div class="lit-bar-row"><span class="lit-bar-label">${esc(label)}</span><span class="lit-bar-track"><span class="lit-bar-fill" style="width:${pct}%"></span></span><span class="lit-bar-val">${v.toFixed(2)}</span></div>`;
+        }).join('');
+        const venueScore = p.venue_score != null ? `<span class="lit-cis-note">Venue 分 ${Number(p.venue_score).toFixed(1)}</span>` : '';
+        return `<div class="lit-drawer-sec">
+          <h3>CIS 指标构成 <span class="lit-cis-note">分项 0–10；权重：引用 15% / GitHub 15% / HF 10% / OR 10% / Venue 10% / 新颖度 15% / 速度 25%</span>${venueScore}</h3>
+          <div class="lit-bars">${rows}</div>
+        </div>`;
+      }
+
+      function renderYearCounts(p) {
+        const counts = p.counts_by_year || {};
+        const entries = Object.entries(counts)
+          .map(([y, v]) => [String(y), Number(v || 0)])
+          .filter(([y]) => /^\d{4}$/.test(y))
+          .sort((a, b) => a[0].localeCompare(b[0]));
+        if (!entries.length) return '';
+        const recent = entries.slice(-10);
+        const max = Math.max(...recent.map(([, v]) => v), 1);
+        const rows = recent.map(([y, v]) => `<div class="lit-bar-row"><span class="lit-bar-label">${esc(y)}</span><span class="lit-bar-track"><span class="lit-bar-fill lit-bar-year" style="width:${Math.max(2, v / max * 100)}%"></span></span><span class="lit-bar-val">${v.toLocaleString()}</span></div>`).join('');
+        return `<div class="lit-drawer-sec"><h3>逐年引用</h3><div class="lit-bars">${rows}</div></div>`;
+      }
+
       function openDrawer(p) {
         const bib = makeBibtex(p);
         elDrawerKicker.textContent = p.arxiv_id ? `ARXIV:${p.arxiv_id}` : (p.doi || 'PAPER DETAIL');
@@ -467,6 +517,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (p.abs_url) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv / 页面 ↗</a>`);
         if (p.pdf_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
         if (p.github_repo) extLinks.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub (${esc(p.github_repo)}) ↗</a>`);
+        if (p.hf_repo) extLinks.push(`<a class="lit-act-link" href="https://huggingface.co/${esc(p.hf_repo)}" target="_blank" rel="noopener">Hugging Face (${esc(p.hf_repo)}) ↗</a>`);
         if (p.openreview_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
         if (p.note_href) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.note_href)}">阅读站内精读笔记 →</a>`);
 
@@ -480,10 +531,16 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           <div class="lit-drawer-grid">
             <div class="lit-metric-box"><small>CIS 热度</small><strong>${Number(p.importance_score || 0).toFixed(2)}</strong></div>
             <div class="lit-metric-box"><small>引用 (年均)</small><strong>${p.citation_count || 0}${p.citations_per_year ? ` (${p.citations_per_year}/y)` : ''}</strong></div>
+            <div class="lit-metric-box"><small>近两年引用</small><strong>${p.recent_citations || 0}${p.influential_citations > 0 ? ` · 高影响 ${p.influential_citations}` : ''}</strong></div>
+            <div class="lit-metric-box"><small>引用动量</small><strong>${p.momentum != null ? Number(p.momentum).toFixed(2) + '×' : '—'}</strong></div>
             <div class="lit-metric-box"><small>GitHub Stars</small><strong>${p.github_stars > 0 ? '★ ' + p.github_stars : '—'}</strong></div>
+            <div class="lit-metric-box"><small>HF 下载</small><strong>${p.hf_downloads > 0 ? Number(p.hf_downloads).toLocaleString() : '—'}</strong></div>
+            <div class="lit-metric-box"><small>HF Likes</small><strong>${p.hf_likes > 0 ? Number(p.hf_likes).toLocaleString() : '—'}</strong></div>
             <div class="lit-metric-box"><small>OpenReview</small><strong>${p.openreview_average != null ? Number(p.openreview_average).toFixed(2) : '—'}</strong></div>
           </div>
           <div class="lit-card-actions">${extLinks.join('')}</div>
+          ${renderCisBreakdown(p)}
+          ${renderYearCounts(p)}
           <div class="lit-drawer-sec">
             <h3>作者与机构</h3>
             <p>${esc((p.authors || []).join(', ') || '—')}${p.affiliations && p.affiliations.length ? `<br/><strong>机构：</strong>${esc(p.affiliations.join(' · '))}` : ''}</p>

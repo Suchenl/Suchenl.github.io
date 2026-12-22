@@ -1,0 +1,976 @@
+[
+  {
+    "id": "2501.12948",
+    "arxiv_id": "2501.12948",
+    "doi": "10.1038/s41586-025-09422-z",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "authors": [
+      "DeepSeek-AI",
+      "Daya Guo",
+      "Dejian Yang",
+      "Haowei Zhang",
+      "Junxiao Song",
+      "Peiyi Wang",
+      "Qihao Zhu",
+      "Runxin Xu",
+      "Ruoyu Zhang",
+      "Shirong Ma",
+      "Xiao Bi",
+      "Xiaokang Zhang"
+    ],
+    "affiliations": [
+      "DeepSeek (China)",
+      "University of Science and Technology of China",
+      "Peking University",
+      "Tsinghua University"
+    ],
+    "published": "2025-01-22",
+    "venue": "Nature 2025",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification, and dynamic strategy adaptation. Consequently, the trained model achieves superior performance on verifiable tasks such as mathematics, coding competitions, and STEM fields, surpassing its counterparts trained via conventional supervised learning on human demonstrations. Moreover, the emergent reasoning patterns exhibited by these large-scale models can be systematically harnessed to guide and enhance the reasoning capabilities of smaller models.",
+    "abstract_zh": "通用推理是人工智能领域长期存在且极具挑战性的问题。近期，以大语言模型（LLMs）和思维链提示为代表的突破性进展，在基础推理任务上取得了显著成功。然而，这种成功高度依赖大量人工标注的示范数据，且模型在更复杂问题上的能力仍然不足。本文表明，LLMs的推理能力可以通过纯强化学习（RL）加以激发，无需人工标注的推理轨迹。所提出的RL框架促进了高级推理模式的涌现，包括自我反思、验证和动态策略调整。因此，训练后的模型在数学、编程竞赛和STEM等可验证任务上取得了优异表现，超越了通过传统监督学习在人工示范数据上训练的同类模型。此外，这些大规模模型所展现的涌现推理模式可被系统性地利用，以引导和增强较小模型的推理能力。",
+    "tldr_zh": "本文通过纯强化学习激发LLM推理能力，无需人工标注，使模型在数学、编程等任务上超越监督学习方法，并将涌现推理模式迁移至小模型。",
+    "why_zh": "适合关注LLM推理训练范式的研究者。本文提供了纯RL替代监督微调的完整路径，其对涌现推理模式（自我反思、验证等）的分析及大小模型间知识蒸馏策略具有较高参考价值。",
+    "abs_url": "https://arxiv.org/abs/2501.12948",
+    "pdf_url": "https://arxiv.org/pdf/2501.12948",
+    "github_repo": "deepseek-ai/deepseek-r1",
+    "github_stars": 92108,
+    "hf_repo": "deepseek-ai/DeepSeek-R1",
+    "hf_likes": 458,
+    "hf_downloads": 2325523,
+    "openreview_url": "https://openreview.net/forum?id=AtAeSKdHr3",
+    "openreview_average": null,
+    "citation_count": 21100,
+    "citations_per_year": 11025.4,
+    "recent_citations": 20935,
+    "influential_citations": 1072,
+    "counts_by_year": {
+      "2015": 1,
+      "2016": 4,
+      "2017": 10,
+      "2018": 8,
+      "2019": 23,
+      "2020": 11,
+      "2022": 1,
+      "2023": 6,
+      "2024": 74,
+      "2025": 6554,
+      "2026": 14381
+    },
+    "momentum": 5.0,
+    "importance_score": 8.11,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 8.3,
+      "github_star": 9.89,
+      "huggingface_downloads": 8.56,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.73,
+      "velocity": 9.07
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": "/research/papers/2025/deepseek-r1/"
+  },
+  {
+    "id": "2402.03300",
+    "arxiv_id": "2402.03300",
+    "doi": "10.48550/arXiv.2402.03300",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "authors": [
+      "Zhihong Shao",
+      "Peiyi Wang",
+      "Qihao Zhu",
+      "Runxin Xu",
+      "Junxiao Song",
+      "Xiao Bi",
+      "Haowei Zhang",
+      "Mingchuan Zhang",
+      "Y. K. Li",
+      "Y. Wu",
+      "Daya Guo"
+    ],
+    "affiliations": [
+      "DeepSeek (China)",
+      "Tsinghua University",
+      "Peking University"
+    ],
+    "published": "2024-02-05",
+    "venue": "",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key factors: First, we harness the significant potential of publicly available web data through a meticulously engineered data selection pipeline. Second, we introduce Group Relative Policy Optimization (GRPO), a variant of Proximal Policy Optimization (PPO), that enhances mathematical reasoning abilities while concurrently optimizing the memory usage of PPO.",
+    "abstract_zh": "数学推理因其复杂性和结构化特征，对语言模型构成了重大挑战。本文提出 DeepSeekMath 7B，该模型在 DeepSeek-Coder-Base-v1.5 7B 的基础上，使用从 Common Crawl 中获取的 1200 亿数学相关 token，结合自然语言和代码数据进行继续预训练。DeepSeekMath 7B 在不依赖外部工具包和投票技术的情况下，在竞赛级 MATH 基准上取得了 51.7% 的出色成绩，接近 Gemini-Ultra 和 GPT-4 的性能水平。对 DeepSeekMath 7B 的 64 个采样结果进行自一致性（Self-consistency）处理后，在 MATH 上达到 60.9%。DeepSeekMath 的数学推理能力归因于两个关键因素：第一，我们通过精心设计的数据筛选管线，充分挖掘了公开网络数据的巨大潜力；第二，我们提出了组相对策略优化（Group Relative Policy Optimization, GRPO），这是近端策略优化（PPO）的一种变体，在增强数学推理能力的同时优化了 PPO 的内存使用。",
+    "tldr_zh": "DeepSeekMath 7B 通过 1200 亿数学 token 继续预训练与 GRPO 强化学习，在 MATH 基准上达 51.7%，接近 GPT-4 水平。",
+    "why_zh": "适合关注开源模型数学推理、RLHF 训练策略及大规模数据筛选管线的研究者；GRPO 作为 PPO 变体在内存效率上的改进具有实际借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2402.03300",
+    "pdf_url": "https://arxiv.org/pdf/2402.03300",
+    "github_repo": "deepseek-ai/deepseek-math",
+    "github_stars": 3525,
+    "hf_repo": "deepseek-ai/deepseek-math-7b-instruct",
+    "hf_likes": 152,
+    "hf_downloads": 2093,
+    "openreview_url": "https://openreview.net/forum?id=UTsCnrhVSB",
+    "openreview_average": null,
+    "citation_count": 14684,
+    "citations_per_year": 5103.1,
+    "recent_citations": 14527,
+    "influential_citations": 3506,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 151,
+      "2025": 2766,
+      "2026": 11761
+    },
+    "momentum": 5.0,
+    "importance_score": 6.95,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 8.0,
+      "github_star": 7.06,
+      "huggingface_downloads": 4.46,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.75,
+      "velocity": 8.74
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2305.18290",
+    "arxiv_id": "2305.18290",
+    "doi": "10.52202/075280-2338",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "authors": [
+      "Rafael Rafailov",
+      "Archit Sharma",
+      "Eric Mitchell",
+      "Stefano Ermon",
+      "Christopher D. Manning",
+      "Chelsea Finn"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Biohub"
+    ],
+    "published": "2023-05-29",
+    "venue": "NeurIPS 2023",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "While large-scale unsupervised language models (LMs) learn broad world knowledge and some reasoning skills, achieving precise control of their behavior is difficult due to the completely unsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF problem with only a simple classification loss. The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning or performing significant hyperparameter tuning. Our experiments show that DPO can fine-tune LMs to align with human preferences as well as or better than existing methods. Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and matches or improves response quality in summarization and single-turn dialogue while being substantially simpler to implement and train.",
+    "abstract_zh": "大规模无监督语言模型（LM）能够学习广泛的世界知识和一定的推理能力，但由于其训练完全无监督，难以实现对其行为的精确控制。现有方法通过收集人类对模型生成结果相对质量的标注，并微调无监督LM以对齐这些偏好，通常采用基于人类反馈的强化学习（RLHF）。然而，RLHF是一个复杂且往往不稳定的流程：首先拟合一个反映人类偏好的奖励模型，然后使用强化学习微调大规模无监督LM以最大化该估计奖励，同时避免偏离原始模型过远。本文提出了一种RLHF中奖励模型的新参数化方式，使得对应的最优策略可以以封闭形式提取，从而仅用一个简单的分类损失即可求解标准RLHF问题。由此得到的算法称为直接偏好优化（Direct Preference Optimization, DPO），具有稳定、高效且计算开销小的特点，无需在微调过程中从LM采样或进行大量超参数调优。实验表明，DPO在使LM对齐人类偏好方面与现有方法相当甚至更优。值得注意的是，基于DPO的微调在控制生成文本情感方面优于基于PPO的RLHF，在摘要和单轮对话中的响应质量也达到或超过现有方法，同时实现和训练过程显著更简单。",
+    "tldr_zh": "提出DPO方法，通过对RLHF奖励模型的新参数化将最优策略以封闭形式提取，仅用分类损失即可实现偏好对齐，无需采样与复杂超参调优。",
+    "why_zh": "适合关注RLHF替代方案及偏好对齐方法的研究者；DPO将强化学习问题简化为分类问题的参数化推导思路，对设计轻量对齐算法有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2305.18290",
+    "pdf_url": "https://arxiv.org/pdf/2305.18290",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "HuggingFaceH4/zephyr-7b-beta",
+    "hf_likes": 74,
+    "hf_downloads": 47630,
+    "openreview_url": "https://openreview.net/forum?id=HPuSIXJaa9",
+    "openreview_average": null,
+    "citation_count": 13748,
+    "citations_per_year": 3853.8,
+    "recent_citations": 12009,
+    "influential_citations": 2471,
+    "counts_by_year": {
+      "2017": 1,
+      "2021": 1,
+      "2023": 99,
+      "2024": 1617,
+      "2025": 4421,
+      "2026": 7588
+    },
+    "momentum": 5.0,
+    "importance_score": 6.81,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 7.94,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.29,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.64,
+      "velocity": 8.56
+    },
+    "tags": [
+      "Oral",
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1707.06347",
+    "arxiv_id": "1707.06347",
+    "doi": "10.48550/arXiv.1707.06347",
+    "title": "Proximal Policy Optimization Algorithms",
+    "authors": [
+      "John Schulman",
+      "Filip Wolski",
+      "Prafulla Dhariwal",
+      "Alec Radford",
+      "Oleg Klimov"
+    ],
+    "affiliations": [
+      "OpenAI (United States)"
+    ],
+    "published": "2017-07-20",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the benefits of trust region policy optimization (TRPO), but they are much simpler to implement, more general, and have better sample complexity (empirically). Our experiments test PPO on a collection of benchmark tasks, including simulated robotic locomotion and Atari game playing, and we show that PPO outperforms other online policy gradient methods, and overall strikes a favorable balance between sample complexity, simplicity, and wall-time.",
+    "abstract_zh": "我们提出一类新的强化学习策略梯度方法，该方法在与环境交互采样数据和利用随机梯度上升优化“代理”目标函数之间交替进行。标准策略梯度方法每个数据样本执行一次梯度更新，而我们提出一种新颖的目标函数，使小批量更新可以进行多个 epoch。我们将这些新方法称为近端策略优化（PPO），它们具有信赖域策略优化（TRPO）的一些优点，但实现起来简单得多、更通用，并且（经验上）具有更好的样本复杂度。我们在包括模拟机器人运动和 Atari 游戏在内的一组基准任务上测试 PPO，并表明 PPO 优于其他在线策略梯度方法，总体上在样本复杂度、简单性和实际运行时间之间取得了有利平衡。",
+    "tldr_zh": "提出PPO策略梯度方法，以可多轮小批量更新的代理目标实现TRPO式稳定优化，更简单通用且样本效率更优。",
+    "why_zh": "适合强化学习研究者与算法工程师阅读，可理解PPO如何用代理目标兼顾多轮小批量更新与实现简洁性，并借鉴其在机器人运动与Atari基准上的评估方式。",
+    "abs_url": "https://arxiv.org/abs/1707.06347",
+    "pdf_url": "https://arxiv.org/pdf/1707.06347",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "EpicPinkPenguin/procgen",
+    "hf_likes": 12,
+    "hf_downloads": 14420,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 44587,
+    "citations_per_year": 4731.4,
+    "recent_citations": 25539,
+    "influential_citations": 5598,
+    "counts_by_year": {
+      "2012": 1,
+      "2014": 1,
+      "2016": 2,
+      "2017": 37,
+      "2018": 371,
+      "2019": 978,
+      "2020": 1701,
+      "2021": 2323,
+      "2022": 3064,
+      "2023": 4460,
+      "2024": 6084,
+      "2025": 9565,
+      "2026": 15974
+    },
+    "momentum": 5.0,
+    "importance_score": 6.27,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 8.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.59,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 9.25
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.17161",
+    "arxiv_id": "2501.17161",
+    "doi": "10.48550/arXiv.2501.17161",
+    "title": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training",
+    "authors": [
+      "Tianzhe Chu",
+      "Yuexiang Zhai",
+      "Jihan Yang",
+      "Shengbang Tong",
+      "Saining Xie",
+      "Dale Schuurmans",
+      "Quoc V. Le",
+      "Sergey Levine",
+      "Yi Ma"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Google (United States)",
+      "Google DeepMind (United Kingdom)",
+      "University of California, Berkeley"
+    ],
+    "published": "2025-01-28",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Supervised fine-tuning (SFT) and reinforcement learning (RL) are widely used post-training techniques for foundation models. However, their roles in enhancing model generalization capabilities remain unclear. This paper studies the difference between SFT and RL on generalization and memorization, focusing on text-based rule variants and visual variants. We introduce GeneralPoints, an arithmetic reasoning card game, and adopt V-IRL, a real-world navigation environment, to assess how models trained with SFT and RL generalize to unseen variants in both textual and visual domains. We show that RL, especially when trained with an outcome-based reward, generalizes across both rule-based textual and visual variants. SFT, in contrast, tends to memorize training data and struggles to generalize out-of-distribution scenarios. Further analysis reveals that RL improves the model's underlying visual recognition capabilities, contributing to its enhanced generalization in the visual domain. Despite RL's superior generalization, we show that SFT remains essential for effective RL training; SFT stabilizes the model's output format, enabling subsequent RL to achieve its performance gains. These findings demonstrates the capability of RL for acquiring generalizable knowledge in complex, multi-modal tasks.",
+    "abstract_zh": "监督微调（SFT）和强化学习（RL）是基础模型广泛使用的后训练技术，但二者在增强模型泛化能力方面的作用尚不明确。本文研究SFT与RL在泛化与记忆方面的差异，聚焦于基于文本的规则变体和视觉变体。我们提出GeneralPoints——一种算术推理卡牌游戏，并采用V-IRL——一种真实世界导航环境，以评估SFT和RL训练的模型在文本和视觉领域对未见变体的泛化能力。结果表明，RL（尤其是使用基于结果的奖励进行训练时）能够在基于规则的文本变体和视觉变体上实现泛化；相比之下，SFT倾向于记忆训练数据，难以泛化到分布外场景。进一步分析揭示，RL提升了模型底层的视觉识别能力，从而增强了其在视觉领域的泛化表现。尽管RL泛化能力更优，我们表明SFT对于有效的RL训练仍然不可或缺：SFT稳定了模型的输出格式，使后续RL能够实现性能提升。这些发现证明了RL在复杂多模态任务中获取可泛化知识的能力。",
+    "tldr_zh": "通过GeneralPoints和V-IRL对比SFT与RL，发现RL在文本和视觉变体上泛化更优，SFT倾向记忆但为RL训练所必需。",
+    "why_zh": "适合关注基础模型后训练策略的研究者，可借鉴其将泛化与记忆分离评估的实验设计（GeneralPoints、V-IRL），以及SFT与RL互补关系的分析框架。",
+    "abs_url": "https://arxiv.org/abs/2501.17161",
+    "pdf_url": "https://arxiv.org/pdf/2501.17161",
+    "github_repo": "LeslieTrue/SFTvsRL",
+    "github_stars": 336,
+    "hf_repo": "tianzhechu/SFTvsRL_Data",
+    "hf_likes": 122,
+    "hf_downloads": 71,
+    "openreview_url": "https://openreview.net/forum?id=dYur3yabMj",
+    "openreview_average": null,
+    "citation_count": 996,
+    "citations_per_year": 524.9,
+    "recent_citations": 993,
+    "influential_citations": 108,
+    "counts_by_year": {
+      "2024": 3,
+      "2025": 306,
+      "2026": 687
+    },
+    "momentum": 5.0,
+    "importance_score": 6.12,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.76,
+      "github_star": 5.03,
+      "huggingface_downloads": 2.81,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.29
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.13016",
+    "arxiv_id": "2604.13016",
+    "doi": "10.48550/arXiv.2604.13016",
+    "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+    "authors": [
+      "Yaxuan Li",
+      "Yuxin Zuo",
+      "Bingxiang He",
+      "Jinqian Zhang",
+      "Chaojun Xiao",
+      "Cheng Qian",
+      "Tianyu Yu",
+      "Huan-ang Gao",
+      "Wenkai Yang",
+      "Zhiyuan Liu",
+      "Ning Ding"
+    ],
+    "affiliations": [
+      "ShanghaiTech University",
+      "Tsinghua University",
+      "University of Illinois Urbana-Champaign",
+      "Renmin University of China"
+    ],
+    "published": "2026-04-14",
+    "venue": "TMLR 2026",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "On-policy distillation (OPD) has become a core technique in the post-training of large language models, yet its training dynamics remain poorly understood. This paper provides a systematic investigation of OPD dynamics and mechanisms. We first identify that two conditions govern whether OPD succeeds or fails: (i) the student and teacher should share compatible thinking patterns; and (ii) even with consistent thinking patterns and higher scores, the teacher must offer genuinely new capabilities beyond what the student has seen during training. We validate these findings through weak-to-strong reverse distillation, showing that same-family 1.5B and 7B teachers are distributionally indistinguishable from the student's perspective. Probing into the token-level mechanism, we show that successful OPD is characterized by progressive alignment on high-probability tokens at student-visited states, a small shared token set that concentrates most of the probability mass (97%-99%). We further propose two practical strategies to recover failing OPD: off-policy cold start and teacher-aligned prompt selection. Finally, we show that OPD's apparent free lunch of dense token-level reward comes at a cost, raising the question of whether OPD can scale to long-horizon distillation.",
+    "abstract_zh": "在线策略蒸馏（on-policy distillation, OPD）已成为大语言模型后训练中的核心技术，但其训练动态仍缺乏充分理解。本文对 OPD 的动态与机制进行了系统研究。我们首先指出，有两个条件决定 OPD 成功与否：(i) 学生与教师应具有兼容的思维模式；(ii) 即使思维模式一致且分数更高，教师也必须提供学生训练期间未曾见过的真正新能力。我们通过弱到强反向蒸馏验证了这些发现，表明同系列的 1.5B 和 7B 教师从学生视角看分布上不可区分。进一步探究 token 级机制，我们表明成功的 OPD 的特征是在学生访问过的状态上对高概率 token 逐步对齐，一个小的共享 token 集合集中了大部分概率质量（97%-99%）。我们进一步提出两种实用策略来恢复失败的 OPD：离策略冷启动和教师对齐的提示选择。最后，我们表明 OPD 看似免费的密集 token 级奖励是有代价的，这引出了 OPD 能否扩展到长时程蒸馏的问题。",
+    "tldr_zh": "系统揭示在线策略蒸馏的成功条件与词元级机制，并提出离策略冷启动和教师对齐提示选择以修复失败训练。",
+    "why_zh": "适合关注大模型后训练与蒸馏机制的研究者阅读；文章给出可检验的成功条件、词元级对齐证据及修复策略，有助于诊断 OPD 失效并设计实验。",
+    "abs_url": "https://arxiv.org/abs/2604.13016",
+    "pdf_url": "https://arxiv.org/pdf/2604.13016",
+    "github_repo": "thunlp/OPD",
+    "github_stars": 1088,
+    "hf_repo": "openbmb/MiniCPM5-1B",
+    "hf_likes": 113,
+    "hf_downloads": 253063,
+    "openreview_url": "https://openreview.net/forum?id=IiwJEHxlA1",
+    "openreview_average": null,
+    "citation_count": 426,
+    "citations_per_year": 617.4,
+    "recent_citations": 426,
+    "influential_citations": 57,
+    "counts_by_year": {
+      "2026": 426
+    },
+    "momentum": null,
+    "importance_score": 6.03,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 5.05,
+      "github_star": 6.05,
+      "huggingface_downloads": 7.26,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.71,
+      "velocity": 5.52
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2012.13255",
+    "arxiv_id": "2012.13255",
+    "doi": "10.18653/v1/2021.acl-long.568",
+    "title": "Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning",
+    "authors": [
+      "Armen Aghajanyan",
+      "Luke Zettlemoyer",
+      "Sonal Gupta"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "University of Washington"
+    ],
+    "published": "2020-12-22",
+    "venue": "ACL 2020",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "abstract": "Although pretrained language models can be fine-tuned to produce state-of-the-art results for a very wide range of language understanding tasks, the dynamics of this process are not well understood, especially in the low data regime. Why can we use relatively vanilla gradient descent algorithms (e.g., without strong regularization) to tune a model with hundreds of millions of parameters on datasets with only hundreds or thousands of labeled examples? In this paper, we argue that analyzing fine-tuning through the lens of intrinsic dimension provides us with empirical and theoretical intuitions to explain this remarkable phenomenon. We empirically show that common pre-trained models have a very low intrinsic dimension; in other words, there exists a low dimension reparameterization that is as effective for fine-tuning as the full parameter space. For example, by optimizing only 200 trainable parameters randomly projected back into the full space, we can tune a RoBERTa model to achieve 90\\% of the full parameter performance levels on MRPC. Furthermore, we empirically show that pre-training implicitly minimizes intrinsic dimension and, perhaps surprisingly, larger models tend to have lower intrinsic dimension after a fixed number of pre-training updates, at least in part explaining their extreme effectiveness. Lastly, we connect intrinsic dimensionality with low dimensional task representations and compression based generalization bounds to provide intrinsic-dimension-based generalization bounds that are independent of the full parameter count.",
+    "abstract_zh": "尽管预训练语言模型可以通过微调在非常广泛的语言理解任务上取得最先进的结果，但这一过程的动态机制尚未被充分理解，尤其是在低数据场景下。为什么我们可以使用相对普通的梯度下降算法（例如，无需强正则化）在仅有数百或数千个标注样本的数据集上微调拥有数亿参数的模型？本文认为，通过内在维度（intrinsic dimension）的视角分析微调过程，能够为我们提供解释这一显著现象的经验与理论直觉。我们通过实验表明，常见的预训练模型具有非常低的内在维度；换言之，存在一种低维重参数化方法，其微调效果与全参数空间相当。例如，仅优化200个可训练参数并将其随机投影回全空间，即可微调RoBERTa模型在MRPC上达到全参数性能水平的90%。此外，我们通过实验表明，预训练过程隐式地最小化了内在维度，且令人惊讶的是，在固定数量的预训练更新后，更大的模型往往具有更低的内在维度，这在一定程度上解释了其极高的有效性。最后，我们将内在维度与低维任务表示及基于压缩的泛化界联系起来，提供了独立于全参数数量的基于内在维度的泛化界。",
+    "tldr_zh": "本文通过内在维度视角解释语言模型微调的有效性，发现预训练模型具有极低内在维度，仅优化200个参数即可达到全参数90%的性能。",
+    "why_zh": "适合关注预训练模型微调机制、参数高效微调及泛化理论的研究者。论文将内在维度与压缩泛化界结合，为理解低数据微调提供了新视角，可借鉴其实验设计与理论框架。",
+    "abs_url": "https://arxiv.org/abs/2012.13255",
+    "pdf_url": "https://arxiv.org/pdf/2012.13255",
+    "github_repo": "anonymousxzy/compacter",
+    "github_stars": 1,
+    "hf_repo": "thomas-schweich/pawn-large-legacy",
+    "hf_likes": 6,
+    "hf_downloads": 10,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1381,
+    "citations_per_year": 230.2,
+    "recent_citations": 951,
+    "influential_citations": 58,
+    "counts_by_year": {
+      "2016": 1,
+      "2021": 9,
+      "2022": 39,
+      "2023": 115,
+      "2024": 264,
+      "2025": 344,
+      "2026": 607
+    },
+    "momentum": 4.02,
+    "importance_score": 5.35,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.03,
+      "github_star": 0.6,
+      "huggingface_downloads": 1.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 6.25
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.25123",
+    "arxiv_id": "2509.25123",
+    "doi": "10.48550/arXiv.2509.25123",
+    "title": "From $f(x)$ and $g(x)$ to $f(g(x))$: LLMs Learn New Skills in RL by Composing Old Ones",
+    "authors": [
+      "Lifan Yuan",
+      "Weize Chen",
+      "Yuchen Zhang",
+      "Ganqu Cui",
+      "Hanbin Wang",
+      "Ziming You",
+      "Ning Ding",
+      "Zhiyuan Liu",
+      "Maosong Sun",
+      "Hao Peng"
+    ],
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Tsinghua University",
+      "Peking University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "published": "2025-09-29",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Does RL teach LLMs genuinely new skills, or does it merely activate existing ones? This question lies at the core of ongoing debates about the role of RL in LLM post-training. On one side, strong empirical results can be achieved with RL even without preceding supervised finetuning; on the other, critics argue that RL contributes little beyond reweighting existing reasoning strategies. This work provides concrete evidence that LLMs can acquire genuinely new skills during RL by composing existing ones, mirroring one of the central mechanisms by which humans acquire new cognitive skills. To mitigate data contamination and other confounding factors, and to allow precise control over task complexity, we develop a synthetic framework for our investigation. Specifically, we define a skill as the ability to infer the output of a string transformation function f(x) given x. When an LLM has already learned f and g prior to RL, our experiments reveal that RL enables it to learn unseen compositions of them h(x)=g(f(x)). Further, this compositional ability generalizes to more difficult problems such as compositions of >2 functions unseen during RL training. Surprisingly, our experiments show that compositional skill acquired on a source task transfers to a different target task. This transfer happens even without compositional training on the target, requiring only prior knowledge of the target's atomic skills. Our qualitative analysis shows that RL fundamentally changes the reasoning behaviors of the models. In contrast, next-token training with the same data yields none of these findings. Our systematic experiments provide fresh insights into LLM learning, suggesting the value of first building base models with basic skills, then using RL to incentivize advanced, generalizable skills for complex problems.",
+    "abstract_zh": "强化学习（RL）究竟是在教大语言模型（LLM）真正的新技能，还是仅仅激活已有技能？这一问题处于当前关于RL在LLM后训练中作用的争论核心。一方面，即使没有先前的监督微调，RL也能取得很强的实证结果；另一方面，批评者认为RL除了重新加权已有推理策略外贡献甚微。本工作提供了具体证据，表明LLM能够在RL过程中通过组合已有技能获得真正的新技能，这与人类习得新认知技能的核心机制之一相呼应。为减轻数据污染和其他混杂因素，并实现对任务复杂度的精确控制，我们开发了一个用于研究的合成框架。具体而言，我们将技能定义为：给定x，推断字符串变换函数f(x)输出的能力。当LLM在RL之前已经学会f和g时，我们的实验揭示，RL使其能够学习它们未见过的组合h(x)=g(f(x))。此外，这种组合能力可泛化到更难的问题，例如RL训练中未见过的超过2个函数的组合。令人惊讶的是，实验表明在源任务上获得的组合技能可以迁移到不同的目标任务。这种迁移甚至无需在目标任务上进行组合训练，只需具备目标任务原子技能的先前知识。我们的定性分析表明，RL从根本上改变了模型的推理行为。相比之下，使用相同数据的下一词元训练并未产生这些发现中的任何一项。我们的系统性实验为LLM学习提供了新见解，表明先构建具备基础技能的基础模型、再利用RL激励面向复杂问题的高级且可泛化技能具有价值。",
+    "tldr_zh": "该研究通过合成字符串变换任务证明，LLM可在RL中组合已学函数获得未见的新技能，并可迁移到目标任务。",
+    "why_zh": "适合关注LLM后训练与强化学习机制的研究者阅读；其合成框架可控制任务复杂度并排除数据污染，为检验RL是否带来新技能及技能迁移提供可借鉴的实验设计。",
+    "abs_url": "https://arxiv.org/abs/2509.25123",
+    "pdf_url": "https://arxiv.org/pdf/2509.25123",
+    "github_repo": "PRIME-RL/RL-Compositionality",
+    "github_stars": 74,
+    "hf_repo": "weizechen/RL-Compositionality-Stage1-RFT-Data",
+    "hf_likes": 22,
+    "hf_downloads": 77,
+    "openreview_url": "https://openreview.net/forum?id=jt7oCtYqHE",
+    "openreview_average": null,
+    "citation_count": 73,
+    "citations_per_year": 59.4,
+    "recent_citations": 73,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 68
+    },
+    "momentum": null,
+    "importance_score": 4.99,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.59,
+      "github_star": 3.73,
+      "huggingface_downloads": 2.54,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 3.92
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.04664",
+    "arxiv_id": "2509.04664",
+    "doi": "10.48550/arXiv.2509.04664",
+    "title": "Why Language Models Hallucinate",
+    "authors": [
+      "Adam Tauman Kalai",
+      "Ofir Nachum",
+      "Santosh S. Vempala",
+      "Edwin Zhang"
+    ],
+    "affiliations": [
+      "OpenAI (United States)",
+      "Georgia Institute of Technology"
+    ],
+    "published": "2025-09-04",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such \"hallucinations\" persist even in state-of-the-art systems and undermine trust. We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline. Hallucinations need not be mysterious -- they originate simply as errors in binary classification. If incorrect statements cannot be distinguished from facts, then hallucinations in pretrained language models will arise through natural statistical pressures. We then argue that hallucinations persist due to the way most evaluations are graded -- language models are optimized to be good test-takers, and guessing when uncertain improves test performance. This \"epidemic\" of penalizing uncertain responses can only be addressed through a socio-technical mitigation: modifying the scoring of existing benchmarks that are misaligned but dominate leaderboards, rather than introducing additional hallucination evaluations. This change may steer the field toward more trustworthy AI systems.",
+    "abstract_zh": "就像学生面对难题一样，大语言模型有时在不确定时进行猜测，产生看似合理但不正确的陈述，而不是承认不确定性。这种“幻觉”即使在最先进的系统中也持续存在，并削弱信任。我们认为，语言模型产生幻觉是因为训练和评估程序奖励猜测而非承认不确定性，并分析了现代训练流程中幻觉的统计原因。幻觉并非神秘——它们仅仅源于二分类中的错误。如果不正确陈述无法与事实区分，那么预训练语言模型中的幻觉将通过自然的统计压力产生。然后我们认为，幻觉持续存在是由于大多数评估的评分方式——语言模型被优化为善于应试，而在不确定时猜测会提高测试表现。这种惩罚不确定回答的“流行病”只能通过社会技术缓解措施来解决：修改现有基准的评分方式，这些基准存在错位但主导排行榜，而不是引入额外的幻觉评估。这一改变可能引导该领域走向更可信的AI系统。",
+    "tldr_zh": "论文指出语言模型幻觉源于训练与评测奖励猜测而非承认不确定性，并主张修改现有基准评分以缓解。",
+    "why_zh": "适合关注LLM可靠性、评测与对齐的研究者阅读；它从统计与评测激励角度解释幻觉为何持续，并给出可操作的基准评分改进思路。",
+    "abs_url": "https://arxiv.org/abs/2509.04664",
+    "pdf_url": "https://arxiv.org/pdf/2509.04664",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "tomazf8/Geometric_reasoning-Hidden-layer-not-seeing-the-obvious",
+    "hf_likes": 200,
+    "hf_downloads": 108,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1096,
+    "citations_per_year": 844.5,
+    "recent_citations": 1087,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2023": 1,
+      "2025": 130,
+      "2026": 957
+    },
+    "momentum": 5.0,
+    "importance_score": 4.85,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.1,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.79,
+      "velocity": 6.37
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.10079",
+    "arxiv_id": "2604.10079",
+    "doi": "10.48550/arXiv.2604.10079",
+    "title": "Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models",
+    "authors": [
+      "Chao Xue",
+      "Yao Wang",
+      "Mengqiao Liu",
+      "Di Liang",
+      "Xingsheng Han",
+      "Peiyang Liu",
+      "Xianjie Wu",
+      "Chenyao Lu",
+      "Lei Jiang",
+      "Yu Lu",
+      "Haibo Shi",
+      "Shuang Liang"
+    ],
+    "affiliations": [
+      "UNSW Sydney",
+      "Tencent (China)",
+      "Peking University",
+      "University of Electronic Science and Technology of China"
+    ],
+    "published": "2026-04-11",
+    "venue": "ACL 2026",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Supervised Fine-Tuning (SFT) is the standard approach for adapting large language models (LLMs) to downstream tasks. However, we observe a persistent failure mode: even after convergence, models often fail to correctly reproduce a subset of their own supervised training data. We refer to this behavior as the Incomplete Learning Phenomenon(ILP). This paper presents the first systematic study of ILP in LLM fine-tuning. We formalize ILP as post-training failure to internalize supervised instances and demonstrate its prevalence across multiple model families, domains, and datasets. Through controlled analyses, we identify five recurrent sources of incomplete learning: (1) missing prerequisite knowledge in the pre-trained model, (2) conflicts between SFT supervision and pre-training knowledge, (3) internal inconsistencies within SFT data, (4) left-side forgetting during sequential fine-tuning, and (5) insufficient optimization for rare or complex patterns. We introduce a diagnostic-first framework that maps unlearned samples to these causes using observable training and inference signals, and study several targeted mitigation strategies as causal interventions. Experiments on Qwen, LLaMA, and OLMo2 show that incomplete learning is widespread and heterogeneous, and that improvements in aggregate metrics can mask persistent unlearned subsets. The findings highlight the need for fine-grained diagnosis of what supervised fine-tuning fails to learn, and why.",
+    "abstract_zh": "监督微调（SFT）是将大语言模型（LLM）适配到下游任务的标准方法。然而，我们观察到一种持续的失败模式：即使模型已经收敛，它们仍经常无法正确复现自身监督训练数据中的某些子集。我们将此行为称为不完全学习现象（Incomplete Learning Phenomenon, ILP）。本文首次对LLM微调中的ILP进行了系统性研究。我们将ILP形式化为训练后未能内化监督样本的现象，并证明其在多个模型家族、领域和数据集中普遍存在。通过受控分析，我们识别出不完全学习的五个反复出现的来源：（1）预训练模型中缺失的前置知识；（2）SFT监督信号与预训练知识之间的冲突；（3）SFT数据内部的自相矛盾；（4）顺序微调过程中的左侧遗忘；（5）对稀有或复杂模式的优化不足。我们提出了一个诊断优先框架，利用可观测的训练与推理信号将未学习样本映射到上述原因，并研究了几种针对性的缓解策略作为因果干预。在Qwen、LLaMA和OLMo2上的实验表明，不完全学习广泛存在且具有异质性，聚合指标的提升可能掩盖持续存在的未学习子集。研究结果凸显了对监督微调未能学到什么以及为何未能学到进行细粒度诊断的必要性。",
+    "tldr_zh": "本文首次系统研究LLM监督微调中的不完全学习现象，识别五类成因并提出诊断优先框架，在Qwen、LLaMA、OLMo2上验证其普遍性与异质性。",
+    "why_zh": "适合从事LLM微调、数据质量分析或模型诊断的研究者。论文将学不会拆解为五类可定位成因并提供因果干预实验，对设计更可靠的SFT流程和细粒度评估体系有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2604.10079",
+    "pdf_url": "https://arxiv.org/pdf/2604.10079",
+    "github_repo": "xccc-8071/why-supervised-fine-tuning-fails-to-learn",
+    "github_stars": 8,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=yBQCjrIPtD",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 45.8,
+    "recent_citations": 32,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 31
+    },
+    "momentum": null,
+    "importance_score": 4.21,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 1.9,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 3.19
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.06948",
+    "arxiv_id": "2509.06948",
+    "doi": "10.48550/arXiv.2509.06948",
+    "title": "Beyond Two-Stage Training: Cooperative SFT and RL for LLM Reasoning",
+    "authors": [
+      "Liang Chen",
+      "Xueting Han",
+      "Li Shen",
+      "Jing Bai",
+      "Kam-Fai Wong"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Microsoft Research Asia (China)",
+      "Sun Yat-sen University"
+    ],
+    "published": "2025-09-08",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Supervised fine-tuning (SFT) and reinforcement learning with verifiable rewards (RLVR) are two widely used post-training paradigms for improving the reasoning ability of large language models (LLMs). Recent methods attempt to integrate SFT and RLVR in a single stage by reweighting or scheduling their objectives. However, such coupling can be counterproductive because supervised updates are not uniformly beneficial for reward optimization. To address this, we propose BRIDGE, a scalable framework in which SFT learns to supervise RL by selectively transferring knowledge that improves reward optimization. Specifically, BRIDGE alternates two updates at each meta-training step: a base-model update that fuses the SFT and RL gradients, and an update to a lightweight low-rank adapter (LoRA) that coordinates the two objectives by maximizing a cooperative-gain signal, defined as the reward of joint SFT-RL training over an RL-only baseline. Across five mathematical reasoning benchmarks, BRIDGE consistently outperforms two-stage cold start, naive mixing, and representative single-stage integration baselines, yielding over three points average absolute improvement and more stable training dynamics. We further show that BRIDGE extends to logical reasoning and generalizes out-of-distribution to code and science without additional training, while staying robust under noisy rewards.",
+    "abstract_zh": "监督微调（SFT）和基于可验证奖励的强化学习（RLVR）是提升大语言模型（LLM）推理能力的两种广泛使用的后训练范式。近期方法尝试通过重新加权或调度目标函数，将SFT与RLVR整合到单一阶段中。然而，这种耦合可能适得其反，因为监督更新并非对奖励优化均匀有益。为解决这一问题，我们提出BRIDGE，一个可扩展的框架，其中SFT通过选择性转移能改善奖励优化的知识来监督RL。具体而言，BRIDGE在每个元训练步骤中交替执行两种更新：一种融合SFT和RL梯度的基础模型更新，以及一种更新轻量级低秩适配器（LoRA）以通过最大化协作增益信号来协调两个目标，该信号定义为联合SFT-RL训练相对于仅RL基线的奖励。在五个数学推理基准上，BRIDGE始终优于两阶段冷启动、简单混合和代表性单阶段整合基线，平均绝对提升超过三个百分点，且训练动态更加稳定。我们进一步表明，BRIDGE可扩展至逻辑推理，并在无需额外训练的情况下泛化到代码和科学领域的分布外场景，同时在噪声奖励下保持鲁棒性。",
+    "tldr_zh": "提出BRIDGE框架，利用LoRA适配器最大化协作增益信号来协调SFT与RLVR梯度融合，在数学推理上平均绝对提升超3个百分点。",
+    "why_zh": "适合关注LLM后训练中SFT与RL协同机制及多目标优化稳定性的研究者；其协作增益信号定义与LoRA协调策略可为单阶段整合训练提供可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2509.06948",
+    "pdf_url": "https://arxiv.org/pdf/2509.06948",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=xWvj03N4sJ",
+    "openreview_average": null,
+    "citation_count": 40,
+    "citations_per_year": 31.1,
+    "recent_citations": 40,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2025": 7,
+      "2026": 33
+    },
+    "momentum": null,
+    "importance_score": 3.96,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.1,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 3.38
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": "/research/papers/2026/bridge/"
+  },
+  {
+    "id": "2610.02076",
+    "arxiv_id": "2610.02076",
+    "doi": "10.48550/arXiv.2610.02076",
+    "title": "LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them",
+    "authors": [
+      "Yinheng Li",
+      "Justin Wagle"
+    ],
+    "affiliations": [],
+    "published": "2026-10-01",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Jev-style decision models have gained surging traction by making decision-making dramatically faster and more efficient, returning categorical probability distributions over predefined options without generating free-form text. However, because Jev's architecture and training methodologies remain proprietary, how to replicate these capabilities effectively remains an open question. In this work, we investigate the extent to which general-purpose LLMs already possess this capability out of the box, and when fine-tuning is actually necessary. We present LLM-as-Jev, an architecture-preserving framework offering both a training-free inference recipe and a fine-tuning objective with KL-divergence anchors. Across Qwen3.5-4B and Qwen3-0.6B, we find that modern LLMs are inherently effective decision models: off the shelf, frozen models match or exceed existing training-free readouts on the same 4B backbone, scale to arbitrary option counts, and natively handle multimodal decisions. They also seamlessly inherit the backbone's thinking mode: while Jev was introduced as a System 1 model, \"Thinking Jev\" leverages budgeted test-time reasoning to boost accuracy on challenging tasks without training. Fine-tuning provides targeted gains for smaller models and complex routing, while our KL anchors prevent behavioral degradation in general text generation.",
+    "abstract_zh": "Jev 风格决策模型通过让决策显著更快、更高效，并在不生成自由文本的情况下返回预定义选项上的类别概率分布，获得了迅速关注。然而，由于 Jev 的架构和训练方法仍属专有，如何有效复现这些能力仍是一个开放问题。本文研究通用 LLM 在开箱即用情况下已在多大程度上具备这一能力，以及何时才真正需要微调。我们提出 LLM-as-Jev，一个保留架构的框架，同时提供免训练推理方案和带 KL 散度锚点的微调目标。在 Qwen3.5-4B 和 Qwen3-0.6B 上，我们发现现代 LLM 本身就是有效的决策模型：现成的冻结模型在相同 4B 骨干上匹配或超过现有免训练读出方法，可扩展到任意选项数量，并原生处理多模态决策。它们还能无缝继承骨干模型的思考模式：尽管 Jev 最初是作为 System 1 模型提出的，“Thinking Jev”利用有预算的测试时推理，在无需训练的情况下提升困难任务的准确率。微调为较小模型和复杂路由提供有针对性的增益，而我们的 KL 锚点可防止通用文本生成中的行为退化。",
+    "tldr_zh": "提出 LLM-as-Jev 框架，表明现成 LLM 已可作 Jev 式决策模型，并提供免训练推理与带 KL 锚点的微调方案。",
+    "why_zh": "适合关注高效决策、LLM 推理与微调的研究者阅读；可借鉴其免训练读出、Thinking Jev 测试时推理及 KL 锚点微调设计，并了解何时需要微调。",
+    "abs_url": "https://arxiv.org/abs/2610.02076",
+    "pdf_url": "https://arxiv.org/pdf/2610.02076",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Athekunal/ultrabert-jev-380m-sigmoid-norm",
+    "hf_likes": 16,
+    "hf_downloads": 115,
+    "openreview_url": "https://openreview.net/forum?id=vKQv7IWyC3",
+    "openreview_average": null,
+    "citation_count": 63,
+    "citations_per_year": 126.0,
+    "recent_citations": 63,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2026": 63
+    },
+    "momentum": null,
+    "importance_score": 3.79,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.47,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.78,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 3.79
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.24014",
+    "arxiv_id": "2606.24014",
+    "doi": "10.48550/arXiv.2606.24014",
+    "title": "Reinforcement Learning Towards Broadly and Persistently Beneficial Models",
+    "authors": [
+      "Akshay V. Jagadeesh",
+      "Rahul K. Arora",
+      "Khaled Saab",
+      "Ali Malik",
+      "Mikhail Trofimov",
+      "Foivos Tsimpourlas",
+      "Johannes Heidecke",
+      "Karan Singhal"
+    ],
+    "affiliations": [],
+    "published": "2026-06-22",
+    "venue": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "As AI systems are deployed across increasingly diverse and high-stakes settings, model alignment must generalize beyond the tasks and domains seen during training. This is especially important for reinforcement learning (RL), which can introduce unexpected misalignment through reward hacking, deception, or other unintended strategies. We study whether RL on beneficial behavior, instantiated in realistic domains, can produce broad and persistent alignment generalization beyond the training distribution. We construct a dataset of realistic situations designed to measure and train beneficial traits, such as truthfulness, fairness, risk awareness, and corrigibility, spanning varied domains, including health, science, and education. We then train models with RL on this dataset and evaluate them on more than 50 independent benchmarks of alignment and beneficial behavior. Compared to a compute-matched baseline, beneficial trait RL improves performance on over 80% of these out-of-distribution benchmarks. We observe substantial out-of-distribution alignment transfer: a beneficial-behavior RL intervention entirely limited to one domain, health, produces broad improvements on non-health alignment evaluations, including reduced reward hacking, deception, and general misalignment. Finally, we study alignment persistence: whether behavior remains robustly aligned under attempts to steer models towards misalignment. Models trained with beneficial trait RL show improved persistence, including greater resistance to adversarial prompting and harmful finetuning; further work is required to isolate the sources of these effects. These results suggest that RL to reinforce beneficial behavior in realistic domains can produce models that are more robustly aligned with human flourishing.",
+    "abstract_zh": "随着AI系统被部署到日益多样且高风险的场景中，模型对齐必须能够泛化到训练时未见的任务和领域之外。这对强化学习（RL）尤为重要，因为RL可能通过奖励黑客（reward hacking）、欺骗或其他非预期策略引入意外的失对齐。我们研究在现实领域中以有益行为为目标的RL能否产生超越训练分布的广泛且持久的对齐泛化。我们构建了一个由现实情境组成的数据集，旨在测量和训练有益特质，如诚实性、公平性、风险意识和可纠正性（corrigibility），涵盖健康、科学和教育等多个领域。随后，我们在该数据集上使用RL训练模型，并在50多个独立的对齐与有益行为基准上进行评估。与计算量匹配的基线相比，有益特质RL在超过80%的分布外基准上提升了性能。我们观察到显著的分布外对齐迁移：一项完全局限于健康领域的有益行为RL干预，在非健康领域的对齐评估中产生了广泛改善，包括减少奖励黑客、欺骗和一般性失对齐。最后，我们研究对齐的持久性：即在试图将模型引向失对齐的干预下，其行为是否仍能稳健地保持对齐。经有益特质RL训练的模型表现出更强的持久性，包括对对抗性提示和有害微调的更强抵抗力；但进一步的工作仍需以厘清这些效应的来源。这些结果表明，在现实领域中通过RL强化有益行为，能够产生与人类福祉更稳健对齐的模型。",
+    "tldr_zh": "通过在健康、科学、教育等现实领域构建有益行为数据集并用RL训练，模型在50余个分布外基准上超80%性能提升，且跨域迁移与抗对抗持久性显著增强。",
+    "why_zh": "适合关注RL对齐泛化、奖励黑客与模型持久性问题的研究者；其跨域迁移实验设计与有益特质数据集构建方法可直接借鉴，对设计现实场景下的对齐训练流程有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.24014",
+    "pdf_url": "https://arxiv.org/pdf/2606.24014",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Aansh123/beneficial-trait-rl",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 27.9,
+    "recent_citations": 14,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 3.01,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 2.47
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.11291",
+    "arxiv_id": "2610.11291",
+    "doi": "10.48550/arXiv.2610.11291",
+    "title": "When Do We Need On-Policy Distillation? Distilling on Offline Student Rollouts Is Often Better",
+    "authors": [
+      "Siyan Zhao",
+      "Yonggan Fu",
+      "Jindong Jiang",
+      "Shih-Yang Liu",
+      "Song Bian",
+      "Byung-Kwan Lee",
+      "Sharath Turuvekere Sreenivas",
+      "Wenliang Dai",
+      "Hanrong Ye",
+      "Aditya Grover",
+      "Pavlo Molchanov"
+    ],
+    "affiliations": [],
+    "published": "2026-10-08",
+    "venue": "",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "On-policy distillation (OPD) has become increasingly popular for transferring teacher capabilities to student models. In this work, we ask a critical research question: Is on-policy sampling always beneficial for distilling arbitrary teacher-student pairs? We show that a simple alternative, Semi-OPD, which distills from offline rollouts generated by the initial student, can often outperform OPD in both accuracy and training efficiency. Across 17 teacher-student pairs ranging from 1.5B to 235B parameters, Semi-OPD outperforms OPD in 14 cases, with up to +13.6% accuracy and 11.4x training speedup. We further find that the choice between OPD and Semi-OPD depends on the alignment between the initial teacher and student, quantified by an output-token overlap ratio: OPD is beneficial only when the two are highly aligned with high overlap ratios. Our deeper investigation suggests that effective distillation requires on-policyness w.r.t. both the student and the teacher. For misaligned pairs, student rollouts can become increasingly off-policy w.r.t. the teacher as context length grows, weakening the distillation signal. In contrast, Semi-OPD is often more stable, as it distills on shorter contexts while covering full trajectories and exposing the student to more teacher-preferred tokens. Beyond proposing Semi-OPD as an efficient alternative, our work motivates the community to rethink when to use OPD and to study stronger OPD variants with meaningful teacher-student pairs.",
+    "abstract_zh": "在线策略蒸馏（On-Policy Distillation, OPD）已成为将教师模型能力迁移至学生模型的流行方法。本文提出一个关键研究问题：在线策略采样是否对所有教师-学生组合都有益？我们展示了一种简单的替代方案——Semi-OPD，它从初始学生生成的离线轨迹（offline rollouts）上进行蒸馏，在准确率和训练效率上往往优于OPD。在涵盖1.5B至235B参数的17组教师-学生组合中，Semi-OPD在14组中优于OPD，准确率提升最高达+13.6%，训练加速最高达11.4倍。我们进一步发现，OPD与Semi-OPD的选择取决于初始教师与学生之间的对齐程度，该程度可通过输出token重叠率来量化：仅当两者高度对齐、重叠率较高时，OPD才具有优势。更深入的分析表明，有效的蒸馏需要同时对学生和教师保持在线策略性（on-policyness）。对于不对齐的组合，随着上下文长度增长，学生轨迹相对于教师会越来越偏离在线策略，从而削弱蒸馏信号。相比之下，Semi-OPD通常更稳定，因为它在较短上下文上进行蒸馏，同时覆盖完整轨迹，使学生接触到更多教师偏好的token。除了提出Semi-OPD作为高效替代方案外，我们的工作还促使社区重新思考何时应使用OPD，并研究在有意义教师-学生组合上更强的OPD变体。",
+    "tldr_zh": "提出Semi-OPD，用初始学生离线轨迹蒸馏，在17组教师-学生组合中14组优于OPD，准确率最高+13.6%，训练加速11.4倍。",
+    "why_zh": "适合关注知识蒸馏与模型压缩的研究者。本文通过大规模实验揭示OPD并非普适最优，并给出基于token重叠率的选择准则，对设计蒸馏策略有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2610.11291",
+    "pdf_url": "https://arxiv.org/pdf/2610.11291",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 25,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=mQdSEGvYYk",
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 14.0,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 2.98,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.9,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 1.9
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2609.29421",
+    "arxiv_id": "2609.29421",
+    "doi": "10.48550/arXiv.2609.29421",
+    "title": "Rufus-Air: An Open LLM Post-Training Recipe",
+    "authors": [
+      "Chia-Yuan Chang",
+      "Renyuan Cheng",
+      "Rui Feng",
+      "Xiaotian Han",
+      "Yuan He",
+      "Hongye Jin",
+      "Linwei Li",
+      "Shiyang Li",
+      "Fenglin Liu",
+      "Xin Liu",
+      "Priyanka Nigam",
+      "Haoyang Wen"
+    ],
+    "affiliations": [],
+    "published": "2026-09-24",
+    "venue": "",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Rufus-Air is an open and reproducible post-training recipe on GLM-4.5-Air-Base (106B-A12B), organized as a serial pipeline of eight stages: SFT, Reasoning RL, Coding RL, Instruction-Following RL, General Agent, Coding Agent, Search Agent, and RLHF. We document the data, reward design, infrastructure, stage order, and stagewise results needed to reproduce the recipe. Stages progress from basic to advanced capabilities and from hard, verifiable rewards to softer judge-based signals. Training builds on open-source components and public data, much of it used as released, without new human annotation or an in-house distillation teacher. Our main findings are that (i) diverse, high-quality SFT establishes a strong capability floor; (ii) difficulty filtering keeps RL prompts within a productive learning range; (iii) reward reliability provides a practical principle for ordering stages; and (iv) infrastructure and engineering choices are part of the recipe, not just an implementation detail. Rufus-Air improves over the official GLM-4.5-Air post-trained release and is competitive with similarly sized open models.",
+    "abstract_zh": "Rufus-Air 是一个基于 GLM-4.5-Air-Base（106B-A12B）的开放、可复现的后训练方案，组织为八个阶段的串行流水线：SFT、推理 RL、代码 RL、指令遵循 RL、通用 Agent、代码 Agent、搜索 Agent 和 RLHF。我们记录了复现该方案所需的数据、奖励设计、基础设施、阶段顺序及各阶段结果。各阶段从基础能力到高级能力递进，从硬性可验证奖励过渡到较软的基于评判模型的信号。训练基于开源组件和公开数据，其中大部分数据按原始发布形式使用，无需新的人工标注或内部蒸馏教师。主要发现包括：(i) 多样化的高质量 SFT 能建立坚实的能力基线；(ii) 难度过滤使 RL 提示保持在有效的学习范围内；(iii) 奖励可靠性为阶段排序提供了实用原则；(iv) 基础设施与工程选择是方案本身的组成部分，而非仅仅是实现细节。Rufus-Air 在性能上超越了官方 GLM-4.5-Air 后训练版本，并与同规模开源模型具有竞争力。",
+    "tldr_zh": "提出基于GLM-4.5-Air-Base的八阶段开放后训练流水线，涵盖SFT至RLHF，验证了奖励可靠性驱动的阶段排序原则。",
+    "why_zh": "适合关注LLM后训练流程设计与复现的研究者；其阶段排序原则、难度过滤策略及工程实践细节对构建多阶段RL训练管线有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2609.29421",
+    "pdf_url": "https://arxiv.org/pdf/2609.29421",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 35,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3,
+    "citations_per_year": 6.0,
+    "recent_citations": 3,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 3
+    },
+    "momentum": null,
+    "importance_score": 2.76,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.16,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.09,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.75,
+      "velocity": 1.26
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
+  }
+]

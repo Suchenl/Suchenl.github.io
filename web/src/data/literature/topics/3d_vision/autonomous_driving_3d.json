@@ -1,0 +1,191 @@
+[
+  {
+    "id": "2203.17270",
+    "arxiv_id": "2203.17270",
+    "doi": "10.48550/arXiv.2203.17270",
+    "title": "BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers",
+    "authors": [
+      "Zhiqi Li",
+      "Wenhai Wang",
+      "Hongyang Li",
+      "Enze Xie",
+      "Chonghao Sima",
+      "Tong Lu",
+      "Qiao Yu",
+      "Jifeng Dai"
+    ],
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Nanjing University",
+      "University of Hong Kong"
+    ],
+    "published": "2022-03-31",
+    "venue": "ECCV 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "3D visual perception tasks, including 3D detection and map segmentation based on multi-camera images, are essential for autonomous driving systems. In this work, we present a new framework termed BEVFormer, which learns unified BEV representations with spatiotemporal transformers to support multiple autonomous driving perception tasks. In a nutshell, BEVFormer exploits both spatial and temporal information by interacting with spatial and temporal space through predefined grid-shaped BEV queries. To aggregate spatial information, we design spatial cross-attention that each BEV query extracts the spatial features from the regions of interest across camera views. For temporal information, we propose temporal self-attention to recurrently fuse the history BEV information. Our approach achieves the new state-of-the-art 56.9\\% in terms of NDS metric on the nuScenes \\texttt{test} set, which is 9.0 points higher than previous best arts and on par with the performance of LiDAR-based baselines. We further show that BEVFormer remarkably improves the accuracy of velocity estimation and recall of objects under low visibility conditions. The code is available at \\url{https://github.com/zhiqi-li/BEVFormer}.",
+    "abstract_zh": "基于多相机图像的3D视觉感知任务（包括3D检测和地图分割）是自动驾驶系统的核心组成部分。本文提出了一种名为BEVFormer的新框架，通过时空Transformer学习统一的鸟瞰图（BEV）表示，以支持多种自动驾驶感知任务。具体而言，BEVFormer通过预定义的网格状BEV查询与空间和时间信息进行交互，从而同时利用空间与时间信息。为聚合空间信息，我们设计了空间交叉注意力机制，使每个BEV查询能够从跨相机视角的兴趣区域中提取空间特征。对于时间信息，我们提出时间自注意力机制以递归地融合历史BEV信息。该方法在nuScenes测试集上取得了56.9% NDS的新最优结果，较此前最佳方法提升9.0个百分点，与基于LiDAR的基线方法性能相当。我们进一步表明，BEVFormer在低能见度条件下显著提升了速度估计精度和目标召回率。代码已开源。",
+    "tldr_zh": "BEVFormer利用网格状BEV查询，通过空间交叉注意力与时间自注意力从多相机图像学习统一BEV表示，在nuScenes上取得56.9% NDS新SOTA。",
+    "why_zh": "适合关注纯视觉自动驾驶感知及BEV表示学习的研究者。其空间交叉注意力与时间自注意力的设计思路可迁移至其他多视角时序建模任务，且开源代码便于复现与扩展。",
+    "abs_url": "https://arxiv.org/abs/2203.17270",
+    "pdf_url": "https://arxiv.org/pdf/2203.17270",
+    "github_repo": "zhiqi-li/BEVFormer",
+    "github_stars": 24,
+    "hf_repo": "AXERA-TECH/bevformer",
+    "hf_likes": 0,
+    "hf_downloads": 70,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2556,
+    "citations_per_year": 540.6,
+    "recent_citations": 1514,
+    "influential_citations": 432,
+    "counts_by_year": {
+      "2022": 35,
+      "2023": 314,
+      "2024": 692,
+      "2025": 761,
+      "2026": 753
+    },
+    "momentum": 2.19,
+    "importance_score": 5.97,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.54,
+      "github_star": 2.78,
+      "huggingface_downloads": 2.49,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 6.67
+    },
+    "tags": [
+      "Autonomous Driving 3D Perception"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2302.07817",
+    "arxiv_id": "2302.07817",
+    "doi": "10.1109/CVPR52729.2023.00890",
+    "title": "Tri-Perspective View for Vision-Based 3D Semantic Occupancy Prediction",
+    "authors": [
+      "Yuanhui Huang",
+      "Wenzhao Zheng",
+      "Yunpeng Zhang",
+      "Jie Zhou",
+      "Jiwen Lu"
+    ],
+    "affiliations": [
+      "Beijing National Research Center for Information Science and Technology",
+      "Tsinghua University"
+    ],
+    "published": "2023-02-15",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Modern methods for vision-centric autonomous driving perception widely adopt the bird's-eye-view (BEV) representation to describe a 3D scene. Despite its better efficiency than voxel representation, it has difficulty describing the fine-grained 3D structure of a scene with a single plane. To address this, we propose a tri-perspective view (TPV) representation which accompanies BEV with two additional perpendicular planes. We model each point in the 3D space by summing its projected features on the three planes. To lift image features to the 3D TPV space, we further propose a transformer-based TPV encoder (TPVFormer) to obtain the TPV features effectively. We employ the attention mechanism to aggregate the image features corresponding to each query in each TPV plane. Experiments show that our model trained with sparse supervision effectively predicts the semantic occupancy for all voxels. We demonstrate for the first time that using only camera inputs can achieve comparable performance with LiDAR-based methods on the LiDAR segmentation task on nuScenes. Code: https://github.com/wzzheng/TPVFormer.",
+    "abstract_zh": "当前以视觉为中心的自动驾驶感知方法广泛采用鸟瞰图（BEV）表示来描述三维场景。尽管其效率优于体素表示，但单一平面难以刻画场景的细粒度三维结构。为解决这一问题，我们提出三视角（TPV）表示，在BEV基础上增加两个相互垂直的平面。三维空间中每个点通过其在三个平面上的投影特征之和进行建模。为将图像特征提升至三维TPV空间，我们进一步提出基于Transformer的TPV编码器（TPVFormer）以有效获取TPV特征，利用注意力机制聚合每个TPV平面中每个查询对应的图像特征。实验表明，在稀疏监督下训练的模型能够有效预测所有体素的语义占据。我们首次证明，仅使用相机输入即可在nuScenes的LiDAR分割任务上达到与基于LiDAR方法相当的性能。代码：https://github.com/wzzheng/TPVFormer。",
+    "tldr_zh": "提出三视角（TPV）表示与TPVFormer编码器，仅用相机输入即可在nuScenes上达到与LiDAR方法相当的语义占据预测性能。",
+    "why_zh": "适合关注纯视觉3D感知与占据预测的研究者；TPV的多平面分解思路及TPVFormer的注意力聚合机制可为BEV或体素表示的改进提供设计参考。",
+    "abs_url": "https://arxiv.org/abs/2302.07817",
+    "pdf_url": "https://arxiv.org/pdf/2302.07817",
+    "github_repo": "wzzheng/TPVFormer",
+    "github_stars": 1369,
+    "hf_repo": "gntmky/mm3dtest",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=lFMOWLuNQI",
+    "openreview_average": null,
+    "citation_count": 740,
+    "citations_per_year": 192.2,
+    "recent_citations": 543,
+    "influential_citations": 92,
+    "counts_by_year": {
+      "2023": 31,
+      "2024": 166,
+      "2025": 240,
+      "2026": 303
+    },
+    "momentum": 2.44,
+    "importance_score": 5.85,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.51,
+      "github_star": 6.25,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 5.74
+    },
+    "tags": [
+      "Autonomous Driving 3D Perception"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2112.00726",
+    "arxiv_id": "2112.00726",
+    "doi": "10.1109/CVPR52688.2022.00396",
+    "title": "MonoScene: Monocular 3D Semantic Scene Completion",
+    "authors": [
+      "Anh-Quan Cao",
+      "Raoul de Charette"
+    ],
+    "affiliations": [
+      "Institut national de recherche en sciences et technologies du numérique"
+    ],
+    "published": "2021-12-01",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "abstract": "MonoScene proposes a 3D Semantic Scene Completion (SSC) framework, where the dense geometry and semantics of a scene are inferred from a single monocular RGB image. Different from the SSC literature, relying on 2.5 or 3D input, we solve the complex problem of 2D to 3D scene reconstruction while jointly inferring its semantics. Our framework relies on successive 2D and 3D UNets bridged by a novel 2D-3D features projection inspiring from optics and introduces a 3D context relation prior to enforce spatio-semantic consistency. Along with architectural contributions, we introduce novel global scene and local frustums losses. Experiments show we outperform the literature on all metrics and datasets while hallucinating plausible scenery even beyond the camera field of view. Our code and trained models are available at https://github.com/cv-rits/MonoScene.",
+    "abstract_zh": "MonoScene 提出了一种三维语义场景补全（SSC）框架，仅从单目 RGB 图像推断场景的稠密几何与语义信息。不同于依赖 2.5D 或 3D 输入的现有 SSC 文献，本文解决了从 2D 到 3D 场景重建并同时推断语义的复杂问题。该框架采用级联的 2D 和 3D UNet，通过一种受光学启发的新型 2D-3D 特征投影进行桥接，并引入 3D 上下文关系先验以强制空间-语义一致性。在架构贡献之外，本文还提出了新颖的全局场景损失和局部视锥损失。实验表明，MonoScene 在所有指标和数据集上均优于现有文献，即使超出相机视场范围也能生成合理的场景内容。代码及预训练模型已开源。",
+    "tldr_zh": "MonoScene 仅用单目 RGB 图像，通过级联 2D/3D UNet 与光学启发的特征投影实现三维语义场景补全，在所有指标上超越现有方法。",
+    "why_zh": "适合从事单目三维重建与语义场景补全的研究者；其 2D-3D 特征投影机制和视锥损失设计对从稀疏输入推断稠密 3D 语义的任务具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2112.00726",
+    "pdf_url": "https://arxiv.org/pdf/2112.00726",
+    "github_repo": "cv-rits/MonoScene",
+    "github_stars": 822,
+    "hf_repo": "HugMaster2002/traffic3d-monocular-reconstruction",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 689,
+    "citations_per_year": 136.3,
+    "recent_citations": 491,
+    "influential_citations": 109,
+    "counts_by_year": {
+      "2022": 3,
+      "2023": 45,
+      "2024": 150,
+      "2025": 222,
+      "2026": 269
+    },
+    "momentum": 3.36,
+    "importance_score": 5.77,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.45,
+      "github_star": 5.81,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.77,
+      "velocity": 5.65
+    },
+    "tags": [
+      "Autonomous Driving 3D Perception"
+    ],
+    "note_href": null
+  }
+]

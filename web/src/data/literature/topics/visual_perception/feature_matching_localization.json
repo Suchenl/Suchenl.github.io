@@ -1,0 +1,456 @@
+[
+  {
+    "id": "2104.00680",
+    "arxiv_id": "2104.00680",
+    "doi": "10.1109/CVPR46437.2021.00881",
+    "title": "LoFTR: Detector-Free Local Feature Matching with Transformers",
+    "authors": [
+      "Jiaming Sun",
+      "Zehong Shen",
+      "Yuang Wang",
+      "Hujun Bao",
+      "Xiaowei Zhou"
+    ],
+    "affiliations": [
+      "Sensetime (China)",
+      "Zhejiang University"
+    ],
+    "published": "2021-04-01",
+    "venue": "CVPR 2021",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "We present a novel method for local image feature matching. Instead of performing image feature detection, description, and matching sequentially, we propose to first establish pixel-wise dense matches at a coarse level and later refine the good matches at a fine level. In contrast to dense methods that use a cost volume to search correspondences, we use self and cross attention layers in Transformer to obtain feature descriptors that are conditioned on both images. The global receptive field provided by Transformer enables our method to produce dense matches in low-texture areas, where feature detectors usually struggle to produce repeatable interest points. The experiments on indoor and outdoor datasets show that LoFTR outperforms state-of-the-art methods by a large margin. LoFTR also ranks first on two public benchmarks of visual localization among the published methods.",
+    "abstract_zh": "我们提出了一种新颖的局部图像特征匹配方法。不同于依次执行图像特征检测、描述与匹配的传统流程，我们提出先在粗粒度层面建立像素级密集匹配，再在细粒度层面对优质匹配进行精化。与使用代价体搜索对应关系的密集方法不同，我们利用Transformer中的自注意力与交叉注意力层获取以两张图像为条件的特征描述子。Transformer提供的全局感受野使本方法能够在低纹理区域产生密集匹配，而特征检测器通常难以在这些区域生成可重复的兴趣点。在室内和室外数据集上的实验表明，LoFTR大幅超越当前最先进方法。LoFTR在两个公开视觉定位基准上于已发表方法中排名第一。",
+    "tldr_zh": "提出LoFTR，利用Transformer自/交叉注意力替代传统检测-描述-匹配流程，实现像素级密集特征匹配，在低纹理区域表现优异并大幅超越SOTA。",
+    "why_zh": "适合从事视觉匹配、SLAM或视觉定位的研究者阅读。其以Transformer全局感受野替代代价体的设计思路，对低纹理场景匹配及端到端特征匹配架构设计具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2104.00680",
+    "pdf_url": "https://arxiv.org/pdf/2104.00680",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3018,
+    "citations_per_year": 527.2,
+    "recent_citations": 1856,
+    "influential_citations": 404,
+    "counts_by_year": {
+      "2020": 1,
+      "2021": 22,
+      "2022": 175,
+      "2023": 371,
+      "2024": 592,
+      "2025": 804,
+      "2026": 1052
+    },
+    "momentum": 3.46,
+    "importance_score": 5.38,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.68,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 6.86
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.00688",
+    "arxiv_id": "2308.00688",
+    "doi": "10.1109/LRA.2023.3343602",
+    "title": "AnyLoc: Towards Universal Visual Place Recognition",
+    "authors": [
+      "Nikhil Keetha",
+      "Avneesh Mishra",
+      "Jay Karhade",
+      "Krishna Murthy Jatavallabhula",
+      "Sebastian Scherer",
+      "Madhava Krishna",
+      "Sourav Garg"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "International Institute of Information Technology, Hyderabad",
+      "Massachusetts Institute of Technology",
+      "The University of Adelaide"
+    ],
+    "published": "2023-08-01",
+    "venue": "RA-L 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "abstract": "Visual Place Recognition (VPR) is vital for robot localization. To date, the most performant VPR approaches are environment- and task-specific: while they exhibit strong performance in structured environments (predominantly urban driving), their performance degrades severely in unstructured environments, rendering most approaches brittle to robust real-world deployment. In this work, we develop a universal solution to VPR -- a technique that works across a broad range of structured and unstructured environments (urban, outdoors, indoors, aerial, underwater, and subterranean environments) without any re-training or fine-tuning. We demonstrate that general-purpose feature representations derived from off-the-shelf self-supervised models with no VPR-specific training are the right substrate upon which to build such a universal VPR solution. Combining these derived features with unsupervised feature aggregation enables our suite of methods, AnyLoc, to achieve up to 4X significantly higher performance than existing approaches. We further obtain a 6% improvement in performance by characterizing the semantic properties of these features, uncovering unique domains which encapsulate datasets from similar environments. Our detailed experiments and analysis lay a foundation for building VPR solutions that may be deployed anywhere, anytime, and across anyview. We encourage the readers to explore our project page and interactive demos: https://anyloc.github.io/.",
+    "abstract_zh": "视觉位置识别（VPR）对机器人定位至关重要。迄今为止，性能最佳的VPR方法通常针对特定环境和任务：它们虽然在结构化环境（主要是城市驾驶）中表现强劲，但在非结构化环境中性能严重下降，使大多数方法难以稳健地部署到真实世界。在本工作中，我们开发了一种通用的VPR解决方案——一种无需任何重新训练或微调即可在广泛的结构化和非结构化环境（城市、室外、室内、空中、水下和地下环境）中工作的技术。我们证明，源自现成自监督模型、且未经过VPR专用训练的通用特征表示，是构建此类通用VPR解决方案的合适基础。将这些派生特征与无监督特征聚合相结合，使我们的AnyLoc方法套件相比现有方法最高可实现4倍的显著更高性能。我们进一步通过刻画这些特征的语义属性获得了6%的性能提升，并揭示了封装相似环境数据集的独特域。我们详细的实验与分析为构建可随时随地、跨任意视角部署的VPR解决方案奠定了基础。我们鼓励读者探索我们的项目页面和交互式演示：https://anyloc.github.io/。",
+    "tldr_zh": "提出通用视觉位置识别方案AnyLoc，利用现成自监督模型特征与无监督特征聚合，无需重训练即可跨多环境达到最高4倍性能。",
+    "why_zh": "适合关注机器人定位与视觉位置识别的研究者阅读。论文展示无需VPR专用训练和微调的通用方案，并分析特征语义域，可为跨环境部署与特征聚合设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2308.00688",
+    "pdf_url": "https://arxiv.org/pdf/2308.00688",
+    "github_repo": "AnyLoc/AnyLoc",
+    "github_stars": 663,
+    "hf_repo": null,
+    "hf_likes": 3,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=LaSykZykpj",
+    "openreview_average": null,
+    "citation_count": 445,
+    "citations_per_year": 131.2,
+    "recent_citations": 373,
+    "influential_citations": 43,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 69,
+      "2025": 150,
+      "2026": 223
+    },
+    "momentum": 4.23,
+    "importance_score": 5.29,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 5.09,
+      "github_star": 5.62,
+      "huggingface_downloads": 0.81,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.69,
+      "velocity": 5.4
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.10832",
+    "arxiv_id": "2308.10832",
+    "doi": "10.1109/ICCV51070.2023.01017",
+    "title": "EigenPlaces: Training Viewpoint Robust Models for Visual Place Recognition",
+    "authors": [
+      "Gabriele Berton",
+      "Gabriele Trivigno",
+      "Barbara Caputo",
+      "Carlo Masone"
+    ],
+    "affiliations": [
+      "Politecnico di Torino"
+    ],
+    "published": "2023-08-21",
+    "venue": "ICCV 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Visual Place Recognition is a task that aims to predict the place of an image (called query) based solely on its visual features. This is typically done through image retrieval, where the query is matched to the most similar images from a large database of geotagged photos, using learned global descriptors. A major challenge in this task is recognizing places seen from different viewpoints. To overcome this limitation, we propose a new method, called EigenPlaces, to train our neural network on images from different point of views, which embeds viewpoint robustness into the learned global descriptors. The underlying idea is to cluster the training data so as to explicitly present the model with different views of the same points of interest. The selection of this points of interest is done without the need for extra supervision. We then present experiments on the most comprehensive set of datasets in literature, finding that EigenPlaces is able to outperform previous state of the art on the majority of datasets, while requiring 60\\% less GPU memory for training and using 50\\% smaller descriptors. The code and trained models for EigenPlaces are available at {\\small{\\url{https://github.com/gmberton/EigenPlaces}}}, while results with any other baseline can be computed with the codebase at {\\small{\\url{https://github.com/gmberton/auto_VPR}}}.",
+    "abstract_zh": "视觉地点识别（Visual Place Recognition）旨在仅基于图像的视觉特征来预测图像（称为查询图像）所在的地点。该任务通常通过图像检索实现，即利用学习到的全局描述符将查询图像与大规模地理标记照片数据库中最相似的图像进行匹配。该任务的一个主要挑战是识别从不同视角观察到的同一地点。为克服这一局限，我们提出了一种名为 EigenPlaces 的新方法，通过在来自不同视角的图像上训练神经网络，将视角鲁棒性嵌入到学习到的全局描述符中。其核心思想是对训练数据进行聚类，从而显式地向模型呈现同一兴趣点的不同视角。兴趣点的选取无需额外监督。我们在文献中最全面的数据集上进行了实验，发现 EigenPlaces 能够在大多数数据集上超越先前最先进的方法，同时训练所需 GPU 内存减少 60%，描述符体积缩小 50%。EigenPlaces 的代码和训练好的模型可在 https://github.com/gmberton/EigenPlaces 获取，而使用其他基线方法的结果可通过 https://github.com/gmberton/auto_VPR 代码库计算。",
+    "tldr_zh": "EigenPlaces 通过聚类训练数据显式呈现同一兴趣点的多视角图像，无需额外监督即可训练视角鲁棒的全局描述符，在多数数据集上超越SOTA且训练内存减少60%。",
+    "why_zh": "本文对视觉地点识别中的视角鲁棒性问题给出了简洁有效的聚类策略，适合从事VPR、图像检索或视觉定位的研究者阅读，其无额外监督的多视角数据组织方式及轻量化训练方案具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2308.10832",
+    "pdf_url": "https://arxiv.org/pdf/2308.10832",
+    "github_repo": "gmberton/EigenPlaces",
+    "github_stars": 170,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=nyfNsUh6pR",
+    "openreview_average": null,
+    "citation_count": 306,
+    "citations_per_year": 91.7,
+    "recent_citations": 261,
+    "influential_citations": 32,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 44,
+      "2025": 96,
+      "2026": 165
+    },
+    "momentum": 4.27,
+    "importance_score": 5.29,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.77,
+      "github_star": 4.45,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 5.08
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1511.07247",
+    "arxiv_id": "1511.07247",
+    "doi": "10.1109/CVPR.2016.572",
+    "title": "NetVLAD: CNN architecture for weakly supervised place recognition",
+    "authors": [
+      "Relja Arandjelović",
+      "Petr Gronat",
+      "Akihiko Torii",
+      "Tomas Pajdla",
+      "Josef Sivic"
+    ],
+    "affiliations": [
+      "Centre National de la Recherche Scientifique",
+      "Institut national de recherche en sciences et technologies du numérique",
+      "École Normale Supérieure - PSL",
+      "Tokyo Institute of Technology"
+    ],
+    "published": "2015-11-23",
+    "venue": "CVPR 2016",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We tackle the problem of large scale visual place recognition, where the task is to quickly and accurately recognize the location of a given query photograph. We present the following three principal contributions. First, we develop a convolutional neural network (CNN) architecture that is trainable in an end-to-end manner directly for the place recognition task. The main component of this architecture, NetVLAD, is a new generalized VLAD layer, inspired by the \"Vector of Locally Aggregated Descriptors\" image representation commonly used in image retrieval. The layer is readily pluggable into any CNN architecture and amenable to training via backpropagation. Second, we develop a training procedure, based on a new weakly supervised ranking loss, to learn parameters of the architecture in an end-to-end manner from images depicting the same places over time downloaded from Google Street View Time Machine. Finally, we show that the proposed architecture significantly outperforms non-learnt image representations and off-the-shelf CNN descriptors on two challenging place recognition benchmarks, and improves over current state-of-the-art compact image representations on standard image retrieval benchmarks.",
+    "abstract_zh": "我们研究大规模视觉位置识别问题，其任务是快速准确地识别给定查询照片的位置。我们提出以下三项主要贡献。首先，我们开发了一种可直接针对位置识别任务进行端到端训练的卷积神经网络（CNN）架构。该架构的主要组件 NetVLAD 是一种新的广义 VLAD 层，其灵感来自图像检索中常用的“局部聚合描述符向量”（Vector of Locally Aggregated Descriptors）图像表示。该层可方便地插入任何 CNN 架构，并可通过反向传播进行训练。其次，我们开发了一种训练流程，基于一种新的弱监督排序损失，从 Google Street View Time Machine 下载的、描绘同一地点随时间变化的图像中端到端地学习该架构的参数。最后，我们表明，所提出的架构在两个具有挑战性的位置识别基准上显著优于非学习的图像表示和现成的 CNN 描述符，并在标准图像检索基准上改进了当前最先进的紧凑图像表示。",
+    "tldr_zh": "提出可端到端训练的NetVLAD广义VLAD层与弱监督排序损失，在大规模视觉位置识别基准上显著优于非学习表示和现成CNN描述符。",
+    "why_zh": "适合视觉位置识别、图像检索与CNN表示学习研究者阅读；可借鉴其将VLAD思想做成可反向传播层、用弱监督排序损失从时序街景图像训练，以及基准对比设计。",
+    "abs_url": "https://arxiv.org/abs/1511.07247",
+    "pdf_url": "https://arxiv.org/pdf/1511.07247",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "qualcomm/NetVLAD",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=aYyvRpZX3H",
+    "openreview_average": null,
+    "citation_count": 3457,
+    "citations_per_year": 312.0,
+    "recent_citations": 963,
+    "influential_citations": 748,
+    "counts_by_year": {
+      "2016": 26,
+      "2017": 96,
+      "2018": 147,
+      "2019": 281,
+      "2020": 278,
+      "2021": 374,
+      "2022": 417,
+      "2023": 391,
+      "2024": 483,
+      "2025": 473,
+      "2026": 490
+    },
+    "momentum": 1.71,
+    "importance_score": 5.23,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.79,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.26
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2109.13912",
+    "arxiv_id": "2109.13912",
+    "doi": "10.1109/TPAMI.2023.3249225",
+    "title": "PDC-Net+: Enhanced Probabilistic Dense Correspondence Network",
+    "authors": [
+      "Prune Truong",
+      "Martin Danelljan",
+      "Radu Timofte",
+      "Luc Van Gool"
+    ],
+    "affiliations": [
+      "ETH Zurich",
+      "Computer Vision Laboratory",
+      "University of Würzburg",
+      "KU Leuven"
+    ],
+    "published": "2021-09-28",
+    "venue": "TPAMI 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Establishing robust and accurate correspondences between a pair of images is a long-standing computer vision problem with numerous applications. While classically dominated by sparse methods, emerging dense approaches offer a compelling alternative paradigm that avoids the keypoint detection step. However, dense flow estimation is often inaccurate in the case of large displacements, occlusions, or homogeneous regions. In order to apply dense methods to real-world applications, such as pose estimation, image manipulation, or 3D reconstruction, it is therefore crucial to estimate the confidence of the predicted matches. We propose the Enhanced Probabilistic Dense Correspondence Network, PDC-Net+, capable of estimating accurate dense correspondences along with a reliable confidence map. We develop a flexible probabilistic approach that jointly learns the flow prediction and its uncertainty. In particular, we parametrize the predictive distribution as a constrained mixture model, ensuring better modelling of both accurate flow predictions and outliers. Moreover, we develop an architecture and an enhanced training strategy tailored for robust and generalizable uncertainty prediction in the context of self-supervised training. Our approach obtains state-of-the-art results on multiple challenging geometric matching and optical flow datasets. We further validate the usefulness of our probabilistic confidence estimation for the tasks of pose estimation, 3D reconstruction, image-based localization, and image retrieval. Code and models are available at https://github.com/PruneTruong/DenseMatching.",
+    "abstract_zh": "在图像对之间建立鲁棒且精确的对应关系是计算机视觉中一个长期存在的问题，具有众多应用。虽然传统上以稀疏方法为主导，但新兴的稠密方法提供了一种有吸引力的替代范式，避免了关键点检测步骤。然而，稠密光流估计在大位移、遮挡或同质区域的情况下往往不够准确。为了将稠密方法应用于实际场景（如位姿估计、图像编辑或三维重建），估计预测匹配的置信度至关重要。我们提出了增强概率稠密对应网络PDC-Net+，能够估计精确的稠密对应关系并生成可靠的置信度图。我们开发了一种灵活的概率方法，联合学习光流预测及其不确定性。具体而言，我们将预测分布参数化为受约束的混合模型，从而更好地建模精确的光流预测和离群点。此外，我们设计了一种架构和增强的训练策略，专门针对自监督训练场景下鲁棒且可泛化的不确定性预测。我们的方法在多个具有挑战性的几何匹配和光流数据集上取得了最先进的结果。我们进一步验证了概率置信度估计在位姿估计、三维重建、基于图像的局部化和图像检索任务中的实用性。代码和模型可在 https://github.com/PruneTruong/DenseMatching 获取。",
+    "tldr_zh": "PDC-Net+通过受约束混合模型联合学习稠密光流与不确定性，在自监督训练下实现SOTA稠密匹配及可靠置信度估计。",
+    "why_zh": "适合从事稠密匹配、光流估计或自监督视觉学习的研究者；其概率建模与置信度估计框架可直接迁移至位姿估计、三维重建等下游任务，混合模型参数化思路对不确定性建模有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2109.13912",
+    "pdf_url": "https://arxiv.org/pdf/2109.13912",
+    "github_repo": "PruneTruong/DenseMatching",
+    "github_stars": 756,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 159,
+    "citations_per_year": 30.4,
+    "recent_citations": 90,
+    "influential_citations": 19,
+    "counts_by_year": {
+      "2023": 16,
+      "2024": 53,
+      "2025": 51,
+      "2026": 39
+    },
+    "momentum": 1.48,
+    "importance_score": 5.17,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.23,
+      "github_star": 5.73,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 4.11
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.04931",
+    "arxiv_id": "2604.04931",
+    "doi": "10.48550/arXiv.2604.04931",
+    "title": "LoMa: Local Feature Matching Revisited",
+    "authors": [
+      "David Nordström",
+      "Johan Edstedt",
+      "Georg Bökman",
+      "Jonathan Astermark",
+      "Anders Heyden",
+      "Viktor Larsson",
+      "Mårten Wadenbäck",
+      "Michael Felsberg",
+      "Fredrik Kahl"
+    ],
+    "affiliations": [
+      "Chalmers University of Technology",
+      "Linköping University",
+      "University of Amsterdam",
+      "Lund University"
+    ],
+    "published": "2026-04-06",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Local feature matching has long been a fundamental component of 3D vision systems such as Structure-from-Motion (SfM), yet progress has lagged behind the rapid advances of modern data-driven approaches. The newer approaches, such as feed-forward reconstruction models, have benefited extensively from scaling dataset sizes, whereas local feature matching models are still only trained on a few mid-sized datasets. In this paper, we revisit local feature matching from a data-driven perspective. In our approach, which we call LoMa, we combine large and diverse data mixtures, modern training recipes, scaled model capacity, and scaled compute, resulting in remarkable gains in performance. Since current standard benchmarks mainly rely on collecting sparse views from successful 3D reconstructions, the evaluation of progress in feature matching has been limited to relatively easy image pairs. To address the resulting saturation of benchmarks, we collect 1000 highly challenging image pairs from internet data into a new dataset called HardMatch. Ground truth correspondences for HardMatch are obtained via manual annotation by the authors. In our extensive benchmarking suite, we find that LoMa makes outstanding progress across the board, outperforming the state-of-the-art method ALIKED+LightGlue by +18.6 mAA on HardMatch, +29.5 mAA on WxBS, +21.4 (1m, 10$^\\circ$) on InLoc, +24.2 AUC on RUBIK, and +12.4 mAA on IMC 2022. We release our code and models publicly at https://github.com/davnords/LoMa.",
+    "abstract_zh": "局部特征匹配长期以来是运动恢复结构（SfM）等三维视觉系统的基础组件，但其进展滞后于现代数据驱动方法的快速发展。较新的方法（如前馈重建模型）已从数据集规模的扩展中广泛受益，而局部特征匹配模型仍仅在少数中等规模数据集上训练。本文从数据驱动的角度重新审视局部特征匹配。在我们的方法LoMa中，我们结合了大规模多样化数据混合、现代训练策略、扩展的模型容量和扩展的计算资源，从而在性能上取得了显著提升。由于当前标准基准主要依赖从成功的三维重建中收集的稀疏视角，特征匹配进展的评估被局限于相对简单的图像对。为解决由此导致的基准饱和问题，我们从互联网数据中收集了1000对高难度图像对，构建了一个名为HardMatch的新数据集。HardMatch的真值对应关系由作者通过人工标注获得。在广泛的基准测试中，我们发现LoMa在各项指标上均取得了突出进展，在HardMatch上超越当前最优方法ALIKED+LightGlue达+18.6 mAA，在WxBS上达+29.5 mAA，在InLoc上达+21.4（1m, 10°），在RUBIK上达+24.2 AUC，在IMC 2022上达+12.4 mAA。我们的代码和模型已在 https://github.com/davnords/LoMa 公开发布。",
+    "tldr_zh": "LoMa结合大规模数据混合、现代训练策略与扩展模型容量，在多个特征匹配基准上大幅超越ALIKED+LightGlue，并发布高难度基准HardMatch。",
+    "why_zh": "适合从事三维视觉、特征匹配或视觉定位的研究者。论文展示了数据规模与训练策略对局部匹配模型的关键影响，HardMatch为评估高难度匹配提供了新标准，其数据混合与训练配方设计具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2604.04931",
+    "pdf_url": "https://arxiv.org/pdf/2604.04931",
+    "github_repo": "davnords/LoMa",
+    "github_stars": 528,
+    "hf_repo": "Realcat/hardmatch",
+    "hf_likes": 4,
+    "hf_downloads": 639,
+    "openreview_url": "https://openreview.net/forum?id=psUWbmOI12",
+    "openreview_average": null,
+    "citation_count": 35,
+    "citations_per_year": 49.2,
+    "recent_citations": 35,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2026": 35
+    },
+    "momentum": null,
+    "importance_score": 5.11,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.99,
+      "github_star": 5.42,
+      "huggingface_downloads": 3.77,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 3.27
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2208.14201",
+    "arxiv_id": "2208.14201",
+    "doi": "10.48550/arXiv.2208.14201",
+    "title": "ASpanFormer: Detector-Free Image Matching with Adaptive Span Transformer",
+    "authors": [
+      "Hongkai Chen",
+      "Zixin Luo",
+      "Lei Zhou",
+      "Yurun Tian",
+      "Mingmin Zhen",
+      "Tian Fang",
+      "David Mckinnon",
+      "Yanghai Tsin",
+      "Long Quan"
+    ],
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "Apple (United States)"
+    ],
+    "published": "2022-08-30",
+    "venue": "ECCV 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generating robust and reliable correspondences across images is a fundamental task for a diversity of applications. To capture context at both global and local granularity, we propose ASpanFormer, a Transformer-based detector-free matcher that is built on hierarchical attention structure, adopting a novel attention operation which is capable of adjusting attention span in a self-adaptive manner. To achieve this goal, first, flow maps are regressed in each cross attention phase to locate the center of search region. Next, a sampling grid is generated around the center, whose size, instead of being empirically configured as fixed, is adaptively computed from a pixel uncertainty estimated along with the flow map. Finally, attention is computed across two images within derived regions, referred to as attention span. By these means, we are able to not only maintain long-range dependencies, but also enable fine-grained attention among pixels of high relevance that compensates essential locality and piece-wise smoothness in matching tasks. State-of-the-art accuracy on a wide range of evaluation benchmarks validates the strong matching capability of our method.",
+    "abstract_zh": "跨图像生成鲁棒且可靠的对应关系是众多应用的基础任务。为同时捕获全局与局部粒度的上下文信息，我们提出ASpanFormer——一种基于Transformer的免检测器匹配器，其构建于层次化注意力结构之上，并采用一种能够以自适应方式调整注意力跨度的新型注意力操作。为实现这一目标，首先，在每个交叉注意力阶段回归光流图以定位搜索区域中心；其次，围绕该中心生成采样网格，其大小不再经验性地设为固定值，而是根据与光流图一同估计的像素不确定性自适应计算；最后，在两个图像所导出的区域内计算注意力，该区域被称为注意力跨度。通过上述方式，我们不仅能够维持长程依赖关系，还能在高相关性像素之间实现细粒度注意力，从而补偿匹配任务中必要的局部性与分段平滑性。在广泛的评测基准上取得的最新精度验证了本方法强大的匹配能力。",
+    "tldr_zh": "提出ASpanFormer，通过自适应注意力跨度机制在免检测器图像匹配中兼顾全局依赖与局部细粒度对应，在多个基准上达到SOTA精度。",
+    "why_zh": "适合从事图像匹配、光流估计及视觉对应关系研究的研究者。其自适应注意力跨度设计为平衡全局感受野与局部精度提供了可借鉴思路，免检测器范式也值得对比分析。",
+    "abs_url": "https://arxiv.org/abs/2208.14201",
+    "pdf_url": "https://arxiv.org/pdf/2208.14201",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 469,
+    "citations_per_year": 108.8,
+    "recent_citations": 321,
+    "influential_citations": 58,
+    "counts_by_year": {
+      "2022": 2,
+      "2023": 45,
+      "2024": 101,
+      "2025": 145,
+      "2026": 176
+    },
+    "momentum": 2.94,
+    "importance_score": 4.74,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.13,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 5.26
+    },
+    "tags": [
+      "Feature Matching & Visual Localization"
+    ],
+    "note_href": null
+  }
+]

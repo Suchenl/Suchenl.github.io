@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "2503.11651",
+    "arxiv_id": "2503.11651",
+    "doi": "10.1109/CVPR52734.2025.00499",
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "authors": [
+      "Jianyuan Wang",
+      "Minghao Chen",
+      "Nikita Karaev",
+      "Andrea Vedaldi",
+      "Christian Rupprecht",
+      "David Novotny"
+    ],
+    "affiliations": [
+      "University of Oxford",
+      "Meta (United States)"
+    ],
+    "published": "2025-03-14",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present VGGT, a feed-forward neural network that directly infers all key 3D attributes of a scene, including camera parameters, point maps, depth maps, and 3D point tracks, from one, a few, or hundreds of its views. This approach is a step forward in 3D computer vision, where models have typically been constrained to and specialized for single tasks. It is also simple and efficient, reconstructing images in under one second, and still outperforming alternatives that require post-processing with visual geometry optimization techniques. The network achieves state-of-the-art results in multiple 3D tasks, including camera parameter estimation, multi-view depth estimation, dense point cloud reconstruction, and 3D point tracking. We also show that using pretrained VGGT as a feature backbone significantly enhances downstream tasks, such as non-rigid point tracking and feed-forward novel view synthesis. Code and models are publicly available at https://github.com/facebookresearch/vggt.",
+    "abstract_zh": "我们提出 VGGT，一种前馈神经网络，能够从场景的一张、少量或数百张视图中直接推断所有关键 3D 属性，包括相机参数、点图、深度图和 3D 点轨迹。这一方法在 3D 计算机视觉领域迈出了重要一步，此前模型通常受限于并专门针对单一任务。该方法同时简洁高效，可在不到一秒内完成图像重建，且性能仍优于需要视觉几何优化技术进行后处理的替代方案。该网络在多项 3D 任务中取得了最先进（state-of-the-art）的结果，包括相机参数估计、多视图深度估计、稠密点云重建和 3D 点跟踪。我们还表明，将预训练的 VGGT 作为特征骨干网络可显著提升下游任务性能，如非刚性点跟踪和前馈新视角合成。代码和模型已在 https://github.com/facebookresearch/vggt 公开。",
+    "tldr_zh": "VGGT 是一个前馈网络，从单张到数百张视图直接推断相机参数、深度、点云与点轨迹，无需几何优化后处理即可在多项 3D 任务上达到 SOTA。",
+    "why_zh": "适合从事多视图 3D 重建、相机位姿估计或点跟踪的研究者。其统一前馈架构替代了传统分任务流水线与几何优化后处理，可作为通用 3D 特征骨干加以借鉴。",
+    "abs_url": "https://arxiv.org/abs/2503.11651",
+    "pdf_url": "https://arxiv.org/pdf/2503.11651",
+    "github_repo": "facebookresearch/vggt",
+    "github_stars": 14813,
+    "hf_repo": "facebook/VGGT-1B",
+    "hf_likes": 39,
+    "hf_downloads": 778452,
+    "openreview_url": "https://openreview.net/forum?id=ygXBXaeWjF",
+    "openreview_average": null,
+    "citation_count": 3392,
+    "citations_per_year": 1911.9,
+    "recent_citations": 3384,
+    "influential_citations": 667,
+    "counts_by_year": {
+      "2024": 7,
+      "2025": 297,
+      "2026": 3087
+    },
+    "momentum": 5.0,
+    "importance_score": 7.54,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.78,
+      "github_star": 8.31,
+      "huggingface_downloads": 7.92,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 7.41
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2401.10891",
+    "arxiv_id": "2401.10891",
+    "doi": "10.1109/CVPR52733.2024.00987",
+    "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+    "authors": [
+      "Lihe Yang",
+      "Bingyi Kang",
+      "Zilong Huang",
+      "Xiaogang Xu",
+      "Jiashi Feng",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Chinese University of Hong Kong",
+      "Zhejiang University"
+    ],
+    "published": "2024-01-19",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This work presents Depth Anything, a highly practical solution for robust monocular depth estimation. Without pursuing novel technical modules, we aim to build a simple yet powerful foundation model dealing with any images under any circumstances. To this end, we scale up the dataset by designing a data engine to collect and automatically annotate large-scale unlabeled data (~62M), which significantly enlarges the data coverage and thus is able to reduce the generalization error. We investigate two simple yet effective strategies that make data scaling-up promising. First, a more challenging optimization target is created by leveraging data augmentation tools. It compels the model to actively seek extra visual knowledge and acquire robust representations. Second, an auxiliary supervision is developed to enforce the model to inherit rich semantic priors from pre-trained encoders. We evaluate its zero-shot capabilities extensively, including six public datasets and randomly captured photos. It demonstrates impressive generalization ability. Further, through fine-tuning it with metric depth information from NYUv2 and KITTI, new SOTAs are set. Our better depth model also results in a better depth-conditioned ControlNet. Our models are released at https://github.com/LiheYoung/Depth-Anything.",
+    "abstract_zh": "本文提出 Depth Anything，一种高度实用的鲁棒单目深度估计方案。我们不追求新颖的技术模块，而是旨在构建一个简单而强大的基础模型，以应对任意场景下的任意图像。为此，我们通过设计数据引擎来收集并自动标注大规模无标签数据（约6200万张），显著扩大了数据覆盖范围，从而降低泛化误差。我们研究了两种简单而有效的策略，使数据规模扩展具有可行性。首先，利用数据增强工具构造更具挑战性的优化目标，迫使模型主动寻求额外的视觉知识并获取鲁棒的表征。其次，开发了一种辅助监督机制，促使模型从预训练编码器中继承丰富的语义先验。我们在六个公开数据集及随机拍摄的照片上广泛评估了其零样本能力，展现了出色的泛化性能。此外，利用 NYUv2 和 KITTI 的度量深度信息进行微调后，取得了新的 SOTA 结果。我们更优的深度模型还带来了更优的深度条件 ControlNet。模型已发布于 https://github.com/LiheYoung/Depth-Anything。",
+    "tldr_zh": "通过数据引擎收集约6200万无标签图像，结合数据增强与语义先验监督构建通用单目深度估计基础模型，零样本泛化优异，微调后刷新SOTA。",
+    "why_zh": "适合关注单目深度估计、基础模型数据策略及零样本泛化的研究者；其数据引擎设计与辅助监督思路可迁移至其他视觉基础模型的数据扩展工作。",
+    "abs_url": "https://arxiv.org/abs/2401.10891",
+    "pdf_url": "https://arxiv.org/pdf/2401.10891",
+    "github_repo": "LiheYoung/Depth-Anything",
+    "github_stars": 8276,
+    "hf_repo": "depth-anything/Depth-Anything-V2-Small-hf",
+    "hf_likes": 62,
+    "hf_downloads": 1445015,
+    "openreview_url": "https://openreview.net/forum?id=UAq6cctLDE",
+    "openreview_average": null,
+    "citation_count": 3139,
+    "citations_per_year": 1073.5,
+    "recent_citations": 2795,
+    "influential_citations": 285,
+    "counts_by_year": {
+      "2023": 6,
+      "2024": 338,
+      "2025": 1219,
+      "2026": 1576
+    },
+    "momentum": 5.0,
+    "importance_score": 7.46,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.71,
+      "github_star": 7.8,
+      "huggingface_downloads": 8.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 7.23
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.10647",
+    "arxiv_id": "2511.10647",
+    "doi": "10.48550/arXiv.2511.10647",
+    "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+    "authors": [
+      "Haotong Lin",
+      "Sili Chen",
+      "Junhao Liew",
+      "Donny Y. Chen",
+      "Zhenyu Li",
+      "Guang Shi",
+      "Jiashi Feng",
+      "Bingyi Kang"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2025-11-13",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Depth Anything 3 (DA3), a model that predicts spatially consistent geometry from an arbitrary number of visual inputs, with or without known camera poses. In pursuit of minimal modeling, DA3 yields two key insights: a single plain transformer (e.g., vanilla DINO encoder) is sufficient as a backbone without architectural specialization, and a singular depth-ray prediction target obviates the need for complex multi-task learning. Through our teacher-student training paradigm, the model achieves a level of detail and generalization on par with Depth Anything 2 (DA2). We establish a new visual geometry benchmark covering camera pose estimation, any-view geometry and visual rendering. On this benchmark, DA3 sets a new state-of-the-art across all tasks, surpassing prior SOTA VGGT by an average of 44.3% in camera pose accuracy and 25.1% in geometric accuracy. Moreover, it outperforms DA2 in monocular depth estimation. All models are trained exclusively on public academic datasets.",
+    "abstract_zh": "我们提出 Depth Anything 3（DA3），该模型能够从任意数量的视觉输入中预测空间一致的几何结构，无论是否已知相机位姿。在追求极简建模的过程中，DA3 得出两个关键发现：单个普通 Transformer（如 vanilla DINO 编码器）即可作为骨干网络而无需架构特化；单一的深度-射线预测目标免除了复杂多任务学习的需要。通过我们的教师-学生训练范式，模型在细节和泛化能力上达到了与 Depth Anything 2（DA2）相当的水平。我们建立了一个涵盖相机位姿估计、任意视角几何和视觉渲染的新视觉几何基准。在该基准上，DA3 在所有任务上均创下新的最优结果，相机位姿精度平均超越此前 SOTA 方法 VGGT 44.3%，几何精度超越 25.1%。此外，DA3 在单目深度估计上也优于 DA2。所有模型仅在公开学术数据集上训练。",
+    "tldr_zh": "DA3 以单一普通 Transformer 和深度-射线预测目标，从任意数量视觉输入中恢复空间一致几何，在相机位姿与几何精度上大幅超越 VGGT。",
+    "why_zh": "适合从事单目/多视图三维重建与视觉几何研究的读者；其极简架构设计与教师-学生训练范式为降低多任务学习复杂度提供了可借鉴思路，新基准亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2511.10647",
+    "pdf_url": "https://arxiv.org/pdf/2511.10647",
+    "github_repo": "ByteDance-Seed/depth-anything-3",
+    "github_stars": 6843,
+    "hf_repo": "depth-anything/DA3-BASE",
+    "hf_likes": 104,
+    "hf_downloads": 82373,
+    "openreview_url": "https://openreview.net/forum?id=yirunib8l8",
+    "openreview_average": null,
+    "citation_count": 1459,
+    "citations_per_year": 1319.1,
+    "recent_citations": 1459,
+    "influential_citations": 330,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 1454
+    },
+    "momentum": null,
+    "importance_score": 7.23,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 6.07,
+      "github_star": 7.64,
+      "huggingface_downloads": 6.61,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.65,
+      "velocity": 6.64
+    },
+    "tags": [
+      "Oral",
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2103.13413",
+    "arxiv_id": "2103.13413",
+    "doi": "10.1109/ICCV48922.2021.01196",
+    "title": "Vision Transformers for Dense Prediction",
+    "authors": [
+      "René Ranftl",
+      "Alexey Bochkovskiy",
+      "Vladlen Koltun"
+    ],
+    "affiliations": [
+      "Intel (United States)"
+    ],
+    "published": "2021-03-24",
+    "venue": "ICCV 2021",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce dense vision transformers, an architecture that leverages vision transformers in place of convolutional networks as a backbone for dense prediction tasks. We assemble tokens from various stages of the vision transformer into image-like representations at various resolutions and progressively combine them into full-resolution predictions using a convolutional decoder. The transformer backbone processes representations at a constant and relatively high resolution and has a global receptive field at every stage. These properties allow the dense vision transformer to provide finer-grained and more globally coherent predictions when compared to fully-convolutional networks. Our experiments show that this architecture yields substantial improvements on dense prediction tasks, especially when a large amount of training data is available. For monocular depth estimation, we observe an improvement of up to 28% in relative performance when compared to a state-of-the-art fully-convolutional network. When applied to semantic segmentation, dense vision transformers set a new state of the art on ADE20K with 49.02% mIoU. We further show that the architecture can be fine-tuned on smaller datasets such as NYUv2, KITTI, and Pascal Context where it also sets the new state of the art. Our models are available at https://github.com/intel-isl/DPT.",
+    "abstract_zh": "本文提出稠密视觉Transformer（dense vision transformers），一种以视觉Transformer替代卷积网络作为稠密预测任务骨干网络的架构。我们将视觉Transformer各阶段的token组装为不同分辨率的类图像表示，并通过卷积解码器逐步将其融合为全分辨率预测。Transformer骨干网络以恒定且相对较高的分辨率处理表示，且在每个阶段都具有全局感受野。这些特性使得稠密视觉Transformer相较于全卷积网络能够提供更精细、全局一致性更强的预测。实验表明，该架构在稠密预测任务上取得了显著提升，尤其在大规模训练数据可用时效果更为突出。在单目深度估计任务中，相较于最先进的全卷积网络，相对性能提升高达28%。在语义分割任务中，稠密视觉Transformer在ADE20K上以49.02% mIoU创下新的最优结果。我们进一步表明，该架构可在NYUv2、KITTI和Pascal Context等较小数据集上进行微调，同样取得新的最优结果。模型已开源：https://github.com/intel-isl/DPT。",
+    "tldr_zh": "提出以视觉Transformer为骨干、多阶段token经卷积解码器融合至全分辨率的稠密预测架构，在深度估计与语义分割上显著超越全卷积网络。",
+    "why_zh": "适合关注Transformer在稠密预测中应用的研究者；其多分辨率token组装与卷积解码器设计对视觉骨干网络架构设计具有参考价值，实验设置与开源代码亦便于复现。",
+    "abs_url": "https://arxiv.org/abs/2103.13413",
+    "pdf_url": "https://arxiv.org/pdf/2103.13413",
+    "github_repo": "intel-isl/DPT",
+    "github_stars": 2324,
+    "hf_repo": "Intel/dpt-hybrid-midas",
+    "hf_likes": 1,
+    "hf_downloads": 75602,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4421,
+    "citations_per_year": 769.3,
+    "recent_citations": 2717,
+    "influential_citations": 397,
+    "counts_by_year": {
+      "2021": 54,
+      "2022": 309,
+      "2023": 550,
+      "2024": 790,
+      "2025": 1047,
+      "2026": 1670
+    },
+    "momentum": 2.46,
+    "importance_score": 7.15,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.0,
+      "github_star": 6.7,
+      "huggingface_downloads": 6.56,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 7.21
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.14132",
+    "arxiv_id": "2312.14132",
+    "doi": "10.1109/CVPR52733.2024.01956",
+    "title": "DUSt3R: Geometric 3D Vision Made Easy",
+    "authors": [
+      "Shuzhe Wang",
+      "Vincent Leroy",
+      "Yohann Cabon",
+      "Boris Chidlovskii",
+      "Jerome Revaud"
+    ],
+    "affiliations": [
+      "Aalto University"
+    ],
+    "published": "2023-12-21",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Multi-view stereo reconstruction (MVS) in the wild requires to first estimate the camera parameters e.g. intrinsic and extrinsic parameters. These are usually tedious and cumbersome to obtain, yet they are mandatory to triangulate corresponding pixels in 3D space, which is the core of all best performing MVS algorithms. In this work, we take an opposite stance and introduce DUSt3R, a radically novel paradigm for Dense and Unconstrained Stereo 3D Reconstruction of arbitrary image collections, i.e. operating without prior information about camera calibration nor viewpoint poses. We cast the pairwise reconstruction problem as a regression of pointmaps, relaxing the hard constraints of usual projective camera models. We show that this formulation smoothly unifies the monocular and binocular reconstruction cases. In the case where more than two images are provided, we further propose a simple yet effective global alignment strategy that expresses all pairwise pointmaps in a common reference frame. We base our network architecture on standard Transformer encoders and decoders, allowing us to leverage powerful pretrained models. Our formulation directly provides a 3D model of the scene as well as depth information, but interestingly, we can seamlessly recover from it, pixel matches, relative and absolute camera. Exhaustive experiments on all these tasks showcase that the proposed DUSt3R can unify various 3D vision tasks and set new SoTAs on monocular/multi-view depth estimation as well as relative pose estimation. In summary, DUSt3R makes many geometric 3D vision tasks easy.",
+    "abstract_zh": "野外场景中的多视图立体重建（MVS）首先需要估计相机参数（如内参和外参），这些参数通常获取繁琐，但却是所有最优MVS算法在三维空间中三角化对应像素的核心前提。本文反其道而行之，提出DUSt3R——一种面向任意图像集合的稠密无约束立体三维重建的全新范式，即无需相机标定或视角位姿的先验信息。我们将成对重建问题转化为点图（pointmap）的回归，从而放松了常规投影相机模型的硬约束。我们证明该公式可平滑统一单目与双目重建情形。当输入超过两张图像时，我们进一步提出一种简洁而有效的全局对齐策略，将所有成对点图表达在统一参考坐标系中。网络架构基于标准Transformer编码器与解码器，从而能够利用强大的预训练模型。我们的公式可直接提供场景的三维模型及深度信息，且有趣的是，可从中无缝恢复像素匹配、相对与绝对相机参数。在各项任务上的充分实验表明，所提出的DUSt3R能够统一多种三维视觉任务，并在单目/多视图深度估计及相对位姿估计上取得新的最优（SoTA）结果。总之，DUSt3R使众多几何三维视觉任务变得简单。",
+    "tldr_zh": "DUSt3R将成对重建转化为点图回归，无需相机标定即可统一单目/多视图三维重建，在深度估计与相对位姿估计上刷新SoTA。",
+    "why_zh": "适合从事三维重建、深度估计或相机位姿估计的研究者。其将MVS问题转化为点图回归、以Transformer统一多任务的设计思路，对简化三维视觉pipeline具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2312.14132",
+    "pdf_url": "https://arxiv.org/pdf/2312.14132",
+    "github_repo": "naver/dust3r",
+    "github_stars": 7436,
+    "hf_repo": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+    "hf_likes": 2,
+    "hf_downloads": 9920,
+    "openreview_url": "https://openreview.net/forum?id=ByOa0E1oPw",
+    "openreview_average": null,
+    "citation_count": 2822,
+    "citations_per_year": 939.6,
+    "recent_citations": 2734,
+    "influential_citations": 362,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 84,
+      "2025": 680,
+      "2026": 2054
+    },
+    "momentum": 5.0,
+    "importance_score": 7.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.62,
+      "github_star": 7.71,
+      "huggingface_downloads": 5.37,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 7.21
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2311.04400",
+    "arxiv_id": "2311.04400",
+    "doi": "10.48550/arXiv.2311.04400",
+    "title": "LRM: Large Reconstruction Model for Single Image to 3D",
+    "authors": [
+      "Yicong Hong",
+      "Kai Zhang",
+      "Jiuxiang Gu",
+      "Sai Bi",
+      "Yang Zhou",
+      "Difan Liu",
+      "Feng Liu",
+      "Kalyan Sunkavalli",
+      "Trung Bui",
+      "Hao Tan"
+    ],
+    "affiliations": [
+      "Australian National University",
+      "Adobe Systems (United States)"
+    ],
+    "published": "2023-11-08",
+    "venue": "ICLR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "We propose the first Large Reconstruction Model (LRM) that predicts the 3D model of an object from a single input image within just 5 seconds. In contrast to many previous methods that are trained on small-scale datasets such as ShapeNet in a category-specific fashion, LRM adopts a highly scalable transformer-based architecture with 500 million learnable parameters to directly predict a neural radiance field (NeRF) from the input image. We train our model in an end-to-end manner on massive multi-view data containing around 1 million objects, including both synthetic renderings from Objaverse and real captures from MVImgNet. This combination of a high-capacity model and large-scale training data empowers our model to be highly generalizable and produce high-quality 3D reconstructions from various testing inputs, including real-world in-the-wild captures and images created by generative models. Video demos and interactable 3D meshes can be found on our LRM project webpage: https://yiconghong.me/LRM.",
+    "abstract_zh": "我们提出了首个大型重建模型（LRM），能够在仅5秒内从单张输入图像预测物体的3D模型。与许多在ShapeNet等小规模数据集上以类别特定方式训练的先前方法不同，LRM采用了一种高度可扩展的基于Transformer的架构，拥有5亿可学习参数，直接从输入图像预测神经辐射场（NeRF）。我们在包含约100万个物体的大规模多视角数据上以端到端方式训练模型，数据包括来自Objaverse的合成渲染和来自MVImgNet的真实采集。这种高容量模型与大规模训练数据的结合使我们的模型具有高度泛化能力，能够从各种测试输入（包括真实世界的野外采集图像和由生成模型创建的图像）生成高质量的3D重建。视频演示和可交互的3D网格可在我们的LRM项目网页上找到：https://yiconghong.me/LRM。",
+    "tldr_zh": "提出LRM，一个5亿参数的Transformer架构，5秒内从单张图像端到端预测NeRF，在百万级多视角数据上训练实现高泛化3D重建。",
+    "why_zh": "适合关注单图3D重建、NeRF及大规模视觉模型的研究者；其端到端训练范式与合成加真实数据混合策略对设计可扩展3D生成管线有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2311.04400",
+    "pdf_url": "https://arxiv.org/pdf/2311.04400",
+    "github_repo": "3dtopia/openlrm",
+    "github_stars": 1263,
+    "hf_repo": "stabilityai/TripoSR",
+    "hf_likes": 47,
+    "hf_downloads": 633919,
+    "openreview_url": "https://openreview.net/forum?id=sllU8vvsFF",
+    "openreview_average": null,
+    "citation_count": 1155,
+    "citations_per_year": 370.1,
+    "recent_citations": 982,
+    "influential_citations": 147,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 171,
+      "2025": 451,
+      "2026": 531
+    },
+    "momentum": 5.0,
+    "importance_score": 7.0,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.88,
+      "github_star": 6.18,
+      "huggingface_downloads": 7.8,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.63,
+      "velocity": 6.28
+    },
+    "tags": [
+      "Oral",
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.14692",
+    "arxiv_id": "2512.14692",
+    "doi": "10.1109/CVPR54509.2026.01347",
+    "title": "Native and Compact Structured Latents for 3D Generation",
+    "authors": [
+      "Jianfeng Xiang",
+      "Xiaoxue Chen",
+      "Sicheng Xu",
+      "Ruicheng Wang",
+      "Zelong Lv",
+      "Yu Deng",
+      "Hongyuan Zhu",
+      "Yue Dong",
+      "Hao Zhao",
+      "Nicholas Jing Yuan",
+      "Jiaolong Yang"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Microsoft (United States)",
+      "University of Science and Technology of China"
+    ],
+    "published": "2025-12-16",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent advancements in 3D generative modeling have significantly improved the generation realism, yet the field is still hampered by existing representations, which struggle to capture assets with complex topologies and detailed appearance. This paper present an approach for learning a structured latent representation from native 3D data to address this challenge. At its core is a new sparse voxel structure called O-Voxel, an omni-voxel representation that encodes both geometry and appearance. O-Voxel can robustly model arbitrary topology, including open, non-manifold, and fully-enclosed surfaces, while capturing comprehensive surface attributes beyond texture color, such as physically-based rendering parameters. Based on O-Voxel, we design a Sparse Compression VAE which provides a high spatial compression rate and a compact latent space. We train large-scale flow-matching models comprising 4B parameters for 3D generation using diverse public 3D asset datasets. Despite their scale, inference remains highly efficient. Meanwhile, the geometry and material quality of our generated assets far exceed those of existing models. We believe our approach offers a significant advancement in 3D generative modeling.",
+    "abstract_zh": "近期3D生成建模的进展显著提升了生成真实感，但该领域仍受限于现有表示方法，难以捕捉具有复杂拓扑结构和精细外观的资产。本文提出一种从原生3D数据中学习结构化潜在表示的方法以应对这一挑战。其核心是一种新的稀疏体素结构——O-Voxel，一种同时编码几何与外观的全向体素表示。O-Voxel能够鲁棒地建模任意拓扑结构，包括开放、非流形及完全封闭的表面，同时捕捉超越纹理颜色的全面表面属性，如基于物理的渲染（PBR）参数。基于O-Voxel，我们设计了稀疏压缩VAE（Sparse Compression VAE），提供高空间压缩率和紧凑的潜在空间。我们利用多样化的公开3D资产数据集训练了包含40亿参数的大规模流匹配（flow-matching）模型用于3D生成。尽管模型规模庞大，推理仍保持高效。同时，我们生成资产的几何与材质质量远超现有模型。我们相信该方法为3D生成建模带来了显著进展。",
+    "tldr_zh": "提出O-Voxel全向体素表示与稀疏压缩VAE，结合4B参数流匹配模型，实现任意拓扑3D资产的高效高质量生成。",
+    "why_zh": "适合关注3D生成表示学习与拓扑建模的研究者；O-Voxel对非流形及开放表面的处理思路、稀疏压缩VAE的压缩设计，可为3D生成架构选型提供参考。",
+    "abs_url": "https://arxiv.org/abs/2512.14692",
+    "pdf_url": "https://arxiv.org/pdf/2512.14692",
+    "github_repo": "microsoft/TRELLIS.2",
+    "github_stars": 13888,
+    "hf_repo": "microsoft/TRELLIS.2-4B",
+    "hf_likes": 11,
+    "hf_downloads": 2652955,
+    "openreview_url": "https://openreview.net/forum?id=lIgcFvx2Bs",
+    "openreview_average": null,
+    "citation_count": 380,
+    "citations_per_year": 374.1,
+    "recent_citations": 380,
+    "influential_citations": 112,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 378
+    },
+    "momentum": null,
+    "importance_score": 6.84,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.95,
+      "github_star": 8.25,
+      "huggingface_downloads": 8.63,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 5.42
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.13347",
+    "arxiv_id": "2507.13347",
+    "doi": "10.48550/arXiv.2507.13347",
+    "title": "$π^3$: Permutation-Equivariant Visual Geometry Learning",
+    "authors": [
+      "Yifan Wang",
+      "Jianjun Zhou",
+      "Haoyi Zhu",
+      "Wenzheng Chang",
+      "Yang Zhou",
+      "Zizun Li",
+      "Junyi Chen",
+      "Jiangmiao Pang",
+      "Chunhua Shen",
+      "Tong He"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai Innovation Institute",
+      "Zhejiang University"
+    ],
+    "published": "2025-07-17",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce $π^3$, a feed-forward neural network that offers a novel approach to visual geometry reconstruction, breaking the reliance on a conventional fixed reference view. Previous methods often anchor their reconstructions to a designated viewpoint, an inductive bias that can lead to instability and failures if the reference is suboptimal. In contrast, $π^3$ employs a fully permutation-equivariant architecture to predict affine-invariant camera poses and scale-invariant local point maps without any reference frames. This design not only makes our model inherently robust to input ordering, but also leads to higher accuracy and performance. These advantages enable our simple and bias-free approach to achieve state-of-the-art performance on a wide range of tasks, including camera pose estimation, monocular/video depth estimation, and dense point map reconstruction. Code and models are available at https://github.com/yyfz/Pi3.",
+    "abstract_zh": "我们提出 π³，一种前馈神经网络，为视觉几何重建提供了一种新方法，打破了传统方法对固定参考视角的依赖。以往方法通常将重建锚定于某一指定视角，这种归纳偏置在参考视角次优时可能导致不稳定甚至失败。相比之下，π³ 采用完全置换等变的架构，无需任何参考帧即可预测仿射不变的相机位姿和尺度不变的局部点图。这一设计不仅使模型对输入顺序天然鲁棒，还带来了更高的精度与性能。这些优势使这一简洁且无偏的方法在相机位姿估计、单目/视频深度估计以及稠密点图重建等多种任务上达到了最先进（state-of-the-art）的性能。代码与模型已开源：https://github.com/yyfz/Pi3。",
+    "tldr_zh": "π³ 通过完全置换等变的前馈网络，无需固定参考视角即可预测仿射不变相机位姿与尺度不变局部点图，在多项视觉几何任务上达到 SOTA。",
+    "why_zh": "适合从事三维重建、相机位姿估计及深度估计的研究者阅读；其置换等变设计为消除参考视角依赖提供了简洁范式，可借鉴于多视角几何任务中去除归纳偏置的思路。",
+    "abs_url": "https://arxiv.org/abs/2507.13347",
+    "pdf_url": "https://arxiv.org/pdf/2507.13347",
+    "github_repo": "yyfz/Pi3",
+    "github_stars": 2314,
+    "hf_repo": "yyfz233/Pi3",
+    "hf_likes": 61,
+    "hf_downloads": 276062,
+    "openreview_url": "https://openreview.net/forum?id=DTQIjngDta",
+    "openreview_average": null,
+    "citation_count": 823,
+    "citations_per_year": 574.8,
+    "recent_citations": 823,
+    "influential_citations": 141,
+    "counts_by_year": {
+      "2025": 20,
+      "2026": 803
+    },
+    "momentum": null,
+    "importance_score": 6.74,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.6,
+      "github_star": 6.7,
+      "huggingface_downloads": 7.31,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 6.12
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.16256",
+    "arxiv_id": "2312.16256",
+    "doi": "10.1109/CVPR52733.2024.02092",
+    "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+    "authors": [
+      "Lu Ling",
+      "Yichen Sheng",
+      "Zhi Tu",
+      "Wentian Zhao",
+      "Cheng Xin",
+      "Kun Wan",
+      "Lantao Yu",
+      "Qianyu Guo",
+      "Zixun Yu",
+      "Yawen Lu",
+      "Xuanmao Li",
+      "Xingpeng Sun"
+    ],
+    "affiliations": [
+      "Purdue University West Lafayette",
+      "Adobe Systems (United States)",
+      "Rutgers, The State University of New Jersey",
+      "Google (United States)"
+    ],
+    "published": "2023-12-26",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We have witnessed significant progress in deep learning-based 3D vision, ranging from neural radiance field (NeRF) based 3D representation learning to applications in novel view synthesis (NVS). However, existing scene-level datasets for deep learning-based 3D vision, limited to either synthetic environments or a narrow selection of real-world scenes, are quite insufficient. This insufficiency not only hinders a comprehensive benchmark of existing methods but also caps what could be explored in deep learning-based 3D analysis. To address this critical gap, we present DL3DV-10K, a large-scale scene dataset, featuring 51.2 million frames from 10,510 videos captured from 65 types of point-of-interest (POI) locations, covering both bounded and unbounded scenes, with different levels of reflection, transparency, and lighting. We conducted a comprehensive benchmark of recent NVS methods on DL3DV-10K, which revealed valuable insights for future research in NVS. In addition, we have obtained encouraging results in a pilot study to learn generalizable NeRF from DL3DV-10K, which manifests the necessity of a large-scale scene-level dataset to forge a path toward a foundation model for learning 3D representation. Our DL3DV-10K dataset, benchmark results, and models will be publicly accessible at https://dl3dv-10k.github.io/DL3DV-10K/.",
+    "abstract_zh": "深度学习驱动的三维视觉领域已取得显著进展，涵盖基于神经辐射场（NeRF）的三维表示学习及新视角合成（NVS）等应用。然而，面向深度学习三维视觉的场景级数据集目前仍十分匮乏，现有数据集要么局限于合成环境，要么仅涵盖少量真实场景。这一不足不仅阻碍了对现有方法的全面基准评测，也限制了深度学习三维分析的探索空间。为弥补这一关键缺口，我们提出了DL3DV-10K——一个大规模场景数据集，包含来自65类兴趣点（POI）位置拍摄的10,510段视频中的5120万帧图像，覆盖有界与无界场景，并涵盖不同程度的反射、透明度和光照条件。我们在DL3DV-10K上对近期NVS方法进行了全面基准评测，揭示了对未来NVS研究具有价值的洞见。此外，我们在基于DL3DV-10K学习可泛化NeRF的初步研究中取得了令人鼓舞的结果，这表明大规模场景级数据集对于构建三维表示学习基础模型不可或缺。DL3DV-10K数据集、基准评测结果及模型将在 https://dl3dv-10k.github.io/DL3DV-10K/ 公开获取。",
+    "tldr_zh": "提出包含10,510段视频、5120万帧的大规模真实场景数据集DL3DV-10K，并完成NVS基准评测与可泛化NeRF初步验证。",
+    "why_zh": "适合从事NeRF、新视角合成及三维表示学习的研究者，可借鉴其场景多样性设计（反射、透明度、光照）与大规模基准评测方法，为构建三维视觉基础模型提供数据与评测参考。",
+    "abs_url": "https://arxiv.org/abs/2312.16256",
+    "pdf_url": "https://arxiv.org/pdf/2312.16256",
+    "github_repo": "DL3DV-10K/Dataset",
+    "github_stars": 704,
+    "hf_repo": "originlab/game-recordings-free-camera-v2",
+    "hf_likes": 18,
+    "hf_downloads": 10859,
+    "openreview_url": "https://openreview.net/forum?id=xYcrJ0Wkas",
+    "openreview_average": null,
+    "citation_count": 886,
+    "citations_per_year": 296.3,
+    "recent_citations": 863,
+    "influential_citations": 171,
+    "counts_by_year": {
+      "2024": 23,
+      "2025": 187,
+      "2026": 676
+    },
+    "momentum": 5.0,
+    "importance_score": 6.43,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.66,
+      "github_star": 5.67,
+      "huggingface_downloads": 5.43,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 6.16
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.03825",
+    "arxiv_id": "2410.03825",
+    "doi": "10.48550/arXiv.2410.03825",
+    "title": "MonST3R: A Simple Approach for Estimating Geometry in the Presence of Motion",
+    "authors": [
+      "Junyi Zhang",
+      "Charles Herrmann",
+      "Junhwa Hur",
+      "Varun Jampani",
+      "Trevor Darrell",
+      "Forrester Cole",
+      "Deqing Sun",
+      "Ming-Hsuan Yang"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "Google DeepMind (United Kingdom)",
+      "University of California, Merced"
+    ],
+    "published": "2024-10-04",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Estimating geometry from dynamic scenes, where objects move and deform over time, remains a core challenge in computer vision. Current approaches often rely on multi-stage pipelines or global optimizations that decompose the problem into subtasks, like depth and flow, leading to complex systems prone to errors. In this paper, we present Motion DUSt3R (MonST3R), a novel geometry-first approach that directly estimates per-timestep geometry from dynamic scenes. Our key insight is that by simply estimating a pointmap for each timestep, we can effectively adapt DUST3R's representation, previously only used for static scenes, to dynamic scenes. However, this approach presents a significant challenge: the scarcity of suitable training data, namely dynamic, posed videos with depth labels. Despite this, we show that by posing the problem as a fine-tuning task, identifying several suitable datasets, and strategically training the model on this limited data, we can surprisingly enable the model to handle dynamics, even without an explicit motion representation. Based on this, we introduce new optimizations for several downstream video-specific tasks and demonstrate strong performance on video depth and camera pose estimation, outperforming prior work in terms of robustness and efficiency. Moreover, MonST3R shows promising results for primarily feed-forward 4D reconstruction.",
+    "abstract_zh": "从动态场景中估计几何——即物体随时间移动和变形——仍然是计算机视觉的核心挑战。当前方法通常依赖多阶段流水线或全局优化，将问题分解为深度和光流等子任务，导致系统复杂且易出错。本文提出 Motion DUSt3R（MonST3R），一种新颖的几何优先方法，可直接从动态场景中估计每个时间步的几何。我们的关键洞见是：只需为每个时间步估计一个点图（pointmap），就能有效地将此前仅用于静态场景的 DUST3R 表示适配到动态场景。然而，该方法面临一个重大挑战：合适的训练数据稀缺，即带有深度标签的动态且已知位姿的视频。尽管如此，我们表明，通过将问题设定为微调任务、识别若干合适数据集，并在这一有限数据上策略性地训练模型，可以令人惊讶地使模型处理动态，即使没有显式运动表示。基于此，我们为若干下游视频特定任务引入新的优化，并在视频深度和相机位姿估计上展示出强劲性能，在鲁棒性和效率方面优于先前工作。此外，MonST3R 在主要前馈的 4D 重建上显示出有前景的结果。",
+    "tldr_zh": "提出几何优先的 MonST3R，通过逐时间步估计点图并微调 DUST3R，实现动态场景视频深度、相机位姿与 4D 重建。",
+    "why_zh": "适合关注动态场景几何、视频深度与相机位姿估计的研究者阅读；其将静态 DUST3R 表示迁移到动态场景的微调思路，以及下游优化设计，具有方法借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2410.03825",
+    "pdf_url": "https://arxiv.org/pdf/2410.03825",
+    "github_repo": "Junyi42/monst3r",
+    "github_stars": 1397,
+    "hf_repo": "Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
+    "hf_likes": 20,
+    "hf_downloads": 469,
+    "openreview_url": "https://openreview.net/forum?id=lJpqxFgWCM",
+    "openreview_average": null,
+    "citation_count": 623,
+    "citations_per_year": 281.3,
+    "recent_citations": 618,
+    "influential_citations": 77,
+    "counts_by_year": {
+      "2024": 5,
+      "2025": 190,
+      "2026": 428
+    },
+    "momentum": 5.0,
+    "importance_score": 6.31,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 5.37,
+      "github_star": 6.26,
+      "huggingface_downloads": 3.59,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.59,
+      "velocity": 5.86
+    },
+    "tags": [
+      "Spotlight",
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2501.12387",
+    "arxiv_id": "2501.12387",
+    "doi": "10.1109/CVPR52734.2025.00983",
+    "title": "Continuous 3D Perception Model with Persistent State",
+    "authors": [
+      "Qianqian Wang",
+      "Yifei Zhang",
+      "Aleksander Holynski",
+      "Alexei A. Efros",
+      "Angjoo Kanazawa"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "University of California, Berkeley"
+    ],
+    "published": "2025-01-21",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present a unified framework capable of solving a broad range of 3D tasks. Our approach features a stateful recurrent model that continuously updates its state representation with each new observation. Given a stream of images, this evolving state can be used to generate metric-scale pointmaps (per-pixel 3D points) for each new input in an online fashion. These pointmaps reside within a common coordinate system, and can be accumulated into a coherent, dense scene reconstruction that updates as new images arrive. Our model, called CUT3R (Continuous Updating Transformer for 3D Reconstruction), captures rich priors of real-world scenes: not only can it predict accurate pointmaps from image observations, but it can also infer unseen regions of the scene by probing at virtual, unobserved views. Our method is simple yet highly flexible, naturally accepting varying lengths of images that may be either video streams or unordered photo collections, containing both static and dynamic content. We evaluate our method on various 3D/4D tasks and demonstrate competitive or state-of-the-art performance in each. Project Page: https://cut3r.github.io/",
+    "abstract_zh": "我们提出了一个能够解决广泛3D任务的统一框架。该方法采用一个有状态的循环模型，随着每个新观测的到达持续更新其状态表示。给定图像流，这一不断演化的状态可以在线方式为每个新输入生成度量尺度的点图（逐像素3D点）。这些点图位于统一的坐标系中，并可累积为连贯的稠密场景重建，随新图像到达而更新。我们的模型称为CUT3R（Continuous Updating Transformer for 3D Reconstruction），能够捕获真实场景的丰富先验：不仅能从图像观测中预测精确的点图，还能通过在虚拟的、未观测视角上进行探测来推断场景中未见的区域。该方法简洁而高度灵活，自然地接受长度可变的图像输入，无论是视频流还是无序照片集合，且同时包含静态与动态内容。我们在多种3D/4D任务上评估了该方法，并在每项任务上展示了具有竞争力或最先进的性能。项目主页：https://cut3r.github.io/",
+    "tldr_zh": "CUT3R提出一种有状态循环Transformer，通过持续更新状态表示在线生成统一坐标系下的度量尺度点图，实现稠密3D重建与未见区域推断。",
+    "why_zh": "适合从事在线3D重建、多视角几何及视频理解的研究者。其有状态循环架构与虚拟视角探测机制为处理不定长、动静混合的图像流提供了简洁且可扩展的设计参考。",
+    "abs_url": "https://arxiv.org/abs/2501.12387",
+    "pdf_url": "https://arxiv.org/pdf/2501.12387",
+    "github_repo": "CUT3R/CUT3R",
+    "github_stars": 1534,
+    "hf_repo": "StarAtNyte1/metafood-cvpr2026-pipeline",
+    "hf_likes": 4,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=XGahg3DVqv",
+    "openreview_average": null,
+    "citation_count": 885,
+    "citations_per_year": 461.8,
+    "recent_citations": 885,
+    "influential_citations": 153,
+    "counts_by_year": {
+      "2025": 110,
+      "2026": 775
+    },
+    "momentum": null,
+    "importance_score": 6.09,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.66,
+      "github_star": 6.35,
+      "huggingface_downloads": 0.94,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.19
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_34.121791",
+    "arxiv_id": "",
+    "doi": "10.1109/34.121791",
+    "title": "A method for registration of 3-D shapes",
+    "authors": [
+      "Paul J. Besl",
+      "Neil David McKay"
+    ],
+    "affiliations": [
+      "General Motors (United States)"
+    ],
+    "published": "1992-02-01",
+    "venue": "TPAMI 1992",
+    "categories": [],
+    "abstract": "The authors describe a general-purpose, representation-independent method for the accurate and computationally efficient registration of 3-D shapes including free-form curves and surfaces. The method handles the full six degrees of freedom and is based on the iterative closest point (ICP) algorithm, which requires only a procedure to find the closest point on a geometric entity to a given point. The ICP algorithm always converges monotonically to the nearest local minimum of a mean-square distance metric, and the rate of convergence is rapid during the first few iterations. Therefore, given an adequate set of initial rotations and translations for a particular class of objects with a certain level of 'shape complexity', one can globally minimize the mean-square distance metric over all six degrees of freedom by testing each initial registration. One important application of this method is to register sensed data from unfixtured rigid objects with an ideal geometric model, prior to shape inspection. Experimental results show the capabilities of the registration algorithm on point sets, curves, and surfaces.",
+    "abstract_zh": "作者描述了一种通用且与表示无关的方法，用于对包括自由曲线和曲面在内的三维形状进行准确且计算高效的配准。该方法处理全部六个自由度，并基于迭代最近点（ICP）算法；该算法仅需要一个过程来寻找几何实体上距给定点最近的点。ICP算法总是单调收敛到均方距离度量的最近局部极小值，且在前几次迭代中收敛速度很快。因此，对于具有一定“形状复杂度”的特定类别物体，给定一组充分的初始旋转和平移后，可以通过测试每个初始配准，在全部六个自由度上全局最小化均方距离度量。该方法的一个重要应用是在形状检测之前，将来自未固定刚性物体的传感数据与理想几何模型进行配准。实验结果表明了该配准算法在点集、曲线和曲面上的能力。",
+    "tldr_zh": "提出基于ICP的通用三维形状配准方法，可处理六自由度并单调收敛至局部最小，实验验证点集、曲线和曲面配准能力。",
+    "why_zh": "适合三维配准、点云与几何建模研究者阅读。文章清晰说明ICP的表示无关性、六自由度处理与收敛特性，并给出点集、曲线和曲面实验，可为理解经典配准框架和初始配准策略提供参考。",
+    "abs_url": "https://doi.org/10.1109/34.121791",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 21085,
+    "citations_per_year": 604.4,
+    "recent_citations": 2434,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 866,
+      "2013": 954,
+      "2014": 939,
+      "2015": 1007,
+      "2016": 948,
+      "2017": 976,
+      "2018": 995,
+      "2019": 967,
+      "2020": 833,
+      "2021": 976,
+      "2022": 1021,
+      "2023": 1079,
+      "2024": 1134,
+      "2025": 1119,
+      "2026": 1315
+    },
+    "momentum": 1.15,
+    "importance_score": 5.69,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.3,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.76,
+      "velocity": 7.11
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.26645",
+    "arxiv_id": "2509.26645",
+    "doi": "10.48550/arXiv.2509.26645",
+    "title": "TTT3R: 3D Reconstruction as Test-Time Training",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Yuliang Xiu",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "affiliations": [
+      "Westlake University",
+      "Zhejiang University",
+      "Tübingen AI Center"
+    ],
+    "published": "2025-09-30",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Modern Recurrent Neural Networks have become a competitive architecture for 3D reconstruction due to their linear-time complexity. However, their performance degrades significantly when applied beyond the training context length, revealing limited length generalization. In this work, we revisit the 3D reconstruction foundation models from a Test-Time Training perspective, framing their designs as an online learning problem. Building on this perspective, we leverage the alignment confidence between the memory state and incoming observations to derive a closed-form learning rate for memory updates, to balance between retaining historical information and adapting to new observations. This training-free intervention, termed TTT3R, substantially improves length generalization, achieving a $2\\times$ improvement in global pose estimation over baselines, while operating at 20 FPS with just 6 GB of GPU memory to process thousands of images. Code is available in https://rover-xingyu.github.io/TTT3R",
+    "abstract_zh": "现代循环神经网络因其线性时间复杂度已成为3D重建领域具有竞争力的架构。然而，当应用于超出训练上下文长度的场景时，其性能显著下降，暴露出有限的长度泛化能力。本文从测试时训练（Test-Time Training）的视角重新审视3D重建基础模型，将其设计框架化为在线学习问题。基于这一视角，我们利用记忆状态与输入观测之间的对齐置信度，推导出记忆更新的闭式学习率，以在保留历史信息和适应新观测之间取得平衡。这一无需训练的干预方法称为TTT3R，显著提升了长度泛化能力，在全局位姿估计上相比基线方法实现了2×的改进，同时以20 FPS的速度、仅6 GB的GPU显存即可处理数千张图像。代码已开源：https://rover-xingyu.github.io/TTT3R",
+    "tldr_zh": "将3D重建基础模型建模为在线学习问题，利用记忆状态与观测的对齐置信度推导闭式学习率，无需训练即可实现2×全局位姿估计提升。",
+    "why_zh": "适合关注3D重建长度泛化与高效推理的研究者；其将记忆更新视为在线学习并推导闭式学习率的思路，可迁移至其他序列建模任务。",
+    "abs_url": "https://arxiv.org/abs/2509.26645",
+    "pdf_url": "https://arxiv.org/pdf/2509.26645",
+    "github_repo": "Inception3D/TTT3R",
+    "github_stars": 745,
+    "hf_repo": null,
+    "hf_likes": 15,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 224,
+    "citations_per_year": 182.6,
+    "recent_citations": 224,
+    "influential_citations": 38,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 219
+    },
+    "momentum": null,
+    "importance_score": 5.58,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.52,
+      "github_star": 5.72,
+      "huggingface_downloads": 1.62,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 4.94
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1901.05103",
+    "arxiv_id": "1901.05103",
+    "doi": "10.1109/CVPR.2019.00025",
+    "title": "DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation",
+    "authors": [
+      "Jeong Joon Park",
+      "Peter Florence",
+      "Julian Straub",
+      "Richard Newcombe",
+      "Steven Lovegrove"
+    ],
+    "affiliations": [
+      "University of Washington",
+      "Meta (United States)",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2019-01-16",
+    "venue": "CVPR 2019",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Computer graphics, 3D computer vision and robotics communities have produced multiple approaches to representing 3D geometry for rendering and reconstruction. These provide trade-offs across fidelity, efficiency and compression capabilities. In this work, we introduce DeepSDF, a learned continuous Signed Distance Function (SDF) representation of a class of shapes that enables high quality shape representation, interpolation and completion from partial and noisy 3D input data. DeepSDF, like its classical counterpart, represents a shape's surface by a continuous volumetric field: the magnitude of a point in the field represents the distance to the surface boundary and the sign indicates whether the region is inside (-) or outside (+) of the shape, hence our representation implicitly encodes a shape's boundary as the zero-level-set of the learned function while explicitly representing the classification of space as being part of the shapes interior or not. While classical SDF's both in analytical or discretized voxel form typically represent the surface of a single shape, DeepSDF can represent an entire class of shapes. Furthermore, we show state-of-the-art performance for learned 3D shape representation and completion while reducing the model size by an order of magnitude compared with previous work.",
+    "abstract_zh": "计算机图形学、三维计算机视觉和机器人学社区已提出多种用于渲染和重建的三维几何表示方法，这些方法在保真度、效率和压缩能力之间存在权衡。本文提出DeepSDF，一种针对形状类别的学习式连续符号距离函数（SDF）表示，能够从部分且含噪的三维输入数据实现高质量的形状表示、插值和补全。与经典SDF类似，DeepSDF通过连续体场表示形状表面：场中某点的幅值表示到表面边界的距离，符号指示该区域位于形状内部（-）还是外部（+），因此该表示隐式地将形状边界编码为学习函数的零水平集，同时显式地将空间分类为形状内部或非内部。经典SDF无论是解析形式还是离散体素形式，通常仅表示单个形状的表面，而DeepSDF能够表示整个形状类别。此外，我们在学习式三维形状表示与补全任务上取得了最先进的性能，同时模型规模较先前工作缩小了一个数量级。",
+    "tldr_zh": "提出DeepSDF，一种学习式连续SDF表示，可表示整个形状类别并从部分含噪输入实现高质量形状补全，模型规模缩小一个数量级。",
+    "why_zh": "适合关注三维形状表示与补全的研究者；其连续SDF与隐式零水平集的设计思路，以及模型压缩策略，对隐式神经表示和三维重建方向有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1901.05103",
+    "pdf_url": "https://arxiv.org/pdf/1901.05103",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5634,
+    "citations_per_year": 710.3,
+    "recent_citations": 2201,
+    "influential_citations": 576,
+    "counts_by_year": {
+      "2019": 34,
+      "2020": 226,
+      "2021": 449,
+      "2022": 661,
+      "2023": 1010,
+      "2024": 1049,
+      "2025": 1060,
+      "2026": 1141
+    },
+    "momentum": 1.85,
+    "importance_score": 5.49,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 7.02
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1812.03828",
+    "arxiv_id": "1812.03828",
+    "doi": "10.1109/CVPR.2019.00459",
+    "title": "Occupancy Networks: Learning 3D Reconstruction in Function Space",
+    "authors": [
+      "Lars Mescheder",
+      "Michael Oechsle",
+      "Michael Niemeyer",
+      "Sebastian Nowozin",
+      "Andreas Geiger"
+    ],
+    "affiliations": [
+      "Max Planck Institute for Intelligent Systems",
+      "University of Tübingen",
+      "Etas (Germany)"
+    ],
+    "published": "2018-12-10",
+    "venue": "CVPR 2019",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "With the advent of deep neural networks, learning-based approaches for 3D reconstruction have gained popularity. However, unlike for images, in 3D there is no canonical representation which is both computationally and memory efficient yet allows for representing high-resolution geometry of arbitrary topology. Many of the state-of-the-art learning-based 3D reconstruction approaches can hence only represent very coarse 3D geometry or are limited to a restricted domain. In this paper, we propose Occupancy Networks, a new representation for learning-based 3D reconstruction methods. Occupancy networks implicitly represent the 3D surface as the continuous decision boundary of a deep neural network classifier. In contrast to existing approaches, our representation encodes a description of the 3D output at infinite resolution without excessive memory footprint. We validate that our representation can efficiently encode 3D structure and can be inferred from various kinds of input. Our experiments demonstrate competitive results, both qualitatively and quantitatively, for the challenging tasks of 3D reconstruction from single images, noisy point clouds and coarse discrete voxel grids. We believe that occupancy networks will become a useful tool in a wide variety of learning-based 3D tasks.",
+    "abstract_zh": "随着深度神经网络的发展，基于学习的三维重建方法日益流行。然而，与图像不同，三维领域中不存在一种既在计算和内存上高效、又能表示任意拓扑高分辨率几何的规范表示形式。许多最先进的基于学习的三维重建方法因此只能表示非常粗糙的三维几何，或局限于受限的领域。本文提出 Occupancy Networks（占用网络），一种用于基于学习的三维重建方法的新型表示。占用网络将三维表面隐式表示为深度神经网络分类器的连续决策边界。与现有方法不同，我们的表示以无限分辨率编码三维输出的描述，且不会带来过大的内存开销。我们验证了该表示能够高效编码三维结构，并可从多种类型的输入中推断。实验表明，在从单张图像、含噪点云和粗糙离散体素网格进行三维重建这一具有挑战性的任务上，我们的方法在定性和定量方面均取得了有竞争力的结果。我们相信占用网络将成为广泛基于学习的三维任务中的有用工具。",
+    "tldr_zh": "提出占用网络，将三维表面隐式表示为深度网络分类器的连续决策边界，以无限分辨率编码三维几何且内存开销可控。",
+    "why_zh": "适合从事三维重建、隐式表示或神经渲染的研究者阅读；其将几何编码为函数决策边界的思路可迁移至体素化、点云补全等任务，对突破显式表示的分辨率瓶颈有参考价值。",
+    "abs_url": "https://arxiv.org/abs/1812.03828",
+    "pdf_url": "https://arxiv.org/pdf/1812.03828",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4107,
+    "citations_per_year": 511.3,
+    "recent_citations": 1355,
+    "influential_citations": 421,
+    "counts_by_year": {
+      "2018": 1,
+      "2019": 29,
+      "2020": 210,
+      "2021": 402,
+      "2022": 558,
+      "2023": 773,
+      "2024": 777,
+      "2025": 680,
+      "2026": 675
+    },
+    "momentum": 1.73,
+    "importance_score": 5.33,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.94,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.57
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.23607",
+    "arxiv_id": "2510.23607",
+    "doi": "10.48550/arXiv.2510.23607",
+    "title": "Concerto: Joint 2D-3D Self-Supervised Learning Emerges Spatial Representations",
+    "authors": [
+      "Yujia Zhang",
+      "Xiaoyang Wu",
+      "Yixing Lao",
+      "Chengyao Wang",
+      "Zhuotao Tian",
+      "Naiyan Wang",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Chinese University of Hong Kong",
+      "Xiaomi (China)"
+    ],
+    "published": "2025-10-27",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Humans learn abstract concepts through multisensory synergy, and once formed, such representations can often be recalled from a single modality. Inspired by this principle, we introduce Concerto, a minimalist simulation of human concept learning for spatial cognition, combining 3D intra-modal self-distillation with 2D-3D cross-modal joint embedding. Despite its simplicity, Concerto learns more coherent and informative spatial features, as demonstrated by zero-shot visualizations. It outperforms both standalone SOTA 2D and 3D self-supervised models by 14.2% and 4.8%, respectively, as well as their feature concatenation, in linear probing for 3D scene perception. With full fine-tuning, Concerto sets new SOTA results across multiple scene understanding benchmarks (e.g., 80.7% mIoU on ScanNet). We further present a variant of Concerto tailored for video-lifted point cloud spatial understanding, and a translator that linearly projects Concerto representations into CLIP's language space, enabling open-world perception. These results highlight that Concerto emerges spatial representations with superior fine-grained geometric and semantic consistency.",
+    "abstract_zh": "人类通过多感官协同学习抽象概念，且一旦形成，此类表征往往可从单一模态中回忆。受此启发，我们提出Concerto，一种面向空间认知的极简人类概念学习模拟方法，将3D模态内自蒸馏与2D-3D跨模态联合嵌入相结合。尽管方法简洁，Concerto能学习到更具连贯性和信息量的空间特征，这通过零样本可视化得到验证。在3D场景感知的线性探测中，Concerto分别超越独立的SOTA 2D和3D自监督模型14.2%和4.8%，也优于其特征拼接。在全量微调下，Concerto在多个场景理解基准上取得新的SOTA结果（如ScanNet上80.7% mIoU）。我们进一步提出了面向视频提升点云空间理解的Concerto变体，以及一个将Concerto表征线性投影至CLIP语言空间的翻译器，从而实现开放世界感知。这些结果表明，Concerto涌现出具有优越细粒度几何与语义一致性的空间表征。",
+    "tldr_zh": "Concerto以3D模态内自蒸馏与2D-3D跨模态联合嵌入的极简设计涌现出优越空间表征，在ScanNet上达80.7% mIoU。",
+    "why_zh": "适合关注3D场景理解与多模态自监督表征学习的读者；其跨模态联合嵌入与模态内蒸馏的极简组合思路，以及向CLIP语言空间的线性投影设计，可为开放世界空间感知研究提供可借鉴范式。",
+    "abs_url": "https://arxiv.org/abs/2510.23607",
+    "pdf_url": "https://arxiv.org/pdf/2510.23607",
+    "github_repo": "Pointcept/Concerto",
+    "github_stars": 546,
+    "hf_repo": "torch-pointcloud/concerto-large.pretrain.pointcept",
+    "hf_likes": 132,
+    "hf_downloads": 145,
+    "openreview_url": "https://openreview.net/forum?id=fV46JjrrOm",
+    "openreview_average": null,
+    "citation_count": 82,
+    "citations_per_year": 71.1,
+    "recent_citations": 82,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 80
+    },
+    "momentum": null,
+    "importance_score": 5.32,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.68,
+      "github_star": 5.45,
+      "huggingface_downloads": 2.91,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 4.03
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.24391",
+    "arxiv_id": "2503.24391",
+    "doi": "10.1109/ICCV51701.2025.00856",
+    "title": "Easi3R: Estimating Disentangled Motion from DUSt3R Without Training",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Yuliang Xiu",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "affiliations": [
+      "Westlake University",
+      "Zhejiang University",
+      "Max Planck Institute for Intelligent Systems",
+      "Tübingen AI Center"
+    ],
+    "published": "2025-03-31",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advances in DUSt3R have enabled robust estimation of dense point clouds and camera parameters of static scenes, leveraging Transformer network architectures and direct supervision on large-scale 3D datasets. In contrast, the limited scale and diversity of available 4D datasets present a major bottleneck for training a highly generalizable 4D model. This constraint has driven conventional 4D methods to fine-tune 3D models on scalable dynamic video data with additional geometric priors such as optical flow and depths. In this work, we take an opposite path and introduce Easi3R, a simple yet efficient training-free method for 4D reconstruction. Our approach applies attention adaptation during inference, eliminating the need for from-scratch pre-training or network fine-tuning. We find that the attention layers in DUSt3R inherently encode rich information about camera and object motion. By carefully disentangling these attention maps, we achieve accurate dynamic region segmentation, camera pose estimation, and 4D dense point map reconstruction. Extensive experiments on real-world dynamic videos demonstrate that our lightweight attention adaptation significantly outperforms previous state-of-the-art methods that are trained or finetuned on extensive dynamic datasets. Our code is publicly available for research purpose at https://easi3r.github.io/",
+    "abstract_zh": "DUSt3R的最新进展利用Transformer网络架构和大规模3D数据集的直接监督，实现了对静态场景稠密点云和相机参数的鲁棒估计。相比之下，现有4D数据集在规模和多样性上的有限性，为训练高度泛化的4D模型构成了主要瓶颈。这一限制促使传统4D方法在可扩展的动态视频数据上，结合光流、深度等额外几何先验对3D模型进行微调。本文反其道而行之，提出Easi3R——一种简单而高效的免训练4D重建方法。该方法在推理阶段应用注意力适配，无需从头预训练或网络微调。我们发现DUSt3R中的注意力层天然编码了关于相机运动和物体运动的丰富信息。通过精心解耦这些注意力图，我们实现了精确的动态区域分割、相机位姿估计和4D稠密点图重建。在真实世界动态视频上的大量实验表明，我们轻量的注意力适配显著优于此前在大规模动态数据集上训练或微调的最先进方法。代码已公开供研究使用，地址为 https://easi3r.github.io/",
+    "tldr_zh": "提出Easi3R，通过解耦DUSt3R注意力层中隐含的相机与物体运动信息，实现免训练4D重建，性能超越需训练的SOTA方法。",
+    "why_zh": "适合关注4D重建与免训练推理的研究者。其核心思路——利用预训练3D模型注意力层中隐含的运动先验进行推理时适配——为降低4D方法训练成本提供了新视角，可借鉴于其他3D到4D迁移场景。",
+    "abs_url": "https://arxiv.org/abs/2503.24391",
+    "pdf_url": "https://arxiv.org/pdf/2503.24391",
+    "github_repo": "Inception3D/Easi3R",
+    "github_stars": 543,
+    "hf_repo": null,
+    "hf_likes": 6,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jHDBPZcMiW",
+    "openreview_average": null,
+    "citation_count": 136,
+    "citations_per_year": 78.7,
+    "recent_citations": 136,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2025": 20,
+      "2026": 116
+    },
+    "momentum": null,
+    "importance_score": 5.29,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.1,
+      "github_star": 5.45,
+      "huggingface_downloads": 1.14,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.51,
+      "velocity": 4.48
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_258734.258849",
+    "arxiv_id": "",
+    "doi": "10.1145/258734.258849",
+    "title": "Surface simplification using quadric error metrics",
+    "authors": [
+      "Michael Garland",
+      "Paul S. Heckbert"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "published": "1997-01-01",
+    "venue": "SIGGRAPH 1997",
+    "categories": [],
+    "abstract": "Many applications in computer graphics require complex, highly detailed models. However, the level of detail actually necessary may vary considerably. To control processing time, it is often desirable to use approximations in place of excessively detailed models. We have developed a surface simplification algorithm which can rapidly produce high quality approximations of polygonal models. The algorithm uses iterative contractions of vertex pairs to simplify models and maintains surface error approximations using quadric matrices. By contracting arbitrary vertex pairs (not just edges), our algorithm is able to join unconnected regions of models. This can facilitate much better approximations, both visually and with respect to geometric error. In order to allow topological joining, our system also supports non-manifold surface models.",
+    "abstract_zh": "计算机图形学中的许多应用需要复杂、高度精细的模型。然而，实际所需的细节层次可能差异很大。为了控制处理时间，通常希望用近似模型替代过于精细的模型。我们开发了一种曲面简化算法，能够快速生成多边形模型的高质量近似。该算法通过迭代收缩顶点对来简化模型，并利用二次型矩阵（quadric matrices）维护曲面误差近似。通过收缩任意顶点对（而不仅仅是边），我们的算法能够连接模型中不相连的区域，这在视觉效果和几何误差两方面都能实现更好的近似。为了支持拓扑连接，我们的系统还支持非流形（non-manifold）曲面模型。",
+    "tldr_zh": "提出基于二次型误差度量的迭代顶点对收缩算法，快速生成多边形模型的高质量简化近似，并支持非流形拓扑连接。",
+    "why_zh": "该算法是网格简化领域的经典方法，quadric error metric 思想被后续大量工作沿用。适合从事几何处理、LOD 生成或实时渲染的研究者阅读，可借鉴其误差度量建模与拓扑连接策略。",
+    "abs_url": "https://doi.org/10.1145/258734.258849",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258734.258849",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 4253,
+    "citations_per_year": 141.9,
+    "recent_citations": 516,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 149,
+      "2013": 124,
+      "2014": 114,
+      "2015": 126,
+      "2016": 127,
+      "2017": 100,
+      "2018": 119,
+      "2019": 116,
+      "2020": 125,
+      "2021": 111,
+      "2022": 127,
+      "2023": 173,
+      "2024": 189,
+      "2025": 215,
+      "2026": 301
+    },
+    "momentum": 1.64,
+    "importance_score": 5.15,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.97,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.9,
+      "velocity": 5.69
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.04090",
+    "arxiv_id": "2601.04090",
+    "doi": "10.1109/CVPR54509.2026.02366",
+    "title": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+    "authors": [
+      "Jiaxin Huang",
+      "Yuanbo Yang",
+      "Bangbang Yang",
+      "Lin Ma",
+      "Yuewen Ma",
+      "Yiyi Liao"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "ByteDance (China)"
+    ],
+    "published": "2026-01-07",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Gen3R, a method that bridges the strong priors of foundational reconstruction models and video diffusion models for scene-level 3D generation. We repurpose the VGGT reconstruction model to produce geometric latents by training an adapter on its tokens, which are regularized to align with the appearance latents of pre-trained video diffusion models. By jointly generating these disentangled yet aligned latents, Gen3R produces both RGB videos and corresponding 3D geometry, including camera poses, depth maps, and global point clouds. Experiments demonstrate that our approach achieves state-of-the-art results in single- and multi-image conditioned 3D scene generation. Additionally, our method can enhance the robustness of reconstruction by leveraging generative priors, demonstrating the mutual benefit of tightly coupling reconstruction and generative models.",
+    "abstract_zh": "我们提出Gen3R，一种将基础重建模型的强先验与视频扩散模型相结合以实现场景级三维生成的方法。我们重新利用VGGT重建模型，通过在其token上训练适配器来生成几何潜变量，并对这些token施加正则化以与预训练视频扩散模型的外观潜变量对齐。通过联合生成这些解耦但对齐的潜变量，Gen3R能够同时生成RGB视频及对应的三维几何信息，包括相机位姿、深度图和全局点云。实验表明，该方法在单图和多图条件下的三维场景生成任务中取得了最先进的结果。此外，我们的方法能够通过利用生成先验来增强重建的鲁棒性，展示了紧密耦合重建模型与生成模型的互利优势。",
+    "tldr_zh": "Gen3R通过在VGGT重建模型上训练适配器并与视频扩散模型潜变量对齐，联合生成几何与外观表征，实现场景级三维生成与重建的互利耦合。",
+    "why_zh": "适合关注三维场景生成与重建融合的研究者。其将重建模型token与扩散模型潜变量对齐的设计思路，可为多模态生成与几何一致性建模提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2601.04090",
+    "pdf_url": "https://arxiv.org/pdf/2601.04090",
+    "github_repo": "JaceyHuang/Gen3R",
+    "github_stars": 399,
+    "hf_repo": "JaceyH919/Gen3R",
+    "hf_likes": 2,
+    "hf_downloads": 54,
+    "openreview_url": "https://openreview.net/forum?id=NftukHkAyu",
+    "openreview_average": null,
+    "citation_count": 65,
+    "citations_per_year": 68.0,
+    "recent_citations": 65,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2026": 65
+    },
+    "momentum": null,
+    "importance_score": 5.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.49,
+      "github_star": 5.18,
+      "huggingface_downloads": 2.34,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.82
+    },
+    "tags": [
+      "Feed-Forward 3D & Geometry"
+    ],
+    "note_href": null
+  }
+]

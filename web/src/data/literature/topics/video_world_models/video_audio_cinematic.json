@@ -1,0 +1,927 @@
+[
+  {
+    "id": "2410.13720",
+    "arxiv_id": "2410.13720",
+    "doi": "10.48550/arXiv.2410.13720",
+    "title": "Movie Gen: A Cast of Media Foundation Models",
+    "authors": [
+      "Adam Polyak",
+      "Amit Zohar",
+      "Andrew Brown",
+      "Andros Tjandra",
+      "Animesh Sinha",
+      "Ann Lee",
+      "Apoorv Vyas",
+      "Bowen Shi",
+      "Chih-Yao Ma",
+      "Ching-Yao Chuang",
+      "David Yan",
+      "Dhruv Choudhary"
+    ],
+    "affiliations": [],
+    "published": "2024-10-17",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "eess.IV"
+    ],
+    "abstract": "We present Movie Gen, a cast of foundation models that generates high-quality, 1080p HD videos with different aspect ratios and synchronized audio. We also show additional capabilities such as precise instruction-based video editing and generation of personalized videos based on a user's image. Our models set a new state-of-the-art on multiple tasks: text-to-video synthesis, video personalization, video editing, video-to-audio generation, and text-to-audio generation. Our largest video generation model is a 30B parameter transformer trained with a maximum context length of 73K video tokens, corresponding to a generated video of 16 seconds at 16 frames-per-second. We show multiple technical innovations and simplifications on the architecture, latent spaces, training objectives and recipes, data curation, evaluation protocols, parallelization techniques, and inference optimizations that allow us to reap the benefits of scaling pre-training data, model size, and training compute for training large scale media generation models. We hope this paper helps the research community to accelerate progress and innovation in media generation models. All videos from this paper are available at https://go.fb.me/MovieGenResearchVideos.",
+    "abstract_zh": "我们提出 Movie Gen，一组基础模型，能够生成不同宽高比、带同步音频的高质量 1080p 高清视频。我们还展示了额外能力，包括基于精确指令的视频编辑以及基于用户图像的个性化视频生成。我们的模型在多项任务上刷新了最先进（state-of-the-art）水平：文本到视频合成、视频个性化、视频编辑、视频到音频生成以及文本到音频生成。我们最大的视频生成模型是一个 30B 参数的 Transformer，以最大 73K 视频 token 的上下文长度进行训练，对应生成 16 秒、16 帧每秒的视频。我们展示了在架构、潜空间、训练目标与配方、数据整理、评估协议、并行化技术以及推理优化等方面的多项技术创新与简化，使我们能够充分受益于预训练数据、模型规模和训练算力的扩展，从而训练大规模媒体生成模型。我们希望本文能帮助研究社区加速媒体生成模型的进展与创新。本文所有视频可在 https://go.fb.me/MovieGenResearchVideos 获取。",
+    "tldr_zh": "Movie Gen 提出一组媒体基础模型，以 30B 参数 Transformer 实现 1080p 视频生成、指令编辑、个性化生成及音视频同步，在多项任务上达到 SOTA。",
+    "why_zh": "适合关注大规模视频/音频生成模型架构设计、训练配方与工程优化的研究者；文中关于 73K token 上下文、并行化策略及推理加速的实践细节对构建同类系统有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2410.13720",
+    "pdf_url": "https://arxiv.org/pdf/2410.13720",
+    "github_repo": "facebookresearch/moviegenbench",
+    "github_stars": 445,
+    "hf_repo": "kandinskylab/KVAE-Audio",
+    "hf_likes": 98,
+    "hf_downloads": 294,
+    "openreview_url": "https://openreview.net/forum?id=VJBO1xFcBW",
+    "openreview_average": null,
+    "citation_count": 912,
+    "citations_per_year": 418.5,
+    "recent_citations": 890,
+    "influential_citations": 58,
+    "counts_by_year": {
+      "2024": 22,
+      "2025": 306,
+      "2026": 584
+    },
+    "momentum": 5.0,
+    "importance_score": 5.57,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.68,
+      "github_star": 5.28,
+      "huggingface_downloads": 3.32,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 6.19
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.07314",
+    "arxiv_id": "2503.07314",
+    "doi": "10.48550/arXiv.2503.07314",
+    "title": "Automated Movie Generation via Multi-Agent CoT Planning",
+    "authors": [
+      "Weijia Wu",
+      "Zeyu Zhu",
+      "Mike Zheng Shou"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2025-03-10",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Existing long-form video generation frameworks lack automated planning, requiring manual input for storylines, scenes, cinematography, and character interactions, resulting in high costs and inefficiencies. To address these challenges, we present MovieAgent, an automated movie generation via multi-agent Chain of Thought (CoT) planning. MovieAgent offers two key advantages: 1) We firstly explore and define the paradigm of automated movie/long-video generation. Given a script and character bank, our MovieAgent can generates multi-scene, multi-shot long-form videos with a coherent narrative, while ensuring character consistency, synchronized subtitles, and stable audio throughout the film. 2) MovieAgent introduces a hierarchical CoT-based reasoning process to automatically structure scenes, camera settings, and cinematography, significantly reducing human effort. By employing multiple LLM agents to simulate the roles of a director, screenwriter, storyboard artist, and location manager, MovieAgent streamlines the production pipeline. Experiments demonstrate that MovieAgent achieves new state-of-the-art results in script faithfulness, character consistency, and narrative coherence. Our hierarchical framework takes a step forward and provides new insights into fully automated movie generation. The code and project website are available at: https://github.com/showlab/MovieAgent and https://weijiawu.github.io/MovieAgent.",
+    "abstract_zh": "现有长视频生成框架缺乏自动化规划能力，需要人工输入故事线、场景、摄影和角色交互，导致成本高且效率低。为解决这些问题，我们提出MovieAgent，一种基于多智能体思维链（CoT）规划的自动化电影生成方法。MovieAgent具有两大核心优势：1）我们首次探索并定义了自动化电影/长视频生成的范式。给定剧本和角色库，MovieAgent能够生成具有连贯叙事的多场景、多镜头长视频，同时确保角色一致性、字幕同步和全片音频稳定。2）MovieAgent引入了一种基于层次化CoT的推理过程，自动构建场景、摄影设置和镜头语言，显著减少人工投入。通过部署多个LLM智能体分别模拟导演、编剧、分镜师和场地经理的角色，MovieAgent精简了制作流程。实验表明，MovieAgent在剧本忠实度、角色一致性和叙事连贯性方面达到了新的最优水平。我们的层次化框架向前迈出了一步，为全自动电影生成提供了新的见解。代码和项目网站可在以下地址获取：https://github.com/showlab/MovieAgent 和 https://weijiawu.github.io/MovieAgent。",
+    "tldr_zh": "MovieAgent通过多LLM智能体层次化CoT规划，实现从剧本到多场景多镜头长视频的自动化电影生成，在剧本忠实度、角色一致性和叙事连贯性上达到新SOTA。",
+    "why_zh": "适合关注长视频生成、多智能体协作及自动化影视制作流程的研究者；其层次化CoT规划与角色分工机制可为多智能体任务分解及视频生成管线设计提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2503.07314",
+    "pdf_url": "https://arxiv.org/pdf/2503.07314",
+    "github_repo": "showlab/MovieAgent",
+    "github_stars": 388,
+    "hf_repo": null,
+    "hf_likes": 44,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=SY78p0rIYt",
+    "openreview_average": null,
+    "citation_count": 162,
+    "citations_per_year": 90.8,
+    "recent_citations": 162,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 143
+    },
+    "momentum": null,
+    "importance_score": 4.85,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.25,
+      "github_star": 5.16,
+      "huggingface_downloads": 2.22,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 4.64
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.14699",
+    "arxiv_id": "2512.14699",
+    "doi": "10.48550/arXiv.2512.14699",
+    "title": "MemFlow: Flowing Adaptive Memory for Consistent and Efficient Long Video Narratives",
+    "authors": [
+      "Sihui Ji",
+      "Xi Chen",
+      "Shuai Yang",
+      "Xin Tao",
+      "Pengfei Wan",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Kuaishou (China)"
+    ],
+    "published": "2025-12-16",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The core challenge for streaming video generation is maintaining the content consistency in long context, which poses high requirement for the memory design. Most existing solutions maintain the memory by compressing historical frames with predefined strategies. However, different to-generate video chunks should refer to different historical cues, which is hard to satisfy with fixed strategies. In this work, we propose MemFlow to address this problem. Specifically, before generating the coming chunk, we dynamically update the memory bank by retrieving the most relevant historical frames with the text prompt of this chunk. This design enables narrative coherence even if new event happens or scenario switches in future frames. In addition, during generation, we only activate the most relevant tokens in the memory bank for each query in the attention layers, which effectively guarantees the generation efficiency. In this way, MemFlow achieves outstanding long-context consistency with negligible computation burden (7.9% speed reduction compared with the memory-free baseline) and keeps the compatibility with any streaming video generation model with KV cache.",
+    "abstract_zh": "流式视频生成的核心挑战在于长上下文中的内容一致性，这对记忆设计提出了较高要求。现有方案大多通过预定义策略压缩历史帧来维护记忆。然而，不同待生成的视频片段应参考不同的历史线索，固定策略难以满足这一需求。本文提出MemFlow来解决该问题。具体而言，在生成下一片段之前，我们根据该片段的文本提示动态检索最相关的历史帧以更新记忆库。该设计使得即使未来帧中出现新事件或场景切换，仍能保持叙事连贯性。此外，在生成过程中，我们仅在注意力层中为每个查询激活记忆库中最相关的token，从而有效保证生成效率。通过上述方式，MemFlow在几乎不增加计算负担（相比无记忆基线仅降低7.9%的速度）的情况下实现了出色的长上下文一致性，并保持与任何带有KV cache的流式视频生成模型的兼容性。",
+    "tldr_zh": "MemFlow通过文本提示动态检索相关历史帧更新记忆库，并在注意力层仅激活最相关token，实现高效且一致的长视频流式生成。",
+    "why_zh": "适合关注流式视频生成与长上下文一致性问题的研究者；其动态记忆检索与稀疏注意力激活机制可借鉴于其他需要自适应记忆管理的生成任务。",
+    "abs_url": "https://arxiv.org/abs/2512.14699",
+    "pdf_url": "https://arxiv.org/pdf/2512.14699",
+    "github_repo": "KlingTeam/MemFlow",
+    "github_stars": 228,
+    "hf_repo": "KlingTeam/MemFlow",
+    "hf_likes": 29,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=p3ykzmiqf9",
+    "openreview_average": null,
+    "citation_count": 74,
+    "citations_per_year": 72.9,
+    "recent_citations": 74,
+    "influential_citations": 20,
+    "counts_by_year": {
+      "2026": 74
+    },
+    "momentum": null,
+    "importance_score": 4.48,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.6,
+      "github_star": 4.7,
+      "huggingface_downloads": 1.99,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.94
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.08244",
+    "arxiv_id": "2508.08244",
+    "doi": "10.1145/3757377.3763896",
+    "title": "Cut2Next: Generating Next Shot via In-Context Tuning",
+    "authors": [
+      "Jingwen He",
+      "Hongbo Liu",
+      "Jiajun Li",
+      "Ziqi Huang",
+      "Yu Qiao",
+      "Wanli Ouyang",
+      "Ziwei Liu"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Nanyang Technological University"
+    ],
+    "published": "2025-08-11",
+    "venue": "SIGGRAPH Asia 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Effective multi-shot generation demands purposeful, film-like transitions and strict cinematic continuity. Current methods, however, often prioritize basic visual consistency, neglecting crucial editing patterns (e.g., shot/reverse shot, cutaways) that drive narrative flow for compelling storytelling. This yields outputs that may be visually coherent but lack narrative sophistication and true cinematic integrity. To bridge this, we introduce Next Shot Generation (NSG): synthesizing a subsequent, high-quality shot that critically conforms to professional editing patterns while upholding rigorous cinematic continuity. Our framework, Cut2Next, leverages a Diffusion Transformer (DiT). It employs in-context tuning guided by a novel Hierarchical Multi-Prompting strategy. This strategy uses Relational Prompts to define overall context and inter-shot editing styles. Individual Prompts then specify per-shot content and cinematographic attributes. Together, these guide Cut2Next to generate cinematically appropriate next shots. Architectural innovations, Context-Aware Condition Injection (CACI) and Hierarchical Attention Mask (HAM), further integrate these diverse signals without introducing new parameters. We construct RawCuts (large-scale) and CuratedCuts (refined) datasets, both with hierarchical prompts, and introduce CutBench for evaluation. Experiments show Cut2Next excels in visual consistency and text fidelity. Crucially, user studies reveal a strong preference for Cut2Next, particularly for its adherence to intended editing patterns and overall cinematic continuity, validating its ability to generate high-quality, narratively expressive, and cinematically coherent subsequent shots.",
+    "abstract_zh": "有效的多镜头生成需要有意为之的、电影化的转场以及严格的电影连续性。然而，现有方法往往优先考虑基本的视觉一致性，忽视了驱动叙事流、服务于引人入胜故事讲述的关键剪辑模式（如正反打、插入镜头）。这导致输出可能在视觉上连贯，但缺乏叙事复杂性和真正的电影完整性。为弥合这一差距，我们提出下一镜头生成（Next Shot Generation, NSG）：合成一个后续的高质量镜头，该镜头严格遵循专业剪辑模式，同时保持严格的电影连续性。我们的框架 Cut2Next 基于 Diffusion Transformer（DiT）。它采用由新颖的分层多提示（Hierarchical Multi-Prompting）策略引导的上下文调优（in-context tuning）。该策略使用关系提示（Relational Prompts）定义整体上下文和镜头间剪辑风格。随后，个体提示（Individual Prompts）指定每个镜头的内容和电影摄影属性。二者共同引导 Cut2Next 生成符合电影规律的下一镜头。架构创新——上下文感知条件注入（Context-Aware Condition Injection, CACI）和分层注意力掩码（Hierarchical Attention Mask, HAM）——在不引入新参数的情况下进一步整合这些多样化信号。我们构建了 RawCuts（大规模）和 CuratedCuts（精炼）数据集，二者均带有分层提示，并引入 CutBench 用于评估。实验表明，Cut2Next 在视觉一致性和文本保真度方面表现出色。关键在于，用户研究显示用户强烈偏好 Cut2Next，尤其是其对预期剪辑模式的遵循和整体电影连续性，验证了其生成高质量、具有叙事表现力且电影上连贯的后续镜头的能力。",
+    "tldr_zh": "提出 Cut2Next，通过分层多提示上下文调优与 CACI/HAM，生成遵循专业剪辑模式且保持电影连续性的下一镜头。",
+    "why_zh": "适合关注多镜头视频生成与剪辑连续性的研究者阅读；其分层提示、无新增参数的架构设计及 CutBench 评测，可为镜头间叙事与剪辑模式建模提供参考。",
+    "abs_url": "https://arxiv.org/abs/2508.08244",
+    "pdf_url": "https://arxiv.org/pdf/2508.08244",
+    "github_repo": "Vchitect/Cut2Next",
+    "github_stars": 34,
+    "hf_repo": null,
+    "hf_likes": 13,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 8.8,
+    "recent_citations": 12,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 4.18,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 3.07,
+      "huggingface_downloads": 1.54,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.18899",
+    "arxiv_id": "2506.18899",
+    "doi": "10.48550/arXiv.2506.18899",
+    "title": "FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation",
+    "authors": [
+      "Kaiyi Huang",
+      "Yukun Huang",
+      "Xintao Wang",
+      "Zinan Lin",
+      "Xuefei Ning",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Yu Wang",
+      "Xihui Liu"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Kuaishou (China)",
+      "Microsoft (United States)",
+      "Tsinghua University"
+    ],
+    "published": "2025-06-23",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "AI-driven content creation has shown potential in film production. However, existing film generation systems struggle to implement cinematic principles and thus fail to generate professional-quality films, particularly lacking diverse camera language and cinematic rhythm. This results in templated visuals and unengaging narratives. To address this, we introduce FilMaster, an end-to-end AI system that integrates real-world cinematic principles for professional-grade film generation, yielding editable, industry-standard outputs. FilMaster is built on two key principles: (1) learning cinematography from extensive real-world film data and (2) emulating professional, audience-centric post-production workflows. Inspired by these principles, FilMaster incorporates two stages: a Reference-Guided Generation Stage which transforms user input to video clips, and a Generative Post-Production Stage which transforms raw footage into audiovisual outputs by orchestrating visual and auditory elements for cinematic rhythm. Our generation stage highlights a Multi-shot Synergized RAG Camera Language Design module to guide the AI in generating professional camera language by retrieving reference clips from a vast corpus of 440,000 film clips. Our post-production stage emulates professional workflows by designing an Audience-Centric Cinematic Rhythm Control module, including Rough Cut and Fine Cut processes informed by simulated audience feedback, for effective integration of audiovisual elements to achieve engaging content. The system is empowered by generative AI models like (M)LLMs and video generation models. Furthermore, we introduce FilmEval, a comprehensive benchmark for evaluating AI-generated films. Extensive experiments show FilMaster's superior performance in camera language design and cinematic rhythm control, advancing generative AI in professional filmmaking.",
+    "abstract_zh": "AI驱动的内容创作在电影制作中展现出潜力。然而，现有电影生成系统难以落实电影制作原则，无法生成专业品质的影片，尤其缺乏多样化的镜头语言和电影节奏，导致视觉模板化和叙事缺乏吸引力。为解决这一问题，我们提出FilMaster，一个将真实世界电影制作原则融入专业级电影生成的端到端AI系统，可输出可编辑的、符合行业标准的内容。FilMaster基于两大核心原则：（1）从大量真实电影数据中学习摄影技法；（2）模拟以观众为中心的专业后期制作流程。受此启发，FilMaster包含两个阶段：参考引导生成阶段将用户输入转化为视频片段，生成式后期制作阶段通过编排视觉与听觉元素实现电影节奏，将原始素材转化为视听成品。生成阶段设计了多镜头协同RAG镜头语言设计模块，从44万条电影片段语料库中检索参考片段，引导AI生成专业镜头语言。后期制作阶段通过设计以观众为中心的电影节奏控制模块模拟专业流程，包含受模拟观众反馈指导的粗剪与精剪流程，有效整合视听元素以打造引人入胜的内容。该系统由(M)LLM和视频生成模型等生成式AI模型驱动。此外，我们提出FilmEval，一个用于评估AI生成电影的综合基准。大量实验表明，FilMaster在镜头语言设计和电影节奏控制方面表现优异，推动了生成式AI在专业电影制作中的应用。",
+    "tldr_zh": "FilMaster通过多镜头协同RAG镜头语言设计与以观众为中心的节奏控制模块，将真实电影制作原则融入端到端AI电影生成，实现专业级可编辑输出。",
+    "why_zh": "适合关注AI视频生成与电影制作交叉领域的研究者；其RAG检索镜头语言设计与模拟观众反馈的后期节奏控制机制，可为生成式内容创作中的专业视听编排提供可借鉴的工程范式。",
+    "abs_url": "https://arxiv.org/abs/2506.18899",
+    "pdf_url": "https://arxiv.org/pdf/2506.18899",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 6,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ovSDneawKY",
+    "openreview_average": null,
+    "citation_count": 51,
+    "citations_per_year": 34.1,
+    "recent_citations": 51,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 48
+    },
+    "momentum": null,
+    "importance_score": 4.16,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.29,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.14,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 3.6
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.09983",
+    "arxiv_id": "2508.09983",
+    "doi": "10.48550/arXiv.2508.09983",
+    "title": "Story2Board: A Training-Free Approach for Expressive Storyboard Generation",
+    "authors": [
+      "David Dinkevich",
+      "Matan Levy",
+      "Omri Avrahami",
+      "Dvir Samuel",
+      "Dani Lischinski"
+    ],
+    "affiliations": [
+      "Hebrew University of Jerusalem",
+      "Bar-Ilan University"
+    ],
+    "published": "2025-08-13",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "We present Story2Board, a training-free framework for expressive storyboard generation from natural language. Existing methods narrowly focus on subject identity, overlooking key aspects of visual storytelling such as spatial composition, background evolution, and narrative pacing. To address this, we introduce a lightweight consistency framework composed of two components: Latent Panel Anchoring, which preserves a shared character reference across panels, and Reciprocal Attention Value Mixing, which softly blends visual features between token pairs with strong reciprocal attention. Together, these mechanisms enhance coherence without architectural changes or fine-tuning, enabling state-of-the-art diffusion models to generate visually diverse yet consistent storyboards. To structure generation, we use an off-the-shelf language model to convert free-form stories into grounded panel-level prompts. To evaluate, we propose the Rich Storyboard Benchmark, a suite of open-domain narratives designed to assess layout diversity and background-grounded storytelling, in addition to consistency. We also introduce a new Scene Diversity metric that quantifies spatial and pose variation across storyboards. Our qualitative and quantitative results, as well as a user study, show that Story2Board produces more dynamic, coherent, and narratively engaging storyboards than existing baselines.",
+    "abstract_zh": "我们提出 Story2Board，一种无需训练的框架，用于从自然语言生成富有表现力的分镜脚本。现有方法仅聚焦于主体身份一致性，忽视了视觉叙事中的空间构图、背景演变和叙事节奏等关键要素。为解决这一问题，我们引入一个轻量级一致性框架，由两个组件构成：Latent Panel Anchoring（潜在面板锚定），用于在各面板间保持共享的角色参考；Reciprocal Attention Value Mixing（互注意力值混合），用于在具有强互注意力的 token 对之间柔和地融合视觉特征。这两种机制在不改变模型架构或进行微调的前提下增强了连贯性，使最先进的扩散模型能够生成视觉多样且一致的分镜脚本。为结构化生成过程，我们使用现成的语言模型将自由形式的故事转换为具有空间锚定的面板级提示词。为进行评估，我们提出 Rich Storyboard Benchmark，一套开放域叙事测试集，除一致性外还评估布局多样性和基于背景的叙事能力。我们还引入了新的 Scene Diversity 指标，用于量化分镜脚本中空间与姿态的变化程度。定性、定量结果及用户研究表明，Story2Board 生成的分镜脚本比现有基线方法更具动态性、连贯性和叙事吸引力。",
+    "tldr_zh": "Story2Board 通过潜在面板锚定与互注意力值混合两种免训练机制，使扩散模型生成视觉多样且叙事连贯的分镜脚本。",
+    "why_zh": "适合关注图像生成一致性与视觉叙事的研究者；其免训练设计、互注意力混合机制及新提出的 Scene Diversity 指标可为多面板分镜生成与空间多样性评估提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2508.09983",
+    "pdf_url": "https://arxiv.org/pdf/2508.09983",
+    "github_repo": "daviddinkevich/Story2Board",
+    "github_stars": 357,
+    "hf_repo": null,
+    "hf_likes": 70,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 22,
+    "citations_per_year": 16.2,
+    "recent_citations": 22,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 19
+    },
+    "momentum": null,
+    "importance_score": 4.16,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.61,
+      "github_star": 5.09,
+      "huggingface_downloads": 2.49,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.18733",
+    "arxiv_id": "2605.18733",
+    "doi": "10.48550/arXiv.2605.18733",
+    "title": "Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory",
+    "authors": [
+      "Jinzhuo Liu",
+      "Jiangning Zhang",
+      "Wencan Jiang",
+      "Yabiao Wang",
+      "Dingkang Liang",
+      "Zhucun Xue",
+      "Ran Yi",
+      "Yong Liu"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Tencent (China)",
+      "Huazhong University of Science and Technology",
+      "Shanghai Jiao Tong University"
+    ],
+    "published": "2026-05-18",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive video generation has improved rapidly in visual fidelity and interactivity, but it still suffers from long-term inconsistency and memory degradation. Most existing solutions either compress historical frames using predefined strategies or retrieve keyframes based on coarse implicit attention signals, both of which fail to handle evolving prompts with shifting entity references, leading to identity drift, character duplication, and attribute loss. To address this, we propose IAMFlow, a training-free identity-aware memory framework that explicitly models and tracks persistent entity identities, enabling consistent generation across prompt transitions. Specifically, an LLM extracts entities with visual attributes from each prompt and assigns unique global IDs for identity-aware memory, while a VLM asynchronously verifies and refines attributes from rendered frames, enabling explicit entity tracking in place of implicit similarity-based matching. To keep the proposed framework computationally practical, we design a systematic inference acceleration pipeline, including asynchronous visual verification, adaptive prompt transition, and model quantization, which achieves faster generation than existing baselines. Furthermore, we introduce NarraStream-Bench, a benchmark for narrative streaming video generation that features 324 multi-prompt scripts spanning six dimensions and a three-dimensional evaluation protocol that integrates both traditional metrics and multimodal large language model-based assessments. Extensive experiments show that IAMFlow, despite being training-free, achieves the best overall performance on NarraStream-Bench, outperforming the strongest baseline by 2.56 points, while achieving a 1.39$\\times$ speedup over the most efficient baseline in the 60-second multi-prompt setting.",
+    "abstract_zh": "自回归视频生成在视觉保真度和交互性方面已取得快速进步，但仍存在长期不一致和记忆退化问题。现有方案大多采用预定义策略压缩历史帧，或基于粗粒度隐式注意力信号检索关键帧，二者均无法应对实体指代随提示词演变的场景，导致身份漂移、角色重复和属性丢失。为此，我们提出IAMFlow，一种免训练的实体感知记忆框架，通过显式建模和追踪持久实体身份，实现跨提示词转换的一致生成。具体而言，LLM从每条提示词中提取具有视觉属性的实体并分配唯一全局ID以构建实体感知记忆，VLM则异步验证和修正渲染帧中的属性，从而以显式实体追踪替代基于隐式相似度的匹配。为使该框架在计算上具有实用性，我们设计了系统化的推理加速流水线，包括异步视觉验证、自适应提示词转换和模型量化，实现了比现有基线更快的生成速度。此外，我们提出NarraStream-Bench，一个面向叙事流式视频生成的基准，包含覆盖六个维度的324条多提示词脚本，以及融合传统指标与多模态大语言模型评估的三维评测协议。大量实验表明，IAMFlow尽管无需训练，在NarraStream-Bench上取得了最佳综合性能，较最强基线提升2.56分，同时在60秒多提示词设定下较最高效基线实现1.39×加速。",
+    "tldr_zh": "提出免训练框架IAMFlow，以LLM全局ID分配和VLM异步验证实现显式实体追踪，有效抑制叙事长视频中的身份漂移并加速推理。",
+    "why_zh": "适合关注自回归视频生成中身份一致性与长程记忆问题的研究者；其免训练设计、显式实体追踪机制及NarraStream-Bench评测协议均可直接借鉴或复现。",
+    "abs_url": "https://arxiv.org/abs/2605.18733",
+    "pdf_url": "https://arxiv.org/pdf/2605.18733",
+    "github_repo": "Eddie0521/IAMFlow",
+    "github_stars": 33,
+    "hf_repo": "Eddie0521/IAMFlow",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=W66Ni14uAk",
+    "openreview_average": null,
+    "citation_count": 15,
+    "citations_per_year": 25.1,
+    "recent_citations": 15,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2026": 15
+    },
+    "momentum": null,
+    "importance_score": 4.08,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.31,
+      "github_star": 3.05,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 2.53
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.21661",
+    "arxiv_id": "2606.21661",
+    "doi": "10.48550/arXiv.2606.21661",
+    "title": "UnityShots: Memory-Driven Multi-Shot Audio-Video Generation with Boundary-Aware Gating",
+    "authors": [
+      "Jiehui Huang",
+      "Yuechen Zhang",
+      "Bin Xia",
+      "Jiahao Wang",
+      "Xu He",
+      "Zhenchao Tang",
+      "Meng Chu",
+      "Xin Tao",
+      "Pengfei Wan",
+      "Jiaya Jia"
+    ],
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "Chinese University of Hong Kong",
+      "Kuaishou (China)",
+      "Tsinghua University"
+    ],
+    "published": "2026-06-19",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generating a coherent multi-shot video requires structured cross-shot memory. Subject appearance, scene context, and speaker identity must persist across cuts. Existing approaches either train end-to-end over fixed-length sequences and cannot scale, generate shot-by-shot with memory banks that grow linearly, or orchestrate pretrained generators under an LLM planner without a multi-shot-aware backbone. We present UnityShots, a memory-driven multi-shot audio-video generation system built on LTX-2.3, trained on annotated cinematic and music-video shots. The video stream maintains two fixed-size slots, a long-term memory (LTM) slot anchored to the opening shot and a short-term memory (STM) slot holding the immediately preceding tail, both updated at every cut by a boundary-conditioned gate that fuses visual cut probability and beat-tracker signals. The audio stream injects a reference speaker token at every shot to preserve vocal timbre without a sliding audio bank. A discrete cut-type prior, learned through AdaLN, becomes an inference-time control knob over transition strength. We release a benchmark of $200$ multi-cultural multi-shot sequences spanning six ethnic regions and ten or more languages, with per-shot reference identities, reference audio, and per-boundary transition labels. Evaluated across I2V, T2V, and R2V conditioning modes, UnityShots leads open-source baselines on every cross-shot coherence metric and matches the strongest closed-source system on the multi-shot axes.",
+    "abstract_zh": "生成连贯的多镜头视频需要结构化的跨镜头记忆：主体外观、场景上下文和说话人身份必须在镜头切换间保持一致。现有方法要么在固定长度序列上进行端到端训练而无法扩展，要么逐镜头生成并使用线性增长的记忆库，要么在LLM规划器下编排预训练生成器而缺乏多镜头感知的骨干网络。我们提出UnityShots，一个基于LTX-2.3构建、在标注的电影与音乐视频镜头上训练的记忆驱动多镜头音视频生成系统。视频流维护两个固定大小的槽位：锚定于开场镜头的长期记忆（LTM）槽位和保存紧邻前一镜头尾部的短期记忆（STM）槽位，两者在每次切换时由一个融合视觉切换概率与节拍跟踪器信号的边界条件门控进行更新。音频流在每个镜头注入参考说话人token以保留音色，无需滑动音频库。通过AdaLN学习的离散切换类型先验成为推理时控制转场强度的旋钮。我们发布了一个涵盖六个民族区域、十种及以上语言的200条多文化多镜头序列基准，包含逐镜头参考身份、参考音频和逐边界转场标签。在I2V、T2V和R2V条件模式下评估，UnityShots在所有跨镜头连贯性指标上领先开源基线，并在多镜头维度上匹敌最强的闭源系统。",
+    "tldr_zh": "UnityShots以固定大小的LTM/STM记忆槽位与边界感知门控实现跨镜头外观、场景及音色的连贯多镜头音视频生成。",
+    "why_zh": "适合关注多镜头视频生成、跨镜头一致性建模及音视频联合生成的研究者；其固定槽位记忆设计与边界门控机制可为长序列生成中的记忆压缩与转场控制提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2606.21661",
+    "pdf_url": "https://arxiv.org/pdf/2606.21661",
+    "github_repo": "JIA-Lab-research/UnityShots",
+    "github_stars": 95,
+    "hf_repo": "KlingTeam/UnityShotsBench",
+    "hf_likes": 21,
+    "hf_downloads": 2629,
+    "openreview_url": "https://openreview.net/forum?id=FRi0qtvNZG",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 23.6,
+    "recent_citations": 12,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 4.02,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 3.95,
+      "huggingface_downloads": 4.6,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.73,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.07802",
+    "arxiv_id": "2502.07802",
+    "doi": "10.1109/CVPR52734.2025.01227",
+    "title": "Movie Weaver: Tuning-Free Multi-Concept Video Personalization with Anchored Prompts",
+    "authors": [
+      "Feng Liang",
+      "Haoyu Ma",
+      "Zecheng He",
+      "Tingbo Hou",
+      "Ji Hou",
+      "Kunpeng Li",
+      "Xiaoliang Dai",
+      "Felix Juefei-Xu",
+      "Samaneh Azadi",
+      "Animesh Sinha",
+      "Peizhao Zhang",
+      "Peter Vajda"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin"
+    ],
+    "published": "2025-02-04",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Video personalization, which generates customized videos using reference images, has gained significant attention. However, prior methods typically focus on single-concept personalization, limiting broader applications that require multi-concept integration. Attempts to extend these models to multiple concepts often lead to identity blending, which results in composite characters with fused attributes from multiple sources. This challenge arises due to the lack of a mechanism to link each concept with its specific reference image. We address this with anchored prompts, which embed image anchors as unique tokens within text prompts, guiding accurate referencing during generation. Additionally, we introduce concept embeddings to encode the order of reference images. Our approach, Movie Weaver, seamlessly weaves multiple concepts-including face, body, and animal images-into one video, allowing flexible combinations in a single model. The evaluation shows that Movie Weaver outperforms existing methods for multi-concept video personalization in identity preservation and overall quality.",
+    "abstract_zh": "视频个性化利用参考图像生成定制化视频，已受到广泛关注。然而，现有方法通常聚焦于单概念个性化，限制了需要多概念整合的更广泛应用场景。将这些模型扩展至多概念时，往往导致身份混合，即生成融合多个来源属性的复合角色。这一挑战源于缺乏将每个概念与其特定参考图像关联的机制。我们通过锚定提示（anchored prompts）解决该问题，将图像锚点作为唯一标记嵌入文本提示中，从而在生成过程中引导准确引用。此外，我们引入概念嵌入（concept embeddings）以编码参考图像的顺序。我们的方法 Movie Weaver 能够将多个概念——包括人脸、身体和动物图像——无缝编织进同一视频中，支持在单一模型内灵活组合。评估表明，Movie Weaver 在多概念视频个性化的身份保持和整体质量方面优于现有方法。",
+    "tldr_zh": "提出 Movie Weaver，通过锚定提示与概念嵌入实现免调优的多概念视频个性化，有效避免身份混合。",
+    "why_zh": "适合关注视频生成中多主体身份保持与组合控制的研究者；其锚定提示机制为多参考图像的条件注入提供了简洁思路，可借鉴于多概念图像或视频生成任务。",
+    "abs_url": "https://arxiv.org/abs/2502.07802",
+    "pdf_url": "https://arxiv.org/pdf/2502.07802",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2TEK4WqkB4",
+    "openreview_average": null,
+    "citation_count": 38,
+    "citations_per_year": 20.2,
+    "recent_citations": 38,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 10,
+      "2026": 28
+    },
+    "momentum": null,
+    "importance_score": 3.94,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.05,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 3.34
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.18634",
+    "arxiv_id": "2507.18634",
+    "doi": "10.48550/arXiv.2507.18634",
+    "title": "Captain Cinema: Towards Short Movie Generation",
+    "authors": [
+      "Junfei Xiao",
+      "Ceyuan Yang",
+      "Lvmin Zhang",
+      "Shengqu Cai",
+      "Yang Zhao",
+      "Yuwei Guo",
+      "Gordon Wetzstein",
+      "Maneesh Agrawala",
+      "Alan Yuille",
+      "Lu Jiang"
+    ],
+    "affiliations": [
+      "Johns Hopkins University",
+      "ByteDance (China)",
+      "Stanford University",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2025-07-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Captain Cinema, a generation framework for short movie generation. Given a detailed textual description of a movie storyline, our approach firstly generates a sequence of keyframes that outline the entire narrative, which ensures long-range coherence in both the storyline and visual appearance (e.g., scenes and characters). We refer to this step as top-down keyframe planning. These keyframes then serve as conditioning signals for a video synthesis model, which supports long context learning, to produce the spatio-temporal dynamics between them. This step is referred to as bottom-up video synthesis. To support stable and efficient generation of multi-scene long narrative cinematic works, we introduce an interleaved training strategy for Multimodal Diffusion Transformers (MM-DiT), specifically adapted for long-context video data. Our model is trained on a specially curated cinematic dataset consisting of interleaved data pairs. Our experiments demonstrate that Captain Cinema performs favorably in the automated creation of visually coherent and narrative consistent short movies in high quality and efficiency. Project page: https://thecinema.ai",
+    "abstract_zh": "我们提出 Captain Cinema，一个面向短片生成的生成框架。给定一段详细的电影剧情文本描述，我们的方法首先生成一组关键帧序列以勾勒整体叙事，从而确保故事线和视觉外观（如场景和角色）的长程一致性。我们将此步骤称为自顶向下的关键帧规划。这些关键帧随后作为视频合成模型的条件信号，该模型支持长上下文学习，用于生成关键帧之间的时空动态。此步骤称为自底向上的视频合成。为支持多场景长叙事电影作品的稳定高效生成，我们提出了一种针对多模态扩散 Transformer（MM-DiT）的交错训练策略，专门适配长上下文视频数据。我们的模型在一个专门构建的、由交错数据对组成的电影数据集上进行训练。实验表明，Captain Cinema 在自动生成视觉连贯、叙事一致的高质量短片方面表现优异，且效率较高。项目主页：https://thecinema.ai",
+    "tldr_zh": "提出 Captain Cinema 框架，通过自顶向下关键帧规划与自底向上视频合成两阶段流程，结合 MM-DiT 交错训练策略，实现多场景长叙事短片的高质量生成。",
+    "why_zh": "适合关注长视频生成与多场景叙事一致性的研究者；其关键帧规划与交错训练策略可为多模态扩散模型处理长上下文视频数据提供可借鉴的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2507.18634",
+    "pdf_url": "https://arxiv.org/pdf/2507.18634",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 37,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 78,
+    "citations_per_year": 55.2,
+    "recent_citations": 78,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 7,
+      "2026": 71
+    },
+    "momentum": null,
+    "importance_score": 3.81,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.64,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.12,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 3.98
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.11102",
+    "arxiv_id": "2604.11102",
+    "doi": "10.48550/arXiv.2604.11102",
+    "title": "OmniScript: Towards Audio-Visual Script Generation for Long-Form Cinematic Video",
+    "authors": [
+      "Junfu Pu",
+      "Yuxin Chen",
+      "Teng Wang",
+      "Ying Shan"
+    ],
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "published": "2026-04-13",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV",
+      "cs.MM"
+    ],
+    "abstract": "Current multimodal large language models (MLLMs) have demonstrated remarkable capabilities in short-form video understanding, yet translating long-form cinematic videos into detailed, temporally grounded scripts remains a significant challenge. This paper introduces the novel video-to-script (V2S) task, aiming to generate hierarchical, scene-by-scene scripts encompassing character actions, dialogues, expressions, and audio cues. To facilitate this, we construct a first-of-its-kind human-annotated benchmark and propose a temporally-aware hierarchical evaluation framework. Furthermore, we present OmniScript, an 8B-parameter omni-modal (audio-visual) language model tailored for long-form narrative comprehension. OmniScript is trained via a progressive pipeline that leverages chain-of-thought supervised fine-tuning for plot and character reasoning, followed by reinforcement learning using temporally segmented rewards. Extensive experiments demonstrate that despite its parameter efficiency, OmniScript significantly outperforms larger open-source models and achieves performance comparable to state-of-the-art proprietary models, including Gemini 3-Pro, in both temporal localization and multi-field semantic accuracy.",
+    "abstract_zh": "当前多模态大语言模型（MLLMs）在短视频理解方面已展现出卓越能力，但将长篇电影视频转化为详细的、具有时间定位的剧本仍是一项重大挑战。本文提出了视频到剧本（V2S）这一全新任务，旨在生成包含角色动作、对白、表情及音频线索的层次化、逐场景剧本。为支撑该任务，我们构建了首个经人工标注的基准数据集，并提出了一种时间感知的层次化评估框架。此外，我们提出了OmniScript——一个8B参数的全模态（音视频）语言模型，专为长篇叙事理解而设计。OmniScript通过渐进式训练流程进行训练：首先利用思维链监督微调进行情节与角色推理，随后采用时间分段奖励进行强化学习。大量实验表明，尽管参数规模高效，OmniScript在时间定位和多领域语义准确性方面显著优于更大的开源模型，并达到了与Gemini 3-Pro等最先进专有模型相当的性能。",
+    "tldr_zh": "提出V2S任务，训练8B全模态模型OmniScript，结合思维链SFT与时间分段奖励RL，实现长篇电影层次化剧本生成，性能媲美Gemini 3-Pro。",
+    "why_zh": "适合关注多模态长视频理解、剧本生成及RLHF训练策略的研究者；其时间分段奖励设计与层次化评估框架对长序列多模态任务具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2604.11102",
+    "pdf_url": "https://arxiv.org/pdf/2604.11102",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 17.3,
+    "recent_citations": 12,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 3.67,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 2.34
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.21818",
+    "arxiv_id": "2602.21818",
+    "doi": "10.48550/arXiv.2602.21818",
+    "title": "SkyReels-V4: Multi-modal Video-Audio Generation, Inpainting and Editing model",
+    "authors": [
+      "Guibin Chen",
+      "Dixuan Lin",
+      "Jiangping Yang",
+      "Youqiang Zhang",
+      "Zhengcong Fei",
+      "Debang Li",
+      "Sheng Chen",
+      "Chaofeng Ao",
+      "Nuo Pang",
+      "Yiming Wang",
+      "Yikun Dou",
+      "Zheng Chen"
+    ],
+    "affiliations": [],
+    "published": "2026-02-25",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "SkyReels V4 is a unified multi modal video foundation model for joint video audio generation, inpainting, and editing. The model adopts a dual stream Multimodal Diffusion Transformer (MMDiT) architecture, where one branch synthesizes video and the other generates temporally aligned audio, while sharing a powerful text encoder based on the Multimodal Large Language Models (MLLM). SkyReels V4 accepts rich multi modal instructions, including text, images, video clips, masks, and audio references. By combining the MLLMs multi modal instruction following capability with in context learning in the video branch MMDiT, the model can inject fine grained visual guidance under complex conditioning, while the audio branch MMDiT simultaneously leverages audio references to guide sound generation. On the video side, we adopt a channel concatenation formulation that unifies a wide range of inpainting style tasks, such as image to video, video extension, and video editing under a single interface, and naturally extends to vision referenced inpainting and editing via multi modal prompts. SkyReels V4 supports up to 1080p resolution, 32 FPS, and 15 second duration, enabling high fidelity, multi shot, cinema level video generation with synchronized audio. To make such high resolution, long-duration generation computationally feasible, we introduce an efficiency strategy: Joint generation of low resolution full sequences and high-resolution keyframes, followed by dedicated super-resolution and frame interpolation models. To our knowledge, SkyReels V4 is the first video foundation model that simultaneously supports multi-modal input, joint video audio generation, and a unified treatment of generation, inpainting, and editing, while maintaining strong efficiency and quality at cinematic resolutions and durations.",
+    "abstract_zh": "SkyReels V4 是一个统一的多模态视频基础模型，用于联合视频-音频生成、修复（inpainting）与编辑。该模型采用双流多模态扩散 Transformer（MMDiT）架构，其中一路分支合成视频，另一路生成时间对齐的音频，同时共享一个基于多模态大语言模型（MLLM）的强文本编码器。SkyReels V4 接受丰富的多模态指令，包括文本、图像、视频片段、掩码和音频参考。通过将 MLLM 的多模态指令跟随能力与视频分支 MMDiT 中的上下文学习（in-context learning）相结合，模型能够在复杂条件下注入细粒度的视觉引导，而音频分支 MMDiT 则同时利用音频参考来引导声音生成。在视频侧，我们采用通道拼接（channel concatenation）公式，将图像到视频、视频扩展、视频编辑等广泛的修复类任务统一在单一接口下，并通过多模态提示自然扩展至视觉参考的修复与编辑。SkyReels V4 支持最高 1080p 分辨率、32 FPS 和 15 秒时长，实现高保真、多镜头、电影级视频生成及同步音频。为使如此高分辨率、长时长的生成在计算上可行，我们引入了一种效率策略：联合生成低分辨率完整序列与高分辨率关键帧，随后通过专用的超分辨率和帧插值模型进行处理。据我们所知，SkyReels V4 是首个同时支持多模态输入、联合视频-音频生成以及生成、修复与编辑统一处理的视频基础模型，同时在电影级分辨率和时长下保持了较强的效率与质量。",
+    "tldr_zh": "提出 SkyReels V4，基于双流 MMDiT 架构，首次统一多模态输入、联合视频-音频生成与生成/修复/编辑，支持 1080p 电影级同步音视频输出。",
+    "why_zh": "适合关注多模态视频生成、音视频联合建模及视频编辑统一框架的研究者；其通道拼接统一修复任务、低分辨率全序列加高分辨率关键帧的效率策略具有工程参考价值。",
+    "abs_url": "https://arxiv.org/abs/2602.21818",
+    "pdf_url": "https://arxiv.org/pdf/2602.21818",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 57,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 22,
+    "citations_per_year": 26.8,
+    "recent_citations": 22,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 21
+    },
+    "momentum": null,
+    "importance_score": 3.38,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.61,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.37,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.27891",
+    "arxiv_id": "2605.27891",
+    "doi": "10.48550/arXiv.2605.27891",
+    "title": "SmartDirector: Keyframe-Conditioned Cinematic Video Generation with Narrative Pacing Control",
+    "authors": [
+      "Zhida Zhang",
+      "Jie Ma",
+      "Zhan Peng",
+      "Haoxue Wu",
+      "Yang Han",
+      "Jun Liang",
+      "Jie Cao",
+      "Jing Li"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology"
+    ],
+    "published": "2026-05-27",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "The narrative quality of a video fundamentally determines its perceptual value. Although existing video generation methods can produce visually appealing content, they predominantly rely on sparse conditioning signals such as text prompts or first/last frames, which limits precise control over narrative structure and temporal pacing. In this paper, we propose SmartDirector, a framework that enhances the narrative capacity of video generation models through multiple keyframes. SmartDirector supports flexible generation scenarios including single-shot generation, multi-shot narrative synthesis, and video extension. The framework operates in two stages: Director-Gen generates a low-resolution video conditioned on the provided keyframes, and Director-SR refines the output by exploiting high-resolution keyframes as semantic anchors to recover fine-grained details. To enable robust multi-keyframe training, we construct a data pipeline that curates single-shot and multi-shot sequences from movies. Extensive experiments demonstrate that SmartDirector substantially outperforms existing state-of-the-art approaches. We will release the code to facilitate further research.",
+    "abstract_zh": "视频的叙事质量从根本上决定了其感知价值。尽管现有视频生成方法能够产出视觉吸引力强的内容，但它们主要依赖文本提示或首/末帧等稀疏条件信号，这限制了对叙事结构和时间节奏的精确控制。本文提出SmartDirector，一个通过多关键帧增强视频生成模型叙事能力的框架。SmartDirector支持灵活的生成场景，包括单镜头生成、多镜头叙事合成和视频扩展。该框架分两个阶段运行：Director-Gen以提供的关键帧为条件生成低分辨率视频，Director-SR则利用高分辨率关键帧作为语义锚点来恢复细粒度细节。为实现鲁棒的多关键帧训练，我们构建了一个从电影中筛选单镜头和多镜头序列的数据管线。大量实验表明，SmartDirector显著优于现有最先进方法。我们将开源代码以促进后续研究。",
+    "tldr_zh": "提出SmartDirector框架，通过多关键帧条件与Director-Gen/Director-SR两阶段机制实现可控叙事节奏的电影级视频生成。",
+    "why_zh": "适合关注视频生成中叙事控制与多镜头合成的研究者；其关键帧条件化策略、两阶段生成-超分架构及电影数据管线设计具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2605.27891",
+    "pdf_url": "https://arxiv.org/pdf/2605.27891",
+    "github_repo": "Orange-3DV-Team/SmartDirector",
+    "github_stars": 25,
+    "hf_repo": null,
+    "hf_likes": 4,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=MAT1IN80DQ",
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 3.5,
+    "recent_citations": 2,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 2.95,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 2.82,
+      "huggingface_downloads": 0.94,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.11244",
+    "arxiv_id": "2604.11244",
+    "doi": "10.48550/arXiv.2604.11244",
+    "title": "Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding",
+    "authors": [
+      "Tencent Hunyuan Team"
+    ],
+    "affiliations": [],
+    "published": "2026-04-13",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Advances in Multimodal Large Language Models (MLLMs) are transforming video captioning from a descriptive endpoint into a semantic interface for both video understanding and generation. However, the dominant paradigm still casts videos as monolithic narrative paragraphs that entangle visual, auditory, and identity information. This dense coupling not only compromises representational fidelity but also limits scalability, since even local edits can trigger global rewrites. To address this structural bottleneck, we propose Multi-Stream Scene Script (MTSS), a novel paradigm that replaces monolithic text with factorized and explicitly grounded scene descriptions. MTSS is built on two core principles: Stream Factorization, which decouples a video into complementary streams (Reference, Shot, Event, and Global), and Relational Grounding, which reconnects these isolated streams through explicit identity and temporal links to maintain holistic video consistency. Extensive experiments demonstrate that MTSS consistently enhances video understanding across various models, achieving an average reduction of 25% in the total error rate on Video-SALMONN-2 and an average performance gain of 67% on the Daily-Omni reasoning benchmark. It also narrows the performance gap between smaller and larger MLLMs, indicating a substantially more learnable caption interface. Finally, even without architectural adaptation, replacing monolithic prompts with MTSS in multi-shot video generation yields substantial human-rated improvements: a 45% boost in cross-shot identity consistency, a 56% boost in audio-visual alignment, and a 71% boost in temporal controllability.",
+    "abstract_zh": "多模态大语言模型（MLLMs）的进展正在将视频描述从一个描述性终点转变为视频理解与生成的语义接口。然而，主流范式仍将视频视为纠缠视觉、听觉和身份信息的单体叙事段落。这种密集耦合不仅损害了表征保真度，还限制了可扩展性，因为即使是局部编辑也可能触发全局重写。为解决这一结构性瓶颈，我们提出了多流场景脚本（Multi-Stream Scene Script, MTSS），一种以分解式且显式锚定的场景描述替代单体文本的新范式。MTSS建立在两个核心原则之上：流分解（Stream Factorization），将视频解耦为互补的流（Reference、Shot、Event和Global）；关系锚定（Relational Grounding），通过显式的身份与时间链接重新连接这些独立流，以维持视频的整体一致性。大量实验表明，MTSS在多种模型上持续提升视频理解能力，在Video-SALMONN-2上总错误率平均降低25%，在Daily-Omni推理基准上平均性能提升67%。它还缩小了较小与较大MLLM之间的性能差距，表明该描述接口具有显著更强的可学习性。最后，即使无需架构适配，在多镜头视频生成中将单体提示替换为MTSS也能带来显著的人工评估提升：跨镜头身份一致性提升45%，音视频对齐提升56%，时间可控性提升71%。",
+    "tldr_zh": "提出MTSS范式，通过流分解与关系锚定将视频描述从单体段落重构为多流结构化脚本，显著提升视频理解与多镜头生成质量。",
+    "why_zh": "适合关注视频描述结构化表示、多模态视频理解及多镜头视频生成的研究者；其流分解与关系锚定的设计思路可为解耦多模态信息、提升生成可控性提供可借鉴的接口范式。",
+    "abs_url": "https://arxiv.org/abs/2604.11244",
+    "pdf_url": "https://arxiv.org/pdf/2604.11244",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 15.9,
+    "recent_citations": 11,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 2.93,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.19894",
+    "arxiv_id": "2504.19894",
+    "doi": "10.1109/WACV61042.2026.00258",
+    "title": "CineVerse: Consistent Keyframe Synthesis for Cinematic Scene Composition",
+    "authors": [
+      "Quynh Phung",
+      "Long Mai",
+      "Fabian David Caba Heilbron",
+      "Feng Liu",
+      "Jia-Bin Huang",
+      "Cusuh Ham"
+    ],
+    "affiliations": [
+      "University of Maryland, College Park",
+      "Adobe Systems (United States)"
+    ],
+    "published": "2025-04-28",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present CineVerse, a novel framework for the task of cinematic scene composition. Similar to traditional multi-shot generation, our task emphasizes the need for consistency and continuity across frames. However, our task also focuses on addressing challenges inherent to filmmaking, such as multiple characters, complex interactions, and visual cinematic effects. In order to learn to generate such content, we first create the CineVerse dataset. We use this dataset to train our proposed two-stage approach. First, we prompt a large language model (LLM) with task-specific instructions to take in a high-level scene description and generate a detailed plan for the overall setting and characters, as well as the individual shots. Then, we fine-tune a text-to-image generation model to synthesize high-quality visual keyframes. Experimental results demonstrate that CineVerse yields promising improvements in generating visually coherent and contextually rich movie scenes, paving the way for further exploration in cinematic video synthesis.",
+    "abstract_zh": "我们提出 CineVerse，一种面向电影场景构图任务的新框架。与传统多镜头生成类似，我们的任务强调帧间一致性与连续性。然而，我们的任务还聚焦于解决电影制作中固有的挑战，如多角色、复杂交互以及视觉电影特效。为了学习生成此类内容，我们首先构建了 CineVerse 数据集，并利用该数据集训练所提出的两阶段方法。第一阶段，我们使用任务特定指令提示大语言模型（LLM），使其接收高层场景描述并生成关于整体场景设定、角色以及各个镜头的详细规划。第二阶段，我们微调文生图生成模型以合成高质量视觉关键帧。实验结果表明，CineVerse 在生成视觉连贯且语境丰富的电影场景方面取得了有前景的改进，为电影视频合成的进一步探索奠定了基础。",
+    "tldr_zh": "提出 CineVerse 两阶段框架，结合 LLM 场景规划与微调文生图模型，实现多角色、复杂交互下视觉一致的电影关键帧合成。",
+    "why_zh": "适合关注多镜头视频生成与电影级视觉合成的研究者；其 LLM 规划加文生图微调的两阶段范式及 CineVerse 数据集可为多角色一致性生成提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2504.19894",
+    "pdf_url": "https://arxiv.org/pdf/2504.19894",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=o6yLMeuejF",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 5.5,
+    "recent_citations": 9,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 6
+    },
+    "momentum": null,
+    "importance_score": 2.86,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 2.1
+    },
+    "tags": [
+      "Audio-Visual & Cinematic Generation"
+    ],
+    "note_href": null
+  }
+]

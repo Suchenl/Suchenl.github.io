@@ -1,0 +1,1308 @@
+[
+  {
+    "id": "2503.07598",
+    "arxiv_id": "2503.07598",
+    "doi": "10.1109/ICCV51701.2025.01597",
+    "title": "VACE: All-in-One Video Creation and Editing",
+    "authors": [
+      "Zeyinzi Jiang",
+      "Zhen Han",
+      "Chaojie Mao",
+      "Jingfeng Zhang",
+      "Yulin Pan",
+      "Yu Liu"
+    ],
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "published": "2025-03-10",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion Transformer has demonstrated powerful capability and scalability in generating high-quality images and videos. Further pursuing the unification of generation and editing tasks has yielded significant progress in the domain of image content creation. However, due to the intrinsic demands for consistency across both temporal and spatial dynamics, achieving a unified approach for video synthesis remains challenging. We introduce VACE, which enables users to perform Video tasks within an All-in-one framework for Creation and Editing. These tasks include reference-to-video generation, video-to-video editing, and masked video-to-video editing. Specifically, we effectively integrate the requirements of various tasks by organizing video task inputs, such as editing, reference, and masking, into a unified interface referred to as the Video Condition Unit (VCU). Furthermore, by utilizing a Context Adapter structure, we inject different task concepts into the model using formalized representations of temporal and spatial dimensions, allowing it to handle arbitrary video synthesis tasks flexibly. Extensive experiments demonstrate that the unified model of VACE achieves performance on par with task-specific models across various subtasks. Simultaneously, it enables diverse applications through versatile task combinations. Project page: https://ali-vilab.github.io/VACE-Page/.",
+    "abstract_zh": "Diffusion Transformer在生成高质量图像和视频方面展现了强大的能力与可扩展性。在图像内容创作领域，进一步追求生成与编辑任务的统一已取得显著进展。然而，由于视频合成在时间和空间动态上对一致性的内在要求，实现统一的视频合成方法仍具挑战性。我们提出VACE，使用户能够在统一的视频创作与编辑框架内执行多种视频任务，包括参考图到视频生成、视频到视频编辑以及掩码视频到视频编辑。具体而言，我们将编辑、参考和掩码等视频任务输入组织为统一接口——视频条件单元（Video Condition Unit, VCU），从而有效整合各类任务需求。此外，通过Context Adapter结构，我们利用时间和空间维度的形式化表示将不同任务概念注入模型，使其能够灵活处理任意视频合成任务。大量实验表明，VACE的统一模型在各子任务上的性能与任务专用模型相当，同时通过灵活的任务组合支持多样化的应用。",
+    "tldr_zh": "提出VACE统一框架，通过VCU与Context Adapter将参考生成、视频编辑、掩码编辑整合为单一模型，性能与专用模型持平。",
+    "why_zh": "适合关注视频生成与编辑统一建模的研究者；其VCU接口设计与Context Adapter的时空维度注入机制，可为多任务视频扩散模型的架构设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2503.07598",
+    "pdf_url": "https://arxiv.org/pdf/2503.07598",
+    "github_repo": "ali-vilab/VACE",
+    "github_stars": 4105,
+    "hf_repo": "Wan-AI/Wan2.1-VACE-14B",
+    "hf_likes": 58,
+    "hf_downloads": 129003,
+    "openreview_url": "https://openreview.net/forum?id=YvldEQNmTn",
+    "openreview_average": null,
+    "citation_count": 803,
+    "citations_per_year": 449.8,
+    "recent_citations": 802,
+    "influential_citations": 210,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 88,
+      "2026": 714
+    },
+    "momentum": 5.0,
+    "importance_score": 6.76,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.58,
+      "github_star": 7.2,
+      "huggingface_downloads": 6.87,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 6.1
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": "/research/papers/2025/vace/"
+  },
+  {
+    "id": "2502.11079",
+    "arxiv_id": "2502.11079",
+    "doi": "10.1109/ICCV51701.2025.01387",
+    "title": "Phantom: Subject-consistent video generation via cross-modal alignment",
+    "authors": [
+      "Lijie Liu",
+      "Tianxiang Ma",
+      "Bingchuan Li",
+      "Zhuowei Chen",
+      "Jiawei Liu",
+      "Gen Li",
+      "Siyu Zhou",
+      "Qian He",
+      "Xinglong Wu"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2025-02-16",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "The continuous development of foundational models for video generation is evolving into various applications, with subject-consistent video generation still in the exploratory stage. We refer to this as Subject-to-Video, which extracts subject elements from reference images and generates subject-consistent videos following textual instructions. We believe that the essence of subject-to-video lies in balancing the dual-modal prompts of text and image, thereby deeply and simultaneously aligning both text and visual content. To this end, we propose Phantom, a unified video generation framework for both single- and multi-subject references. Building on existing text-to-video and image-to-video architectures, we redesign the joint text-image injection model and drive it to learn cross-modal alignment via text-image-video triplet data. The proposed method achieves high-fidelity subject-consistent video generation while addressing issues of image content leakage and multi-subject confusion. Evaluation results indicate that our method outperforms other state-of-the-art closed-source commercial solutions. In particular, we emphasize subject consistency in human generation, covering existing ID-preserving video generation while offering enhanced advantages.",
+    "abstract_zh": "视频生成基础模型的持续发展正催生各类应用，其中主体一致性视频生成仍处于探索阶段。我们将此任务称为Subject-to-Video，即从参考图像中提取主体元素，并依据文本指令生成主体一致的视频。我们认为，Subject-to-Video的本质在于平衡文本与图像的双模态提示，从而深度且同步地对齐文本与视觉内容。为此，我们提出Phantom，一个面向单主体与多主体参考的统一视频生成框架。在现有文本到视频和图像到视频架构的基础上，我们重新设计了联合文本-图像注入模型，并通过文本-图像-视频三元组数据驱动其学习跨模态对齐。所提方法在实现高保真主体一致性视频生成的同时，解决了图像内容泄漏和多主体混淆问题。评估结果表明，我们的方法优于其他最先进的闭源商业方案。特别地，我们强调人物生成中的主体一致性，涵盖现有的身份保持视频生成任务，并提供更强的优势。",
+    "tldr_zh": "提出Phantom统一视频生成框架，通过文本-图像-视频三元组数据驱动跨模态对齐，实现单/多主体一致性视频生成，性能优于闭源商业方案。",
+    "why_zh": "适合关注视频生成中主体一致性、跨模态对齐及多主体场景的研究者；其联合文本-图像注入设计与三元组训练策略对解决内容泄漏和主体混淆问题具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2502.11079",
+    "pdf_url": "https://arxiv.org/pdf/2502.11079",
+    "github_repo": "Phantom-video/Phantom",
+    "github_stars": 1539,
+    "hf_repo": "vantagewithai/BindWeave-GGUF",
+    "hf_likes": 55,
+    "hf_downloads": 4617,
+    "openreview_url": "https://openreview.net/forum?id=zRPIHNVbgH",
+    "openreview_average": null,
+    "citation_count": 202,
+    "citations_per_year": 109.5,
+    "recent_citations": 202,
+    "influential_citations": 37,
+    "counts_by_year": {
+      "2025": 31,
+      "2026": 171
+    },
+    "momentum": null,
+    "importance_score": 5.97,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.43,
+      "github_star": 6.35,
+      "huggingface_downloads": 4.93,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 4.84
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.05338",
+    "arxiv_id": "2406.05338",
+    "doi": "10.48550/arXiv.2406.05338",
+    "title": "MotionClone: Training-Free Motion Cloning for Controllable Video Generation",
+    "authors": [
+      "Pengyang Ling",
+      "Jiazi Bu",
+      "Pan Zhang",
+      "Xiaoyi Dong",
+      "Yuhang Zang",
+      "Tong Wu",
+      "Huaian Chen",
+      "Jiaqi Wang",
+      "Yi Jin"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2024-06-08",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Motion-based controllable video generation offers the potential for creating captivating visual content. Existing methods typically necessitate model training to encode particular motion cues or incorporate fine-tuning to inject certain motion patterns, resulting in limited flexibility and generalization. In this work, we propose MotionClone, a training-free framework that enables motion cloning from reference videos to versatile motion-controlled video generation, including text-to-video and image-to-video. Based on the observation that the dominant components in temporal-attention maps drive motion synthesis, while the rest mainly capture noisy or very subtle motions, MotionClone utilizes sparse temporal attention weights as motion representations for motion guidance, facilitating diverse motion transfer across varying scenarios. Meanwhile, MotionClone allows for the direct extraction of motion representation through a single denoising step, bypassing the cumbersome inversion processes and thus promoting both efficiency and flexibility. Extensive experiments demonstrate that MotionClone exhibits proficiency in both global camera motion and local object motion, with notable superiority in terms of motion fidelity, textual alignment, and temporal consistency.",
+    "abstract_zh": "基于运动的可控视频生成为创造引人入胜的视觉内容提供了可能。现有方法通常需要模型训练来编码特定的运动线索，或引入微调以注入特定的运动模式，导致灵活性和泛化能力有限。本文提出MotionClone，一种免训练框架，能够从参考视频中克隆运动，实现多样化的运动可控视频生成，包括文本到视频和图像到视频。基于时间注意力图中主导分量驱动运动合成、而其余部分主要捕获噪声或极细微运动这一观察，MotionClone利用稀疏时间注意力权重作为运动表示进行运动引导，促进跨不同场景的多样化运动迁移。同时，MotionClone允许通过单次去噪步骤直接提取运动表示，绕过了繁琐的反演过程，从而提升了效率和灵活性。大量实验表明，MotionClone在全局相机运动和局部物体运动方面均表现出色，在运动保真度、文本对齐和时间一致性方面具有显著优势。",
+    "tldr_zh": "MotionClone提出免训练框架，利用稀疏时间注意力权重作为运动表示，通过单次去噪步骤从参考视频克隆运动，实现文本/图像到视频的可控生成。",
+    "why_zh": "适合关注视频生成中运动控制与免训练方法的研究者；其以稀疏时间注意力权重表征运动、单次去噪直接提取的机制，可为运动迁移与可控生成任务提供轻量级设计参考。",
+    "abs_url": "https://arxiv.org/abs/2406.05338",
+    "pdf_url": "https://arxiv.org/pdf/2406.05338",
+    "github_repo": "bujiazi/motionclone",
+    "github_stars": 772,
+    "hf_repo": null,
+    "hf_likes": 40,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=aY3L65HgHJ",
+    "openreview_average": null,
+    "citation_count": 153,
+    "citations_per_year": 60.3,
+    "recent_citations": 146,
+    "influential_citations": 27,
+    "counts_by_year": {
+      "2024": 7,
+      "2025": 59,
+      "2026": 87
+    },
+    "momentum": 5.0,
+    "importance_score": 5.5,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.2,
+      "github_star": 5.75,
+      "huggingface_downloads": 2.17,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 4.55
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.03140",
+    "arxiv_id": "2506.03140",
+    "doi": "10.1145/3757377.3763841",
+    "title": "CamCloneMaster: Enabling Reference-based Camera Control for Video Generation",
+    "authors": [
+      "Yawen Luo",
+      "Jianhong Bai",
+      "Xiaoyu Shi",
+      "Menghan Xia",
+      "Xintao Wang",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Kun Gai",
+      "Tianfan Xue"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Chinese University of Hong Kong, Shenzhen",
+      "Kuaishou (China)",
+      "Zhejiang University"
+    ],
+    "published": "2025-06-03",
+    "venue": "SIGGRAPH Asia 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Camera control is crucial for generating expressive and cinematic videos. Existing methods rely on explicit sequences of camera parameters as control conditions, which can be cumbersome for users to construct, particularly for intricate camera movements. To provide a more intuitive camera control method, we propose CamCloneMaster, a framework that enables users to replicate camera movements from reference videos without requiring camera parameters or test-time fine-tuning. CamCloneMaster seamlessly supports reference-based camera control for both Image-to-Video and Video-to-Video tasks within a unified framework. Furthermore, we present the Camera Clone Dataset, a large-scale synthetic dataset designed for camera clone learning, encompassing diverse scenes, subjects, and camera movements. Extensive experiments and user studies demonstrate that CamCloneMaster outperforms existing methods in terms of both camera controllability and visual quality.",
+    "abstract_zh": "相机控制对于生成富有表现力和电影感的视频至关重要。现有方法依赖显式的相机参数序列作为控制条件，这对用户而言构建起来较为繁琐，尤其是对于复杂的相机运动。为了提供更直观的相机控制方式，我们提出了CamCloneMaster，一个使用户能够从参考视频中复制相机运动而无需相机参数或测试时微调的框架。CamCloneMaster在统一框架内无缝支持Image-to-Video和Video-to-Video任务的基于参考的相机控制。此外，我们提出了Camera Clone Dataset，一个面向相机克隆学习的大规模合成数据集，涵盖多样化的场景、主体和相机运动。大量实验和用户研究表明，CamCloneMaster在相机可控性和视觉质量方面均优于现有方法。",
+    "tldr_zh": "提出CamCloneMaster框架，利用参考视频直接复制相机运动实现视频生成控制，无需相机参数或测试时微调，并构建大规模合成数据集Camera Clone Dataset。",
+    "why_zh": "适合关注视频生成中相机运动控制的研究者。其免参数、免微调的参考视频控制范式及统一I2V/V2V框架设计，可为交互式视频生成系统提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2506.03140",
+    "pdf_url": "https://arxiv.org/pdf/2506.03140",
+    "github_repo": "KlingAIResearch/CamCloneMaster",
+    "github_stars": 164,
+    "hf_repo": "KlingTeam/CameraClone-Dataset",
+    "hf_likes": 4,
+    "hf_downloads": 797,
+    "openreview_url": "https://openreview.net/forum?id=aCdrFqnN4w",
+    "openreview_average": null,
+    "citation_count": 65,
+    "citations_per_year": 41.9,
+    "recent_citations": 65,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 63
+    },
+    "momentum": null,
+    "importance_score": 5.18,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.49,
+      "github_star": 4.42,
+      "huggingface_downloads": 3.9,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 3.82
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.20888",
+    "arxiv_id": "2510.20888",
+    "doi": "10.48550/arXiv.2510.20888",
+    "title": "Video-As-Prompt: Unified Semantic Control for Video Generation",
+    "authors": [
+      "Yuxuan Bian",
+      "Xin Chen",
+      "Zenan Li",
+      "Tiancheng Zhi",
+      "Shen Sang",
+      "Linjie Luo",
+      "Qiang Xu"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "ByteDance (China)"
+    ],
+    "published": "2025-10-23",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Unified, generalizable semantic control in video generation remains a critical open challenge. Existing methods either introduce artifacts by enforcing inappropriate pixel-wise priors from structure-based controls, or rely on non-generalizable, condition-specific finetuning or task-specific architectures. We introduce Video-As-Prompt (VAP), a new paradigm that reframes this problem as in-context generation. VAP leverages a reference video as a direct semantic prompt, guiding a frozen Video Diffusion Transformer (DiT) via a plug-and-play Mixture-of-Transformers (MoT) expert. This architecture prevents catastrophic forgetting and is guided by a temporally biased position embedding that eliminates spurious mapping priors for robust context retrieval. To power this approach and catalyze future research, we built VAP-Data, the largest dataset for semantic-controlled video generation with over 100K paired videos across 100 semantic conditions. As a single unified model, VAP sets a new state-of-the-art for open-source methods, achieving a 38.7% user preference rate that rivals leading condition-specific commercial models. VAP's strong zero-shot generalization and support for various downstream applications mark a significant advance toward general-purpose, controllable video generation.",
+    "abstract_zh": "统一且可泛化的语义控制在视频生成中仍是一个关键的开放挑战。现有方法要么因在基于结构的控制中施加不恰当的逐像素先验而引入伪影，要么依赖不可泛化的条件特定微调或任务特定架构。我们提出 Video-As-Prompt（VAP），一种将这一问题重新定义为上下文内生成的新范式。VAP 利用参考视频作为直接的语义提示，通过即插即用的 Mixture-of-Transformers（MoT）专家模块引导冻结的 Video Diffusion Transformer（DiT）。该架构可防止灾难性遗忘，并由时间偏置位置编码引导，以消除虚假映射先验，实现鲁棒的上下文检索。为支撑该方法并推动未来研究，我们构建了 VAP-Data，这是目前最大的语义控制视频生成数据集，涵盖 100 种语义条件下超过 10 万对配对视频。作为单一统一模型，VAP 在开源方法中创下新的最优性能，达到 38.7% 的用户偏好率，可与领先的条件特定商业模型相媲美。VAP 强大的零样本泛化能力及对多种下游应用的支持，标志着向通用可控视频生成迈出了重要一步。",
+    "tldr_zh": "VAP将参考视频作为语义提示，通过即插即用MoT专家引导冻结DiT，以单一统一模型实现开源最优的语义控制视频生成。",
+    "why_zh": "适合关注可控视频生成与扩散模型架构设计的研究者；其上下文内生成范式、MoT即插即用设计及时间偏置位置编码思路，对设计通用条件控制方案具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2510.20888",
+    "pdf_url": "https://arxiv.org/pdf/2510.20888",
+    "github_repo": "bytedance/Video-As-Prompt",
+    "github_stars": 466,
+    "hf_repo": "BianYx/VAP-Data",
+    "hf_likes": 49,
+    "hf_downloads": 3107,
+    "openreview_url": "https://openreview.net/forum?id=8FihPljvWf",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 27.5,
+    "recent_citations": 32,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2026": 32
+    },
+    "momentum": null,
+    "importance_score": 5.15,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 5.32,
+      "huggingface_downloads": 4.69,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2401.15977",
+    "arxiv_id": "2401.15977",
+    "doi": "10.1145/3641519.3657497",
+    "title": "Motion-I2V: Consistent and Controllable Image-to-Video Generation with Explicit Motion Modeling",
+    "authors": [
+      "Xiaoyu Shi",
+      "Zhaoyang Huang",
+      "Fu-Yun Wang",
+      "Weikang Bian",
+      "Dasong Li",
+      "Yi Zhang",
+      "Manyuan Zhang",
+      "Ka Chun Cheung",
+      "Simon See",
+      "Hongwei Qin",
+      "Jifeng Dai",
+      "Hongsheng Li"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Sensetime (China)",
+      "Tsinghua University"
+    ],
+    "published": "2024-01-29",
+    "venue": "SIGGRAPH 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Motion-I2V, a novel framework for consistent and controllable image-to-video generation (I2V). In contrast to previous methods that directly learn the complicated image-to-video mapping, Motion-I2V factorizes I2V into two stages with explicit motion modeling. For the first stage, we propose a diffusion-based motion field predictor, which focuses on deducing the trajectories of the reference image's pixels. For the second stage, we propose motion-augmented temporal attention to enhance the limited 1-D temporal attention in video latent diffusion models. This module can effectively propagate reference image's feature to synthesized frames with the guidance of predicted trajectories from the first stage. Compared with existing methods, Motion-I2V can generate more consistent videos even at the presence of large motion and viewpoint variation. By training a sparse trajectory ControlNet for the first stage, Motion-I2V can support users to precisely control motion trajectories and motion regions with sparse trajectory and region annotations. This offers more controllability of the I2V process than solely relying on textual instructions. Additionally, Motion-I2V's second stage naturally supports zero-shot video-to-video translation. Both qualitative and quantitative comparisons demonstrate the advantages of Motion-I2V over prior approaches in consistent and controllable image-to-video generation. Please see our project page at https://xiaoyushi97.github.io/Motion-I2V/.",
+    "abstract_zh": "我们提出Motion-I2V，一种用于一致且可控的图像到视频生成（I2V）的新框架。与以往直接学习复杂的图像到视频映射的方法不同，Motion-I2V通过显式运动建模将I2V分解为两个阶段。第一阶段，我们提出基于扩散的运动场预测器，专注于推导参考图像像素的运动轨迹。第二阶段，我们提出运动增强时序注意力机制，以增强视频潜在扩散模型中有限的1-D时序注意力。该模块能够在第一阶段预测轨迹的引导下，将参考图像的特征有效传播至合成帧。与现有方法相比，Motion-I2V即使在大幅运动和视角变化的情况下也能生成更一致的视频。通过为第一阶段训练稀疏轨迹ControlNet，Motion-I2V支持用户利用稀疏轨迹和区域标注精确控制运动轨迹和运动区域，从而提供比仅依赖文本指令更强的I2V过程可控性。此外，Motion-I2V的第二阶段天然支持零样本视频到视频翻译。定性和定量比较均表明Motion-I2V在一致且可控的图像到视频生成方面优于先前方法。",
+    "tldr_zh": "Motion-I2V将图像到视频生成分解为运动场预测与运动增强时序注意力两阶段，实现大幅运动下的一致生成及稀疏轨迹可控编辑。",
+    "why_zh": "适合关注视频生成一致性与运动可控性的研究者；其两阶段分解思路及运动增强时序注意力模块可为视频扩散模型中的时序建模与轨迹控制提供可借鉴的设计范式。",
+    "abs_url": "https://arxiv.org/abs/2401.15977",
+    "pdf_url": "https://arxiv.org/pdf/2401.15977",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 39,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=O579klEwgZ",
+    "openreview_average": null,
+    "citation_count": 305,
+    "citations_per_year": 105.3,
+    "recent_citations": 276,
+    "influential_citations": 15,
+    "counts_by_year": {
+      "2024": 29,
+      "2025": 120,
+      "2026": 156
+    },
+    "momentum": 4.14,
+    "importance_score": 4.86,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.77,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.15,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.13
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.08277",
+    "arxiv_id": "2602.08277",
+    "doi": "10.48550/arXiv.2602.08277",
+    "title": "PISCO: Precise Video Instance Insertion with Sparse Control",
+    "authors": [
+      "Xiangbo Gao",
+      "Renjie Li",
+      "Xinghao Chen",
+      "Yuheng Wu",
+      "Suofei Feng",
+      "Qing Yin",
+      "Zhengzhong Tu"
+    ],
+    "affiliations": [
+      "Texas A&M University",
+      "Korea Advanced Institute of Science and Technology",
+      "Stanford University"
+    ],
+    "published": "2026-02-09",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "The landscape of AI video generation is undergoing a pivotal shift: moving beyond general generation - which relies on exhaustive prompt-engineering and \"cherry-picking\" - towards fine-grained, controllable generation and high-fidelity post-processing. In professional AI-assisted filmmaking, it is crucial to perform precise, targeted modifications. A cornerstone of this transition is video instance insertion, which requires inserting a specific instance into existing footage while maintaining scene integrity. Unlike traditional video editing, this task demands several requirements: precise spatial-temporal placement, physically consistent scene interaction, and the faithful preservation of original dynamics - all achieved under minimal user effort. In this paper, we propose PISCO, a video diffusion model for precise video instance insertion with arbitrary sparse keyframe control. PISCO allows users to specify a single keyframe, start-and-end keyframes, or sparse keyframes at arbitrary timestamps, and automatically propagates object appearance, motion, and interaction. To address the severe distribution shift induced by sparse conditioning in pretrained video diffusion models, we introduce Variable-Information Guidance for robust conditioning and Distribution-Preserving Temporal Masking to stabilize temporal generation, together with geometry-aware conditioning for realistic scene adaptation. We further construct PISCO-Bench, a benchmark with verified instance annotations and paired clean background videos, and evaluate performance using both reference-based and reference-free perceptual metrics. Experiments demonstrate that PISCO consistently outperforms strong inpainting and video editing baselines under sparse control, and exhibits clear, monotonic performance improvements as additional control signals are provided. Project page: xiangbogaobarry.github.io/PISCO.",
+    "abstract_zh": "AI视频生成领域正经历关键转变：从依赖详尽提示工程和“挑拣”结果的通用生成，转向细粒度可控生成与高保真后处理。在专业AI辅助电影制作中，进行精确、有针对性的修改至关重要。这一转变的基石是视频实例插入，即需要将特定实例插入现有素材，同时保持场景完整性。与传统视频编辑不同，该任务有若干要求：精确的时空放置、物理一致的场景交互，以及忠实保留原始动态——且均在最小用户投入下实现。本文提出PISCO，一种用于精确视频实例插入并支持任意稀疏关键帧控制的视频扩散模型。PISCO允许用户指定单个关键帧、起止关键帧或任意时间戳的稀疏关键帧，并自动传播对象外观、运动和交互。为应对预训练视频扩散模型中稀疏条件导致的严重分布偏移，我们引入Variable-Information Guidance以实现稳健条件控制，引入Distribution-Preserving Temporal Masking以稳定时间生成，并结合几何感知条件实现真实场景适配。我们进一步构建PISCO-Bench，一个具有经核验实例标注和配对干净背景视频的基准，并使用基于参考和无参考的感知指标评估性能。实验表明，PISCO在稀疏控制下持续优于强修复和视频编辑基线，并随着提供额外控制信号呈现清晰、单调的性能提升。项目页面：xiangbogaobarry.github.io/PISCO。",
+    "tldr_zh": "提出PISCO视频扩散模型，以任意稀疏关键帧实现精确视频实例插入，并构建基准验证其优于基线。",
+    "why_zh": "适合关注可控视频生成、实例插入与视频编辑的研究者阅读；其稀疏关键帧控制、分布偏移缓解设计和PISCO-Bench评测设置具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2602.08277",
+    "pdf_url": "https://arxiv.org/pdf/2602.08277",
+    "github_repo": "taco-group/PISCO",
+    "github_stars": 63,
+    "hf_repo": "xiangbog/PISCO-Dataset",
+    "hf_likes": 13,
+    "hf_downloads": 480,
+    "openreview_url": "https://openreview.net/forum?id=6JxPJz9oJ3",
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 20.8,
+    "recent_citations": 18,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 4.59,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 3.6,
+      "huggingface_downloads": 3.61,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 2.68
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.15700",
+    "arxiv_id": "2511.15700",
+    "doi": "10.1109/CVPR54509.2026.00866",
+    "title": "First Frame Is the Place to Go for Video Content Customization",
+    "authors": [
+      "Jingxi Chen",
+      "Zongxia Li",
+      "Zhichao Liu",
+      "Guangyao Shi",
+      "Xiyang Wu",
+      "Fuxiao Liu",
+      "Cornelia Fermuller",
+      "Brandon Y. Feng",
+      "Yiannis Aloimonos"
+    ],
+    "affiliations": [
+      "University of Maryland, College Park",
+      "Nvidia (United States)",
+      "Massachusetts Institute of Technology"
+    ],
+    "published": "2025-11-19",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "What role does the first frame play in video generation models? Traditionally, it's viewed as the spatial-temporal starting point of a video, merely a seed for subsequent animation. In this work, we reveal a fundamentally different perspective: video models implicitly treat the first frame as a conceptual memory buffer that stores visual entities for later reuse during generation. Leveraging this insight, we show that it's possible to achieve robust and generalized video content customization in diverse scenarios, using only 20-50 training examples without architectural changes or large-scale finetuning. This unveils a powerful, overlooked capability of video generation models for reference-based video customization.",
+    "abstract_zh": "首帧在视频生成模型中扮演什么角色？传统上，它被视为视频的时空起点，仅是后续动画的种子。在这项工作中，我们揭示了一种根本不同的视角：视频模型隐式地将首帧视为概念记忆缓冲区，用于存储视觉实体，以便在生成过程中后续复用。利用这一洞见，我们表明，仅使用20-50个训练样本，无需架构改动或大规模微调，即可在多样场景中实现稳健且泛化的视频内容定制。这揭示了视频生成模型在基于参考的视频定制方面一种强大但被忽视的能力。",
+    "tldr_zh": "揭示视频模型将首帧作为概念记忆缓冲区，仅用20–50个样本即可实现稳健泛化的参考式视频内容定制。",
+    "why_zh": "适合关注视频生成与内容定制的研究者阅读。文章从首帧作用的新视角出发，给出低样本、免改架构的定制思路，可借鉴其问题洞察与实验设定。",
+    "abs_url": "https://arxiv.org/abs/2511.15700",
+    "pdf_url": "https://arxiv.org/pdf/2511.15700",
+    "github_repo": "zli12321/FFGO-Video-Customization",
+    "github_stars": 200,
+    "hf_repo": null,
+    "hf_likes": 44,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=sHb11Aja5F",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 11.9,
+    "recent_citations": 13,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 4.51,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 4.59,
+      "huggingface_downloads": 2.22,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.76,
+      "velocity": 2.41
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.17627",
+    "arxiv_id": "2509.17627",
+    "doi": "10.1109/CVPRF71909.2026.00393",
+    "title": "OmniInsert: Mask-Free Video Insertion of Any Reference via Diffusion Transformer Models",
+    "authors": [
+      "Jinshu Chen",
+      "Xinghui Li",
+      "Xu Bai",
+      "Tianxiang Ma",
+      "Pengze Zhang",
+      "Zhuowei Chen",
+      "Gen Li",
+      "Lijie Liu",
+      "Songtao Zhao",
+      "Bingchuan Li",
+      "Qian He"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2025-09-22",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advances in video insertion based on diffusion models are impressive. However, existing methods rely on complex control signals but struggle with subject consistency, limiting their practical applicability. In this paper, we focus on the task of Mask-free Video Insertion and aim to resolve three key challenges: data scarcity, subject-scene equilibrium, and insertion harmonization. To address the data scarcity, we propose a new data pipeline InsertPipe, constructing diverse cross-pair data automatically. Building upon our data pipeline, we develop OmniInsert, a novel unified framework for mask-free video insertion from both single and multiple subject references. Specifically, to maintain subject-scene equilibrium, we introduce a simple yet effective Condition-Specific Feature Injection mechanism to distinctly inject multi-source conditions and propose a novel Progressive Training strategy that enables the model to balance feature injection from subjects and source video. Meanwhile, we design the Subject-Focused Loss to improve the detailed appearance of the subjects. To further enhance insertion harmonization, we propose an Insertive Preference Optimization methodology to optimize the model by simulating human preferences, and incorporate a Context-Aware Rephraser module during reference to seamlessly integrate the subject into the original scenes. To address the lack of a benchmark for the field, we introduce InsertBench, a comprehensive benchmark comprising diverse scenes with meticulously selected subjects. Evaluation on InsertBench indicates OmniInsert outperforms state-of-the-art closed-source commercial solutions. The code will be released.",
+    "abstract_zh": "基于扩散模型的视频插入技术近期取得了令人瞩目的进展。然而，现有方法依赖复杂的控制信号，且在主体一致性方面表现不佳，限制了其实际应用。本文聚焦于免掩码视频插入任务，旨在解决三个关键挑战：数据稀缺、主体-场景平衡以及插入和谐性。针对数据稀缺问题，我们提出了一种新的数据管线InsertPipe，可自动构建多样化的跨对数据。基于该数据管线，我们开发了OmniInsert，一种面向单主体和多主体参考的免掩码视频插入统一框架。具体而言，为维持主体-场景平衡，我们引入了一种简单而有效的Condition-Specific Feature Injection机制，以区分注入多源条件，并提出了一种新颖的Progressive Training策略，使模型能够平衡来自主体和源视频的特征注入。同时，我们设计了Subject-Focused Loss以提升主体的细节外观。为进一步增强插入和谐性，我们提出了一种Insertive Preference Optimization方法，通过模拟人类偏好来优化模型，并在推理阶段引入Context-Aware Rephraser模块，以将主体无缝融入原始场景。针对该领域缺乏基准的问题，我们提出了InsertBench，一个包含多样化场景和精心挑选主体的综合基准。在InsertBench上的评估表明，OmniInsert优于最先进的闭源商业方案。代码将开源。",
+    "tldr_zh": "提出OmniInsert免掩码视频插入框架，通过条件特定特征注入、渐进式训练与插入偏好优化，实现单/多主体参考的高质量视频插入，性能超越闭源商业方案。",
+    "why_zh": "适合关注视频编辑与扩散模型的研究者。其免掩码范式、InsertPipe数据管线及偏好优化策略对视频生成中的主体一致性与场景融合问题具有借鉴意义，InsertBench亦可作为评测基准。",
+    "abs_url": "https://arxiv.org/abs/2509.17627",
+    "pdf_url": "https://arxiv.org/pdf/2509.17627",
+    "github_repo": "Phantom-video/OmniInsert",
+    "github_stars": 163,
+    "hf_repo": null,
+    "hf_likes": 66,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=nT5pbnUltu",
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 11.2,
+    "recent_citations": 14,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 4.5,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 4.41,
+      "huggingface_downloads": 2.45,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 2.47
+    },
+    "tags": [
+      "Findings",
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.05263",
+    "arxiv_id": "2412.05263",
+    "doi": "10.1109/CVPR52734.2025.02234",
+    "title": "Mind the Time: Temporally-Controlled Multi-Event Video Generation",
+    "authors": [
+      "Ziyi Wu",
+      "Aliaksandr Siarohin",
+      "Willi Menapace",
+      "Ivan Skorokhodov",
+      "Yuwei Fang",
+      "Varnith Chordia",
+      "Igor Gilitschenski",
+      "Sergey Tulyakov"
+    ],
+    "affiliations": [
+      "University of Toronto",
+      "Vector Institute",
+      "Snap (United States)"
+    ],
+    "published": "2024-12-06",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Real-world videos consist of sequences of events. Generating such sequences with precise temporal control is infeasible with existing video generators that rely on a single paragraph of text as input. When tasked with generating multiple events described using a single prompt, such methods often ignore some of the events or fail to arrange them in the correct order. To address this limitation, we present MinT, a multi-event video generator with temporal control. Our key insight is to bind each event to a specific period in the generated video, which allows the model to focus on one event at a time. To enable time-aware interactions between event captions and video tokens, we design a time-based positional encoding method, dubbed ReRoPE. This encoding helps to guide the cross-attention operation. By fine-tuning a pre-trained video diffusion transformer on temporally grounded data, our approach produces coherent videos with smoothly connected events. For the first time in the literature, our model offers control over the timing of events in generated videos. Extensive experiments demonstrate that MinT outperforms existing commercial and open-source models by a large margin.",
+    "abstract_zh": "真实世界的视频由事件序列构成。现有视频生成器依赖单段文本作为输入，无法对多事件序列实现精确的时间控制。当被要求根据单一提示生成多个事件时，这些方法往往会忽略部分事件或无法将其按正确顺序排列。为解决这一局限，我们提出了MinT——一种具有时间控制能力的多事件视频生成器。我们的核心洞察是将每个事件绑定到生成视频中的特定时间段，从而使模型能够逐一聚焦于单个事件。为实现事件描述与视频token之间的时间感知交互，我们设计了一种基于时间的位置编码方法，称为ReRoPE。该编码有助于引导交叉注意力操作。通过在时间锚定数据上微调预训练的视频扩散Transformer，我们的方法能够生成事件间平滑衔接的连贯视频。本文首次在文献中实现了对生成视频中事件时序的控制。大量实验表明，MinT大幅超越了现有的商业及开源模型。",
+    "tldr_zh": "提出MinT，通过ReRoPE时间位置编码将事件绑定至视频特定时段，实现多事件视频的精确时序控制生成。",
+    "why_zh": "适合关注视频生成时序可控性与多事件编排的研究者；ReRoPE时间位置编码设计及时间锚定微调策略可为扩散模型的条件控制提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2412.05263",
+    "pdf_url": "https://arxiv.org/pdf/2412.05263",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 10,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=9FMqwBb4vL",
+    "openreview_average": null,
+    "citation_count": 71,
+    "citations_per_year": 34.8,
+    "recent_citations": 71,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 52
+    },
+    "momentum": null,
+    "importance_score": 4.3,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 3.9
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.15789",
+    "arxiv_id": "2404.15789",
+    "doi": "10.48550/arXiv.2404.15789",
+    "title": "MotionMaster: Training-free Camera Motion Transfer For Video Generation",
+    "authors": [
+      "Teng Hu",
+      "Jiangning Zhang",
+      "Ran Yi",
+      "Yating Wang",
+      "Hongrui Huang",
+      "Jieyu Weng",
+      "Yabiao Wang",
+      "Lizhuang Ma"
+    ],
+    "affiliations": [],
+    "published": "2024-04-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The emergence of diffusion models has greatly propelled the progress in image and video generation. Recently, some efforts have been made in controllable video generation, including text-to-video generation and video motion control, among which camera motion control is an important topic. However, existing camera motion control methods rely on training a temporal camera module, and necessitate substantial computation resources due to the large amount of parameters in video generation models. Moreover, existing methods pre-define camera motion types during training, which limits their flexibility in camera control. Therefore, to reduce training costs and achieve flexible camera control, we propose COMD, a novel training-free video motion transfer model, which disentangles camera motions and object motions in source videos and transfers the extracted camera motions to new videos. We first propose a one-shot camera motion disentanglement method to extract camera motion from a single source video, which separates the moving objects from the background and estimates the camera motion in the moving objects region based on the motion in the background by solving a Poisson equation. Furthermore, we propose a few-shot camera motion disentanglement method to extract the common camera motion from multiple videos with similar camera motions, which employs a window-based clustering technique to extract the common features in temporal attention maps of multiple videos. Finally, we propose a motion combination method to combine different types of camera motions together, enabling our model a more controllable and flexible camera control. Extensive experiments demonstrate that our training-free approach can effectively decouple camera-object motion and apply the decoupled camera motion to a wide range of controllable video generation tasks, achieving flexible and diverse camera motion control.",
+    "abstract_zh": "扩散模型的出现极大地推动了图像和视频生成的进展。近期，可控视频生成领域取得了一些进展，包括文本到视频生成和视频运动控制，其中相机运动控制是一个重要课题。然而，现有的相机运动控制方法依赖于训练时序相机模块，且由于视频生成模型中大量的参数，需要大量计算资源。此外，现有方法在训练阶段预定义相机运动类型，这限制了相机控制的灵活性。因此，为降低训练成本并实现灵活的相机控制，我们提出了COMD，一种新颖的免训练视频运动迁移模型，该模型将源视频中的相机运动和物体运动解耦，并将提取的相机运动迁移到新视频中。我们首先提出了一种单样本相机运动解耦方法，从单个源视频中提取相机运动，该方法将运动物体与背景分离，并通过求解泊松方程，基于背景区域的运动来估计运动物体区域的相机运动。进一步地，我们提出了一种少样本相机运动解耦方法，从具有相似相机运动的多个视频中提取公共相机运动，该方法采用基于窗口的聚类技术来提取多个视频时序注意力图中的公共特征。最后，我们提出了一种运动组合方法，将不同类型的相机运动组合在一起，使模型具备更具可控性和灵活性的相机控制能力。大量实验表明，我们的免训练方法能够有效解耦相机与物体运动，并将解耦后的相机运动应用于广泛的可控视频生成任务，实现灵活多样的相机运动控制。",
+    "tldr_zh": "提出COMD免训练视频运动迁移模型，通过单样本/少样本相机运动解耦及运动组合方法，实现无需训练的灵活相机运动控制与迁移。",
+    "why_zh": "适合关注可控视频生成与相机运动控制的研究者。其免训练范式避免了大规模参数训练，单样本/少样本解耦策略及泊松方程求解思路可为视频运动解耦任务提供可借鉴的技术路径。",
+    "abs_url": "https://arxiv.org/abs/2404.15789",
+    "pdf_url": "https://arxiv.org/pdf/2404.15789",
+    "github_repo": "sjtuplayer/MotionMaster",
+    "github_stars": 103,
+    "hf_repo": null,
+    "hf_likes": 12,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=vy1im1qxYk",
+    "openreview_average": null,
+    "citation_count": 70,
+    "citations_per_year": 26.3,
+    "recent_citations": 66,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2024": 4,
+      "2025": 26,
+      "2026": 40
+    },
+    "momentum": 5.0,
+    "importance_score": 4.29,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.55,
+      "github_star": 4.02,
+      "huggingface_downloads": 1.5,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 3.83
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.01425",
+    "arxiv_id": "2601.01425",
+    "doi": "10.48550/arXiv.2601.01425",
+    "title": "DreamID-V:Bridging the Image-to-Video Gap for High-Fidelity Face Swapping via Diffusion Transformer",
+    "authors": [
+      "Xu Guo",
+      "Fulong Ye",
+      "Xinghui Li",
+      "Pengqi Tu",
+      "Pengze Zhang",
+      "Qichao Sun",
+      "Songtao Zhao",
+      "Xiangwang Hou",
+      "Qian He"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "ByteDance (China)"
+    ],
+    "published": "2026-01-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video Face Swapping (VFS) requires seamlessly injecting a source identity into a target video while meticulously preserving the original pose, expression, lighting, background, and dynamic information. Existing methods struggle to maintain identity similarity and attribute preservation while preserving temporal consistency. To address the challenge, we propose a comprehensive framework to seamlessly transfer the superiority of Image Face Swapping (IFS) to the video domain. We first introduce a novel data pipeline SyncID-Pipe that pre-trains an Identity-Anchored Video Synthesizer and combines it with IFS models to construct bidirectional ID quadruplets for explicit supervision. Building upon paired data, we propose the first Diffusion Transformer-based framework DreamID-V, employing a core Modality-Aware Conditioning module to discriminatively inject multi-model conditions. Meanwhile, we propose a Synthetic-to-Real Curriculum mechanism and an Identity-Coherence Reinforcement Learning strategy to enhance visual realism and identity consistency under challenging scenarios. To address the issue of limited benchmarks, we introduce IDBench-V, a comprehensive benchmark encompassing diverse scenes. Extensive experiments demonstrate DreamID-V outperforms state-of-the-art methods and further exhibits exceptional versatility, which can be seamlessly adapted to various swap-related tasks.",
+    "abstract_zh": "视频人脸替换（VFS）要求将源身份无缝注入目标视频，同时精细保留原始姿态、表情、光照、背景及动态信息。现有方法在维持身份相似性与属性保持的同时难以兼顾时序一致性。为应对这一挑战，我们提出一个综合框架，将图像人脸替换（IFS）的优势无缝迁移至视频领域。首先，我们引入一种新颖的数据管线 SyncID-Pipe，通过预训练身份锚定视频合成器并将其与 IFS 模型结合，构建双向身份四元组以实现显式监督。基于配对数据，我们提出首个基于 Diffusion Transformer 的框架 DreamID-V，采用核心模块 Modality-Aware Conditioning 以判别性地注入多模态条件。同时，我们提出合成到真实的课程学习机制与身份一致性强化学习策略，以增强复杂场景下的视觉真实感和身份一致性。针对基准有限的问题，我们引入 IDBench-V，一个涵盖多样场景的综合基准。大量实验表明 DreamID-V 优于最先进方法，并展现出卓越的通用性，可无缝适配各类替换相关任务。",
+    "tldr_zh": "提出首个基于Diffusion Transformer的视频人脸替换框架DreamID-V，借助SyncID-Pipe数据管线与Modality-Aware Conditioning模块将图像替换优势迁移至视频域，在身份一致性与视觉质量上超越现有方法。",
+    "why_zh": "适合关注视频生成、人脸替换及Diffusion Transformer条件注入的研究者。其双向四元组数据构造、合成到真实课程学习及身份一致性强化学习策略，对多模态条件融合与长时序身份保持任务具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2601.01425",
+    "pdf_url": "https://arxiv.org/pdf/2601.01425",
+    "github_repo": "bytedance/DreamID-V",
+    "github_stars": 709,
+    "hf_repo": "XuGuo699/DreamID-V",
+    "hf_likes": 53,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=GO0WmaxzFy",
+    "openreview_average": null,
+    "citation_count": 16,
+    "citations_per_year": 16.6,
+    "recent_citations": 16,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 15
+    },
+    "momentum": null,
+    "importance_score": 4.13,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.36,
+      "github_star": 5.68,
+      "huggingface_downloads": 2.33,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 2.58
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.08068",
+    "arxiv_id": "2602.08068",
+    "doi": "10.1145/3799902.3811226",
+    "title": "ReRoPE: Repurposing RoPE for Relative Camera Control",
+    "authors": [
+      "Chunyang Li",
+      "Yuanbo Yang",
+      "Jiahao Shao",
+      "Hongyu Zhou",
+      "Katja Schwarz",
+      "Yiyi Liao"
+    ],
+    "affiliations": [
+      "Zhejiang University"
+    ],
+    "published": "2026-02-08",
+    "venue": "SIGGRAPH 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation with controllable camera viewpoints is essential for applications such as interactive content creation, gaming, and simulation. Existing methods typically adapt pre-trained video models using camera poses relative to a fixed reference, e.g., the first frame. However, these encodings lack shift-invariance, often leading to poor generalization and accumulated drift. While relative camera pose embeddings defined between arbitrary view pairs offer a more robust alternative, integrating them into pre-trained video diffusion models without prohibitive training costs or architectural changes remains challenging. We introduce ReRoPE, a plug-and-play framework that incorporates relative camera information into pre-trained video diffusion models without compromising their generation capability. Our approach is based on the insight that Rotary Positional Embeddings (RoPE) in existing models underutilize their full spectral bandwidth, particularly in the low-frequency components. By seamlessly injecting relative camera pose information into these underutilized bands, ReRoPE achieves precise control while preserving strong pre-trained generative priors. We evaluate our method on both image-to-video (I2V) and video-to-video (V2V) tasks in terms of camera control accuracy and visual fidelity. Our results demonstrate that ReRoPE offers a training-efficient path toward controllable, high-fidelity video generation. See project page for more results: https://sisyphe-lee.github.io/ReRoPE/",
+    "abstract_zh": "具有可控相机视角的视频生成对于交互式内容创作、游戏和仿真等应用至关重要。现有方法通常使用相对于固定参考（如第一帧）的相机位姿来适配预训练视频模型。然而，这些编码缺乏平移不变性，往往导致泛化能力差和累积漂移。虽然定义在任意视角对之间的相对相机位姿嵌入提供了更鲁棒的替代方案，但将其集成到预训练视频扩散模型中而不产生高昂的训练成本或架构改动仍然具有挑战性。我们提出ReRoPE，一个即插即用框架，将相对相机信息融入预训练视频扩散模型而不损害其生成能力。我们的方法基于以下洞察：现有模型中的旋转位置编码（RoPE）未充分利用其完整频谱带宽，尤其是低频分量。通过将相对相机位姿信息无缝注入这些未被充分利用的频段，ReRoPE在保持强大预训练生成先验的同时实现了精确控制。我们在图像到视频（I2V）和视频到视频（V2V）任务上，从相机控制精度和视觉保真度两方面评估了我们的方法。实验结果表明，ReRoPE为可控、高保真视频生成提供了一条训练高效的途径。更多结果请参见项目主页：https://sisyphe-lee.github.io/ReRoPE/",
+    "tldr_zh": "ReRoPE将相对相机位姿注入RoPE未充分利用的低频频段，以即插即用方式实现预训练视频扩散模型的相机可控生成，无需架构改动。",
+    "why_zh": "适合关注视频生成中相机控制与预训练模型适配的研究者。其利用RoPE低频冗余注入相机信息的思路，对理解位置编码频谱特性及设计轻量可控生成方案有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2602.08068",
+    "pdf_url": "https://arxiv.org/pdf/2602.08068",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Lg8yWxgaIA",
+    "openreview_average": null,
+    "citation_count": 32,
+    "citations_per_year": 36.9,
+    "recent_citations": 32,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 32
+    },
+    "momentum": null,
+    "importance_score": 3.87,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.91,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.04228",
+    "arxiv_id": "2506.04228",
+    "doi": "10.1145/3721238.3730662",
+    "title": "LayerFlow: A Unified Model for Layer-aware Video Generation",
+    "authors": [
+      "Sihui Ji",
+      "Hao Luo",
+      "Xi Chen",
+      "Yuanpeng Tu",
+      "Yiyang Wang",
+      "Hengshuang Zhao"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Alibaba DAMO Academy (China)",
+      "Alibaba Group (China)"
+    ],
+    "published": "2025-06-04",
+    "venue": "SIGGRAPH 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present LayerFlow, a unified solution for layer-aware video generation. Given per-layer prompts, LayerFlow generates videos for the transparent foreground, clean background, and blended scene. It also supports versatile variants like decomposing a blended video or generating the background for the given foreground and vice versa. Starting from a text-to-video diffusion transformer, we organize the videos for different layers as sub-clips, and leverage layer embeddings to distinguish each clip and the corresponding layer-wise prompts. In this way, we seamlessly support the aforementioned variants in one unified framework. For the lack of high-quality layer-wise training videos, we design a multi-stage training strategy to accommodate static images with high-quality layer annotations. Specifically, we first train the model with low-quality video data. Then, we tune a motion LoRA to make the model compatible with static frames. Afterward, we train the content LoRA on the mixture of image data with high-quality layered images along with copy-pasted video data. During inference, we remove the motion LoRA thus generating smooth videos with desired layers.",
+    "abstract_zh": "我们提出LayerFlow，一种面向分层感知视频生成的统一解决方案。给定逐层提示词，LayerFlow能够生成透明前景、干净背景及合成场景的视频。该模型还支持多种变体任务，如将合成视频分解为各层、根据给定前景生成背景或反之。我们从文本到视频的扩散Transformer出发，将不同层的视频组织为子片段，并利用层嵌入来区分各片段及其对应的逐层提示词，从而在一个统一框架中无缝支持上述所有变体。针对高质量分层训练视频匮乏的问题，我们设计了多阶段训练策略以适配具有高质量层标注的静态图像。具体而言，首先使用低质量视频数据训练模型；随后微调运动LoRA使模型兼容静态帧；接着在高质量分层图像与复制粘贴视频数据的混合集上训练内容LoRA。推理时移除运动LoRA，即可生成具有所需分层的平滑视频。",
+    "tldr_zh": "LayerFlow基于扩散Transformer，通过子片段组织与层嵌入实现前景、背景及合成视频的统一生成与分解，并设计多阶段LoRA训练策略缓解分层数据不足问题。",
+    "why_zh": "适合关注视频生成、图层分解与合成方向的研究者；其子片段加层嵌入的统一建模思路及多阶段LoRA训练策略对处理分层数据稀缺问题具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2506.04228",
+    "pdf_url": "https://arxiv.org/pdf/2506.04228",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 13,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=VflPPtAiYz",
+    "openreview_average": null,
+    "citation_count": 19,
+    "citations_per_year": 12.3,
+    "recent_citations": 19,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 3.86,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.5,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.54,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 2.73
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.07833",
+    "arxiv_id": "2601.07833",
+    "doi": "10.48550/arXiv.2601.07833",
+    "title": "Tuning-free Visual Effect Transfer across Videos",
+    "authors": [
+      "Maxwell Jones",
+      "Rameen Abdal",
+      "Or Patashnik",
+      "Ruslan Salakhutdinov",
+      "Sergey Tulyakov",
+      "Jun-Yan Zhu",
+      "Kuan-Chieh Jackson Wang"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Snap (United States)"
+    ],
+    "published": "2026-01-12",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present RefVFX, a new framework that transfers complex temporal effects from a reference video onto a target video or image in a feed-forward manner. While existing methods excel at prompt-based or keyframe-conditioned editing, they struggle with dynamic temporal effects such as dynamic lighting changes or character transformations, which are difficult to describe via text or static conditions. Transferring a video effect is challenging, as the model must integrate the new temporal dynamics with the input video's existing motion and appearance. % To address this, we introduce a large-scale dataset of triplets, where each triplet consists of a reference effect video, an input image or video, and a corresponding output video depicting the transferred effect. Creating this data is non-trivial, especially the video-to-video effect triplets, which do not exist naturally. To generate these, we propose a scalable automated pipeline that creates high-quality paired videos designed to preserve the input's motion and structure while transforming it based on some fixed, repeatable effect. We then augment this data with image-to-video effects derived from LoRA adapters and code-based temporal effects generated through programmatic composition. Building on our new dataset, we train our reference-conditioned model using recent text-to-video backbones. Experimental results demonstrate that RefVFX produces visually consistent and temporally coherent edits, generalizes across unseen effect categories, and outperforms prompt-only baselines in both quantitative metrics and human preference. See our website at https://snap-research.github.io/RefVFX/",
+    "abstract_zh": "我们提出RefVFX，一种新框架，能够以前馈方式将参考视频中的复杂时序效果迁移到目标视频或图像上。现有方法在基于提示词或关键帧条件的编辑方面表现出色，但难以处理动态时序效果（如动态光照变化或角色变换），因为这些效果难以通过文本或静态条件来描述。视频效果迁移具有挑战性，因为模型需要将新的时序动态与输入视频已有的运动和外观进行整合。为此，我们引入了一个大规模三元组数据集，每个三元组由一个参考效果视频、一个输入图像或视频以及一个展示迁移效果的对应输出视频组成。构建此类数据并非易事，尤其是视频到视频的效果三元组在自然中并不存在。为生成这些数据，我们提出了一种可扩展的自动化流水线，用于创建高质量的配对视频，旨在保留输入的运动和结构，同时基于某种固定的、可重复的效果对其进行变换。随后，我们利用源自LoRA适配器的图像到视频效果以及通过程序化组合生成的基于代码的时序效果来扩充该数据集。基于新数据集，我们使用近期的文本到视频骨干网络训练了参考条件模型。实验结果表明，RefVFX能够生成视觉一致且时序连贯的编辑结果，在未见过的效果类别上具有良好的泛化能力，并在定量指标和人类偏好评估中均优于仅依赖提示词的基线方法。",
+    "tldr_zh": "提出RefVFX框架，利用自动化构建的效果三元组数据集，以前馈方式实现视频时序效果迁移，无需微调即可泛化至未见效果类别。",
+    "why_zh": "适合关注视频编辑与效果迁移的研究者。其自动化数据生成流水线（LoRA适配器与程序化时序效果组合）及三元组数据构建思路，可为视频生成领域的数据工程提供可借鉴方案。",
+    "abs_url": "https://arxiv.org/abs/2601.07833",
+    "pdf_url": "https://arxiv.org/pdf/2601.07833",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "maxwelljones14/refVFX_dataset",
+    "hf_likes": 1,
+    "hf_downloads": 697,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 8.5,
+    "recent_citations": 8,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.79,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.82,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.56,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.14250",
+    "arxiv_id": "2601.14250",
+    "doi": "10.48550/arXiv.2601.14250",
+    "title": "OmniTransfer: All-in-one Framework for Spatio-temporal Video Transfer",
+    "authors": [
+      "Pengze Zhang",
+      "Yanze Wu",
+      "Mengtian Li",
+      "Xu Bai",
+      "Songtao Zhao",
+      "Fulong Ye",
+      "Chong Mou",
+      "Xinghui Li",
+      "Zhuowei Chen",
+      "Qian He",
+      "Mingyuan Gao"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2026-01-20",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Videos convey richer information than images or text, capturing both spatial and temporal dynamics. However, most existing video customization methods rely on reference images or task-specific temporal priors, failing to fully exploit the rich spatio-temporal information inherent in videos, thereby limiting flexibility and generalization in video generation. To address these limitations, we propose OmniTransfer, a unified framework for spatio-temporal video transfer. It leverages multi-view information across frames to enhance appearance consistency and exploits temporal cues to enable fine-grained temporal control. To unify various video transfer tasks, OmniTransfer incorporates three key designs: Task-aware Positional Bias that adaptively leverages reference video information to improve temporal alignment or appearance consistency; Reference-decoupled Causal Learning separating reference and target branches to enable precise reference transfer while improving efficiency; and Task-adaptive Multimodal Alignment using multimodal semantic guidance to dynamically distinguish and tackle different tasks. Extensive experiments show that OmniTransfer outperforms existing methods in appearance (ID and style) and temporal transfer (camera movement and video effects), while matching pose-guided methods in motion transfer without using pose, establishing a new paradigm for flexible, high-fidelity video generation.",
+    "abstract_zh": "视频比图像或文本承载更丰富的信息，同时捕捉空间与时间动态。然而，现有大多数视频定制方法依赖参考图像或任务特定的时间先验，未能充分利用视频固有的丰富时空信息，从而限制了视频生成的灵活性与泛化能力。为解决这些局限，我们提出OmniTransfer，一个统一的时空视频迁移框架。该框架利用跨帧多视角信息增强外观一致性，并利用时间线索实现细粒度的时间控制。为统一多种视频迁移任务，OmniTransfer包含三项关键设计：任务感知位置偏置（Task-aware Positional Bias），自适应地利用参考视频信息以改善时间对齐或外观一致性；参考解耦因果学习（Reference-decoupled Causal Learning），将参考分支与目标分支分离以实现精确的参考迁移并提升效率；任务自适应多模态对齐（Task-adaptive Multimodal Alignment），利用多模态语义引导动态区分并处理不同任务。大量实验表明，OmniTransfer在外观迁移（ID与风格）和时间迁移（相机运动与视频特效）方面优于现有方法，同时在无需姿态信息的情况下达到与姿态引导方法相当的运动迁移效果，为灵活、高保真的视频生成建立了新范式。",
+    "tldr_zh": "提出OmniTransfer统一时空视频迁移框架，以任务感知位置偏置、参考解耦因果学习和任务自适应多模态对齐三项设计，实现外观、时间、运动等多任务高保真视频生成。",
+    "why_zh": "适合关注视频生成、时空建模及多任务统一框架的研究者；其参考解耦与任务自适应对齐设计可为视频迁移中灵活性与效率的权衡提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2601.14250",
+    "pdf_url": "https://arxiv.org/pdf/2601.14250",
+    "github_repo": "PangzeCheung/OmniTransfer",
+    "github_stars": 237,
+    "hf_repo": null,
+    "hf_likes": 48,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 7.6,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 3.71,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 4.73,
+      "huggingface_downloads": 2.27,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 1.9
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.24591",
+    "arxiv_id": "2607.24591",
+    "doi": "10.48550/arXiv.2607.24591",
+    "title": "CameraAnything: Refilming Videos with Arbitrary Camera Control",
+    "authors": [
+      "Yixuan Li",
+      "Yanhong Zeng",
+      "Ka Leong Cheng",
+      "Jiayi Zhu",
+      "Hanlin Wang",
+      "Wen Wang",
+      "Yihao Meng",
+      "Hao Ouyang",
+      "Qiuyu Wang",
+      "Yue Yu",
+      "ZiDong Wang",
+      "Yiyuan Zhang"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Ant Group (China)",
+      "Tsinghua University",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2026-07-27",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce CameraAnything, the first unified framework for camera controlled video editing that enables joint control of both intrinsic and extrinsic camera parameters. Existing approaches either rely on expensive 3D reconstruction to achieve full camera functionality or restrict editing to extrinsic parameter manipulation. Moreover, the coupled influence of intrinsic and extrinsic parameters on video appearance makes disentangled modeling particularly challenging. To address this, we adopt per-pixel Plücker ray injection alongside resolution-aware 3D RoPE in self-attention, building both camera conditioning and spatial positional encoding on the target latent to jointly control camera position, focal length, and native resolution editing without cropping or outpainting. To overcome the scarcity of paired training data, we further develop a scalable synthetic pipeline that constructs diverse dynamic scenes through structured multi-camera recording and generates synchronized videos with varied camera configurations. With a tailored orthogonal training strategy, CameraAnything enables expressive video reshooting with arbitrary viewpoint control, focal length adjustment, resolution adaptation, and multi-shot transitions within a single generation process, offering strong practical value for cinematic video editing and cross-platform content adaptation in video production.",
+    "abstract_zh": "我们提出 CameraAnything，这是首个支持相机控制视频编辑的统一框架，能够联合控制相机的内参和外参。现有方法要么依赖昂贵的三维重建以实现完整的相机功能，要么将编辑限制在外参操作。此外，内参和外参对视频外观的耦合影响使得解耦建模尤为困难。为此，我们在自注意力中采用逐像素 Plücker 射线注入与分辨率感知的 3D RoPE，在目标潜变量上同时构建相机条件与空间位置编码，从而联合控制相机位置、焦距和原生分辨率编辑，无需裁剪或外扩。为克服配对训练数据的稀缺性，我们进一步开发了一个可扩展的合成数据管线，通过结构化多相机录制构建多样化动态场景，并生成具有不同相机配置的同步视频。配合定制的解耦训练策略，CameraAnything 在单次生成过程中即可实现任意视角控制、焦距调整、分辨率适配和多镜头转场的表达性视频重拍，为影视视频编辑和视频生产中的跨平台内容适配提供了强大的实用价值。",
+    "tldr_zh": "提出首个联合控制相机内外参的统一视频编辑框架，通过Plücker射线注入与3D RoPE实现任意视角、焦距及分辨率的端到端视频重拍。",
+    "why_zh": "适合关注可控视频生成与相机参数建模的研究者；其逐像素射线注入与解耦训练策略为多参数联合控制提供了可借鉴的技术路径，合成数据管线设计亦具参考价值。",
+    "abs_url": "https://arxiv.org/abs/2607.24591",
+    "pdf_url": "https://arxiv.org/pdf/2607.24591",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=KKFDkF2c5t",
+    "openreview_average": null,
+    "citation_count": 16,
+    "citations_per_year": 32.0,
+    "recent_citations": 16,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 16
+    },
+    "momentum": null,
+    "importance_score": 3.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.36,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 2.58
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.27345",
+    "arxiv_id": "2606.27345",
+    "doi": "10.48550/arXiv.2606.27345",
+    "title": "SCoPE: Sightline-Coordinate Positional Encoding for Video Diffusion Transformers",
+    "authors": [
+      "Minghao Yin",
+      "Jiahao Lu",
+      "Wenbo Hu",
+      "Wang Zhao",
+      "Shan Ying",
+      "Kai Han"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Hong Kong University of Science and Technology",
+      "Tencent (China)"
+    ],
+    "published": "2026-06-25",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video diffusion transformers address their tokens by position on the pixel-time grid: an address in the tensor, not in the world. The address we would want, the world point a token depicts, lies on a surface not yet generated, while its camera ray is fixed once the user specifies a trajectory. SCoPE therefore treats the ray as a second positional coordinate, and camera control becomes a property of the coordinate system, not an added module. The ray is added to the pretrained attention's queries and keys, and the score gains a term that reads the two rays alone. Its canonical form, the reciprocal product of line geometry, measures how nearly two lines of sight meet. Normalize-Gate-Inject makes a single encoding trainable across metric and up-to-scale pose sources. The retrofit keeps RoPE bit-exact, starts from the unchanged pretrained DiT, and adds under 0.1/% new parameters. On Wan2.2 at 5B and 14B under matched data and budget, SCoPE improves every camera-controllability and fidelity metric, leads all closed-loop revisit metrics, and shows widening margins with model size. At 14B, rotation error falls 29/% and FVD 43/% below the strongest baseline.",
+    "abstract_zh": "视频扩散Transformer按像素-时间网格上的位置来寻址其token：这是张量中的地址，而非世界中的地址。我们真正期望的地址——token所描绘的世界点——位于尚未生成的表面上，而一旦用户指定了轨迹，其相机射线便已固定。因此，SCoPE将射线视为第二位置坐标，相机控制由此成为坐标系本身的属性，而非额外添加的模块。射线被加入预训练注意力的查询和键中，注意力分数获得一个仅读取两条射线的项。其规范形式为线几何中的互反积（reciprocal product），度量两条视线接近相交的程度。Normalize-Gate-Inject使单一编码在度量位姿和仅到尺度位姿来源上均可训练。该改造保持RoPE逐位精确，从未经修改的预训练DiT出发，新增参数不足0.1%。在Wan2.2的5B和14B模型上，于匹配的数据和预算条件下，SCoPE在每一项相机可控性和保真度指标上均有提升，在所有闭环重访指标上领先，且优势随模型规模扩大而增大。在14B模型上，旋转误差较最强基线降低29%，FVD降低43%。",
+    "tldr_zh": "将相机射线作为第二位置坐标注入视频DiT，以线几何互反积实现免模块相机控制，14B下旋转误差降29%、FVD降43%。",
+    "why_zh": "适合关注视频生成中相机可控性与位置编码设计的读者；其将相机控制内化为坐标系属性的思路及Normalize-Gate-Inject训练策略，对位姿条件注入与预训练模型改造均有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.27345",
+    "pdf_url": "https://arxiv.org/pdf/2606.27345",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Michaelqaz/SCoPE-Gallery",
+    "hf_likes": 1,
+    "hf_downloads": 741,
+    "openreview_url": "https://openreview.net/forum?id=XqhqthjC3r",
+    "openreview_average": null,
+    "citation_count": 27,
+    "citations_per_year": 54.0,
+    "recent_citations": 27,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 27
+    },
+    "momentum": null,
+    "importance_score": 3.62,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.78,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.86,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.74,
+      "velocity": 3.04
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.02226",
+    "arxiv_id": "2510.02226",
+    "doi": "10.1109/CVPR54509.2026.03421",
+    "title": "TempoControl: Temporal Attention Guidance for Text-to-Video Models",
+    "authors": [
+      "Shira Schiber",
+      "Ofir Lindenbaum",
+      "Idan Schwartz"
+    ],
+    "affiliations": [
+      "Bar-Ilan University"
+    ],
+    "published": "2025-10-02",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Recent advances in generative video models have enabled the creation of high-quality videos based on natural language prompts. However, these models frequently lack fine-grained temporal control, meaning they do not allow users to specify when particular visual elements should appear within a generated sequence. In this work, we introduce TempoControl, a method that allows for temporal alignment of visual concepts during inference, without requiring retraining or additional supervision. TempoControl utilizes cross-attention maps, a key component of text-to-video diffusion models, to guide the timing of concepts through a novel optimization approach. Our method steers attention using three complementary principles: aligning its temporal pattern with a control signal (correlation), adjusting its strength where visibility is required (magnitude), and preserving semantic consistency (entropy). TempoControl provides precise temporal control while maintaining high video quality and diversity. We demonstrate its effectiveness across various applications, including temporal reordering of single and multiple objects, action timing, and audio-aligned video generation. Project page: https://shira-schiber.github.io/TempoControl/.",
+    "abstract_zh": "生成式视频模型的最新进展使得基于自然语言提示生成高质量视频成为可能。然而，这些模型通常缺乏细粒度的时间控制能力，即用户无法指定特定视觉元素在生成序列中的出现时机。本文提出TempoControl方法，允许在推理阶段实现视觉概念的时间对齐，无需重新训练或额外监督。TempoControl利用交叉注意力图（text-to-video扩散模型的关键组件），通过一种新颖的优化方法来引导概念的时间安排。该方法通过三个互补原则来引导注意力：将注意力的时间模式与控制信号对齐（相关性）、在需要可见性的位置调整注意力强度（幅度）、以及保持语义一致性（熵）。TempoControl在保持高视频质量和多样性的同时，提供了精确的时间控制。我们在多种应用中验证了其有效性，包括单个或多个对象的时间重排、动作时序控制以及音频对齐的视频生成。项目主页：https://shira-schiber.github.io/TempoControl/。",
+    "tldr_zh": "TempoControl通过优化交叉注意力图的时间模式、幅度和熵，在推理阶段实现文本到视频模型中视觉概念的精确时间控制，无需重新训练。",
+    "why_zh": "适合关注视频生成时序可控性的研究者；其基于注意力图优化的免训练思路可迁移至其他扩散模型的时间控制任务，三个互补原则的设计具有方法论参考价值。",
+    "abs_url": "https://arxiv.org/abs/2510.02226",
+    "pdf_url": "https://arxiv.org/pdf/2510.02226",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Fy8egglbEZ",
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 11.5,
+    "recent_citations": 14,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 3.59,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.56,
+      "velocity": 2.47
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.10943",
+    "arxiv_id": "2512.10943",
+    "doi": "10.1109/CVPR54509.2026.02167",
+    "title": "AlcheMinT: Fine-grained Temporal Control for Multi-Reference Consistent Video Generation",
+    "authors": [
+      "Sharath Girish",
+      "Viacheslav Ivanov",
+      "Tsai-Shien Chen",
+      "Hao Chen",
+      "Aliaksandr Siarohin",
+      "Sergey Tulyakov"
+    ],
+    "affiliations": [
+      "Snap (United States)"
+    ],
+    "published": "2025-12-11",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent advances in subject-driven video generation with large diffusion models have enabled personalized content synthesis conditioned on user-provided subjects. However, existing methods lack fine-grained temporal control over subject appearance and disappearance, which are essential for applications such as compositional video synthesis, storyboarding, and controllable animation. We propose AlcheMinT, a unified framework that introduces explicit timestamps conditioning for subject-driven video generation. Our approach introduces a novel positional encoding mechanism that unlocks the encoding of temporal intervals, associated in our case with subject identities, while seamlessly integrating with the pretrained video generation model positional embeddings. Additionally, we incorporate subject-descriptive text tokens to strengthen binding between visual identity and video captions, mitigating ambiguity during generation. Through token-wise concatenation, AlcheMinT avoids any additional cross-attention modules and incurs negligible parameter overhead. We establish a benchmark evaluating multiple subject identity preservation, video fidelity, and temporal adherence. Experimental results demonstrate that AlcheMinT achieves visual quality matching state-of-the-art video personalization methods, while, for the first time, enabling precise temporal control over multi-subject generation within videos. Project page is at https://snap-research.github.io/Video-AlcheMinT",
+    "abstract_zh": "基于大型扩散模型的主体驱动视频生成近期取得了显著进展，能够根据用户提供的主体进行个性化内容合成。然而，现有方法缺乏对主体出现与消失的细粒度时间控制，而这对于组合式视频合成、故事板制作和可控动画等应用至关重要。我们提出 AlcheMinT，一个为主体驱动视频生成引入显式时间戳条件化的统一框架。该方法引入了一种新颖的位置编码机制，解锁了与主体身份关联的时间区间编码，同时与预训练视频生成模型的位置嵌入无缝集成。此外，我们引入主体描述性文本标记以强化视觉身份与视频描述之间的绑定，缓解生成过程中的歧义。通过逐标记拼接，AlcheMinT 避免了任何额外的交叉注意力模块，参数开销可忽略不计。我们建立了一个评估多主体身份保持、视频保真度和时间遵循性的基准。实验结果表明，AlcheMinT 的视觉质量与最先进的视频个性化方法相当，同时首次实现了视频内多主体生成的精确时间控制。项目页面位于 https://snap-research.github.io/Video-AlcheMinT",
+    "tldr_zh": "提出 AlcheMinT 框架，通过显式时间戳条件化与新颖位置编码机制，首次实现多主体视频生成中对主体出现与消失的精确时间控制。",
+    "why_zh": "适合关注视频生成可控性与多主体一致性方向的研究者；其时间戳条件化与逐标记拼接设计为轻量级时间控制提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2512.10943",
+    "pdf_url": "https://arxiv.org/pdf/2512.10943",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 10,
+    "citations_per_year": 9.7,
+    "recent_citations": 10,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 10
+    },
+    "momentum": null,
+    "importance_score": 3.49,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 2.19
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.03160",
+    "arxiv_id": "2603.03160",
+    "doi": "10.48550/arXiv.2603.03160",
+    "title": "Kling-MotionControl Technical Report",
+    "authors": [
+      "Kling Team",
+      "Jialu Chen",
+      "Yikang Ding",
+      "Zhixue Fang",
+      "Kun Gai",
+      "Kang He",
+      "Xu He",
+      "Jingyun Hua",
+      "Mingming Lao",
+      "Xiaohan Li",
+      "Hui Liu",
+      "Jiwen Liu"
+    ],
+    "affiliations": [],
+    "published": "2026-03-03",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Character animation aims to generate lifelike videos by transferring motion dynamics from a driving video to a reference image. Recent strides in generative models have paved the way for high-fidelity character animation. In this work, we present Kling-MotionControl, a unified DiT-based framework engineered specifically for robust, precise, and expressive holistic character animation. Leveraging a divide-and-conquer strategy within a cohesive system, the model orchestrates heterogeneous motion representations tailored to the distinct characteristics of body, face, and hands, effectively reconciling large-scale structural stability with fine-grained articulatory expressiveness. To ensure robust cross-identity generalization, we incorporate adaptive identity-agnostic learning, facilitating natural motion retargeting for diverse characters ranging from realistic humans to stylized cartoons. Simultaneously, we guarantee faithful appearance preservation through meticulous identity injection and fusion designs, further supported by a subject library mechanism that leverages comprehensive reference contexts. To ensure practical utility, we implement an advanced acceleration framework utilizing multi-stage distillation, boosting inference speed by over 10x. Kling-MotionControl distinguishes itself through intelligent semantic motion understanding and precise text responsiveness, allowing for flexible control beyond visual inputs. Human preference evaluations demonstrate that Kling-MotionControl delivers superior performance compared to leading commercial and open-source solutions, achieving exceptional fidelity in holistic motion control, open domain generalization, and visual quality and coherence. These results establish Kling-MotionControl as a robust solution for high-quality, controllable, and lifelike character animation.",
+    "abstract_zh": "角色动画旨在通过将驱动视频中的运动动态迁移至参考图像来生成逼真的视频。生成式模型的最新进展为高保真角色动画奠定了基础。本文提出 Kling-MotionControl，一个基于 DiT 的统一框架，专为鲁棒、精确且富有表现力的整体角色动画而设计。该模型在统一系统中采用分而治之策略，针对身体、面部和手部的不同特征编排异构运动表征，有效兼顾大规模结构稳定性与细粒度关节表现力。为确保鲁棒的跨身份泛化能力，我们引入自适应身份无关学习，支持从写实人物到风格化卡通等多种角色的自然运动重定向。同时，通过精细的身份注入与融合设计保证外观忠实保留，并辅以利用全面参考上下文的主体库机制。为确保实用价值，我们实现了基于多阶段蒸馏的先进加速框架，将推理速度提升超过 10 倍。Kling-MotionControl 凭借智能语义运动理解和精确的文本响应能力，实现了超越视觉输入的灵活控制。人类偏好评估表明，Kling-MotionControl 在整体运动控制、开放域泛化及视觉质量与连贯性方面均优于领先的商业和开源方案，展现出卓越的保真度。这些结果确立了 Kling-MotionControl 作为高质量、可控且逼真角色动画的鲁棒解决方案。",
+    "tldr_zh": "提出基于DiT的统一角色动画框架，以分而治之策略编排身体、面部、手部异构运动表征，结合多阶段蒸馏实现10倍以上加速，整体运动控制与跨身份泛化超越现有方案。",
+    "why_zh": "适合关注角色动画、运动迁移与DiT架构的研究者。其分而治之的异构运动表征设计、身份无关学习策略及多阶段蒸馏加速方案，对构建可控、高保真视频生成系统具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.03160",
+    "pdf_url": "https://arxiv.org/pdf/2603.03160",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 25,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 13.7,
+    "recent_citations": 11,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 3.11,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.9,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 2.26
+    },
+    "tags": [
+      "Controllable Video Generation & Editing"
+    ],
+    "note_href": null
+  }
+]

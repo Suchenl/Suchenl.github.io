@@ -1,0 +1,1760 @@
+[
+  {
+    "id": "2603.16666",
+    "arxiv_id": "2603.16666",
+    "doi": "10.48550/arXiv.2603.16666",
+    "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+    "authors": [
+      "Tianyuan Yuan",
+      "Zibin Dong",
+      "Yicheng Liu",
+      "Hang Zhao"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2026-03-17",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "World Action Models (WAMs) have emerged as a promising alternative to Vision-Language-Action (VLA) models for embodied control because they explicitly model how visual observations may evolve under action. Most existing WAMs follow an imagine-then-execute paradigm, incurring substantial test-time latency from iterative video denoising, yet it remains unclear whether explicit future imagination is actually necessary for strong action performance. In this paper, we ask whether WAMs need explicit future imagination at test time, or whether their benefit comes primarily from video modeling during training. We disentangle the role of video modeling during training from explicit future generation during inference by proposing \\textbf{Fast-WAM}, a WAM architecture that retains video co-training during training but skips future prediction at test time. We further instantiate several Fast-WAM variants to enable a controlled comparison of these two factors. Across these variants, we find that Fast-WAM remains competitive with imagine-then-execute variants, while removing video co-training causes a much larger performance drop. Empirically, Fast-WAM achieves competitive results with state-of-the-art methods both on simulation benchmarks (LIBERO and RoboTwin) and real-world tasks, without embodied pretraining. It runs in real time with 190ms latency, over 4$\\times$ faster than existing imagine-then-execute WAMs. These results suggest that the main value of video prediction in WAMs may lie in improving world representations during training rather than generating future observations at test time. Project page: https://yuantianyuan01.github.io/FastWAM/",
+    "abstract_zh": "世界动作模型（World Action Models, WAMs）已成为具身控制中视觉-语言-动作（Vision-Language-Action, VLA）模型的一种有前景的替代方案，因为它们显式建模视觉观测在动作作用下可能如何演化。大多数现有 WAM 遵循“先想象、后执行”范式，迭代视频去噪会带来显著的测试时延迟，但显式未来想象是否真的对强动作性能必要仍不清楚。本文追问 WAM 在测试时是否需要显式未来想象，或者其收益是否主要来自训练期间的视频建模。我们通过提出 Fast-WAM 来解耦训练期间视频建模的作用与推理期间显式未来生成的作用；Fast-WAM 是一种在训练中保留视频协同训练、但在测试时跳过未来预测的 WAM 架构。我们进一步实例化多个 Fast-WAM 变体，以对这两个因素进行受控比较。在这些变体中，我们发现 Fast-WAM 与“先想象、后执行”变体相比仍具竞争力，而移除视频协同训练会导致更大的性能下降。实验上，Fast-WAM 在仿真基准（LIBERO 和 RoboTwin）和真实世界任务上均取得与最先进方法相当的结果，且无需具身预训练。它以 190ms 延迟实时运行，比现有“先想象、后执行”WAM 快 4 倍以上。这些结果表明，视频预测在 WAM 中的主要价值可能在于训练期间改善世界表征，而非在测试时生成未来观测。项目页面：https://yuantianyuan01.github.io/FastWAM/",
+    "tldr_zh": "提出Fast-WAM，在训练中保留视频协同训练、测试时跳过未来预测，并在仿真与真实任务中保持竞争力且实现190ms实时推理。",
+    "why_zh": "适合关注具身控制、世界模型与VLA的研究者阅读；论文通过受控变体区分训练期视频建模与测试期未来想象的作用，并给出延迟与基准结果，可为WAM推理效率优化和训练目标设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2603.16666",
+    "pdf_url": "https://arxiv.org/pdf/2603.16666",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "yuanty/robotwin2.0-fastwam",
+    "hf_likes": 2,
+    "hf_downloads": 3681,
+    "openreview_url": "https://openreview.net/forum?id=mBYJRAFq7D",
+    "openreview_average": null,
+    "citation_count": 868,
+    "citations_per_year": 1132.3,
+    "recent_citations": 868,
+    "influential_citations": 271,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 867
+    },
+    "momentum": null,
+    "importance_score": 5.61,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 5.64,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.79,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.6,
+      "velocity": 6.17
+    },
+    "tags": [
+      "Spotlight",
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.13030",
+    "arxiv_id": "2512.13030",
+    "doi": "10.1109/CVPR54509.2026.03274",
+    "title": "Motus: A Unified Latent Action World Model",
+    "authors": [
+      "Hongzhe Bi",
+      "Hengkai Tan",
+      "Shenghao Xie",
+      "Zeyuan Wang",
+      "Shuhe Huang",
+      "Haitian Liu",
+      "Ruowen Zhao",
+      "Yao Feng",
+      "Chendong Xiang",
+      "Yinze Rong",
+      "Hongyan Zhao",
+      "Hanyu Liu"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Peking University",
+      "Horizon Robotics (China)"
+    ],
+    "published": "2025-12-15",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "While a general embodied agent must function as a unified system, current methods are built on isolated models for understanding, world modeling, and control. This fragmentation prevents unifying multimodal generative capabilities and hinders learning from large-scale, heterogeneous data. In this paper, we propose Motus, a unified latent action world model that leverages existing general pretrained models and rich, sharable motion information. Motus introduces a Mixture-of-Transformer (MoT) architecture to integrate three experts (i.e., understanding, video generation, and action) and adopts a UniDiffuser-style scheduler to enable flexible switching between different modeling modes (i.e., world models, vision-language-action models, inverse dynamics models, video generation models, and video-action joint prediction models). Motus further leverages the optical flow to learn latent actions and adopts a recipe with three-phase training pipeline and six-layer data pyramid, thereby extracting pixel-level \"delta action\" and enabling large-scale action pretraining. Experiments show that Motus achieves superior performance against state-of-the-art methods in both simulation (a +15% improvement over X-VLA and a +45% improvement over Pi0.5) and real-world scenarios(improved by +11~48%), demonstrating unified modeling of all functionalities and priors significantly benefits downstream robotic tasks.",
+    "abstract_zh": "尽管通用具身智能体必须作为一个统一系统运行，当前方法却建立在理解、世界建模和控制的孤立模型之上。这种碎片化阻碍了统一多模态生成能力，并妨碍从大规模异构数据中学习。本文提出 Motus，一种统一的潜在动作世界模型，利用现有通用预训练模型和丰富、可共享的运动信息。Motus 引入混合 Transformer（Mixture-of-Transformer, MoT）架构整合三个专家（即理解、视频生成和动作），并采用 UniDiffuser 风格调度器，实现不同建模模式（即世界模型、视觉-语言-动作模型、逆动力学模型、视频生成模型和视频-动作联合预测模型）之间的灵活切换。Motus 进一步利用光流学习潜在动作，并采用包含三阶段训练流程和六层数据金字塔的方案，从而提取像素级“增量动作”并实现大规模动作预训练。实验表明，Motus 在仿真（相比 X-VLA 提升 +15%，相比 Pi0.5 提升 +45%）和真实场景（提升 +11~48%）中均取得优于最先进方法的性能，证明统一建模所有功能和先验显著有益于下游机器人任务。",
+    "tldr_zh": "提出统一潜在动作世界模型 Motus，以 MoT 整合理解、视频生成与动作专家，并用光流学习潜在动作，在仿真和真实机器人任务中显著优于现有方法。",
+    "why_zh": "适合关注具身智能、世界模型与机器人基础模型的研究者。论文展示以统一架构整合理解、生成与控制，并用光流潜在动作和三阶段训练实现大规模动作预训练，可借鉴其多专家调度与统一建模设计。",
+    "abs_url": "https://arxiv.org/abs/2512.13030",
+    "pdf_url": "https://arxiv.org/pdf/2512.13030",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "motus-robotics/Motus_robotwin2",
+    "hf_likes": 0,
+    "hf_downloads": 131,
+    "openreview_url": "https://openreview.net/forum?id=V7PhlFnurA",
+    "openreview_average": null,
+    "citation_count": 565,
+    "citations_per_year": 554.7,
+    "recent_citations": 565,
+    "influential_citations": 109,
+    "counts_by_year": {
+      "2026": 565
+    },
+    "momentum": null,
+    "importance_score": 5.16,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.28,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.85,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 5.78
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": "/research/papers/2025/motus/"
+  },
+  {
+    "id": "2603.17240",
+    "arxiv_id": "2603.17240",
+    "doi": "10.48550/arXiv.2603.17240",
+    "title": "GigaWorld-Policy: An Efficient Action-Centered World--Action Model",
+    "authors": [
+      "Angen Ye",
+      "Boyuan Wang",
+      "Chaojun Ni",
+      "Guan Huang",
+      "Guosheng Zhao",
+      "Hao Li",
+      "Hengtao Li",
+      "Jie Li",
+      "Jindi Lv",
+      "Jingyu Liu",
+      "Min Cao",
+      "Peng Li"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Soochow University"
+    ],
+    "published": "2026-03-18",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "World-Action Models (WAM) initialized from pre-trained video generation backbones have demonstrated remarkable potential for robot policy learning. However, existing approaches face two critical bottlenecks that hinder performance and deployment. First, jointly reasoning over future visual dynamics and corresponding actions incurs substantial inference overhead. Second, joint modeling often entangles visual and motion representations, making motion prediction accuracy heavily dependent on the quality of future video forecasts. To address these issues, we introduce GigaWorld-Policy, an action-centered WAM that learns 2D pixel-action dynamics while enabling efficient action decoding, with optional video generation. Specifically, we formulate policy training into two coupled components: the model predicts future action sequences conditioned on the current observation, and simultaneously generates future videos conditioned on the predicted actions and the same observation. The policy is supervised by both action prediction and video generation, providing richer learning signals and encouraging physically plausible actions through visual-dynamics constraints. With a causal design that prevents future-video tokens from influencing action tokens, explicit future-video generation is optional at inference time, allowing faster action prediction during deployment. To support this paradigm, we curate a diverse, large-scale robot dataset to pre-train an action-centered video generation model, which is then adapted as the backbone for robot policy learning. Experimental results on real-world robotic platforms show that GigaWorld-Policy runs 9x faster than the leading WAM baseline, Motus, while improving task success rates by 7%. Moreover, compared with pi-0.5, GigaWorld-Policy improves performance by 95% on RoboTwin 2.0.",
+    "abstract_zh": "基于预训练视频生成骨干网络初始化的世界-动作模型（World-Action Models, WAM）在机器人策略学习中展现出显著潜力。然而，现有方法面临两个关键瓶颈，制约了性能与部署。首先，对未来视觉动态与对应动作的联合推理带来了巨大的推理开销。其次，联合建模往往将视觉与运动表征纠缠在一起，使得运动预测精度严重依赖于未来视频预测的质量。为解决上述问题，我们提出 GigaWorld-Policy，一种以动作为中心的 WAM，在学习二维像素-动作动态的同时实现高效动作解码，并支持可选的视频生成。具体而言，我们将策略训练形式化为两个耦合组件：模型基于当前观测预测未来动作序列，同时基于预测动作与相同观测生成未来视频。策略同时受动作预测和视频生成的监督，提供更丰富的学习信号，并通过视觉-动态约束鼓励物理上合理的动作。通过因果设计防止未来视频 token 影响动作 token，显式的未来视频生成在推理时是可选的，从而在部署时实现更快的动作预测。为支持这一范式，我们构建了一个多样化、大规模的机器人数据集，用于预训练以动作为中心的视频生成模型，并将其作为机器人策略学习的骨干网络进行适配。在真实机器人平台上的实验结果表明，GigaWorld-Policy 的运行速度比领先的 WAM 基线 Motus 快 9 倍，同时任务成功率提升 7%。此外，与 pi-0.5 相比，GigaWorld-Policy 在 RoboTwin 2.0 上性能提升 95%。",
+    "tldr_zh": "提出以动作为中心的世界-动作模型GigaWorld-Policy，通过因果解耦设计使视频生成在推理时可选，速度较Motus快9倍，任务成功率提升7%。",
+    "why_zh": "适合关注机器人策略中视觉-动作联合建模推理效率的研究者；其因果token隔离与可选视频生成机制对降低WAM部署开销具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.17240",
+    "pdf_url": "https://arxiv.org/pdf/2603.17240",
+    "github_repo": "open-gigaai/giga-world-policy",
+    "github_stars": 1426,
+    "hf_repo": null,
+    "hf_likes": 28,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=o9TpdfGEgZ",
+    "openreview_average": null,
+    "citation_count": 273,
+    "citations_per_year": 357.4,
+    "recent_citations": 273,
+    "influential_citations": 25,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 272
+    },
+    "momentum": null,
+    "importance_score": 5.15,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.68,
+      "github_star": 6.28,
+      "huggingface_downloads": 1.97,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.54,
+      "velocity": 5.12
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.00200",
+    "arxiv_id": "2503.00200",
+    "doi": "10.48550/arXiv.2503.00200",
+    "title": "Unified Video Action Model",
+    "authors": [
+      "Shuang Li",
+      "Yihuai Gao",
+      "Dorsa Sadigh",
+      "Shuran Song"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2025-02-28",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "A unified video and action model holds significant promise for robotics, where videos provide rich scene information for action prediction, and actions provide dynamics information for video prediction. However, effectively combining video generation and action prediction remains challenging, and current video generation-based methods struggle to match the performance of direct policy learning in action accuracy and inference speed. To bridge this gap, we introduce the Unified Video Action model (UVA), which jointly optimizes video and action predictions to achieve both high accuracy and efficient action inference. The key lies in learning a joint video-action latent representation and decoupling video-action decoding. The joint latent representation bridges the visual and action domains, effectively modeling the relationship between video and action sequences. Meanwhile, the decoupled decoding, powered by two lightweight diffusion heads, enables high-speed action inference by bypassing video generation during inference. Such a unified framework further enables versatile functionality through masked input training. By selectively masking actions or videos, a single model can tackle diverse tasks beyond policy learning, such as forward and inverse dynamics modeling and video generation. Via an extensive set of experiments, we demonstrate that UVA can serve as a general-purpose solution for a wide range of robotics tasks, such as policy learning, forward/inverse dynamics and video observation prediction, without compromising performance compared to methods tailored for specific applications. Results are best viewed on https://unified-video-action-model.github.io/.",
+    "abstract_zh": "统一视频与动作模型在机器人领域具有巨大潜力：视频为动作预测提供丰富的场景信息，动作则为视频预测提供动力学信息。然而，有效结合视频生成与动作预测仍具挑战性，当前基于视频生成的方法在动作精度和推理速度上难以与直接策略学习方法相媲美。为弥合这一差距，我们提出了统一视频动作模型（UVA），通过联合优化视频与动作预测，同时实现高精度与高效动作推理。其核心在于学习联合视频-动作潜在表示并解耦视频-动作解码：联合潜在表示桥接视觉域与动作域，有效建模视频与动作序列之间的关系；解耦解码由两个轻量级扩散头驱动，通过在推理时绕过视频生成实现高速动作推理。该统一框架还通过掩码输入训练实现多功能性——通过选择性掩码动作或视频，单一模型可处理策略学习之外的多种任务，如前向/逆向动力学建模和视频生成。大量实验表明，UVA可作为广泛机器人任务的通用解决方案，涵盖策略学习、前向/逆向动力学及视频观测预测，且性能不逊于针对特定应用定制的方法。结果详见 https://unified-video-action-model.github.io/。",
+    "tldr_zh": "提出UVA模型，通过联合视频-动作潜在表示与解耦扩散解码，在统一框架下同时实现高精度策略学习与高速动作推理。",
+    "why_zh": "适合关注机器人策略学习与视频生成统一建模的研究者；其联合潜在表示与解耦解码的设计思路，以及掩码输入训练实现多任务统一的方法，对多模态机器人模型架构设计有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2503.00200",
+    "pdf_url": "https://arxiv.org/pdf/2503.00200",
+    "github_repo": "ShuangLI59/unified_video_action",
+    "github_stars": 420,
+    "hf_repo": null,
+    "hf_likes": 14,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 270,
+    "citations_per_year": 149.0,
+    "recent_citations": 270,
+    "influential_citations": 27,
+    "counts_by_year": {
+      "2025": 33,
+      "2026": 237
+    },
+    "momentum": null,
+    "importance_score": 4.95,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.67,
+      "github_star": 5.23,
+      "huggingface_downloads": 1.58,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 5.11
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.26103",
+    "arxiv_id": "2608.26103",
+    "doi": "10.48550/arXiv.2608.26103",
+    "title": "Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization",
+    "authors": [
+      "Jiaming Zhou",
+      "Qihang Zhang",
+      "Gangwei Xu",
+      "Cunxin Fan",
+      "Yujie Zhao",
+      "Ruilin Wang",
+      "Yiming Luo",
+      "Shuai Yang",
+      "Xing Zhu",
+      "Yujun Shen",
+      "Junwei Liang",
+      "Yinghao Xu"
+    ],
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2026-08-26",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Zero-shot cross-task generalization, where a policy must execute manipulation tasks never seen during training, remains a central challenge in robot learning. In large language models, a novel task can be performed simply by specifying it in the context, without any parameter update. This form of in-context learning (ICL) turns generalization into a problem of task specification. To achieve cross-task generalization, we bring this paradigm to robotic manipulation, and argue that the natural task specification for manipulation is a human video: unlike language, it provides rich visual cues about the intended task evolution. We present Zero-WAM, a causal video-action model that executes unseen tasks by following in-context human video guidance. To address the scarcity of task-rich paired human-robot data, we propose an automatic pipeline that converts task-sampled robot trajectories into semantically matched human videos, yielding HumanGen, a dataset of 74.2K human-robot ICL pairs across 8.6K tasks. For model training, we further introduce an in-context future chunk prediction (IFP) objective that suppresses shortcuts learned from seen tasks and forces the policy to draw task information from the video prompt. On seven unseen tasks in RoboTwin 2.0 simulation, Zero-WAM achieves a 47.0% average success rate, an absolute improvement of 29.5 percentage points over the strongest video-action baseline. In real-world evaluations, it follows human video guidance to generalize to unseen task configurations involving multi-object scenes, long-horizon manipulation, and fine-grained insertion.",
+    "abstract_zh": "零样本跨任务泛化，即策略必须执行训练期间从未见过的操作任务，仍是机器人学习中的核心挑战。在大语言模型中，仅需在上下文中指定新任务即可执行，无需任何参数更新。这种上下文学习（ICL）范式将泛化转化为任务规格说明问题。为实现跨任务泛化，我们将这一范式引入机器人操作，并提出操作任务的自然规格说明是一段人类视频：与语言不同，视频提供了关于预期任务演化的丰富视觉线索。我们提出 Zero-WAM，一种因果视频-动作模型，通过遵循上下文中的视频引导来执行未见任务。为解决任务丰富的配对人类-机器人数据稀缺问题，我们提出一条自动流水线，将任务采样的机器人轨迹转换为语义匹配的人类视频，生成包含 74.2K 人类-机器人 ICL 配对、覆盖 8.6K 任务的 HumanGen 数据集。在模型训练方面，我们进一步引入上下文未来分块预测（IFP）目标，抑制从已见任务中学到的捷径，迫使策略从视频提示中获取任务信息。在 RoboTwin 2.0 仿真的七个未见任务上，Zero-WAM 达到 47.0% 的平均成功率，较最强视频-动作基线绝对提升 29.5 个百分点。在真实世界评估中，它遵循人类视频引导，泛化至涉及多物体场景、长时程操作和精细插入的未见任务配置。",
+    "tldr_zh": "提出Zero-WAM因果视频-动作模型，以人类视频作为上下文任务规格，结合IFP训练目标与HumanGen数据集，实现机器人操作的零样本跨任务泛化。",
+    "why_zh": "适合关注机器人操作泛化与视频条件策略的研究者；其将LLM的ICL范式迁移至操作任务、以人类视频替代语言作为任务规格的思路，以及IFP抑制捷径的训练设计，对视频-动作建模方向有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2608.26103",
+    "pdf_url": "https://arxiv.org/pdf/2608.26103",
+    "github_repo": "robbyant-research/Zero-WAM",
+    "github_stars": 460,
+    "hf_repo": "xieshanrui/HumanGen-RoboTwin-43Train-7Test",
+    "hf_likes": 23,
+    "hf_downloads": 880,
+    "openreview_url": "https://openreview.net/forum?id=QmqnmbGnSn",
+    "openreview_average": null,
+    "citation_count": 60,
+    "citations_per_year": 120.0,
+    "recent_citations": 60,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2026": 60
+    },
+    "momentum": null,
+    "importance_score": 4.68,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.43,
+      "github_star": 5.3,
+      "huggingface_downloads": 3.96,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 3.75
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.26694",
+    "arxiv_id": "2604.26694",
+    "doi": "10.48550/arXiv.2604.26694",
+    "title": "Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising",
+    "authors": [
+      "Jun Guo",
+      "Qiwei Li",
+      "Peiyan Li",
+      "Zilong Chen",
+      "Nan Sun",
+      "Yifei Su",
+      "Heyun Wang",
+      "Yuan Zhang",
+      "Xinghang Li",
+      "Huaping Liu"
+    ],
+    "affiliations": [
+      "Xiaomi (China)",
+      "Tsinghua University",
+      "Peking University",
+      "Institute of Automation"
+    ],
+    "published": "2026-04-29",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "We propose X-WAM, a Unified 4D World Model that unifies real-time robotic action execution and high-fidelity 4D world synthesis (video + 3D reconstruction) in a single framework, addressing the critical limitations of prior unified world models (e.g., UWM) that only model 2D pixel-space and fail to balance action efficiency and world modeling quality. To leverage the strong visual priors of pretrained video diffusion models, X-WAM imagines the future world by predicting multi-view RGB-D videos, and obtains spatial information efficiently through a lightweight structural adaptation: replicating the final few blocks of the pretrained Diffusion Transformer into a dedicated depth prediction branch for the reconstruction of future spatial information. Moreover, we propose Asynchronous Noise Sampling (ANS) to jointly optimize generation quality and action decoding efficiency. ANS applies a specialized asynchronous denoising schedule during inference, which rapidly decodes actions with fewer steps to enable efficient real-time execution, while dedicating the full sequence of steps to generate high-fidelity video. Rather than entirely decoupling the timesteps during training, ANS samples from their joint distribution to align with the inference distribution. Pretrained on over 5,800 hours of robotic data, X-WAM achieves 79.2% and 90.7% average success rate on RoboCasa and RoboTwin 2.0 benchmarks, while producing high-fidelity 4D reconstruction and generation surpassing existing methods in both visual and geometric metrics.",
+    "abstract_zh": "我们提出X-WAM，一种统一的4D世界模型，在单一框架内统一了实时机器人动作执行与高保真4D世界合成（视频+3D重建），解决了先前统一世界模型（如UWM）仅建模2D像素空间、无法兼顾动作效率与世界建模质量的关键局限。为利用预训练视频扩散模型的强视觉先验，X-WAM通过预测多视角RGB-D视频来想象未来世界，并通过一种轻量级结构适配高效获取空间信息：将预训练Diffusion Transformer的最后若干层复制为专用的深度预测分支，用于重建未来空间信息。此外，我们提出异步噪声采样（ANS）以联合优化生成质量与动作解码效率。ANS在推理阶段应用专门的异步去噪调度，以较少步数快速解码动作以实现高效实时执行，同时将完整步数序列用于生成高保真视频。在训练阶段，ANS并非完全解耦时间步，而是从其联合分布中采样以对齐推理分布。X-WAM在超过5,800小时的机器人数据上预训练，在RoboCasa和RoboTwin 2.0基准上分别达到79.2%和90.7%的平均成功率，同时在视觉和几何指标上均超越现有方法，生成高保真4D重建与合成结果。",
+    "tldr_zh": "X-WAM通过多视角RGB-D视频预测与异步噪声采样，在单一框架内统一实时机器人动作执行与高保真4D世界合成。",
+    "why_zh": "适合关注统一世界模型与机器人操作的研究者；其异步去噪调度与轻量深度分支设计可为兼顾生成质量与推理效率的扩散模型部署提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2604.26694",
+    "pdf_url": "https://arxiv.org/pdf/2604.26694",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "sharinka0715/X-WAM-RoboTwin",
+    "hf_likes": 5,
+    "hf_downloads": 11491,
+    "openreview_url": "https://openreview.net/forum?id=hFEngp5WHJ",
+    "openreview_average": null,
+    "citation_count": 173,
+    "citations_per_year": 266.6,
+    "recent_citations": 173,
+    "influential_citations": 32,
+    "counts_by_year": {
+      "2026": 173
+    },
+    "momentum": null,
+    "importance_score": 4.4,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.3,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.46,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.56,
+      "velocity": 4.7
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.28480",
+    "arxiv_id": "2610.28480",
+    "doi": "10.48550/arXiv.2610.28480",
+    "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
+    "authors": [
+      "Qiayuan Liao",
+      "Yiyang Shao",
+      "Junfeng Long",
+      "Kevin Zakka",
+      "Roberto Horowitz",
+      "Pieter Abbeel",
+      "Koushil Sreenath"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2026-10-20",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Tracking large human-motion datasets has become the dominant route to general, expressive humanoid whole-body control, but scaling across many motions is expensive. Current pipelines use model-free reinforcement learning, either merging per-motion specialists through lossy distillation, or brute-forcing a single policy with cluster-scale compute. SuperMimic amortizes learning across all motions with one differentiable world model of their shared dynamics, fit from logged transitions of a standard rigid-body simulator. The world model and the tracking policy train together in one loop, and backpropagation-through-time over short imagined rollouts gives the policy analytic gradients. Fast imagined rollouts and analytic gradients make policy learning efficient. In 3 hours on a single GPU, SuperMimic surpasses the return of a state-of-the-art motion tracker baseline trained for 7 days on 128 GPUs. It reduces GPU-hours by more than $1000\\times$ and fails on only 25 of 129,514 benchmark motions, versus 179 failures for the baseline. After 9.8 hours on two GPUs, SuperMimic achieves zero failures. From 1 to 264 hours of motion, the world model's prediction error stays stable, and GPU-hours to a target return grow slowly. Our policy transfers to a physical Unitree G1 across diverse and acrobatic motions. SuperMimic removes compute as the bottleneck to scaling humanoid whole-body control, making it practical to measure motion-tracking scaling laws.",
+    "abstract_zh": "跟踪大规模人体运动数据集已成为实现通用、富有表现力的人形机器人全身控制的主流路径，但在大量动作上扩展代价高昂。现有流程采用无模型强化学习，要么通过有损蒸馏合并逐动作专家，要么以集群级算力暴力训练单一策略。SuperMimic 利用一个可微世界模型对所有动作的共享动力学进行摊销学习，该世界模型由标准刚体仿真器记录的转移数据拟合而成。世界模型与跟踪策略在同一个训练循环中联合训练，通过对短时想象轨迹的沿时间反向传播为策略提供解析梯度。快速的想象轨迹与解析梯度使策略学习高效。在单块 GPU 上训练 3 小时，SuperMimic 即超越在 128 块 GPU 上训练 7 天的最先进动作跟踪基线的回报。GPU 小时数减少超过 1000 倍，在 129,514 个基准动作中仅失败 25 个，而基线失败 179 个。在两块 GPU 上训练 9.8 小时后，SuperMimic 实现零失败。从 1 小时到 264 小时的运动数据，世界模型的预测误差保持稳定，达到目标回报所需的 GPU 小时数增长缓慢。策略可迁移至物理 Unitree G1 机器人，完成多样化及高难度动作。SuperMimic 消除了算力作为人形机器人全身控制扩展的瓶颈，使测量动作跟踪的扩展定律成为现实。",
+    "tldr_zh": "SuperMimic 用一个可微世界模型摊销多动作学习，单 GPU 3 小时即超越 128 GPU 训练 7 天的基线，GPU 小时数降低超 1000 倍。",
+    "why_zh": "适合关注人形机器人全身控制与运动跟踪扩展性的研究者；可借鉴其将可微世界模型与策略联合训练、以解析梯度替代无模型 RL 的范式，以及用少量算力验证扩展定律的实验设计。",
+    "abs_url": "https://arxiv.org/abs/2610.28480",
+    "pdf_url": "https://arxiv.org/pdf/2610.28480",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "pantelismanouselis/g1-supermimic-lafan1",
+    "hf_likes": 7,
+    "hf_downloads": 112,
+    "openreview_url": "https://openreview.net/forum?id=psNqjklVOK",
+    "openreview_average": null,
+    "citation_count": 111,
+    "citations_per_year": 222.0,
+    "recent_citations": 111,
+    "influential_citations": 36,
+    "counts_by_year": {
+      "2026": 111
+    },
+    "momentum": null,
+    "importance_score": 4.4,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 3.93,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.76,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.7,
+      "velocity": 4.3
+    },
+    "tags": [
+      "Oral",
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": "/research/papers/2026/supermimic/"
+  },
+  {
+    "id": "2508.13104",
+    "arxiv_id": "2508.13104",
+    "doi": "10.1109/ICCV51701.2025.01181",
+    "title": "Precise Action-to-Video Generation Through Visual Action Prompts",
+    "authors": [
+      "Yuang Wang",
+      "Chao Wen",
+      "Haoyu Guo",
+      "Sida Peng",
+      "Minghan Qin",
+      "Hujun Bao",
+      "Xiaowei Zhou",
+      "Ruizhen Hu"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Fudan University",
+      "Tsinghua University",
+      "Shenzhen University"
+    ],
+    "published": "2025-08-18",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "We present visual action prompts, a unified action representation for action-to-video generation of complex high-DoF interactions while maintaining transferable visual dynamics across domains. Action-driven video generation faces a precision-generality trade-off: existing methods using text, primitive actions, or coarse masks offer generality but lack precision, while agent-centric action signals provide precision at the cost of cross-domain transferability. To balance action precision and dynamic transferability, we propose to \"render\" actions into precise visual prompts as domain-agnostic representations that preserve both geometric precision and cross-domain adaptability for complex actions; specifically, we choose visual skeletons for their generality and accessibility. We propose robust pipelines to construct skeletons from two interaction-rich data sources - human-object interactions (HOI) and dexterous robotic manipulation - enabling cross-domain training of action-driven generative models. By integrating visual skeletons into pretrained video generation models via lightweight fine-tuning, we enable precise action control of complex interaction while preserving the learning of cross-domain dynamics. Experiments on EgoVid, RT-1 and DROID demonstrate the effectiveness of our proposed approach. Project page: https://zju3dv.github.io/VAP/.",
+    "abstract_zh": "我们提出视觉动作提示（visual action prompts），一种统一的动作表示，用于复杂高自由度（high-DoF）交互的动作到视频生成，同时保持跨域可迁移的视觉动态。动作驱动的视频生成面临精度与通用性之间的权衡：现有使用文本、基元动作或粗粒度掩码的方法具有通用性但缺乏精度，而以智能体为中心的动作信号虽能提供精度，却牺牲了跨域可迁移性。为平衡动作精度与动态可迁移性，我们提出将动作“渲染”为精确的视觉提示，作为领域无关的表示，从而在复杂动作中同时保留几何精度与跨域适应性；具体而言，我们选择视觉骨架，因其具有通用性和可获取性。我们提出稳健的流程，从两个交互丰富的数据源——人-物交互（HOI）和灵巧机器人操作——构建骨架，从而实现动作驱动生成模型的跨域训练。通过轻量微调将视觉骨架集成到预训练视频生成模型中，我们能够在保留跨域动态学习的同时，实现对复杂交互的精确动作控制。在 EgoVid、RT-1 和 DROID 上的实验证明了所提方法的有效性。项目页面：https://zju3dv.github.io/VAP/。",
+    "tldr_zh": "提出视觉动作提示，将动作渲染为视觉骨架并轻量微调预训练视频生成模型，实现高自由度交互的精确跨域动作控制。",
+    "why_zh": "适合关注动作驱动视频生成、机器人操作与跨域动态迁移的研究者阅读；其将动作渲染为视觉骨架并轻量微调的思路，可为平衡动作精度与通用性提供可借鉴方案。",
+    "abs_url": "https://arxiv.org/abs/2508.13104",
+    "pdf_url": "https://arxiv.org/pdf/2508.13104",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 11,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 33,
+    "citations_per_year": 24.5,
+    "recent_citations": 33,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 33
+    },
+    "momentum": null,
+    "importance_score": 4.03,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.94,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.45,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 3.21
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.26789",
+    "arxiv_id": "2607.26789",
+    "doi": "10.48550/arXiv.2607.26789",
+    "title": "CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation",
+    "authors": [
+      "Yushan Liu",
+      "Peibo Sun",
+      "Xintao Chao",
+      "Zhenyang Yang",
+      "Yifan Xie",
+      "Lingfeng Zhang",
+      "Shoujie Li",
+      "Chenyu Tang",
+      "Fang Chen",
+      "Xiao-Ping Zhang",
+      "Wenbo Ding"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Shanghai Jiao Tong University",
+      "Peking University",
+      "Nanyang Technological University"
+    ],
+    "published": "2026-07-29",
+    "venue": "AAAI 2027",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Vision-language-action (VLA) policies commonly execute long-horizon mobile manipulation through open-loop action chunks, issuing multiple actions without receiving new high-level visual input. A committed chunk therefore implies how observations should evolve, but accidental deviations can violate this expectation while the remaining actions continue to propagate the error: commit-time policy confidence cannot react to a deviation that occurs after dispatch, and observation-only anomaly scores lack an action-conditioned reference for separating expected effects from unexplained changes. We propose CheckVLA, which verifies execution with a separately trained, frozen action-conditioned world model. A conformally calibrated risk threshold bounds the episode-level probability of an unnecessary first intervention and determines when to intervene, its exceedance controls how strongly the rewritten suffix retains the superseded chunk, latency-aware hard prefixing restricts replacement to actions that remain deployable, and an event-driven keyframe bank preserves evidence of prior progress across repairs. On RoboCasa365, under a common training recipe and a matched invocation budget, CheckVLA attains a 36.1% average success rate against 27.6% for periodic replanning (+8.5 points). At a matched 5% episode-level false-alarm target, action conditioning raises timely recall to 77.9%, against 48.6% for an observation-only control and 37.9% for an action-shuffled control. These simulation results support action-conditioned verification as a way to restore feedback during chunked execution while keeping the repair consistent with inference latency.",
+    "abstract_zh": "视觉-语言-动作（VLA）策略通常通过开环动作块（action chunks）执行长时程移动操作，即在未接收新的高层视觉输入的情况下连续发出多个动作。已提交的动作块隐含了观测应如何演化，但意外偏差可能违反这一预期，而剩余动作仍会继续传播误差：提交时的策略置信度无法对分发后发生的偏差作出反应，而仅基于观测的异常分数缺乏动作条件化的参考来区分预期效应与未解释的变化。我们提出 CheckVLA，利用一个独立训练且冻结的动作条件化世界模型在执行时进行验证。一个经保形校准的风险阈值约束了不必要的首次干预的回合级概率并决定何时干预，其超出程度控制重写后缀对已替代块的保留强度，延迟感知的硬前缀化将替换限制在仍可部署的动作范围内，事件驱动的密钥帧库在多次修复之间保留先前进度的证据。在 RoboCasa365 上，在统一训练配方和匹配的调用预算下，CheckVLA 达到 36.1% 的平均成功率，而周期性重规划为 27.6%（+8.5 个百分点）。在匹配的 5% 回合级误报目标下，动作条件化将及时召回率提升至 77.9%，而仅观测对照为 48.6%，动作打乱对照为 37.9%。这些仿真结果支持将动作条件化验证作为在分块执行期间恢复反馈、同时使修复与推理延迟保持一致的一种途径。",
+    "tldr_zh": "CheckVLA利用冻结的动作条件化世界模型对VLA开环动作块进行执行时验证，在RoboCasa365上将长时程移动操作成功率提升8.5个百分点。",
+    "why_zh": "适合关注VLA策略鲁棒性与执行时纠错的研究者；其保形校准阈值、延迟感知前缀化及密钥帧库设计可为分块执行中的在线验证与修复机制提供可借鉴的工程范式。",
+    "abs_url": "https://arxiv.org/abs/2607.26789",
+    "pdf_url": "https://arxiv.org/pdf/2607.26789",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=j7FNFtNviu",
+    "openreview_average": null,
+    "citation_count": 27,
+    "citations_per_year": 54.0,
+    "recent_citations": 27,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 27
+    },
+    "momentum": null,
+    "importance_score": 3.84,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.78,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 3.04
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.16195",
+    "arxiv_id": "2603.16195",
+    "doi": "10.48550/arXiv.2603.16195",
+    "title": "S-VAM: Shortcut Video-Action Model by Self-Distilling Geometric and Semantic Foresight",
+    "authors": [
+      "Haodong Yan",
+      "Zhide Zhong",
+      "Jiaguan Zhu",
+      "Junjie He",
+      "Weilin Yuan",
+      "Wenxuan Song",
+      "Xin Gong",
+      "Yingjie Cai",
+      "Guanyi Zhao",
+      "Xu Yan",
+      "Bingbing Liu",
+      "Ying-Cong Chen"
+    ],
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Huawei Technologies (China)"
+    ],
+    "published": "2026-03-17",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "Video action models (VAMs) have emerged as a promising paradigm for robot learning, owing to their powerful visual foresight for complex manipulation tasks. However, current VAMs, typically relying on either slow multi-step video generation or noisy one-step feature extraction, cannot simultaneously guarantee real-time inference and high-fidelity foresight. To address this limitation, we propose S-VAM, a shortcut video-action model that foresees coherent geometric and semantic representations via a single forward pass. Serving as a stable blueprint, these foreseen representations significantly simplify the action prediction. To enable this efficient shortcut, we introduce a novel self-distillation strategy that condenses structured generative priors of multi-step denoising into one-step inference. Specifically, vision foundation model (VFM) representations extracted from the diffusion model's own multi-step generated videos provide teacher targets. Lightweight decouplers, as students, learn to directly map noisy one-step features to these targets. Extensive experiments in simulation and the real world demonstrate that our S-VAM outperforms state-of-the-art methods, enabling efficient and precise manipulation in complex environments. Our project page is https://haodong-yan.github.io/S-VAM/",
+    "abstract_zh": "视频动作模型（VAM）凭借其强大的视觉预见能力，已成为机器人学习中一种有前景的范式，尤其适用于复杂操作任务。然而，当前的VAM通常依赖缓慢的多步视频生成或含噪的单步特征提取，无法同时保证实时推理与高保真预见。为解决这一局限，我们提出S-VAM，一种通过单次前向传播即可预见连贯几何与语义表征的捷径视频动作模型。这些预见表征作为稳定的蓝图，显著简化了动作预测过程。为实现这一高效捷径，我们引入了一种新颖的自蒸馏策略，将多步去噪的结构化生成先验压缩为单步推理。具体而言，从扩散模型自身多步生成视频中提取的视觉基础模型（VFM）表征作为教师目标；轻量级解耦器作为学生，学习将含噪的单步特征直接映射至这些目标。在仿真和真实环境中的大量实验表明，S-VAM优于最先进方法，能够在复杂环境中实现高效且精确的操作。项目主页：https://haodong-yan.github.io/S-VAM/",
+    "tldr_zh": "提出S-VAM，通过自蒸馏将多步去噪的几何与语义预见压缩为单步推理，实现实时且高保真的机器人操作。",
+    "why_zh": "适合关注机器人操作与视频生成模型结合的研究者；其自蒸馏将多步生成先验压缩为单步推理的思路，对加速扩散模型推理具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.16195",
+    "pdf_url": "https://arxiv.org/pdf/2603.16195",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=cPK0u6Jw4d",
+    "openreview_average": null,
+    "citation_count": 29,
+    "citations_per_year": 37.8,
+    "recent_citations": 29,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 29
+    },
+    "momentum": null,
+    "importance_score": 3.83,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.55,
+      "velocity": 3.1
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.04463",
+    "arxiv_id": "2606.04463",
+    "doi": "10.48550/arXiv.2606.04463",
+    "title": "OSCAR: Omni-Embodiment Action-Conditioned World Model for Robotics",
+    "authors": [
+      "Zhuoyuan Wu",
+      "Jun Gao"
+    ],
+    "affiliations": [
+      "Peking University",
+      "University of Michigan",
+      "Nvidia (United States)"
+    ],
+    "published": "2026-06-03",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "We present OSCAR, a precise action-conditioned video world model that generalizes across different robot embodiments and enables robot policy evaluation. Existing video world models face three main challenges for real-world robot evaluation: limited scenario diversity in current robot training datasets, imprecise action following, and poor generalization across embodiments for broad adoption. We tackle these challenges from two perspectives. At its core is a large-scale standardized data pipeline that curates, filters, and deduplicates broad robotics and egocentric human datasets, yielding a clean joint-training dataset that spans diverse tasks, scenarios, actions, and robot embodiments. To condition the video model, we adopt 2D kinematic skeleton rendering as a unified conditioning representation that generalizes across different robot arms or even human hands. We finetune the Cosmos-Predict2.5-2B model on a single GH200 GPU. Our model achieves significant improvement on action following, appearance quality, and motion consistency, compared to existing baselines, which either have a much larger model size or require more GPUs. We further deploy OSCAR to evaluate robot policies from RoboArena. Extensive experiments demonstrate the significant correlation between our virtual policy evaluation in OSCAR and real-world evaluation, paving the way for the future where robot policies can be purely evaluated in virtual generated worlds.",
+    "abstract_zh": "我们提出OSCAR，一种精确的动作条件视频世界模型，能够跨不同机器人具身形态泛化，并支持机器人策略评估。现有视频世界模型在真实世界机器人评估中面临三大挑战：当前机器人训练数据集场景多样性有限、动作跟随不精确、以及跨具身形态泛化能力不足。我们从两个角度应对这些挑战。其核心是一个大规模标准化数据管线，对广泛的机器人数据和第一人称人类数据进行整理、过滤和去重，生成一个涵盖多样任务、场景、动作和机器人具身形态的联合训练数据集。为对视频模型进行条件控制，我们采用2D运动学骨架渲染作为统一的条件表示，可泛化至不同机械臂甚至人手。我们在单张GH200 GPU上对Cosmos-Predict2.5-2B模型进行微调。与现有基线（其模型规模更大或需要更多GPU）相比，我们的模型在动作跟随、外观质量和运动一致性方面取得显著提升。我们进一步将OSCAR部署用于评估来自RoboArena的机器人策略。大量实验表明，OSCAR中的虚拟策略评估与真实世界评估之间存在显著相关性，为未来机器人策略可在纯虚拟生成世界中完成评估奠定了基础。",
+    "tldr_zh": "OSCAR用2D运动学骨架渲染统一条件表示，跨具身形态泛化，单GPU微调即显著提升动作跟随与运动一致性。",
+    "why_zh": "适合关注机器人策略评估、视频世界模型及跨具身泛化的研究者；其2D骨架渲染条件表示与标准化数据管线设计可借鉴于多形态机器人仿真场景。",
+    "abs_url": "https://arxiv.org/abs/2606.04463",
+    "pdf_url": "https://arxiv.org/pdf/2606.04463",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "zywu2115/OSCAR_robot",
+    "hf_likes": 0,
+    "hf_downloads": 4743,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 33,
+    "citations_per_year": 59.7,
+    "recent_citations": 33,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 33
+    },
+    "momentum": null,
+    "importance_score": 3.78,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.94,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.94,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 3.21
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.13960",
+    "arxiv_id": "2607.13960",
+    "doi": "10.48550/arXiv.2607.13960",
+    "title": "GigaWorld-Policy-0.5: A Faster and Stronger WAM Empowered by AutoResearch",
+    "authors": [
+      "GigaWorld Team",
+      "Angen Ye",
+      "Angyuan Ma",
+      "Boyuan Wang",
+      "Chaojun Ni",
+      "Fangzheng Ye",
+      "Guan Huang",
+      "Guo Li",
+      "Guosheng Zhao",
+      "Haodong Yan",
+      "Hengtao Li",
+      "Jiwen Lu"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2026-07-15",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "World Action Models (WAMs) improve robot policy learning by jointly modeling actions and future visual observations, using future scene evolution as dense supervision for physically grounded action generation. However, a common design in existing WAMs is to explicitly generate future videos at inference time, incurring substantial computational overhead and hindering real-time closed-loop deployment. GigaWorld-Policy addresses this issue with an action-centered formulation, where future visual dynamics are used during training while action-only decoding is used at inference time. Building upon this framework, we present GigaWorld-Policy-0.5, an enhanced action-centered WAM designed for more efficient robot control. During pretraining, GigaWorld-Policy-0.5 adopts a mixed Action-Conditioned World Modeling (AC-WM) and WAM training strategy. This strengthens the coupling between visual dynamics and robot actions and improves the transferability of action representations for downstream policy learning. For efficient inference, GigaWorld-Policy-0.5 introduces a Mixture-of-Transformers architecture that separates visual dynamics modeling and action generation into specialized experts, reducing active computation during action-only inference and achieving 85 ms inference latency on a local RTX 4090 setup. In addition, we employ an agent-based AutoResearch pipeline to systematically search training configurations, enabling more efficient identification of optimal experimental setups while reducing the time and manual intervention required for hyperparameter tuning. Experiments and ablations show that GigaWorld-Policy-0.5 preserves the training benefits of future visual dynamics while improving inference efficiency for robot control.",
+    "abstract_zh": "世界动作模型（World Action Models, WAMs）通过联合建模动作与未来视觉观测来提升机器人策略学习，利用未来场景演化作为密集监督信号以实现物理接地的动作生成。然而，现有WAMs的常见设计是在推理时显式生成未来视频，带来大量计算开销，阻碍了实时闭环部署。GigaWorld-Policy通过以动作为中心的建模方式解决了这一问题：训练阶段利用未来视觉动态，推理阶段仅进行动作解码。在此基础上，我们提出GigaWorld-Policy-0.5，一种面向更高效机器人控制的增强型以动作为中心的WAM。在预训练阶段，GigaWorld-Policy-0.5采用混合的动作条件世界建模（Action-Conditioned World Modeling, AC-WM）与WAM训练策略，增强了视觉动态与机器人动作之间的耦合，并提升了动作表征对下游策略学习的可迁移性。为实现高效推理，GigaWorld-Policy-0.5引入混合Transformer（Mixture-of-Transformers）架构，将视觉动态建模与动作生成分离为专用专家模块，减少仅动作推理时的活跃计算量，在本地RTX 4090上实现85 ms推理延迟。此外，我们采用基于智能体的AutoResearch流水线系统性地搜索训练配置，从而更高效地识别最优实验设置，同时减少超参数调优所需的时间和人工干预。实验与消融分析表明，GigaWorld-Policy-0.5在保留未来视觉动态训练优势的同时，提升了机器人控制的推理效率。",
+    "tldr_zh": "提出GigaWorld-Policy-0.5，以混合Transformer分离视觉动态与动作生成，结合AC-WM预训练，实现85 ms延迟的高效机器人控制。",
+    "why_zh": "适合关注世界模型与机器人策略学习的研究者，可借鉴其训练-推理解耦设计、Mixture-of-Transformers专家分离架构及AutoResearch自动化调参流程。",
+    "abs_url": "https://arxiv.org/abs/2607.13960",
+    "pdf_url": "https://arxiv.org/pdf/2607.13960",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "open-gigaai/Giga-World-Policy-0.5",
+    "hf_likes": 24,
+    "hf_downloads": 10931,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 25,
+    "citations_per_year": 50.0,
+    "recent_citations": 25,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 25
+    },
+    "momentum": null,
+    "importance_score": 3.74,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 5.43,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 2.97
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.01177",
+    "arxiv_id": "2511.01177",
+    "doi": "10.1109/IROS61738.2026.11777425",
+    "title": "Scaling Cross-Embodiment World Models for Dexterous Manipulation",
+    "authors": [
+      "Zihao He",
+      "Bo Ai",
+      "Tongzhou Mu",
+      "Yulin Liu",
+      "Weikang Wan",
+      "Jiawei Fu",
+      "Yilun Du",
+      "Henrik I. Christensen",
+      "Hao Su"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "University of California San Diego",
+      "Stanford University",
+      "Harvard University"
+    ],
+    "published": "2025-11-03",
+    "venue": "IROS 2026",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Cross-embodiment learning seeks to build generalist robots that learn from and operate across diverse morphologies, but differences in kinematics and action spaces hinder data sharing and control transfer. We ask: What structure can be shared across embodiments despite these differences? We argue that the physical interactions they induce can be modeled in a shared geometric space, allowing world models to provide a common interface for learning and control. To realize this idea, we represent human and robot hands as sets of 3D particles and define actions as end-effector particle displacement fields. This representation abstracts away embodiment-specific joint spaces while preserving the geometry and motion relevant to physical interaction. We train a graph-based world model on random interaction data from diverse simulated robot hands and real human hands, and integrate it with model-predictive control for deployment on new hardware. Experiments on rigid and deformable manipulation reveal three findings: increasing the diversity of training embodiments improves generalization to unseen hands; appropriately combining simulated and real-world data outperforms either source alone; and the same learned model enables effective control on robotic hands with distinct kinematics and degrees of freedom. These results position particle-based world models as a shared interface for learning from and for heterogeneous embodiments.",
+    "abstract_zh": "跨具身学习旨在构建能够从多种形态中学习并跨形态操作的通用机器人，但运动学和动作空间的差异阻碍了数据共享与控制迁移。本文提出：尽管存在这些差异，哪些结构可以在不同具身之间共享？我们认为，不同具身所引发的物理交互可以在一个共享的几何空间中进行建模，从而使世界模型为学习和控制提供统一接口。为实现这一思路，我们将人手和机器人手表示为3D粒子集合，并将动作定义为末端执行器的粒子位移场。该表示抽象掉了具身特定的关节空间，同时保留了与物理交互相关的几何与运动信息。我们在来自多种仿真机器人手和真实人手的随机交互数据上训练了一个基于图的世界模型，并将其与模型预测控制（MPC）集成，以部署到新的硬件上。在刚体和可变形物体操作上的实验揭示了三个发现：增加训练具身的多样性可提升对未见手的泛化能力；合理结合仿真数据与真实数据优于单独使用任一来源；同一学习到的模型能够在具有不同运动学和自由度的机器人手上实现有效控制。这些结果表明，基于粒子的世界模型可作为从异构具身中学习并服务于异构具身的共享接口。",
+    "tldr_zh": "将人手与机器人手统一表示为3D粒子集合，训练基于图的世界模型作为跨具身共享接口，结合MPC实现跨形态灵巧操作。",
+    "why_zh": "适合关注跨具身学习、灵巧操作与世界模型的研究者；其粒子表示与图网络建模思路可为异构机器人统一控制提供可借鉴范式。",
+    "abs_url": "https://arxiv.org/abs/2511.01177",
+    "pdf_url": "https://arxiv.org/pdf/2511.01177",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=pCPd7OZFKS",
+    "openreview_average": null,
+    "citation_count": 26,
+    "citations_per_year": 22.9,
+    "recent_citations": 26,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 26
+    },
+    "momentum": null,
+    "importance_score": 3.62,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 2.75,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.7,
+      "velocity": 3.0
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.05254",
+    "arxiv_id": "2606.05254",
+    "doi": "10.48550/arXiv.2606.05254",
+    "title": "Flash-WAM: Modality-Aware Distillation for World Action Models",
+    "authors": [
+      "Arman Akbari",
+      "Ci Zhang",
+      "Arash Akbari",
+      "Lin Zhao",
+      "Yixiao Chen",
+      "Weiwei Chen",
+      "Xuan Zhang",
+      "Geng Yuan",
+      "Yanzhi Wang"
+    ],
+    "affiliations": [
+      "Northeastern University",
+      "University of Georgia"
+    ],
+    "published": "2026-06-03",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "World-action models (WAMs) jointly generate future video and robot actions through iterative diffusion, achieving strong performance on manipulation benchmarks but requiring tens of denoising steps, a cost that precludes real-time control. Step distillation has emerged as the natural remedy, but off-the-shelf methods break down in the joint video-action setting because video and action streams use different SNR-shifted noise schedules and reach training with substantially different marginal noise distributions, an asymmetry that single-modality distillation methods cannot accommodate. We introduce \\textbf{Flash-WAM}, a modality-aware step-distillation framework inspired by consistency distillation that selects the consistency function for each modality to match its noise regime: a linear-gradient-scaling parametrization for the action stream's low-noise regime, paired with a variance-preserving parametrization for the video stream's high-noise regime, grounded in a structural analysis of the consistency-function family that characterizes the achievable gradient scaling under the consistency boundary condition. Instantiated on LingBot-VA, Flash-WAM compresses inference to a single step in each modality. On RoboTwin 2.0, this reduces per-chunk latency from $8.1$ seconds to $348$ ms on NVIDIA L40S, a $23{\\times}$ speedup that enables real-time inference. Flash-WAM preserves task success on simulation benchmarks ($85.5\\%$ RoboTwin 2.0, $95.7\\%$ LIBERO) and substantially recovers real-world performance ($60\\%$ average on a Unitree G1 humanoid robot), while naive consistency distillation drops to $24\\%$ at the same step budget.",
+    "abstract_zh": "世界-动作模型（WAM）通过迭代扩散联合生成未来视频与机器人动作，在操作基准上取得了优异性能，但需要数十步去噪，这一开销阻碍了实时控制。步数蒸馏是自然的解决方案，但现成方法在视频-动作联合生成场景中失效，因为视频流与动作流使用不同的SNR偏移噪声调度，且训练时具有显著不同的边际噪声分布，这种不对称性是单模态蒸馏方法无法处理的。我们提出Flash-WAM，一种受一致性蒸馏启发的模态感知步数蒸馏框架，为每种模态选择与其噪声区间相匹配的一致性函数：对动作流的低噪声区间采用线性梯度缩放参数化，对视频流的高噪声区间采用方差保持参数化，其理论基础是对一致性函数族的结构性分析，刻画了一致性边界条件下可实现的梯度缩放。在LingBot-VA上实例化后，Flash-WAM将每种模态的推理压缩至单步。在RoboTwin 2.0上，这将每块延迟从8.1秒降至348毫秒（NVIDIA L40S），实现23倍加速，支持实时推理。Flash-WAM在仿真基准上保持了任务成功率（RoboTwin 2.0为85.5%，LIBERO为95.7%），并在真实世界中大幅恢复性能（Unitree G1人形机器人上平均60%），而朴素一致性蒸馏在相同步数预算下降至24%。",
+    "tldr_zh": "Flash-WAM为视频流与动作流分别匹配噪声区间的一致性函数参数化，将WAM扩散推理压缩至单步，实现23倍加速并保持任务成功率。",
+    "why_zh": "适合关注扩散模型步数蒸馏、机器人实时控制及多模态联合生成的研究者；其模态感知参数化设计思路可迁移至其他具有异构噪声调度的多流生成任务。",
+    "abs_url": "https://arxiv.org/abs/2606.05254",
+    "pdf_url": "https://arxiv.org/pdf/2606.05254",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
+    "hf_likes": 7,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=uFh1lX7xJk",
+    "openreview_average": null,
+    "citation_count": 54,
+    "citations_per_year": 97.6,
+    "recent_citations": 54,
+    "influential_citations": 14,
+    "counts_by_year": {
+      "2026": 54
+    },
+    "momentum": null,
+    "importance_score": 3.59,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.34,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.21,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 3.65
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.06222",
+    "arxiv_id": "2605.06222",
+    "doi": "10.48550/arXiv.2605.06222",
+    "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models",
+    "authors": [
+      "Rui Wang",
+      "Yue Zhang",
+      "Canyang Chen",
+      "Jiehong Lin",
+      "Zhongrui Wang",
+      "Xiaojuan Qi"
+    ],
+    "affiliations": [
+      "Southern University of Science and Technology",
+      "University of Hong Kong"
+    ],
+    "published": "2026-05-07",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "World Action Models (WAMs) jointly predict future visual observations and actions, but typically execute a fixed number of actions before replanning, regardless of whether the imagined future remains consistent with reality. We formulate adaptive WAM execution as future--reality verification and propose Future Forward Dynamics Causal Attention (FFDC), a lightweight verifier that reasons over predicted actions, predicted visual dynamics, real observations, and instruction-conditioned semantics. FFDC allows continued execution when a plan remains reliable and triggers replanning when its validity deteriorates. We combine verification with Mixture-of-Horizon Training to improve long-horizon trajectory coverage. On RoboTwin, FFDC-WAM achieves the highest average success rate among the evaluated methods in both clean and randomized settings. Under randomization, it improves success by 2.54 percentage points over Base-Motus while reducing WAM planning calls by 69.10% and completion time by 33.88%. Notably, across six real-world tasks on a Unitree G1D robot, FFDC-WAM improves average success by 9.17% over Base-Motus-LC16 while reducing calls by 74.06% and completion time by 51.31%.",
+    "abstract_zh": "世界动作模型（WAMs）联合预测未来视觉观测和动作，但通常会在重新规划前执行固定数量的动作，而不考虑想象出的未来是否仍与现实一致。我们将自适应WAM执行形式化为未来—现实验证，并提出Future Forward Dynamics Causal Attention（FFDC），一种轻量级验证器，可对预测动作、预测视觉动态、真实观测和指令条件语义进行推理。FFDC允许在计划仍可靠时继续执行，并在其有效性下降时触发重新规划。我们将验证与Mixture-of-Horizon Training相结合，以提高长时域轨迹覆盖。在RoboTwin上，FFDC-WAM在干净设置和随机化设置下均在所评估方法中取得最高平均成功率。在随机化设置下，相较Base-Motus，它将成功率提高2.54个百分点，同时将WAM规划调用次数减少69.10%，完成时间减少33.88%。值得注意的是，在Unitree G1D机器人上的六个真实世界任务中，FFDC-WAM相较Base-Motus-LC16将平均成功率提高9.17%，同时将调用次数减少74.06%，完成时间减少51.31%。",
+    "tldr_zh": "提出FFDC验证器，按未来与现实一致性自适应执行WAM动作并结合多时域训练，在仿真与真实任务中提升成功率并减少规划调用和完成时间。",
+    "why_zh": "适合关注世界动作模型、机器人规划与自适应执行的研究者阅读；其未来—现实验证思路和轻量验证器设计可借鉴，用于判断何时继续执行或重新规划，并关注成功率、调用次数与完成时间的权衡。",
+    "abs_url": "https://arxiv.org/abs/2605.06222",
+    "pdf_url": "https://arxiv.org/pdf/2605.06222",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 41,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 35,
+    "citations_per_year": 55.8,
+    "recent_citations": 35,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 35
+    },
+    "momentum": null,
+    "importance_score": 3.54,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.99,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.18,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 3.27
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.23085",
+    "arxiv_id": "2606.23085",
+    "doi": "10.48550/arXiv.2606.23085",
+    "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+    "authors": [
+      "Haoran Zhang",
+      "Yifu Lu",
+      "Boyang Wang",
+      "Xuhui Kang",
+      "Yen-Ling Kuo",
+      "Zezhou Cheng",
+      "Mengdi Wang",
+      "Odest Chadwicke Jenkins"
+    ],
+    "affiliations": [
+      "University of Michigan",
+      "Princeton University",
+      "University of Virginia"
+    ],
+    "published": "2026-06-22",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Long-horizon tasks are common in real-world robotic deployments, yet failure detection for such tasks remains underexplored. Detecting failures in long-horizon robotic tasks is particularly challenging because failure onset is often ambiguous and dense temporal annotations are typically unavailable. We present Foresight, a failure detection framework that monitors manipulation trajectories using latent representations from an action-conditioned world model. Foresight is trained using only final task-level success or failure labels. By leveraging predictive world-model embeddings, our method provides a unified framework for failure detection across different policies. We further use functional conformal prediction (FCP) to calibrate detection thresholds adaptively. We evaluate Foresight with state-of-the-art vision-language-action policies in simulation on LIBERO-Long, ManiSkill-Long, and BEHAVIOR-1K, compare it against state-of-the-artfailure detection methods, and validate it on real robots with three long-horizon tasks on a ReactorX-200 arm and one task on a Franka arm. Our results suggest that action-conditioned world-model embeddings provide a scalable representation for reliable failure monitoring in long-horizon manipulation.",
+    "abstract_zh": "长时程任务在真实机器人部署中十分常见，但针对此类任务的故障检测仍缺乏充分研究。长时程机器人任务中的故障检测尤为困难，因为故障起始点往往模糊，且通常缺乏密集的时间标注。本文提出 Foresight，一种利用动作条件世界模型的潜在表征来监控操作轨迹的故障检测框架。Foresight 仅使用最终的任务级成功或失败标签进行训练。通过利用预测性世界模型嵌入，该方法为不同策略提供了统一的故障检测框架。我们进一步使用函数共形预测（FCP）自适应地校准检测阈值。我们在 LIBERO-Long、ManiSkill-Long 和 BEHAVIOR-1K 仿真环境中，使用最先进的视觉-语言-动作（VLA）策略对 Foresight 进行评估，与最先进的故障检测方法进行对比，并在真实机器人上进行了验证——包括 ReactorX-200 机械臂上的三个长时程任务和 Franka 机械臂上的一个任务。实验结果表明，动作条件世界模型嵌入为长时程操作中的可靠故障监控提供了一种可扩展的表征。",
+    "tldr_zh": "提出Foresight框架，利用动作条件世界模型的潜在嵌入与函数共形预测，仅凭任务级标签实现长时程机器人操作的统一故障检测。",
+    "why_zh": "适合关注机器人长时程任务监控与故障检测的研究者；其仅依赖任务级标签的训练范式及FCP阈值校准策略，可为缺乏密集标注场景下的异常检测提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2606.23085",
+    "pdf_url": "https://arxiv.org/pdf/2606.23085",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 12,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=JR4E8zagiD",
+    "openreview_average": null,
+    "citation_count": 29,
+    "citations_per_year": 57.9,
+    "recent_citations": 29,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 29
+    },
+    "momentum": null,
+    "importance_score": 3.41,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.84,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.5,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.71,
+      "velocity": 3.1
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.13049",
+    "arxiv_id": "2608.13049",
+    "doi": "10.48550/arXiv.2608.13049",
+    "title": "H2R-Bench: Benchmarking Human-to-Robot Manipulation Video Generation in World Models",
+    "authors": [
+      "Dingyi Rong",
+      "Yue Shi",
+      "Chaofan Ma",
+      "Jiezhang Cao",
+      "Zongrui Wang",
+      "Zeyu Zhang",
+      "Yao Mu",
+      "Guangtao Zhai",
+      "Ning Liu"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "published": "2026-08-13",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Large-scale manipulation data is essential for robot learning, yet collecting robot demonstrations remains expensive and difficult to scale. Meanwhile, abundant egocentric human manipulation videos provide rich behavioral experiences, but transferring them across embodiments remains challenging due to differences between human hands and robotic end-effectors. Recent advances in video world models offer a promising pathway to synthesize robot-centric manipulation videos from human observations, while their cross-embodiment transfer capability remains largely unexplored. Therefore, we introduce H2R-Bench, a benchmark for evaluating cross-embodiment human-to-robot manipulation video generation, where models transform egocentric human demonstrations into robot manipulation videos under specified embodiments. Each benchmark instance contains a human demonstration video, target embodiment constraints, and source-grounded annotations covering task goals, action events, functional contacts, and object responses. H2R-Bench evaluates generated videos through five dimensions, including goal-state completion, action-event completion, functional contact transfer, embodiment correctness, and general video quality. We benchmark eleven state-of-the-art video generation models across six manipulation families and two robot embodiments. Our evaluation reveals that current video world models remain limited in human-to-robot manipulation transfer: even leading models often fail in embodiment consistency, functional interaction, and task execution. H2R-Bench provides a systematic diagnostic framework for evaluating whether video world models can bridge the human-to-robot embodiment gap and convert human manipulation observations into robot-centric training resources.",
+    "abstract_zh": "大规模操作数据对机器人学习至关重要，但采集机器人示教数据仍然昂贵且难以规模化。与此同时，丰富的第一人称人类操作视频提供了大量行为经验，但由于人手与机器人末端执行器之间的差异，跨具身迁移仍具挑战性。近期视频世界模型的进展为从人类观察合成以机器人为中心的操作用视频提供了一条有前景的路径，但其跨具身迁移能力在很大程度上尚未被探索。因此，我们提出H2R-Bench，一个用于评估跨具身人类到机器人操作用视频生成的基准，其中模型在指定具身约束下将第一人称人类示教转化为机器人操作用视频。每个基准实例包含一段人类示教视频、目标具身约束以及源锚定标注，涵盖任务目标、动作事件、功能性接触和物体响应。H2R-Bench通过五个维度评估生成视频，包括目标状态完成度、动作事件完成度、功能性接触迁移、具身正确性和通用视频质量。我们在六个操作用类别和两种机器人具身上对十一个最先进的视频生成模型进行了基准测试。评估结果表明，当前视频世界模型在人类到机器人操作用迁移方面仍然有限：即使是领先模型也经常在具身一致性、功能性交互和任务执行方面失败。H2R-Bench提供了一个系统化的诊断框架，用于评估视频世界模型能否弥合人类到机器人的具身差距，并将人类操作用观察转化为以机器人为中心的训练资源。",
+    "tldr_zh": "提出H2R-Bench基准，从五个维度评估视频世界模型跨具身生成机器人操作用视频的能力，揭示当前模型在具身一致性与功能交互上的显著不足。",
+    "why_zh": "适合关注机器人学习数据增强、视频世界模型及跨具身迁移的研究者；其五维度评估框架与源锚定标注设计可为操作用视频生成评测提供方法论参考。",
+    "abs_url": "https://arxiv.org/abs/2608.13049",
+    "pdf_url": "https://arxiv.org/pdf/2608.13049",
+    "github_repo": "Rongdingyi/H2R-Bench",
+    "github_stars": 5,
+    "hf_repo": "dingyi11/H2R-Bench",
+    "hf_likes": 12,
+    "hf_downloads": 252,
+    "openreview_url": "https://openreview.net/forum?id=mX15V32QIm",
+    "openreview_average": null,
+    "citation_count": 9,
+    "citations_per_year": 18.0,
+    "recent_citations": 9,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 9
+    },
+    "momentum": null,
+    "importance_score": 3.41,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.92,
+      "github_star": 1.55,
+      "huggingface_downloads": 3.23,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 2.1
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.24885",
+    "arxiv_id": "2608.24885",
+    "doi": "10.48550/arXiv.2608.24885",
+    "title": "Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning",
+    "authors": [
+      "Sixiang Chen",
+      "Jiaming Liu",
+      "Jixian Wu",
+      "Yichen Guo",
+      "Tinghao Wang",
+      "QR Li",
+      "Siyuan Qian",
+      "Peterson Co",
+      "Hao Chen",
+      "Jiajun Cao",
+      "Zhoujian Li",
+      "Lingfei Zhai"
+    ],
+    "affiliations": [
+      "Peking University",
+      "New York University",
+      "Nanyang Technological University",
+      "University of Electronic Science and Technology of China"
+    ],
+    "published": "2026-08-25",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Action-conditioned world models increasingly serve as learned simulators for robotic policy improvement, yet their reliability rests on an unverified assumption: generated futures faithfully reflect the consequences of arbitrary valid actions. Systematic evaluation against action-specific ground truth remains limited beyond expert demonstrations. To address this gap, we introduce WorldEcho, which evaluates action following over a broader action distribution through visual integrity and SE(3) end-effector trajectory alignment. Our diagnosis shows that expert-trained models perform better on demonstrated actions but struggle with off-expert trajectories, producing motion inconsistent with the commanded actions or visually invalid rollouts. To mitigate these failures, we propose WorldSync, which broadens action coverage, grounds intermediate video representations in action-induced robot dynamics through an Action-Forcing Expert, and aligns predicted and ground-truth changes under action interventions. Experiments show that WorldSync reduces integrity-gated error on RoboTwin and, when used for iterative policy improvement, yields higher success rates in simulation and on real robots.",
+    "abstract_zh": "动作条件世界模型日益被用作机器人策略改进的学习模拟器，但其可靠性建立在一个未经验证的假设之上：生成的未来轨迹能够忠实反映任意有效动作的后果。在专家演示之外，针对动作特定真值的系统性评估仍然有限。为弥补这一空白，我们提出WorldEcho，通过视觉完整性和SE(3)末端执行器轨迹对齐，在更广泛的动作分布上评估动作跟随能力。诊断结果表明，专家训练模型在已演示动作上表现较好，但在偏离专家轨迹时表现不佳，产生与指令动作不一致的运动或视觉上无效的推演。为缓解这些失败，我们提出WorldSync，通过扩展动作覆盖范围、利用Action-Forcing Expert将中间视频表示锚定于动作驱动的机器人动力学、以及在动作干预下对齐预测变化与真值变化来加以改进。实验表明，WorldSync在RoboTwin上降低了完整性门控误差，并在用于迭代策略改进时，在仿真和真实机器人上均取得了更高的成功率。",
+    "tldr_zh": "提出WorldEcho诊断动作条件世界模型的动作跟随缺陷，并设计WorldSync通过动作强制专家与轨迹对齐机制修复该问题，提升策略学习成功率。",
+    "why_zh": "适合关注世界模型可靠性与机器人策略学习的读者；其诊断框架WorldEcho可迁移至其他生成模型的动作一致性评估，WorldSync的动作锚定思路对视频生成与具身智能均有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2608.24885",
+    "pdf_url": "https://arxiv.org/pdf/2608.24885",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "CSCSXX/WorldSync",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=7J91hd103b",
+    "openreview_average": null,
+    "citation_count": 38,
+    "citations_per_year": 76.0,
+    "recent_citations": 38,
+    "influential_citations": 5,
+    "counts_by_year": {
+      "2026": 38
+    },
+    "momentum": null,
+    "importance_score": 3.35,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.05,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 3.34
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.22535",
+    "arxiv_id": "2607.22535",
+    "doi": "10.48550/arXiv.2607.22535",
+    "title": "Robot-Factored World Models via Robot Rendering",
+    "authors": [
+      "Byungjun Kim",
+      "Taeksoo Kim",
+      "Hyunsoo Cha",
+      "Hanbyul Joo"
+    ],
+    "affiliations": [
+      "Seoul National University"
+    ],
+    "published": "2026-07-24",
+    "venue": "CoRL 2026",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Action-conditioned video world models predict future observations from an initial observation and an action signal. We propose robot-factored world models (RoFacto), which move two robot-specific factors outside the world model to separate action realization from scene-response prediction. First, action realization: each command sequence is rolled through the robot's own controller and kinematics without scene contact into a deployment-available nominal trajectory that does not require future realized states. Second, robot rendering: this nominal trajectory is rendered through the robot URDF, factoring the robot's geometry, kinematics, and appearance out of the model and into explicit rendered robot geometry. Paired end-effector and scene depth provide geometric cues for contact and occlusion, while camera-aware static RGB context and rendered robot geometry form a shared visual interface across viewpoints and embodiments through which the model learns scene responses. Our experiments show that the rendered interface outperforms vector-conditioned baselines, supports transfer to unseen robot embodiments, and generates robot manipulation videos from retargeted human demonstrations.",
+    "abstract_zh": "动作条件视频世界模型根据初始观测和动作信号预测未来观测。本文提出机器人因子化世界模型（RoFacto），将两个机器人特有因子从世界模型中分离出来，实现动作执行与场景响应预测的解耦。第一，动作执行：将每条指令序列通过机器人自身的控制器和运动学（不涉及场景接触）展开为部署可用的标称轨迹，该轨迹无需未来已实现状态。第二，机器人渲染：通过机器人URDF将该标称轨迹渲染为显式机器人几何体，将机器人的几何、运动学和外观从模型中分离出来。配对的末端执行器深度与场景深度为接触和遮挡提供几何线索，而相机感知的静态RGB上下文与渲染机器人几何体共同构成跨视角和跨具身形态的共享视觉接口，模型通过该接口学习场景响应。实验表明，渲染接口优于向量条件基线，支持向未见机器人具身形态的迁移，并能从重定向的人类演示生成机器人操作视频。",
+    "tldr_zh": "提出RoFacto，将动作执行与机器人渲染从世界模型中解耦，以URDF渲染几何体为共享视觉接口，提升预测精度并支持跨具身迁移。",
+    "why_zh": "适合关注机器人视频世界模型与具身迁移的研究者；其将机器人几何与运动学外置为渲染接口的思路，可借鉴于需要跨平台泛化的操作视频生成任务。",
+    "abs_url": "https://arxiv.org/abs/2607.22535",
+    "pdf_url": "https://arxiv.org/pdf/2607.22535",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "byungjun-kim/RoFacto-Wan2.1-14B",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2nityiXWGJ",
+    "openreview_average": null,
+    "citation_count": 21,
+    "citations_per_year": 42.0,
+    "recent_citations": 21,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 21
+    },
+    "momentum": null,
+    "importance_score": 3.34,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.69,
+      "velocity": 2.82
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.05468",
+    "arxiv_id": "2607.05468",
+    "doi": "10.48550/arXiv.2607.05468",
+    "title": "Learning 4D Geometric Priors for Inference-Efficient World Action Models",
+    "authors": [
+      "Jianjun Zhang",
+      "Jian Zhu",
+      "Taiyi Su",
+      "Chong Ma",
+      "Zitai Huang",
+      "Yi Xu",
+      "Hanli Wang"
+    ],
+    "affiliations": [
+      "Tongji University",
+      "Midea Group (China)"
+    ],
+    "published": "2026-07-06",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "World Action Models (WAMs) have shown strong potential for robotic manipulation by jointly modeling visual future dynamics and executable action sequences. However, existing video-action co-training methods primarily optimize appearance-oriented video latents, which may insufficiently capture the temporally evolving geometry required for precise manipulation. We propose MECo-WAM, a Multi-Expert Co-Training World Action Model that injects action-relevant 4D geometric priors into video-action representations while preserving the original lightweight inference graph. During training, MECo-WAM combines video and action experts with a lightweight 4D expert supervised by relational targets from a frozen VGGT encoder. Asymmetric expert visibility prevents non-causal shortcuts from auxiliary geometry to action generation. To transfer geometric knowledge into the deployed video-action pathway, we introduce decayed 4D read-mask attention, which provides restricted current-frame geometric guidance early in training and progressively removes this dependency. We further propose action-aware temporal geometric distillation, which aligns within-frame geometric relations and their temporal evolution while emphasizing visual regions most relevant to robot actions. At deployment, all auxiliary 4D components are removed. Experiments on LIBERO (98.2%), RoboTwin 2.0 (92.6%), and challenging real-world manipulation tasks show that MECo-WAM improves manipulation performance without increasing inference cost.",
+    "abstract_zh": "世界动作模型（World Action Models, WAMs）通过联合建模视觉未来动态与可执行动作序列，在机器人操作中展现出强大潜力。然而，现有视频-动作联合训练方法主要优化面向外观的视频潜变量，可能不足以捕捉精确操作所需的时间演化几何信息。我们提出 MECo-WAM，一种多专家联合训练世界动作模型（Multi-Expert Co-Training World Action Model），在保留原始轻量级推理图的同时，将动作相关的4D几何先验注入视频-动作表征。训练期间，MECo-WAM 将视频专家和动作专家与一个轻量级4D专家结合，该4D专家由冻结的 VGGT 编码器提供的关系目标进行监督。非对称专家可见性可防止从辅助几何到动作生成的非因果捷径。为将几何知识迁移到部署的视频-动作通路中，我们引入衰减式4D读取掩码注意力，在训练早期提供受限的当前帧几何引导，并逐步移除这一依赖。我们进一步提出动作感知的时序几何蒸馏，在对齐帧内几何关系及其时序演化的同时，强调与机器人动作最相关的视觉区域。部署时，所有辅助4D组件均被移除。在 LIBERO（98.2%）、RoboTwin 2.0（92.6%）以及具有挑战性的真实世界操作任务上的实验表明，MECo-WAM 在不增加推理成本的情况下提升了操作性能。",
+    "tldr_zh": "提出MECo-WAM，通过多专家协同训练注入4D几何先验，并在部署时移除辅助模块，在不增加推理成本下提升机器人操作性能。",
+    "why_zh": "适合关注机器人操作、视频-动作联合建模与高效推理的研究者阅读。论文展示如何用训练期4D几何监督和蒸馏增强视频-动作表征，同时保持部署图轻量，可借鉴其辅助专家设计与推理期移除策略。",
+    "abs_url": "https://arxiv.org/abs/2607.05468",
+    "pdf_url": "https://arxiv.org/pdf/2607.05468",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 31,
+    "citations_per_year": 62.0,
+    "recent_citations": 31,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 31
+    },
+    "momentum": null,
+    "importance_score": 3.26,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.89,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 3.16
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.25859",
+    "arxiv_id": "2604.25859",
+    "doi": "10.48550/arXiv.2604.25859",
+    "title": "Privileged Foresight Distillation: Zero-Cost Future Correction for World Action Models",
+    "authors": [
+      "Pengcheng Fang",
+      "Hongli Chen",
+      "Xiaohao Cai"
+    ],
+    "affiliations": [
+      "University of Southampton",
+      "The University of Queensland"
+    ],
+    "published": "2026-04-28",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "World action models jointly predict future video and action during training, raising an open question about what role the future-prediction branch actually plays. A recent finding shows that this branch can be removed at inference with little to no loss on common manipulation benchmarks, suggesting that future information may act merely as a regularizer on the shared visual backbone. We propose instead that joint training induces an action-conditioned correction that privileged future observations impose on action denoising, and that current-only policies capture this correction only partially. Making the account precise, we formulate privileged foresight as a residual in the action-denoising direction -- the difference between what a model predicts given the true future and what it predicts given only the current frame -- and introduce \\emph{Privileged Foresight Distillation (PFD)}, which transfers this residual from a training-time teacher into a small adapter on a current-only student. The teacher and student share the same backbone and differ only in the attention mask over video tokens; future video is never generated at inference. Controlled experiments verify that this gain reflects a genuine future-conditioned correction rather than a side effect of capacity or regularization. Empirically, PFD achieves consistent improvements on LIBERO and RoboTwin manipulation benchmarks while preserving the current-only inference interface at negligible added latency. This view reframes the role of future information in world action models: not as a target to predict, nor as a regularizer to absorb, but as a compressible correction to be distilled.",
+    "abstract_zh": "世界动作模型在训练时联合预测未来视频与动作，这引发了一个开放问题：未来预测分支究竟扮演什么角色。近期研究发现，在常见操作基准上，该分支可在推理时移除而几乎不损失性能，暗示未来信息可能仅作为共享视觉骨干网络的正则化器。我们提出另一种解释：联合训练诱导了一种由特权未来观测施加于动作去噪的动作条件修正，而仅依赖当前帧的策略只能部分捕获该修正。为使这一解释精确化，我们将特权前瞻形式化为动作去噪方向上的残差——即模型在给定真实未来时的预测与仅给定当前帧时的预测之差——并提出特权前瞻蒸馏（Privileged Foresight Distillation, PFD），将该残差从训练时的教师模型迁移至仅依赖当前帧的学生模型上的小型适配器。教师与学生共享同一骨干网络，仅在视频token上的注意力掩码上有所不同；推理时从不生成未来视频。受控实验验证了该增益反映的是真正的未来条件修正，而非容量或正则化的副作用。实验上，PFD在LIBERO和RoboTwin操作基准上取得一致提升，同时保持仅当前帧推理接口且额外延迟可忽略不计。这一视角重新定义了未来信息在世界动作模型中的角色：不是需要预测的目标，也不是需要吸收的正则化器，而是一种可压缩、可蒸馏的修正。",
+    "tldr_zh": "提出特权前瞻蒸馏(PFD)，将未来观测对动作去噪的修正以残差形式蒸馏至仅当前帧推理的轻量适配器，在LIBERO和RoboTwin上一致提升。",
+    "why_zh": "适合关注世界模型中未来预测分支作用机制及操作策略推理效率的研究者；其将未来信息重新定义为可蒸馏残差的视角，对设计零成本推理增强方案有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2604.25859",
+    "pdf_url": "https://arxiv.org/pdf/2604.25859",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "AmberJar/PFD",
+    "hf_likes": 0,
+    "hf_downloads": 10,
+    "openreview_url": "https://openreview.net/forum?id=uPQxEtobnT",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 20.0,
+    "recent_citations": 13,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.13,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.4,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 2.41
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.23958",
+    "arxiv_id": "2509.23958",
+    "doi": "10.48550/arXiv.2509.23958",
+    "title": "Reinforcement Learning with Inverse Rewards for World Model Post-training",
+    "authors": [
+      "Yang Ye",
+      "Tianyu He",
+      "Shuo Yang",
+      "Jiang Bian"
+    ],
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "published": "2025-09-28",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "World models simulate dynamic environments, enabling agents to interact with diverse input modalities. Although recent advances have improved the visual quality and temporal consistency of video world models, their ability of accurately modeling human-specified actions remains under-explored. Reinforcement learning presents a promising approach for directly improving the suboptimal action-following capability of pre-trained models, assuming that an appropriate reward function can be defined. However, transferring reinforcement learning post-training methods to world model is impractical due to the prohibitive cost of large-scale preference annotations and the infeasibility of constructing rule-based video verifiers. To address this gap, we propose Reinforcement Learning with Inverse Rewards (RLIR), a post-training framework that derives verifiable reward signals by recovering input actions from generated videos using an Inverse Dynamics Model. By mapping high-dimensional video modality to a low-dimensional action space, RLIR provides an objective and verifiable reward for optimization via Group Relative Policy Optimization. Experiments across autoregressive and diffusion paradigms demonstrate 5-10% gains in action-following, up to 10% improvements in visual quality, and higher human preference scores, establishing RLIR as the first post-training method specifically designed to enhance action-following in video world models.",
+    "abstract_zh": "世界模型模拟动态环境，使智能体能够与多样化的输入模态进行交互。尽管近期进展提升了视频世界模型的视觉质量和时间一致性，但其准确建模人类指定动作的能力仍未被充分探索。强化学习提供了一种有前景的方法，可在假设能够定义合适奖励函数的前提下，直接改善预训练模型次优的动作遵循能力。然而，由于大规模偏好标注成本高昂，且构建基于规则的视频验证器不可行，将强化学习后训练方法迁移到世界模型并不现实。为填补这一空白，我们提出基于逆向奖励的强化学习（RLIR），一种后训练框架，它利用逆动力学模型从生成视频中恢复输入动作，从而获得可验证的奖励信号。通过将高维视频模态映射到低维动作空间，RLIR 为通过组相对策略优化进行优化提供了客观且可验证的奖励。在自回归和扩散范式上的实验表明，动作遵循能力提升 5-10%，视觉质量最高提升 10%，人类偏好得分更高，确立了 RLIR 作为首个专门设计用于增强视频世界模型动作遵循能力的后训练方法。",
+    "tldr_zh": "提出RLIR后训练框架，用逆动力学模型从生成视频恢复动作以构建可验证奖励，并通过GRPO优化，提升视频世界模型的动作遵循与视觉质量。",
+    "why_zh": "适合关注视频世界模型后训练、强化学习与可验证奖励设计的研究者阅读。其亮点在于用逆动力学模型将视频生成质量转化为动作可验证信号，规避偏好标注和规则验证器难题，可借鉴其奖励构造与GRPO优化思路。",
+    "abs_url": "https://arxiv.org/abs/2509.23958",
+    "pdf_url": "https://arxiv.org/pdf/2509.23958",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=n5dkjiplv4",
+    "openreview_average": null,
+    "citation_count": 20,
+    "citations_per_year": 16.2,
+    "recent_citations": 20,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 19
+    },
+    "momentum": null,
+    "importance_score": 3.12,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.54,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 2.77
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.00113",
+    "arxiv_id": "2606.00113",
+    "doi": "10.48550/arXiv.2606.00113",
+    "title": "World Models for Robotic Manipulation: A Survey",
+    "authors": [
+      "Fangyuan Wang",
+      "Ziyuan Wang",
+      "Guorui Pei",
+      "Mengshi Zhang",
+      "Canxi Liang",
+      "Jun Hu",
+      "Zhongxuan Li",
+      "Jinsong Wu",
+      "Ning Han",
+      "Zeqing Zhang",
+      "Jiaming Qi",
+      "Hongmin Wu"
+    ],
+    "affiliations": [
+      "Hong Kong Polytechnic University",
+      "Harbin Institute of Technology",
+      "Great Bay University",
+      "Taiyuan University of Technology"
+    ],
+    "published": "2026-05-27",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Robotic manipulation depends on the ability to anticipate how actions reshape objects, contacts, and scene geometry before execution. Learned world models provide this capability by predicting task-relevant future evolution under robot intervention, yet the term now spans latent dynamics models, action-conditioned video generators, three- and four-dimensional scene predictors, physics-informed simulators, and predictive modules inside vision-language-action systems. This breadth has fragmented the literature and obscured the design choices that matter for manipulation. We survey world models for robotic manipulation through three questions: what future representation is predicted, how prediction is connected to action, and when prediction is used in the robot-learning pipeline. We operationally define a world model as an action-conditioned predictive system and distinguish it from perception modules, inverse models, policies, rewards, and value functions. We then organize existing work into five representation families, develop a functional taxonomy that separates integrated prediction-action models from explicit predictive planners, and characterize infrastructure roles including synthetic experience generation, candidate filtering, search-based evaluation, learned environments, and outcome verification. We further map these roles across pretraining, post-training, and inference adaptation, review 34 manipulation datasets, and synthesize evaluation protocols for predictive fidelity, task performance, and simulator reliability. This survey shows that world models are evolving from task-specific dynamics predictors into predictive infrastructure for robot learning, while exposing open challenges in contact modeling, hallucination control, action alignment, and benchmarking under closed-loop use.",
+    "abstract_zh": "机器人操作依赖于在执行前预判动作如何改变物体、接触和场景几何的能力。学习型世界模型通过在机器人干预下预测与任务相关的未来演化来提供这一能力，然而该术语现已涵盖潜在动力学模型、动作条件视频生成器、三维与四维场景预测器、物理信息仿真器以及视觉-语言-动作系统中的预测模块。这种广泛性使文献趋于碎片化，并模糊了对操作至关重要的设计选择。本文围绕三个问题对机器人操作中的世界模型进行综述：预测何种未来表征、预测如何与动作关联、预测在机器人学习流程中的何时使用。我们将世界模型操作性地定义为动作条件预测系统，并将其与感知模块、逆模型、策略、奖励和价值函数加以区分。随后，我们将现有工作组织为五个表征族，构建功能分类体系以区分一体化预测-动作模型与显式预测规划器，并刻画基础设施角色，包括合成经验生成、候选过滤、基于搜索的评估、学习型环境和结果验证。我们进一步将这些角色映射到预训练、后训练和推理适配阶段，综述了34个操作数据集，并综合了预测保真度、任务性能和仿真器可靠性的评估协议。本综述表明，世界模型正从任务特定的动力学预测器演变为机器人学习的预测基础设施，同时揭示了接触建模、幻觉控制、动作对齐以及闭环使用下基准测试等方面的开放挑战。",
+    "tldr_zh": "本文以三问框架系统综述机器人操作世界模型的五类表征、功能分类与基础设施角色，并梳理34个数据集与评估协议。",
+    "why_zh": "适合从事机器人操作、世界模型或具身智能研究的学者快速建立领域全景；其操作性定义、功能分类体系及评估协议梳理对设计新系统或选择基准具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.00113",
+    "pdf_url": "https://arxiv.org/pdf/2606.00113",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=zjYzO9RHH2",
+    "openreview_average": null,
+    "citation_count": 20,
+    "citations_per_year": 35.0,
+    "recent_citations": 20,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 20
+    },
+    "momentum": null,
+    "importance_score": 3.12,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.54,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 2.77
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.06332",
+    "arxiv_id": "2608.06332",
+    "doi": "10.48550/arXiv.2608.06332",
+    "title": "GeniWorld: A Generalizable Interactive World Model for Robotic Manipulation via Visual Actions",
+    "authors": [
+      "Chenghao Gu",
+      "Hanyang Yu",
+      "Jingbo Zhang",
+      "Haitao Lin",
+      "Wenyao Zhang",
+      "Jinghe Wang",
+      "Hanglei Jin",
+      "Shuzhao Xie",
+      "Jingyan Jiang",
+      "Zhi Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-08-06",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Generalist robot policies exhibit strong capabilities, but their robustness in complex and unseen environments remains limited. Scaling robot learning and evaluation in diverse real-world environments remains costly and challenging. Action-conditioned world models offer a promising alternative, but they often suffer from limited action controllability and poor generalization to out-of-distribution (OOD) scenarios. To this end, we present GeniWorld, an interactive world model for robots that generalizes robustly across unseen scenarios. Building on pretrained video generative models, we use URDF-based rendering to transform numerical actions into visual action representations, enabling spatially grounded action control. By explicitly decoupling embodiment kinematics from environmental dynamics, our model mitigates scene overfitting and facilitates modeling of robot-environment interactions. To achieve closed-loop control, we construct an autoregressive video prediction model integrated with high-frequency robot kinematic control, enabling interaction with both robot policies and human teleoperators. In our experiments, even when trained solely on limited fixed-scene data, our model achieves superior in-domain performance and robust zero-shot generalization to highly randomized, unseen environments. For downstream applications, GeniWorld serves as a scalable policy evaluator that remains reliable under environmental perturbations. Furthermore, even with limited real-world demonstrations, GeniWorld generates diverse manipulation trajectories within the world model, improving downstream policy performance and robustness in complex environments.",
+    "abstract_zh": "通用机器人策略展现出强大的能力，但其在复杂和未见环境中的鲁棒性仍然有限。在多样化真实环境中扩展机器人学习与评估仍然成本高昂且充满挑战。动作条件世界模型提供了一种有前景的替代方案，但往往存在动作可控性有限以及对分布外（OOD）场景泛化能力不足的问题。为此，我们提出GeniWorld，一种面向机器人的交互式世界模型，能够在未见场景中实现鲁棒泛化。基于预训练视频生成模型，我们利用基于URDF的渲染将数值动作转化为视觉动作表征，从而实现空间锚定的动作控制。通过显式解耦本体运动学与环境动力学，我们的模型缓解了场景过拟合问题，并促进了对机器人-环境交互的建模。为实现闭环控制，我们构建了一个自回归视频预测模型，并将其与高频机器人运动学控制相集成，使其能够与机器人策略及人类遥操作者进行交互。实验表明，即使仅在有限的固定场景数据上训练，我们的模型仍能取得优越的域内性能，并对高度随机化的未见环境实现鲁棒的零样本泛化。在下游应用中，GeniWorld可作为可扩展的策略评估器，在环境扰动下仍保持可靠性。此外，即使仅有有限的真实世界演示，GeniWorld也能在世界模型内生成多样化的操作轨迹，从而提升下游策略在复杂环境中的性能与鲁棒性。",
+    "tldr_zh": "GeniWorld利用URDF渲染将数值动作转为视觉表征并解耦本体运动学与环境动力学，实现机器人世界模型对未见场景的鲁棒零样本泛化。",
+    "why_zh": "适合关注机器人世界模型、动作可控性及OOD泛化的研究者；其视觉动作表征与运动学-动力学解耦设计可为交互式世界模型的架构设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2608.06332",
+    "pdf_url": "https://arxiv.org/pdf/2608.06332",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 26.0,
+    "recent_citations": 13,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 2.97,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 2.41
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.17906",
+    "arxiv_id": "2606.17906",
+    "doi": "10.48550/arXiv.2606.17906",
+    "title": "WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT",
+    "authors": [
+      "Zezhong Qian",
+      "Xiaowei Chi",
+      "Yu Qi",
+      "Haozhan Li",
+      "Zhi Yang Chen",
+      "Shanghang Zhang"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Northeastern University",
+      "Tsinghua University"
+    ],
+    "published": "2026-06-16",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Recent World-Action (WA) models demonstrate strong generalization ability and data efficiency, but they typically rely on expert trajectories for training. This reliance limits their ability to acquire fine-grained manipulation skills beyond the demonstration distribution and prevents them from continuously improving through real-world interaction. To address these limitations, we propose WAM-RL, a reinforcement learning framework that enables joint optimization of the world model and the action model through online interaction with the environment. By allowing the two components to co-evolve, our approach enhances fine-grained control and adaptability. Specifically, a WA model consists of a world model and an actor. We design a tailored reinforcement learning method with hierarchical optimization to coordinate their improvement. On the methodological side, we systematically investigate the effects of applying reinforcement learning to the action model, as well as online training of the world model within an RL setting. Our experiments reveal a key insight: optimizing only the actor yields improvements on short-horizon tasks, but fails to provide significant gains on long-horizon tasks. In contrast, jointly optimizing both the world model and the actor is critical for achieving strong performance in long-horizon settings. Our work is the first to introduce reinforcement learning into the World-Action paradigm, and provides insights into how online optimization of both the action head and the world model impacts overall performance.",
+    "abstract_zh": "近期的世界-动作（World-Action, WA）模型展现出较强的泛化能力和数据效率，但它们通常依赖专家轨迹进行训练。这种依赖限制了其获取超出示范分布的细粒度操作技能的能力，也使其无法通过真实世界交互持续改进。为解决这些局限，我们提出WAM-RL，一种通过与环境的在线交互实现世界模型与动作模型联合优化的强化学习框架。通过让两个组件协同演化，该方法增强了细粒度控制与适应性。具体而言，WA模型由世界模型和actor组成。我们设计了一种定制化的分层优化强化学习方法，以协调二者的提升。在方法层面，我们系统研究了将强化学习应用于动作模型的效果，以及在强化学习设定下在线训练世界模型的效果。实验揭示了一个关键发现：仅优化actor可在短时程任务上带来提升，但无法在长时程任务上提供显著增益；相比之下，联合优化世界模型与actor对于在长时程设定下取得强性能至关重要。我们的工作首次将强化学习引入World-Action范式，并为动作头与世界模型的在线优化如何影响整体性能提供了见解。",
+    "tldr_zh": "提出WAM-RL，通过分层强化学习在线联合优化世界模型与actor，并揭示二者协同演化对长时程任务性能至关重要。",
+    "why_zh": "适合关注世界模型、强化学习与机器人操作的研究者阅读；其分层联合优化思路及仅优化actor难以提升长时程任务的发现，可为在线训练与策略改进提供参考。",
+    "abs_url": "https://arxiv.org/abs/2606.17906",
+    "pdf_url": "https://arxiv.org/pdf/2606.17906",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=e6JmC92IVp",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 23.2,
+    "recent_citations": 12,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 12
+    },
+    "momentum": null,
+    "importance_score": 2.94,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 2.34
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.19370",
+    "arxiv_id": "2603.19370",
+    "doi": "10.48550/arXiv.2603.19370",
+    "title": "VAMPO: Policy Optimization for Improving Visual Dynamics in Video Action Models",
+    "authors": [
+      "Zirui Ge",
+      "Pengxiang Ding",
+      "Baohua Yin",
+      "Qishen Wang",
+      "Zhiyong Xie",
+      "Yemin Wang",
+      "Jinbo Wang",
+      "Hengtao Li",
+      "Runze Suo",
+      "Wenxuan Song",
+      "Han Zhao",
+      "Shangke Lyu"
+    ],
+    "affiliations": [
+      "Beijing Academy of Artificial Intelligence",
+      "Zhejiang University",
+      "Westlake University",
+      "University of Sussex"
+    ],
+    "published": "2026-03-19",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Video action models are an appealing foundation for Vision--Language--Action systems because they can learn visual dynamics from large-scale video data and transfer this knowledge to downstream robot control. Yet current diffusion-based video predictors are trained with likelihood-surrogate objectives, which encourage globally plausible predictions without explicitly optimizing the precision-critical visual dynamics needed for manipulation. This objective mismatch often leads to subtle errors in object pose, spatial relations, and contact timing that can be amplified by downstream policies. We propose VAMPO, a post-training framework that directly improves visual dynamics in video action models through policy optimization. Our key idea is to formulate multi-step denoising as a sequential decision process and optimize the denoising policy with rewards defined over expert visual dynamics in latent space. To make this optimization practical, we introduce an Euler Hybrid sampler that injects stochasticity only at the first denoising step, enabling tractable low-variance policy-gradient estimation while preserving the coherence of the remaining denoising trajectory. We further combine this design with GRPO and a verifiable non-adversarial reward. Across diverse simulated and real-world manipulation tasks, VAMPO improves task-relevant visual dynamics, leading to better downstream action generation and stronger generalization. The homepage is https://vampo-robot.github.io/VAMPO/.",
+    "abstract_zh": "视频动作模型作为视觉-语言-动作（Vision-Language-Action）系统的理想基础，能够从大规模视频数据中学习视觉动态并将其迁移至下游机器人控制。然而，当前基于扩散的视频预测器采用似然代理目标进行训练，这类目标鼓励全局合理的预测，却未显式优化操作任务所需的精度关键的视觉动态。这种目标不匹配常导致物体位姿、空间关系和接触时序上的细微误差，而这些误差会被下游策略放大。我们提出VAMPO，一种通过后训练策略优化直接改善视频动作模型中视觉动态的框架。核心思想是将多步去噪过程建模为序贯决策过程，并以潜空间中专家视觉动态定义的奖励来优化去噪策略。为使该优化具有实用性，我们引入Euler Hybrid采样器，仅在首个去噪步骤注入随机性，从而实现可处理的低方差策略梯度估计，同时保持其余去噪轨迹的连贯性。我们进一步将该设计与GRPO及可验证的非对抗性奖励相结合。在多种仿真和真实操作任务中，VAMPO改善了任务相关的视觉动态，带来更好的下游动作生成和更强的泛化能力。",
+    "tldr_zh": "VAMPO将扩散模型多步去噪建模为序贯决策过程，通过策略优化与Euler Hybrid采样器直接提升视频动作模型的视觉动态精度。",
+    "why_zh": "适合关注扩散模型后训练优化及机器人视觉动态建模的研究者；其将去噪过程转化为策略优化、以非对抗性可验证奖励替代对抗训练的设计思路具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.19370",
+    "pdf_url": "https://arxiv.org/pdf/2603.19370",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=09vMDiZEan",
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 14.5,
+    "recent_citations": 11,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 2.91,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 2.26
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.01381",
+    "arxiv_id": "2608.01381",
+    "doi": "10.48550/arXiv.2608.01381",
+    "title": "DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation",
+    "authors": [
+      "Zheng Yang",
+      "Wenjie Zhang",
+      "Xiangyu Chen",
+      "Wenxuan Song",
+      "Xianpeng Wang",
+      "Yihang Kang",
+      "Jiawen Wen",
+      "Wen Chen",
+      "Lujia Wang",
+      "Renjing Xu",
+      "Haoang Li",
+      "Xiaowen Chu"
+    ],
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "published": "2026-08-02",
+    "venue": "",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Mobile manipulation requires a robot to coordinate base and arm motion under continuously changing viewpoints and contact conditions, within an action space far larger than that of fixed-base manipulation. Existing Vision-Language-Action (VLA) policies are limited in two respects. (i)They map observations directly to whole-body action chunks, searching this large action space without an explicit task-space motion plan, which makes coordinated base--arm prediction imprecise. (ii)They execute the predicted chunk open-loop, without checking whether the actions can realize the motion the policy intended, so control errors and unmodeled contacts accumulate into a gap between planned and realized motion. We present DreamTrajectory, a trajectory-guided framework for language-conditioned mobile manipulation that introduces one component for each limitation. Addressing(i), DreamTrajectory jointly predicts an intention-level end-effector trajectory and a whole-body action chunk in a single action expert, so that the trajectory explicitly guides base--arm action generation instead of remaining implicit. Addressing(ii), a lightweight trajectory world model predicts the trajectory that a candidate action chunk would induce, and a test-time search--predict--score procedure selects the candidate best aligned with the planned trajectory. On MS-HAB, trajectory guidance raises average success from 32.3% to 47.5% and test-time refinement further to 54.8%, with the largest gains on contact-rich articulated-object tasks. On three real-world mobile manipulation tasks, the corresponding average success rates are 63.3%, 81.7%, and 90.0%.",
+    "abstract_zh": "移动操作要求机器人在持续变化的视角和接触条件下协调基座与机械臂运动，其动作空间远大于固定基座操作。现有视觉-语言-动作（VLA）策略存在两方面局限。（i）它们将观测直接映射为全身动作块，在没有显式任务空间运动规划的情况下搜索这一大动作空间，导致基座—机械臂协同预测不精确。（ii）它们以开环方式执行预测的动作块，不检查这些动作能否实现策略所意图的运动，因此控制误差和未建模接触会累积为规划运动与实现运动之间的差距。我们提出DreamTrajectory，一个面向语言条件移动操作的轨迹引导框架，针对上述每项局限引入一个组件。针对（i），DreamTrajectory在单一动作专家中联合预测意图级末端执行器轨迹和全身动作块，使轨迹显式引导基座—机械臂动作生成，而非保持隐式。针对（ii），轻量级轨迹世界模型预测候选动作块将诱导出的轨迹，并通过测试时搜索—预测—评分流程选择与规划轨迹最对齐的候选。在MS-HAB上，轨迹引导将平均成功率从32.3%提升至47.5%，测试时细化进一步提升至54.8%，其中在接触丰富的铰接物体任务上增益最大。在三个真实世界移动操作任务上，相应的平均成功率分别为63.3%、81.7%和90.0%。",
+    "tldr_zh": "提出DreamTrajectory，通过联合预测末端轨迹与全身动作块，并用轨迹世界模型在测试时筛选动作，提升移动操作成功率。",
+    "why_zh": "适合关注移动操作、VLA策略与轨迹引导的研究者阅读。论文针对基座—机械臂协同预测不精确和开环执行偏差，给出可借鉴的轨迹引导与测试时搜索—预测—评分设计，并报告仿真与真实任务结果。",
+    "abs_url": "https://arxiv.org/abs/2608.01381",
+    "pdf_url": "https://arxiv.org/pdf/2608.01381",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 2.83,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 2.0
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2608.05799",
+    "arxiv_id": "2608.05799",
+    "doi": "10.48550/arXiv.2608.05799",
+    "title": "XEWorld: Can Action-Conditioned World Models Generalize to Unseen Robot Embodiments?",
+    "authors": [
+      "Yixiang Chen",
+      "Jiabing Yang",
+      "Yuan Xu",
+      "Qisen Ma",
+      "Keji He",
+      "Peiyan Li",
+      "Kai Wang",
+      "Ziheng He",
+      "Xiangnan Wu",
+      "Jing Liu",
+      "Nianfeng Liu",
+      "Yan Huang"
+    ],
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Automation",
+      "University of Chinese Academy of Sciences",
+      "Shandong University"
+    ],
+    "published": "2026-08-06",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Action-conditioned world models are promising learned simulators for robotic manipulation, yet evaluating them exclusively on training robots fails to reveal whether they capture physical dynamics or merely memorize visual patterns. To answer whether a model can faithfully render a robot it has never seen, we introduce XEWorld, a controlled cross-embodiment testbed for world models that isolates embodiments by evaluating held-out robots within physically identical scenes. Our systematic analysis uncovers a shared architectural bottleneck: current models act primarily as 2D visual pattern matchers whose generalization is governed by visual similarity rather than physical kinematic similarity. Driven by this limitation, they struggle to translate abstract numeric joint actions into coherent visual trajectories, and fail to predict dynamic visual changes from static initial observations. Consequently, successfully rendering an unseen embodiment zero-shot strictly requires heavily grounded cues, specifically pixel-space actions and explicit spatial-temporal alignment. Even when bypassing this zero-shot barrier via few-shot adaptation, the forced appearance recovery triggers catastrophic forgetting of seen embodiments. Together, these failures expose a critical inability to apply learned physical dynamics to novel visual appearances, highlighting that achieving true cross-embodiment generalization requires architectural innovations that decouple visual appearance from underlying physical dynamics.",
+    "abstract_zh": "动作条件世界模型是有前景的机器人操作学习模拟器，但仅在训练机器人上评估它们，无法揭示其捕捉的是物理动力学还是仅仅记住了视觉模式。为了回答模型能否忠实渲染一个从未见过的机器人，我们提出 XEWorld，一个受控的跨具身世界模型测试平台，通过在物理完全相同的场景中评估留出机器人来隔离具身因素。我们的系统分析揭示了一个共享的架构瓶颈：当前模型主要充当二维视觉模式匹配器，其泛化由视觉相似性而非物理运动学相似性主导。受此限制驱动，它们难以将抽象数值关节动作转化为连贯的视觉轨迹，也无法从静态初始观测预测动态视觉变化。因此，要零样本成功渲染未见具身，严格需要强 grounding 线索，具体为像素空间动作和显式时空对齐。即使通过少样本适应绕过这一零样本障碍，强制的外观恢复也会触发对已见具身的灾难性遗忘。总之，这些失败暴露了将学习到的物理动力学应用于新视觉外观的关键能力缺失，突出表明实现真正的跨具身泛化需要将视觉外观与底层物理动力学解耦的架构创新。",
+    "tldr_zh": "提出 XEWorld 跨具身测试平台，揭示动作条件世界模型主要依赖二维视觉匹配，难以零样本泛化到未见机器人。",
+    "why_zh": "适合研究机器人世界模型、跨具身泛化与少样本适应的读者。论文通过受控测试定位视觉相似性主导、动作落地不足和灾难性遗忘等瓶颈，可为架构解耦与评测设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2608.05799",
+    "pdf_url": "https://arxiv.org/pdf/2608.05799",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 14.0,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 2.79,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 1.9
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null
+  }
+]

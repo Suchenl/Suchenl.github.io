@@ -1,0 +1,631 @@
+[
+  {
+    "id": "2404.02905",
+    "arxiv_id": "2404.02905",
+    "doi": "10.48550/arXiv.2404.02905",
+    "title": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
+    "authors": [
+      "Keyu Tian",
+      "Yi Jiang",
+      "Zehuan Yuan",
+      "Bingyue Peng",
+      "Liwei Wang"
+    ],
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)"
+    ],
+    "published": "2024-04-03",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We present Visual AutoRegressive modeling (VAR), a new generation paradigm that redefines the autoregressive learning on images as coarse-to-fine \"next-scale prediction\" or \"next-resolution prediction\", diverging from the standard raster-scan \"next-token prediction\". This simple, intuitive methodology allows autoregressive (AR) transformers to learn visual distributions fast and generalize well: VAR, for the first time, makes GPT-like AR models surpass diffusion transformers in image generation. On ImageNet 256x256 benchmark, VAR significantly improve AR baseline by improving Frechet inception distance (FID) from 18.65 to 1.73, inception score (IS) from 80.4 to 350.2, with around 20x faster inference speed. It is also empirically verified that VAR outperforms the Diffusion Transformer (DiT) in multiple dimensions including image quality, inference speed, data efficiency, and scalability. Scaling up VAR models exhibits clear power-law scaling laws similar to those observed in LLMs, with linear correlation coefficients near -0.998 as solid evidence. VAR further showcases zero-shot generalization ability in downstream tasks including image in-painting, out-painting, and editing. These results suggest VAR has initially emulated the two important properties of LLMs: Scaling Laws and zero-shot task generalization. We have released all models and codes to promote the exploration of AR/VAR models for visual generation and unified learning.",
+    "abstract_zh": "我们提出视觉自回归建模（Visual AutoRegressive modeling, VAR），一种新的生成范式，它将图像上的自回归学习重新定义为由粗到细的“下一尺度预测”或“下一分辨率预测”，区别于标准的栅格扫描式“下一词元预测”。这种简单直观的方法使自回归（AR）Transformer 能够快速学习视觉分布并良好泛化：VAR 首次使类 GPT 的 AR 模型在图像生成上超越扩散 Transformer。在 ImageNet 256x256 基准上，VAR 将 AR 基线的 Fréchet Inception Distance（FID）从 18.65 提升至 1.73，Inception Score（IS）从 80.4 提升至 350.2，同时推理速度约快 20 倍。实证还验证了 VAR 在图像质量、推理速度、数据效率和可扩展性等多个维度上优于 Diffusion Transformer（DiT）。扩大 VAR 模型规模呈现出与 LLM 中观察到的相似的清晰幂律缩放规律，线性相关系数接近 -0.998，作为有力证据。VAR 还展示了下游任务中的零样本泛化能力，包括图像修复（in-painting）、外绘（out-painting）和编辑。这些结果表明，VAR 初步模拟了 LLM 的两个重要特性：缩放规律和零样本任务泛化。我们已发布所有模型和代码，以促进 AR/VAR 模型在视觉生成和统一学习方面的探索。",
+    "tldr_zh": "提出VAR，以由粗到细的下一尺度预测替代栅格扫描，使自回归模型在图像生成上超越扩散Transformer，并呈现缩放规律与零样本泛化。",
+    "why_zh": "适合关注自回归视觉生成、扩散模型替代方案与缩放规律的研究者阅读；其核心价值在于将图像生成重构为多尺度预测，并提供与DiT在质量、速度、数据效率和可扩展性上的系统比较。",
+    "abs_url": "https://arxiv.org/abs/2404.02905",
+    "pdf_url": "https://arxiv.org/pdf/2404.02905",
+    "github_repo": "FoundationVision/VAR",
+    "github_stars": 8783,
+    "hf_repo": "slz1/wxy_var",
+    "hf_likes": 73,
+    "hf_downloads": 665,
+    "openreview_url": "https://openreview.net/forum?id=gojL67CfS8",
+    "openreview_average": null,
+    "citation_count": 1490,
+    "citations_per_year": 548.1,
+    "recent_citations": 1421,
+    "influential_citations": 215,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 67,
+      "2025": 515,
+      "2026": 906
+    },
+    "momentum": 5.0,
+    "importance_score": 6.97,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 6.09,
+      "github_star": 7.85,
+      "huggingface_downloads": 3.8,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.62,
+      "velocity": 6.62
+    },
+    "tags": [
+      "Oral",
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.11838",
+    "arxiv_id": "2406.11838",
+    "doi": "10.48550/arXiv.2406.11838",
+    "title": "Autoregressive Image Generation without Vector Quantization",
+    "authors": [
+      "Tianhong Li",
+      "Yonglong Tian",
+      "He Li",
+      "Mingyang Deng",
+      "Kaiming He"
+    ],
+    "affiliations": [
+      "MIT Computer Science and Artificial Intelligence Laboratory",
+      "Google DeepMind (United Kingdom)",
+      "Tsinghua University"
+    ],
+    "published": "2024-06-17",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Conventional wisdom holds that autoregressive models for image generation are typically accompanied by vector-quantized tokens. We observe that while a discrete-valued space can facilitate representing a categorical distribution, it is not a necessity for autoregressive modeling. In this work, we propose to model the per-token probability distribution using a diffusion procedure, which allows us to apply autoregressive models in a continuous-valued space. Rather than using categorical cross-entropy loss, we define a Diffusion Loss function to model the per-token probability. This approach eliminates the need for discrete-valued tokenizers. We evaluate its effectiveness across a wide range of cases, including standard autoregressive models and generalized masked autoregressive (MAR) variants. By removing vector quantization, our image generator achieves strong results while enjoying the speed advantage of sequence modeling. We hope this work will motivate the use of autoregressive generation in other continuous-valued domains and applications. Code is available at: https://github.com/LTH14/mar.",
+    "abstract_zh": "传统观点认为，用于图像生成的自回归模型通常伴随向量量化（vector quantization）的离散token。我们观察到，虽然离散值空间有助于表示分类分布，但它并非自回归建模的必要条件。本文提出使用扩散过程（diffusion procedure）来建模逐token的概率分布，从而允许自回归模型在连续值空间中运行。我们不再使用分类交叉熵损失，而是定义了一个Diffusion Loss函数来建模逐token概率。该方法消除了对离散值tokenizer的需求。我们在包括标准自回归模型和广义掩码自回归（MAR）变体在内的广泛场景中验证了其有效性。通过去除向量量化，我们的图像生成器在取得强劲结果的同时，仍享有序列建模的速度优势。我们希望这项工作能够激励在其他连续值领域和应用中使用自回归生成。代码已开源：https://github.com/LTH14/mar。",
+    "tldr_zh": "提出用Diffusion Loss替代分类交叉熵，使自回归图像生成模型无需向量量化即可在连续值空间中建模逐token概率分布。",
+    "why_zh": "适合关注自回归图像生成与连续值建模的研究者；其将扩散过程嵌入自回归框架以替代离散tokenizer的思路，可迁移至其他连续值序列生成任务。",
+    "abs_url": "https://arxiv.org/abs/2406.11838",
+    "pdf_url": "https://arxiv.org/pdf/2406.11838",
+    "github_repo": "LTH14/mar",
+    "github_stars": 1960,
+    "hf_repo": "jadechoghari/mar",
+    "hf_likes": 5,
+    "hf_downloads": 2269,
+    "openreview_url": "https://openreview.net/forum?id=VNBIF0gmkb",
+    "openreview_average": null,
+    "citation_count": 954,
+    "citations_per_year": 379.6,
+    "recent_citations": 928,
+    "influential_citations": 159,
+    "counts_by_year": {
+      "2024": 26,
+      "2025": 368,
+      "2026": 560
+    },
+    "momentum": 5.0,
+    "importance_score": 6.6,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 5.72,
+      "github_star": 6.56,
+      "huggingface_downloads": 4.51,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.66,
+      "velocity": 6.23
+    },
+    "tags": [
+      "Spotlight",
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.06940",
+    "arxiv_id": "2410.06940",
+    "doi": "10.48550/arXiv.2410.06940",
+    "title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+    "authors": [
+      "Sihyun Yu",
+      "Sangkyung Kwak",
+      "Huiwon Jang",
+      "Jongheon Jeong",
+      "Jonathan Huang",
+      "Jinwoo Shin",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "Korea Advanced Institute of Science and Technology",
+      "Korea University",
+      "New York University"
+    ],
+    "published": "2024-10-09",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Recent studies have shown that the denoising process in (generative) diffusion models can induce meaningful (discriminative) representations inside the model, though the quality of these representations still lags behind those learned through recent self-supervised learning methods. We argue that one main bottleneck in training large-scale diffusion models for generation lies in effectively learning these representations. Moreover, training can be made easier by incorporating high-quality external visual representations, rather than relying solely on the diffusion models to learn them independently. We study this by introducing a straightforward regularization called REPresentation Alignment (REPA), which aligns the projections of noisy input hidden states in denoising networks with clean image representations obtained from external, pretrained visual encoders. The results are striking: our simple strategy yields significant improvements in both training efficiency and generation quality when applied to popular diffusion and flow-based transformers, such as DiTs and SiTs. For instance, our method can speed up SiT training by over 17.5$\\times$, matching the performance (without classifier-free guidance) of a SiT-XL model trained for 7M steps in less than 400K steps. In terms of final generation quality, our approach achieves state-of-the-art results of FID=1.42 using classifier-free guidance with the guidance interval.",
+    "abstract_zh": "近期研究表明，（生成式）扩散模型中的去噪过程能够在模型内部诱导出有意义的（判别式）表征，但这些表征的质量仍落后于近期自监督学习方法所习得的表征。我们认为，训练大规模扩散模型用于生成任务的一个主要瓶颈在于如何有效地学习这些表征。此外，通过引入高质量的外部视觉表征，而非仅依赖扩散模型独立学习这些表征，可以使训练变得更加容易。我们通过引入一种简洁的正则化方法——表征对齐（REPA）来研究这一问题，该方法将去噪网络中含噪输入隐藏状态的投影与来自外部预训练视觉编码器的干净图像表征进行对齐。实验结果十分显著：将该策略应用于流行的扩散与流匹配 Transformer（如 DiT 和 SiT）时，在训练效率和生成质量两方面均取得了显著提升。例如，我们的方法可将 SiT 的训练速度提升超过 17.5 倍，在不到 40 万步内即可匹配训练了 700 万步的 SiT-XL 模型的性能（不使用无分类器引导）。在最终生成质量方面，我们的方法在使用带引导区间的无分类器引导时达到了 FID=1.42 的最先进结果。",
+    "tldr_zh": "提出REPA方法，将去噪网络隐藏状态与外部预训练视觉编码器表征对齐，使SiT训练加速17.5倍并达到FID=1.42的SOTA生成质量。",
+    "why_zh": "适合关注扩散模型训练效率与表征学习的读者；REPA以极简正则化实现显著加速，可借鉴其将外部表征知识注入生成模型的思路，降低大规模训练成本。",
+    "abs_url": "https://arxiv.org/abs/2410.06940",
+    "pdf_url": "https://arxiv.org/pdf/2410.06940",
+    "github_repo": "sihyun-yu/REPA",
+    "github_stars": 1749,
+    "hf_repo": "cpral/HomeIMG-641M-epoch15",
+    "hf_likes": 14,
+    "hf_downloads": 11,
+    "openreview_url": "https://openreview.net/forum?id=DJSZGGZYVi",
+    "openreview_average": null,
+    "citation_count": 1065,
+    "citations_per_year": 483.8,
+    "recent_citations": 1058,
+    "influential_citations": 199,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 6,
+      "2025": 191,
+      "2026": 867
+    },
+    "momentum": 5.0,
+    "importance_score": 6.42,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.81,
+      "github_star": 6.46,
+      "huggingface_downloads": 1.58,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.59,
+      "velocity": 6.35
+    },
+    "tags": [
+      "Oral",
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.20645",
+    "arxiv_id": "2511.20645",
+    "doi": "10.1109/CVPR54509.2026.01333",
+    "title": "PixelDiT: Pixel Diffusion Transformers for Image Generation",
+    "authors": [
+      "Yongsheng Yu",
+      "Wei Xiong",
+      "Weili Nie",
+      "Yichen Sheng",
+      "Shiqiu Liu",
+      "Jiebo Luo"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "University of Rochester"
+    ],
+    "published": "2025-11-25",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Latent-space modeling has been the standard for Diffusion Transformers (DiTs). However, it relies on a two-stage pipeline where the pretrained autoencoder introduces lossy reconstruction, leading to error accumulation while hindering joint optimization. To address these issues, we propose PixelDiT, a single-stage, end-to-end model that eliminates the need for the autoencoder and learns the diffusion process directly in the pixel space. PixelDiT adopts a fully transformer-based architecture shaped by a dual-level design: a patch-level DiT that captures global semantics and a pixel-level DiT that refines texture details, enabling efficient training of a pixel-space diffusion model while preserving fine details. PixelDiT achieves 1.61 FID on ImageNet 256 and 1.81 FID on ImageNet 512, surpassing existing pixel generative models. We further extend PixelDiT to text-to-image generation and pretrain it at the 10242resolution in pixel space. It achieves 0.74 on GenEval and 83.5 on DPG-bench, approaching the best latent diffusion models. Code: https://github.com/NVlabs/PixelDiT",
+    "abstract_zh": "潜空间建模一直是扩散Transformer（DiT）的标准范式。然而，它依赖于两阶段流水线，其中预训练自编码器引入了有损重建，导致误差累积并阻碍联合优化。为解决这些问题，我们提出PixelDiT，一种单阶段端到端模型，消除了对自编码器的需求，直接在像素空间中学习扩散过程。PixelDiT采用完全基于Transformer的架构，具有双层设计：patch级DiT捕获全局语义，pixel级DiT细化纹理细节，从而在保留精细细节的同时实现像素空间扩散模型的高效训练。PixelDiT在ImageNet 256上达到1.61 FID，在ImageNet 512上达到1.81 FID，超越了现有像素生成模型。我们进一步将PixelDiT扩展至文本到图像生成，并在像素空间以1024²分辨率进行预训练，其在GenEval上达到0.74，在DPG-bench上达到83.5，接近最佳潜空间扩散模型。代码：https://github.com/NVlabs/PixelDiT",
+    "tldr_zh": "提出PixelDiT，以patch级与pixel级双层DiT架构在像素空间直接建模扩散过程，消除自编码器，在ImageNet上取得超越现有像素生成模型的FID。",
+    "why_zh": "适合关注扩散模型架构设计与像素空间生成方法的研究者；其双层DiT解耦全局语义与局部纹理的设计，对端到端图像生成及自编码器替代方案具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2511.20645",
+    "pdf_url": "https://arxiv.org/pdf/2511.20645",
+    "github_repo": "NVlabs/PixelDiT",
+    "github_stars": 1036,
+    "hf_repo": "nvidia/PixelDiT-1300M-1024px",
+    "hf_likes": 30,
+    "hf_downloads": 174,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 150,
+    "citations_per_year": 139.8,
+    "recent_citations": 150,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 149
+    },
+    "momentum": null,
+    "importance_score": 5.61,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.18,
+      "github_star": 6.01,
+      "huggingface_downloads": 3.02,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 4.57
+    },
+    "tags": [
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.28190",
+    "arxiv_id": "2604.28190",
+    "doi": "10.48550/arXiv.2604.28190",
+    "title": "Representation Fréchet Loss for Visual Generation",
+    "authors": [
+      "Jiawei Yang",
+      "Zhengyang Geng",
+      "Xuan Ju",
+      "Yonglong Tian",
+      "Yue Wang"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Chinese University of Hong Kong",
+      "OpenAI (United States)"
+    ],
+    "published": "2026-04-30",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We show that Fréchet Distance (FD), long considered impractical as a training objective, can in fact be effectively optimized in the representation space. Our idea is simple: decouple the population size for FD estimation (e.g., 50k) from the batch size for gradient computation (e.g., 1024). We term this approach FD-loss. Optimizing FD-loss reveals several surprising findings. First, post-training a base generator with FD-loss in different representation spaces consistently improves visual quality. Under the Inception feature space, a one-step generator achieves0.72 FID on ImageNet 256x256. Second, the same FD-loss repurposes multi-step generators into strong one-step generators without teacher distillation, adversarial training or per-sample targets. Third, FID can misrank visual quality: modern representations can yield better samples despite worse Inception FID. This motivates FDr$^k$, a multi-representation metric. We hope this work will encourage further exploration of distributional distances in diverse representation spaces as both training objectives and evaluation metrics for generative models.",
+    "abstract_zh": "我们证明，Fréchet 距离（FD）长期以来被认为不适合作为训练目标，但实际上可以在表征空间中被有效优化。我们的思路很简单：将 FD 估计所需的样本群体规模（如 50k）与梯度计算所需的批大小（如 1024）解耦。我们将此方法称为 FD-loss。优化 FD-loss 揭示了若干令人意外的发现。第一，在不同表征空间中使用 FD-loss 对基础生成器进行后训练，均能一致地提升视觉质量。在 Inception 特征空间下，一步生成器在 ImageNet 256×256 上达到 0.72 FID。第二，相同的 FD-loss 可将多步生成器改造为强一步生成器，无需教师蒸馏、对抗训练或逐样本目标。第三，FID 可能错误排序视觉质量：现代表征即便产生更差的 Inception FID，仍可能生成更优的样本。这促使我们提出 FDr^k，一种多表征评估指标。我们希望本工作能鼓励在多样化表征空间中进一步探索分布距离，将其同时作为生成模型的训练目标与评估指标。",
+    "tldr_zh": "将FD估计群体规模与梯度批大小解耦，提出FD-loss训练目标，使一步生成器达0.72 FID并将多步生成器转化为一步生成器。",
+    "why_zh": "适合关注生成模型训练目标与评估指标的研究者。FD-loss提供了一种无需对抗训练或蒸馏即可优化分布距离的简洁范式，其关于FID排序失真的讨论对评估实践亦有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2604.28190",
+    "pdf_url": "https://arxiv.org/pdf/2604.28190",
+    "github_repo": "Jiawei-Yang/FD-loss",
+    "github_stars": 585,
+    "hf_repo": "jjiaweiyang/FD-Loss",
+    "hf_likes": 29,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=9OK87o8Wkf",
+    "openreview_average": null,
+    "citation_count": 70,
+    "citations_per_year": 108.3,
+    "recent_citations": 70,
+    "influential_citations": 19,
+    "counts_by_year": {
+      "2026": 70
+    },
+    "momentum": null,
+    "importance_score": 5.38,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 3.55,
+      "github_star": 5.51,
+      "huggingface_downloads": 1.99,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.69,
+      "velocity": 3.89
+    },
+    "tags": [
+      "Oral",
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2507.01467",
+    "arxiv_id": "2507.01467",
+    "doi": "10.48550/arXiv.2507.01467",
+    "title": "Representation Entanglement for Generation: Training Diffusion Transformers Is Much Easier Than You Think",
+    "authors": [
+      "Ge Wu",
+      "Shen Zhang",
+      "Ruijing Shi",
+      "Shanghua Gao",
+      "Zhenyuan Chen",
+      "Lei Wang",
+      "Zhaowei Chen",
+      "Hongcheng Gao",
+      "Yao Tang",
+      "Jian Yang",
+      "Ming-Ming Cheng",
+      "Xiang Li"
+    ],
+    "affiliations": [
+      "Nankai University",
+      "Harvard University",
+      "Zhejiang University",
+      "Griffith University"
+    ],
+    "published": "2025-07-02",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "REPA and its variants effectively mitigate training challenges in diffusion models by incorporating external visual representations from pretrained models, through alignment between the noisy hidden projections of denoising networks and foundational clean image representations. We argue that the external alignment, which is absent during the entire denoising inference process, falls short of fully harnessing the potential of discriminative representations. In this work, we propose a straightforward method called Representation Entanglement for Generation (REG), which entangles low-level image latents with a single high-level class token from pretrained foundation models for denoising. REG acquires the capability to produce coherent image-class pairs directly from pure noise, substantially improving both generation quality and training efficiency. This is accomplished with negligible additional inference overhead, requiring only one single additional token for denoising (<0.5\\% increase in FLOPs and latency). The inference process concurrently reconstructs both image latents and their corresponding global semantics, where the acquired semantic knowledge actively guides and enhances the image generation process. On ImageNet 256$\\times$256, SiT-XL/2 + REG demonstrates remarkable convergence acceleration, achieving $\\textbf{63}\\times$ and $\\textbf{23}\\times$ faster training than SiT-XL/2 and SiT-XL/2 + REPA, respectively. More impressively, SiT-L/2 + REG trained for merely 400K iterations outperforms SiT-XL/2 + REPA trained for 4M iterations ($\\textbf{10}\\times$ longer). Code is available at: https://github.com/Martinser/REG.",
+    "abstract_zh": "REPA及其变体通过将预训练模型的外部视觉表征引入扩散模型，在去噪网络的噪声隐层投影与基础干净图像表征之间进行对齐，从而有效缓解训练难题。我们认为，这种在整个去噪推理过程中缺失的外部对齐，未能充分发挥判别性表征的潜力。本文提出一种简洁方法——面向生成的表征纠缠（Representation Entanglement for Generation, REG），将低层图像潜变量与来自预训练基础模型的单个高层类别标记进行纠缠以完成去噪。REG能够直接从纯噪声生成连贯的图像-类别对，显著提升生成质量与训练效率，且推理开销几乎可忽略（仅需一个额外标记用于去噪，FLOPs与延迟增加不足0.5%）。推理过程同时重建图像潜变量及其对应的全局语义，所获取的语义知识主动引导并增强图像生成。在ImageNet 256×256上，SiT-XL/2 + REG展现出显著的收敛加速，训练速度分别比SiT-XL/2和SiT-XL/2 + REPA快63倍和23倍。更令人印象深刻的是，SiT-L/2 + REG仅训练400K迭代即超越训练4M迭代（10倍时长）的SiT-XL/2 + REPA。代码已开源。",
+    "tldr_zh": "提出REG方法，将单个预训练类别标记与图像潜变量纠缠去噪，实现63倍训练加速且推理开销不足0.5%。",
+    "why_zh": "适合关注扩散模型训练效率与表征利用的研究者；REG以极低推理代价将语义引导嵌入去噪过程，其纠缠思路可迁移至其他生成架构的表征对齐设计。",
+    "abs_url": "https://arxiv.org/abs/2507.01467",
+    "pdf_url": "https://arxiv.org/pdf/2507.01467",
+    "github_repo": "Martinser/REG",
+    "github_stars": 282,
+    "hf_repo": "Savoxism/p22-coreg-vreg-routing",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=koEALFNBj1",
+    "openreview_average": null,
+    "citation_count": 144,
+    "citations_per_year": 97.8,
+    "recent_citations": 144,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 135
+    },
+    "momentum": null,
+    "importance_score": 5.33,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 4.15,
+      "github_star": 4.88,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.62,
+      "velocity": 4.54
+    },
+    "tags": [
+      "Oral",
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.10794",
+    "arxiv_id": "2512.10794",
+    "doi": "10.48550/arXiv.2512.10794",
+    "title": "What matters for Representation Alignment: Global Information or Spatial Structure?",
+    "authors": [
+      "Jaskirat Singh",
+      "Xingjian Leng",
+      "Zongze Wu",
+      "Liang Zheng",
+      "Richard Zhang",
+      "Eli Shechtman",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "Australian National University",
+      "Adobe Systems (United States)",
+      "New York University"
+    ],
+    "published": "2025-12-11",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Representation alignment (REPA) guides generative training by distilling representations from a strong, pretrained vision encoder to intermediate diffusion features. We investigate a fundamental question: what aspect of the target representation matters for generation, its \\textit{global} \\revision{semantic} information (e.g., measured by ImageNet-1K accuracy) or its spatial structure (i.e. pairwise cosine similarity between patch tokens)? Prevalent wisdom holds that stronger global semantic performance leads to better generation as a target representation. To study this, we first perform a large-scale empirical analysis across 27 different vision encoders and different model scales. The results are surprising; spatial structure, rather than global performance, drives the generation performance of a target representation. To further study this, we introduce two straightforward modifications, which specifically accentuate the transfer of \\emph{spatial} information. We replace the standard MLP projection layer in REPA with a simple convolution layer and introduce a spatial normalization layer for the external representation. Surprisingly, our simple method (implemented in $<$4 lines of code), termed iREPA, consistently improves convergence speed of REPA, across a diverse set of vision encoders, model sizes, and training variants (such as REPA, REPA-E, Meanflow, JiT etc). %, etc. Our work motivates revisiting the fundamental working mechanism of representational alignment and how it can be leveraged for improved training of generative models. The code and project page are available at https://end2end-diffusion.github.io/irepa",
+    "abstract_zh": "表示对齐（REPA）通过将强预训练视觉编码器的表示蒸馏到扩散模型的中间特征中，来指导生成训练。我们研究一个基本问题：目标表示的哪个方面对生成重要，是其全局语义信息（例如以 ImageNet-1K 准确率衡量），还是其空间结构（即 patch token 之间的成对余弦相似度）？普遍观点认为，作为目标表示时，更强的全局语义性能会带来更好的生成效果。为研究这一问题，我们首先跨 27 种不同视觉编码器和不同模型规模进行了大规模实证分析。结果令人意外：驱动目标表示生成性能的是空间结构，而非全局性能。为进一步研究，我们引入两个直接明了的修改，专门强化空间信息的迁移。我们将 REPA 中的标准 MLP 投影层替换为简单的卷积层，并为外部表示引入空间归一化层。令人意外的是，我们这种简单方法（实现代码少于 4 行），称为 iREPA，在多种视觉编码器、模型规模和训练变体（如 REPA、REPA-E、Meanflow、JiT 等）上都能持续提升 REPA 的收敛速度。我们的工作促使人们重新审视表示对齐的基本工作机制，以及如何利用它来改进生成模型的训练。代码和项目页面见 https://end2end-diffusion.github.io/irepa。",
+    "tldr_zh": "通过分析27种视觉编码器，发现空间结构而非全局语义性能决定表示对齐的生成效果，并提出仅需少量代码的iREPA加速收敛。",
+    "why_zh": "适合关注扩散模型表示对齐与生成训练的研究者阅读；文章用大规模实证厘清空间结构的作用，并给出可直接借鉴的轻量改进iREPA，有助于理解REPA机制并提升训练收敛。",
+    "abs_url": "https://arxiv.org/abs/2512.10794",
+    "pdf_url": "https://arxiv.org/pdf/2512.10794",
+    "github_repo": "end2end-diffusion/irepa",
+    "github_stars": 276,
+    "hf_repo": "cpral/HomeIMG-641M-epoch15",
+    "hf_likes": 11,
+    "hf_downloads": 11,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 134,
+    "citations_per_year": 130.2,
+    "recent_citations": 134,
+    "influential_citations": 22,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 132
+    },
+    "momentum": null,
+    "importance_score": 5.25,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.09,
+      "github_star": 4.86,
+      "huggingface_downloads": 1.45,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 4.47
+    },
+    "tags": [
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1601.06759",
+    "arxiv_id": "1601.06759",
+    "doi": "10.48550/arXiv.1601.06759",
+    "title": "Pixel Recurrent Neural Networks",
+    "authors": [
+      "Aaron van den Oord",
+      "Nal Kalchbrenner",
+      "Koray Kavukcuoglu"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2016-01-25",
+    "venue": "ICML 2016",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Modeling the distribution of natural images is a landmark problem in unsupervised learning. This task requires an image model that is at once expressive, tractable and scalable. We present a deep neural network that sequentially predicts the pixels in an image along the two spatial dimensions. Our method models the discrete probability of the raw pixel values and encodes the complete set of dependencies in the image. Architectural novelties include fast two-dimensional recurrent layers and an effective use of residual connections in deep recurrent networks. We achieve log-likelihood scores on natural images that are considerably better than the previous state of the art. Our main results also provide benchmarks on the diverse ImageNet dataset. Samples generated from the model appear crisp, varied and globally coherent.",
+    "abstract_zh": "对自然图像分布进行建模是无监督学习中的一个里程碑式问题。该任务要求图像模型同时具备表达力、可处理性和可扩展性。我们提出了一种深度神经网络，沿两个空间维度对图像中的像素进行顺序预测。该方法对原始像素值的离散概率进行建模，并编码图像中的完整依赖关系。架构上的创新包括快速的二维循环层以及在深度循环网络中对残差连接的有效利用。我们在自然图像上取得了显著优于此前最优水平的对数似然分数，主要结果还在多样化的 ImageNet 数据集上提供了基准。模型生成的样本在视觉上清晰、多样且具有全局一致性。",
+    "tldr_zh": "提出PixelRNN，沿两个空间维度顺序预测像素，结合二维循环层与残差连接，在自然图像对数似然上大幅超越此前最优。",
+    "why_zh": "适合关注自回归图像生成与像素级概率建模的研究者；其二维循环结构与残差连接设计对构建高效序列模型有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1601.06759",
+    "pdf_url": "https://arxiv.org/pdf/1601.06759",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Mubashir-2000/gated-pixelcnn-cifar10",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2648,
+    "citations_per_year": 242.8,
+    "recent_citations": 499,
+    "influential_citations": 358,
+    "counts_by_year": {
+      "2016": 61,
+      "2017": 171,
+      "2018": 256,
+      "2019": 314,
+      "2020": 334,
+      "2021": 300,
+      "2022": 243,
+      "2023": 250,
+      "2024": 215,
+      "2025": 225,
+      "2026": 274
+    },
+    "momentum": 0.94,
+    "importance_score": 5.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 5.66
+    },
+    "tags": [
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.02493",
+    "arxiv_id": "2602.02493",
+    "doi": "10.48550/arXiv.2602.02493",
+    "title": "PixelGen: Improving Pixel Diffusion with Perceptual Supervision",
+    "authors": [
+      "Zehong Ma",
+      "Ruihan Xu",
+      "Shiliang Zhang"
+    ],
+    "affiliations": [],
+    "published": "2026-02-02",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Pixel diffusion generates images directly in pixel space, avoiding the VAE artifacts and representational bottlenecks of two-stage latent diffusion. Recent JiT further simplifies pixel diffusion with x-prediction, where the model predicts clean images rather than velocity. However, the standard pixel-wise diffusion loss treats all pixels equally, spending model capacity to perceptually insignificant signals and often leading to blurry samples. We propose PixelGen, an end-to-end pixel diffusion framework that augments x-prediction with perceptual supervision. Specifically, PixelGen introduces two complementary perceptual losses on top of x-prediction: an LPIPS loss for local textures and a P-DINO loss for global semantics. To preserve sample coverage, PixelGen further proposes a noise-gating strategy that applies these losses only at lower-noise timesteps. On ImageNet-256 without classifier-free guidance, PixelGen achieves an FID of 5.11 in 80 training epochs, surpassing the latent diffusion baselines. Moreover, PixelGen scales efficiently to text-to-image generation, reaching a GenEval score of 0.79 with only 6 days of training on 8xH800 GPUs. These results show that perceptual supervision substantially narrows the gap between pixel and latent diffusion while preserving a simple one-stage pipeline. Codes are available at https://github.com/Zehong-Ma/PixelGen.",
+    "abstract_zh": "像素扩散直接在像素空间生成图像，避免了两阶段潜空间扩散中VAE带来的伪影和表征瓶颈。近期的JiT通过x-prediction进一步简化了像素扩散，即模型预测干净图像而非速度。然而，标准的逐像素扩散损失对所有像素一视同仁，将模型容量浪费在感知上不显著的信号上，常导致生成样本模糊。我们提出PixelGen，一个端到端像素扩散框架，在x-prediction基础上引入感知监督。具体而言，PixelGen在x-prediction之上引入两种互补的感知损失：用于局部纹理的LPIPS损失和用于全局语义的P-DINO损失。为保持样本覆盖度，PixelGen进一步提出噪声门控策略，仅在低噪声时间步施加这些损失。在ImageNet-256上不使用无分类器引导的条件下，PixelGen在80个训练轮次内达到5.11的FID，超越了潜空间扩散基线。此外，PixelGen可高效扩展至文本到图像生成，仅在8×H800 GPU上训练6天即达到0.79的GenEval分数。这些结果表明，感知监督显著缩小了像素扩散与潜空间扩散之间的差距，同时保持了简洁的单阶段流程。代码已开源。",
+    "tldr_zh": "PixelGen在x-prediction像素扩散中引入LPIPS与P-DINO感知损失及噪声门控策略，以FID 5.11超越潜空间扩散基线。",
+    "why_zh": "适合关注像素空间生成模型与感知损失设计的读者；其噪声门控策略和感知损失组合为简化单阶段扩散管线提供了可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2602.02493",
+    "pdf_url": "https://arxiv.org/pdf/2602.02493",
+    "github_repo": "Zehong-Ma/PixelGen",
+    "github_stars": 288,
+    "hf_repo": "linxin02/pixel_gen",
+    "hf_likes": 47,
+    "hf_downloads": 2,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 70,
+    "citations_per_year": 79.2,
+    "recent_citations": 70,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 69
+    },
+    "momentum": null,
+    "importance_score": 4.51,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.55,
+      "github_star": 4.9,
+      "huggingface_downloads": 2.26,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 3.89
+    },
+    "tags": [
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.11401",
+    "arxiv_id": "2602.11401",
+    "doi": "10.48550/arXiv.2602.11401",
+    "title": "Latent Forcing: Reordering the Diffusion Trajectory for Pixel-Space Image Generation",
+    "authors": [
+      "Alan Baade",
+      "Eric Ryan Chan",
+      "Kyle Sargent",
+      "Changan Chen",
+      "Justin Johnson",
+      "Ehsan Adeli",
+      "Li Fei-Fei"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "University of Michigan"
+    ],
+    "published": "2026-02-11",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Latent diffusion models excel at generating high-quality images but lose the benefits of end-to-end modeling. They discard information during image encoding, require a separately trained decoder, and model an auxiliary distribution to the raw data. In this paper, we propose Latent Forcing, a simple modification to existing architectures that achieves the efficiency of latent diffusion while operating on raw natural images. Our approach orders the denoising trajectory by jointly processing latents and pixels with separately tuned noise schedules. This allows the latents to act as a scratchpad for intermediate computation before high-frequency pixel features are generated. We find that the order of conditioning signals is critical, and we analyze this to explain differences between REPA distillation in the tokenizer and the diffusion model, conditional versus unconditional generation, and how tokenizer reconstruction quality relates to diffusability. Applied to ImageNet, Latent Forcing achieves a new state-of-the-art for diffusion transformer-based pixel generation at our compute scale.",
+    "abstract_zh": "潜扩散模型擅长生成高质量图像，但失去了端到端建模的优势。它们在图像编码过程中丢弃信息，需要单独训练解码器，并对原始数据的辅助分布进行建模。本文提出 Latent Forcing，这是一种对现有架构的简单修改，在原始自然图像上运行的同时实现潜扩散的效率。我们的方法通过联合处理潜变量与像素，并使用分别调节的噪声调度来重排去噪轨迹。这使得潜变量可以在生成高频像素特征之前充当中间计算的暂存区。我们发现条件信号的顺序至关重要，并对此进行分析，以解释 tokenizer 与扩散模型中的 REPA 蒸馏之间的差异、条件生成与无条件生成之间的差异，以及 tokenizer 重建质量与可扩散性之间的关系。应用于 ImageNet 时，Latent Forcing 在我们所处的计算规模下，取得了基于扩散 Transformer 的像素生成的新最先进结果。",
+    "tldr_zh": "提出 Latent Forcing，联合处理潜变量与像素并分别调节噪声调度以重排扩散轨迹，在原始图像上兼顾潜扩散效率与端到端建模，并在 ImageNet 上取得像素生成新 SOTA。",
+    "why_zh": "适合关注扩散模型、像素空间生成与 tokenizer 设计的研究者阅读；文章揭示条件信号顺序的关键作用，并提供对现有架构的简单改动思路及可借鉴的分析视角。",
+    "abs_url": "https://arxiv.org/abs/2602.11401",
+    "pdf_url": "https://arxiv.org/pdf/2602.11401",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=LFUaHUCO1a",
+    "openreview_average": null,
+    "citation_count": 53,
+    "citations_per_year": 61.7,
+    "recent_citations": 53,
+    "influential_citations": 9,
+    "counts_by_year": {
+      "2026": 53
+    },
+    "momentum": null,
+    "importance_score": 4.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.33,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.64
+    },
+    "tags": [
+      "Autoregressive & Pixel-Space Generation"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,748 @@
+[
+  {
+    "id": "2412.03572",
+    "arxiv_id": "2412.03572",
+    "doi": "10.1109/CVPR52734.2025.01472",
+    "title": "Navigation World Models",
+    "authors": [
+      "Amir Bar",
+      "Gaoyue Zhou",
+      "Danny Tran",
+      "Trevor Darrell",
+      "Yann LeCun"
+    ],
+    "affiliations": [
+      "New York University"
+    ],
+    "published": "2024-12-04",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "Navigation is a fundamental skill of agents with visual-motor capabilities. We introduce a Navigation World Model (NWM), a controllable video generation model that predicts future visual observations based on past observations and navigation actions. To capture complex environment dynamics, NWM employs a Conditional Diffusion Transformer (CDiT), trained on a diverse collection of egocentric videos of both human and robotic agents, and scaled up to 1 billion parameters. In familiar environments, NWM can plan navigation trajectories by simulating them and evaluating whether they achieve the desired goal. Unlike supervised navigation policies with fixed behavior, NWM can dynamically incorporate constraints during planning. Experiments demonstrate its effectiveness in planning trajectories from scratch or by ranking trajectories sampled from an external policy. Furthermore, NWM leverages its learned visual priors to imagine trajectories in unfamiliar environments from a single input image, making it a flexible and powerful tool for next-generation navigation systems.",
+    "abstract_zh": "导航是具备视觉-运动能力智能体的基本技能。我们提出导航世界模型（Navigation World Model, NWM），这是一种可控视频生成模型，能够基于历史观测和导航动作预测未来视觉观测。为捕捉复杂的环境动态，NWM采用条件扩散Transformer（Conditional Diffusion Transformer, CDiT），在涵盖人类与机器人智能体的多样化第一人称视频数据集上训练，参数规模扩展至10亿。在熟悉环境中，NWM可通过模拟导航轨迹并评估其是否达成目标来进行路径规划。与行为固定的监督式导航策略不同，NWM能够在规划过程中动态纳入约束条件。实验表明，NWM在从零规划轨迹以及对从外部策略采样的轨迹进行排序方面均展现出有效性。此外，NWM利用其学习到的视觉先验，仅凭单张输入图像即可想象陌生环境中的导航轨迹，使其成为面向下一代导航系统的灵活且强大的工具。",
+    "tldr_zh": "提出10亿参数的导航世界模型NWM，利用条件扩散Transformer生成可控视频以模拟和规划导航轨迹，支持动态约束及单图想象陌生环境。",
+    "why_zh": "适合关注世界模型、视频生成与具身导航交叉方向的研究者；其将扩散模型用于轨迹模拟与规划、动态约束注入及零样本环境想象的设计思路具有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2412.03572",
+    "pdf_url": "https://arxiv.org/pdf/2412.03572",
+    "github_repo": "facebookresearch/nwm",
+    "github_stars": 712,
+    "hf_repo": "facebook/nwm",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 543,
+    "citations_per_year": 265.1,
+    "recent_citations": 542,
+    "influential_citations": 59,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 90,
+      "2026": 452
+    },
+    "momentum": 5.0,
+    "importance_score": 5.8,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.25,
+      "github_star": 5.68,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 5.74
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.12369",
+    "arxiv_id": "2504.12369",
+    "doi": "10.48550/arXiv.2504.12369",
+    "title": "WorldMem: Long-term Consistent World Simulation with Memory",
+    "authors": [
+      "Zeqi Xiao",
+      "Yushi Lan",
+      "Yifan Zhou",
+      "Wenqi Ouyang",
+      "Shuai Yang",
+      "Yanhong Zeng",
+      "Xingang Pan"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "Arizona State University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "published": "2025-04-16",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "World simulation has gained increasing popularity due to its ability to model virtual environments and predict the consequences of actions. However, the limited temporal context window often leads to failures in maintaining long-term consistency, particularly in preserving 3D spatial consistency. In this work, we present WorldMem, a framework that enhances scene generation with a memory bank consisting of memory units that store memory frames and states (e.g., poses and timestamps). By employing a memory attention mechanism that effectively extracts relevant information from these memory frames based on their states, our method is capable of accurately reconstructing previously observed scenes, even under significant viewpoint or temporal gaps. Furthermore, by incorporating timestamps into the states, our framework not only models a static world but also captures its dynamic evolution over time, enabling both perception and interaction within the simulated world. Extensive experiments in both virtual and real scenarios validate the effectiveness of our approach.",
+    "abstract_zh": "世界模拟因其建模虚拟环境并预测行为后果的能力而日益受到关注。然而，有限的时间上下文窗口往往导致长期一致性维护失败，尤其是在保持三维空间一致性方面。本文提出WorldMem，一个通过由记忆单元组成的记忆库来增强场景生成的框架，其中记忆单元存储记忆帧和状态（如位姿和时间戳）。通过采用一种基于状态从记忆帧中有效提取相关信息的记忆注意力机制，我们的方法能够在显著的视角或时间间隔下准确重建先前观测到的场景。此外，通过将时间戳纳入状态，我们的框架不仅建模静态世界，还捕捉其随时间的动态演化，从而实现对模拟世界的感知与交互。在虚拟和真实场景中的大量实验验证了我们方法的有效性。",
+    "tldr_zh": "WorldMem通过存储帧与状态（位姿、时间戳）的记忆库及记忆注意力机制，实现跨视角和时间间隔的长期一致世界模拟与动态演化建模。",
+    "why_zh": "适合关注世界模型、视频生成及3D空间一致性问题的研究者；其记忆注意力机制与状态编码设计可为长时序场景重建和交互式世界模拟提供可借鉴的架构思路。",
+    "abs_url": "https://arxiv.org/abs/2504.12369",
+    "pdf_url": "https://arxiv.org/pdf/2504.12369",
+    "github_repo": "xizaoqu/WorldMem",
+    "github_stars": 406,
+    "hf_repo": "BonanDing/DeMemWM",
+    "hf_likes": 35,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=c6CAVKlKmU",
+    "openreview_average": null,
+    "citation_count": 327,
+    "citations_per_year": 194.2,
+    "recent_citations": 327,
+    "influential_citations": 38,
+    "counts_by_year": {
+      "2025": 36,
+      "2026": 291
+    },
+    "momentum": null,
+    "importance_score": 5.68,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.83,
+      "github_star": 5.2,
+      "huggingface_downloads": 2.09,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 5.28
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2602.02393",
+    "arxiv_id": "2602.02393",
+    "doi": "10.48550/arXiv.2602.02393",
+    "title": "Infinite-World: Scaling Interactive World Models to 1000-Frame Horizons via Pose-Free Hierarchical Memory",
+    "authors": [
+      "Ruiqi Wu",
+      "Xuanhua He",
+      "Meng Cheng",
+      "Tianyu Yang",
+      "Yong Zhang",
+      "Zhuoliang Kang",
+      "Xunliang Cai",
+      "Xiaoming Wei",
+      "Chunle Guo",
+      "Chongyi Li",
+      "Ming-Ming Cheng"
+    ],
+    "affiliations": [
+      "Nankai University",
+      "Meituan (China)",
+      "Hong Kong University of Science and Technology"
+    ],
+    "published": "2026-02-02",
+    "venue": "ICML 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We propose Infinite-World, a robust interactive world model capable of maintaining coherent visual memory over 1000+ frames in complex real-world environments. While existing world models can be efficiently optimized on synthetic data with perfect ground-truth, they lack an effective training paradigm for real-world videos due to noisy pose estimations and the scarcity of viewpoint revisits. To bridge this gap, we first introduce a Hierarchical Pose-free Memory Compressor (HPMC) that recursively distills historical latents into a fixed-budget representation. By jointly optimizing the compressor with the generative backbone, HPMC enables the model to autonomously anchor generations in the distant past with bounded computational cost, eliminating the need for explicit geometric priors. Second, we propose an Uncertainty-aware Action Labeling module that discretizes continuous motion into a tri-state logic. This strategy maximizes the utilization of raw video data while shielding the deterministic action space from being corrupted by noisy trajectories, ensuring robust action-response learning. Furthermore, guided by insights from a pilot toy study, we employ a Revisit-Dense Finetuning Strategy using a compact, 30-minute dataset to efficiently activate the model's long-range loop-closure capabilities. Extensive experiments, including objective metrics and user studies, demonstrate that Infinite-World achieves superior performance in visual quality, action controllability, and spatial consistency.",
+    "abstract_zh": "我们提出 Infinite-World，一种鲁棒的交互式世界模型，能够在复杂真实世界环境中维持超过 1000 帧的连贯视觉记忆。现有世界模型虽可在具有完美真值的合成数据上高效优化，但由于位姿估计噪声大且视角回访稀缺，缺乏针对真实世界视频的有效训练范式。为弥合这一差距，我们首先提出层次化无位姿记忆压缩器（HPMC），将历史潜变量递归蒸馏为固定预算的表示。通过将压缩器与生成主干联合优化，HPMC 使模型能够以有界计算成本自主地将生成锚定于遥远的过去，无需显式几何先验。其次，我们提出不确定性感知动作标注模块，将连续运动离散化为三态逻辑。该策略在最大化原始视频数据利用率的同时，保护确定性动作空间免受噪声轨迹的干扰，确保鲁棒的动作-响应学习。此外，基于一项先导玩具实验的洞察，我们采用回访密集微调策略，利用仅 30 分钟的紧凑数据集高效激活模型的长程回环闭合能力。大量实验（包括客观指标和用户研究）表明，Infinite-World 在视觉质量、动作可控性和空间一致性方面均取得了优越性能。",
+    "tldr_zh": "提出Infinite-World，利用层次化无位姿记忆压缩与三态动作标注，在真实视频上实现1000+帧连贯视觉记忆的交互式世界模型。",
+    "why_zh": "适合关注交互式世界模型、长程记忆建模及真实视频训练的研究者；其无位姿记忆压缩与不确定性感知动作标注的设计思路，对处理噪声位姿和稀疏回访场景具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2602.02393",
+    "pdf_url": "https://arxiv.org/pdf/2602.02393",
+    "github_repo": "MeiGen-AI/Infinite-World",
+    "github_stars": 204,
+    "hf_repo": "MeiGen-AI/Infinite-World",
+    "hf_likes": 19,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=27m3BuajLs",
+    "openreview_average": null,
+    "citation_count": 68,
+    "citations_per_year": 76.9,
+    "recent_citations": 68,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2026": 68
+    },
+    "momentum": null,
+    "importance_score": 5.01,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.53,
+      "github_star": 4.6,
+      "huggingface_downloads": 1.75,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 3.86
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.21657",
+    "arxiv_id": "2509.21657",
+    "doi": "10.48550/arXiv.2509.21657",
+    "title": "FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction",
+    "authors": [
+      "Yixiang Dai",
+      "Fan Jiang",
+      "Chiyu Wang",
+      "Mu Xu",
+      "Yonggang Qi"
+    ],
+    "affiliations": [
+      "Alibaba Group (China)",
+      "Beijing University of Posts and Telecommunications"
+    ],
+    "published": "2025-09-25",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "High-quality 3D world models are pivotal for embodied intelligence and Artificial General Intelligence (AGI), underpinning applications such as AR/VR content creation and robotic navigation. Despite the established strong imaginative priors, current video foundation models lack explicit 3D grounding capabilities, thus being limited in both spatial consistency and their utility for downstream 3D reasoning tasks. In this work, we present FantasyWorld, a geometry-enhanced framework that augments frozen video foundation models with a trainable geometric branch, enabling joint modeling of video latents and an implicit 3D field in a single forward pass. Our approach introduces cross-branch supervision, where geometry cues guide video generation and video priors regularize 3D prediction, thus yielding consistent and generalizable 3D-aware video representations. Notably, the resulting latents from the geometric branch can potentially serve as versatile representations for downstream 3D tasks such as novel view synthesis and navigation, without requiring per-scene optimization or fine-tuning. Extensive experiments show that FantasyWorld effectively bridges video imagination and 3D perception, outperforming recent geometry-consistent baselines in multi-view coherence and style consistency. Ablation studies further confirm that these gains stem from the unified backbone and cross-branch information exchange.",
+    "abstract_zh": "高质量3D世界模型对具身智能和通用人工智能（AGI）至关重要，支撑AR/VR内容创作和机器人导航等应用。尽管当前视频基础模型已具备强大的想象先验，但缺乏显式的3D接地能力，因此在空间一致性和下游3D推理任务的实用性方面均受到限制。本文提出FantasyWorld，一个几何增强框架，通过可训练的几何分支增强冻结的视频基础模型，在单次前向传播中实现视频潜变量与隐式3D场的联合建模。该方法引入跨分支监督机制，其中几何线索引导视频生成，视频先验正则化3D预测，从而产生一致且可泛化的3D感知视频表征。值得注意的是，几何分支产生的潜变量可作为下游3D任务（如新视角合成和导航）的通用表征，无需逐场景优化或微调。大量实验表明，FantasyWorld有效桥接了视频想象与3D感知，在多视角一致性和风格一致性方面优于近期几何一致的基线方法。消融实验进一步证实，这些性能提升源于统一骨干网络和跨分支信息交换。",
+    "tldr_zh": "FantasyWorld通过可训练几何分支与冻结视频基础模型联合建模视频潜变量和隐式3D场，利用跨分支监督实现几何一致的世界建模。",
+    "why_zh": "适合关注视频生成与3D感知融合、世界模型构建的研究者；其跨分支监督设计和免微调的几何潜变量表征对下游3D任务有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2509.21657",
+    "pdf_url": "https://arxiv.org/pdf/2509.21657",
+    "github_repo": "Fantasy-AMAP/fantasy-world",
+    "github_stars": 452,
+    "hf_repo": "acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
+    "hf_likes": 5,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=3q9vHEqsNx",
+    "openreview_average": null,
+    "citation_count": 57,
+    "citations_per_year": 46.0,
+    "recent_citations": 57,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 55
+    },
+    "momentum": null,
+    "importance_score": 4.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.38,
+      "github_star": 5.29,
+      "huggingface_downloads": 1.05,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 3.7
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.19861",
+    "arxiv_id": "2511.19861",
+    "doi": "10.48550/arXiv.2511.19861",
+    "title": "GigaWorld-0: World Models as Data Engine to Empower Embodied AI",
+    "authors": [
+      "GigaWorld Team",
+      "Angen Ye",
+      "Boyuan Wang",
+      "Chaojun Ni",
+      "Guan Huang",
+      "Guosheng Zhao",
+      "Haoyun Li",
+      "Jiagang Zhu",
+      "Kerui Li",
+      "Mengyuan Xu",
+      "Qiuping Deng",
+      "Siting Wang"
+    ],
+    "affiliations": [],
+    "published": "2025-11-25",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "World models are emerging as a foundational paradigm for scalable, data-efficient embodied AI. In this work, we present GigaWorld-0, a unified world model framework designed explicitly as a data engine for Vision-Language-Action (VLA) learning. GigaWorld-0 integrates two synergistic components: GigaWorld-0-Video, which leverages large-scale video generation to produce diverse, texture-rich, and temporally coherent embodied sequences under fine-grained control of appearance, camera viewpoint, and action semantics; and GigaWorld-0-3D, which combines 3D generative modeling, 3D Gaussian Splatting reconstruction, physically differentiable system identification, and executable motion planning to ensure geometric consistency and physical realism. Their joint optimization enables the scalable synthesis of embodied interaction data that is visually compelling, spatially coherent, physically plausible, and instruction-aligned. Training at scale is made feasible through our efficient GigaTrain framework, which exploits FP8-precision and sparse attention to drastically reduce memory and compute requirements. We conduct comprehensive evaluations showing that GigaWorld-0 generates high-quality, diverse, and controllable data across multiple dimensions. Critically, VLA model (e.g., GigaBrain-0) trained on GigaWorld-0-generated data achieve strong real-world performance, significantly improving generalization and task success on physical robots without any real-world interaction during training.",
+    "abstract_zh": "世界模型正逐渐成为可扩展、数据高效的具身智能的基础范式。本文提出 GigaWorld-0，一个专为视觉-语言-动作（VLA）学习设计的数据引擎式统一世界模型框架。GigaWorld-0 集成了两个协同组件：GigaWorld-0-Video 利用大规模视频生成，在外观、相机视角和动作语义的细粒度控制下，产出多样化、纹理丰富且时序连贯的具身序列；GigaWorld-0-3D 结合三维生成建模、三维高斯泼溅重建、物理可微系统辨识与可执行运动规划，以确保几何一致性与物理真实性。二者的联合优化实现了具身交互数据的可扩展合成，使数据在视觉上引人入胜、空间上连贯、物理上合理且与指令对齐。通过高效的 GigaTrain 框架，利用 FP8 精度与稀疏注意力大幅降低显存与计算需求，使大规模训练成为可能。全面评估表明，GigaWorld-0 在多个维度上生成了高质量、多样化且可控的数据。尤为关键的是，在 GigaWorld-0 生成数据上训练的 VLA 模型（如 GigaBrain-0）在真实世界中取得了强劲表现，在物理机器人上显著提升了泛化能力与任务成功率，且训练过程中无需任何真实世界交互。",
+    "tldr_zh": "GigaWorld-0 将视频生成与三维物理建模联合优化，构建面向 VLA 学习的数据引擎，使机器人在零真实交互训练下显著提升泛化与任务成功率。",
+    "why_zh": "适合关注具身智能数据合成与 VLA 训练的研究者；其视频-三维联合生成范式、FP8 稀疏注意力训练方案及零真实交互的泛化验证，对构建可扩展具身数据管线具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2511.19861",
+    "pdf_url": "https://arxiv.org/pdf/2511.19861",
+    "github_repo": "open-gigaai/giga-world-0",
+    "github_stars": 1621,
+    "hf_repo": "open-gigaai/Giga-World-1-Toydata",
+    "hf_likes": 30,
+    "hf_downloads": 323,
+    "openreview_url": "https://openreview.net/forum?id=G7e3XH7B6N",
+    "openreview_average": null,
+    "citation_count": 93,
+    "citations_per_year": 86.7,
+    "recent_citations": 93,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 90
+    },
+    "momentum": null,
+    "importance_score": 4.94,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.79,
+      "github_star": 6.39,
+      "huggingface_downloads": 3.37,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 4.14
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.25716",
+    "arxiv_id": "2603.25716",
+    "doi": "10.48550/arXiv.2603.25716",
+    "title": "Out of Sight but Not Out of Mind: Hybrid Memory for Dynamic Video World Models",
+    "authors": [
+      "Kaijin Chen",
+      "Dingkang Liang",
+      "Xin Zhou",
+      "Yikang Ding",
+      "Xiaoqiang Liu",
+      "Pengfei Wan",
+      "Xiang Bai"
+    ],
+    "affiliations": [],
+    "published": "2026-03-26",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Video world models have shown immense potential in simulating the physical world, yet existing memory mechanisms primarily treat environments as static canvases. When dynamic subjects hide out of sight and later re-emerge, current methods often struggle, leading to frozen, distorted, or vanishing subjects. To address this, we introduce Hybrid Memory, a novel paradigm requiring models to simultaneously act as precise archivists for static backgrounds and vigilant trackers for dynamic subjects, ensuring motion continuity during out-of-view intervals. To facilitate research in this direction, we construct HM-World, the first large-scale video dataset dedicated to hybrid memory. It features 59K high-fidelity clips with decoupled camera and subject trajectories, encompassing 17 diverse scenes, 49 distinct subjects, and meticulously designed exit-entry events to rigorously evaluate hybrid coherence. Furthermore, we propose HyDRA, a specialized memory architecture that compresses memory into tokens and utilizes a spatiotemporal relevance-driven retrieval mechanism. By selectively attending to relevant motion cues, HyDRA effectively preserves the identity and motion of hidden subjects. Extensive experiments on HM-World demonstrate that our method significantly outperforms state-of-the-art approaches in both dynamic subject consistency and overall generation quality. Code is publicly available at https://github.com/H-EmbodVis/HyDRA.",
+    "abstract_zh": "视频世界模型在模拟物理世界方面展现出巨大潜力，然而现有记忆机制主要将环境视为静态画布。当动态主体暂时离开视野后重新出现时，当前方法往往难以应对，导致主体出现冻结、畸变或消失等问题。为解决这一问题，我们提出 Hybrid Memory（混合记忆），这是一种新颖的范式，要求模型同时充当静态背景的精确档案管理员和动态主体的警觉追踪器，确保主体在离屏期间的运动连续性。为促进该方向的研究，我们构建了 HM-World，这是首个专注于混合记忆的大规模视频数据集。该数据集包含 59K 段高保真视频片段，具有解耦的相机与主体轨迹，涵盖 17 种多样场景、49 个不同主体，并精心设计了退出-进入事件以严格评估混合一致性。此外，我们提出 HyDRA，一种专用记忆架构，将记忆压缩为 token 并利用时空相关性驱动的检索机制。通过选择性关注相关运动线索，HyDRA 有效保留了隐藏主体的身份与运动。在 HM-World 上的大量实验表明，我们的方法在动态主体一致性和整体生成质量方面均显著优于最先进方法。代码已公开于 https://github.com/H-EmbodVis/HyDRA。",
+    "tldr_zh": "提出Hybrid Memory范式与HyDRA架构，利用时空相关性驱动的token检索机制，解决视频世界模型中动态主体离屏后身份与运动丢失的问题。",
+    "why_zh": "适合关注视频生成、世界模型及长时序一致性建模的研究者；其解耦相机与主体轨迹的数据构建思路及token级记忆检索机制对动态场景建模有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2603.25716",
+    "pdf_url": "https://arxiv.org/pdf/2603.25716",
+    "github_repo": "H-EmbodVis/HyDRA",
+    "github_stars": 290,
+    "hf_repo": "KlingTeam/HM-World",
+    "hf_likes": 65,
+    "hf_downloads": 1304,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 48,
+    "citations_per_year": 64.7,
+    "recent_citations": 48,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2026": 48
+    },
+    "momentum": null,
+    "importance_score": 4.57,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.24,
+      "github_star": 4.91,
+      "huggingface_downloads": 4.19,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 3.55
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.09803",
+    "arxiv_id": "2606.09803",
+    "doi": "10.48550/arXiv.2606.09803",
+    "title": "Echo-Memory: A Controlled Study of Memory in Action World Models",
+    "authors": [
+      "Wayne King",
+      "Zeyue Xue",
+      "Yuxuan Bian",
+      "Jie Huang",
+      "Haoran Li",
+      "Yaowei Li",
+      "Yaofeng Su",
+      "Yuming Li",
+      "Haoyu Wang",
+      "Shiyi Zhang",
+      "Songchun Zhang",
+      "Yuwei Niu"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "Chinese University of Hong Kong",
+      "Peking University",
+      "Fudan University"
+    ],
+    "published": "2026-06-08",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "We present \\textbf{Echo-Memory}, a controlled study of memory mechanisms in action-conditioned world models. These models generate multi-segment videos from a first frame, text prompt, and camera-action sequence, but their central failure is often memory rather than local image synthesis: after the camera leaves and returns, the scene or salient object may silently change. Existing memory designs are hard to compare because gains are entangled with backbone, training, retrieval, and evaluation differences. Echo-Memory fixes the action-to-video interface and varies only how history is stored and read by the generator. Under a shared video diffusion backbone, optimizer, camera-action representation, sampler, and evaluation pipeline, we compare raw context, compression-based memory, spatial summaries with different read-out paths, and state-space recurrence. This matched matrix separates four otherwise conflated axes: \\emph{capacity}, \\emph{compression}, \\emph{read-out}, and \\emph{recurrence}. We also evaluate memory through a three-branch protocol: replay quality, in-domain loop revisit, and open-domain return probes. The branches routinely disagree, showing that replay fidelity is not a sufficient proxy for remembering a world. Three findings follow. Raw context is a strong capacity baseline and improves open-domain return far more than it improves replay metrics. Compactness is not a free substitute for capacity: aggressive spatial and hybrid-compression memories lose the salient evidence needed for return. Finally, block-wise state-space recurrence is the strongest open-domain return mechanism in our matrix, showing that the structure of implicit memory matters as much as the decision to use it. These results provide a compact protocol for studying memory in action world models beyond isolated replay metrics.",
+    "abstract_zh": "我们提出 Echo-Memory，一项针对动作条件世界模型中记忆机制的受控研究。此类模型根据首帧、文本提示和相机-动作序列生成多段视频，但其核心失败往往在于记忆而非局部图像合成：当相机离开再返回后，场景或显著物体可能悄然改变。现有记忆设计难以比较，因为性能增益与骨干网络、训练、检索和评估差异相互纠缠。Echo-Memory 固定了动作到视频的接口，仅改变生成器存储和读取历史的方式。在共享的视频扩散骨干网络、优化器、相机-动作表示、采样器和评估流程下，我们比较了原始上下文、基于压缩的记忆、具有不同读出路径的空间摘要以及状态空间递归。这一匹配矩阵分离了四个通常被混淆的维度：容量、压缩、读出和递归。我们还通过三分支协议评估记忆：回放质量、域内循环重访和开放域返回探测。各分支经常不一致，表明回放保真度不足以作为记住世界的充分代理。由此得出三项发现：原始上下文是强容量基线，其对开放域返回的提升远大于对回放指标的提升；紧凑性并非容量的免费替代品，激进的空间和混合压缩记忆会丢失返回所需的显著证据；分块状态空间递归是我们矩阵中最强的开放域返回机制，表明隐式记忆的结构与是否使用它同样重要。这些结果为超越孤立回放指标、研究动作世界模型中的记忆提供了一套紧凑协议。",
+    "tldr_zh": "Echo-Memory 在统一骨干下比较四种记忆机制，分离容量、压缩、读出与递归四轴，发现分块状态空间递归在开放域返回中最强。",
+    "why_zh": "适合研究视频世界模型记忆机制的学者；其受控实验设计可借鉴用于解耦架构、训练与评估因素，三分支评估协议对设计记忆基准有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2606.09803",
+    "pdf_url": "https://arxiv.org/pdf/2606.09803",
+    "github_repo": "Echo-Team-Joy-Future-Academy-JD/Echo-Memory",
+    "github_stars": 244,
+    "hf_repo": "Echo-Team/Echo-Memory-Data",
+    "hf_likes": 33,
+    "hf_downloads": 203,
+    "openreview_url": "https://openreview.net/forum?id=ZPw0Es5rg3",
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 33.4,
+    "recent_citations": 18,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 18
+    },
+    "momentum": null,
+    "importance_score": 4.11,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 4.76,
+      "huggingface_downloads": 3.1,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.67,
+      "velocity": 2.68
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": "/research/papers/2026/echo-memory/"
+  },
+  {
+    "id": "2604.08995",
+    "arxiv_id": "2604.08995",
+    "doi": "10.48550/arXiv.2604.08995",
+    "title": "Matrix-Game 3.0: Real-Time and Streaming Interactive World Model with Long-Horizon Memory",
+    "authors": [
+      "Zile Wang",
+      "Zexiang Liu",
+      "Jiaxing Li",
+      "Kaichen Huang",
+      "Baixin Xu",
+      "Fei Kang",
+      "Mengyin An",
+      "Peiyu Wang",
+      "Biao Jiang",
+      "Yichen Wei",
+      "Yidan Xietian",
+      "Jiangbo Pei"
+    ],
+    "affiliations": [],
+    "published": "2026-04-10",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "With the advancement of interactive video generation, diffusion models have increasingly demonstrated their potential as world models. However, existing approaches still struggle to simultaneously achieve memory-enabled long-term temporal consistency and high-resolution real-time generation, limiting their applicability in real-world scenarios. To address this, we present Matrix-Game 3.0, a memory-augmented interactive world model designed for 720p real-time longform video generation. Building upon Matrix-Game 2.0, we introduce systematic improvements across data, model, and inference. First, we develop an upgraded industrial-scale infinite data engine that integrates Unreal Engine-based synthetic data, large-scale automated collection from AAA games, and real-world video augmentation to produce high-quality Video-Pose-Action-Prompt quadruplet data at scale. Second, we propose a training framework for long-horizon consistency: by modeling prediction residuals and re-injecting imperfect generated frames during training, the base model learns self-correction; meanwhile, camera-aware memory retrieval and injection enable the base model to achieve long horizon spatiotemporal consistency. Third, we design a multi-segment autoregressive distillation strategy based on Distribution Matching Distillation (DMD), combined with model quantization and VAE decoder pruning, to achieve efficient real-time inference. Experimental results show that Matrix-Game 3.0 achieves up to 40 FPS real-time generation at 720p resolution with a 5B model, while maintaining stable memory consistency over minute-long sequences. Scaling up to a 2x14B model further improves generation quality, dynamics, and generalization. Our approach provides a practical pathway toward industrial-scale deployable world models.",
+    "abstract_zh": "随着交互式视频生成的发展，扩散模型日益展现出作为世界模型的潜力。然而，现有方法仍难以同时实现具备记忆能力的长时时间一致性与高分辨率实时生成，限制了其在实际场景中的应用。为此，我们提出 Matrix-Game 3.0，一种面向 720p 实时长视频生成的记忆增强交互式世界模型。在 Matrix-Game 2.0 的基础上，我们在数据、模型和推理三个层面进行了系统性改进。首先，我们开发了升级的工业级无限数据引擎，整合基于 Unreal Engine 的合成数据、大规模 AAA 游戏自动采集以及真实世界视频增强，以规模化生产高质量的 Video-Pose-Action-Prompt 四元组数据。其次，我们提出了一种面向长时一致性的训练框架：通过建模预测残差并在训练过程中重新注入不完美的生成帧，使基础模型学会自我纠正；同时，相机感知的记忆检索与注入使基础模型实现长时域时空一致性。第三，我们设计了基于分布匹配蒸馏（DMD）的多段自回归蒸馏策略，结合模型量化与 VAE 解码器剪枝，实现高效的实时推理。实验结果表明，Matrix-Game 3.0 在 720p 分辨率下以 5B 模型实现最高 40 FPS 的实时生成，同时在分钟级序列上保持稳定的记忆一致性。将模型扩展至 2x14B 规模可进一步提升生成质量、动态表现与泛化能力。我们的方法为工业级可部署世界模型提供了一条切实可行的路径。",
+    "tldr_zh": "提出 Matrix-Game 3.0，通过残差自纠正训练、相机感知记忆注入及 DMD 多段蒸馏，实现 720p 40FPS 实时长视频生成与分钟级记忆一致性。",
+    "why_zh": "适合关注交互式世界模型、实时视频生成及扩散模型蒸馏加速的研究者；其数据引擎设计、残差自纠正训练范式与多段 DMD 蒸馏策略对构建工业级可部署生成系统具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2604.08995",
+    "pdf_url": "https://arxiv.org/pdf/2604.08995",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 50,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 183,
+    "citations_per_year": 261.1,
+    "recent_citations": 183,
+    "influential_citations": 48,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 182
+    },
+    "momentum": null,
+    "importance_score": 4.1,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.35,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.3,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.56,
+      "velocity": 4.75
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.09057",
+    "arxiv_id": "2511.09057",
+    "doi": "10.48550/arXiv.2511.09057",
+    "title": "PAN: A World Model for General, Actionable, and Long-Horizon World Simulation",
+    "authors": [
+      "PAN Team",
+      "Zihan Liu",
+      "Yi Gu",
+      "Mingkai Deng",
+      "Guangyi Liu",
+      "Zeyu Feng",
+      "Qiyue Gao",
+      "Yiyan Hu",
+      "Benhao Huang",
+      "Yichi Yang",
+      "Kun Zhou",
+      "Jiannan Xiang"
+    ],
+    "affiliations": [],
+    "published": "2025-11-12",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "A world model is a cognitive simulator of the real-world environment allowing biological agents to reason about how the world evolves, whether spontaneously or in response to their actions, and accordingly to plan and strategize. In building Artificial Intelligence (AI) systems, world models represent the next frontier beyond large language models (LLMs) to enable physical and embodied intelligence in AI agents, allowing them to perform decision-making through simulative reasoning and reinforcement-learning through simulative trials. Recent advancements in world modeling have yielded impressive progress in video generation, 3-D scene evolution, robotic dynamics, and game simulation, but limitations persist in general, open-domain, action-driven prediction, long-horizon consistency, and abstract reasoning and planning. Moreover, fundamental architectural questions, whether it be state representation, information flow, or training objectives, remain unresolved. In this paper, we introduce PAN, a world model built on the Generative Latent Prediction (GLP) architecture. GLP combines stateful latent representations of world states; an encoder--decoder closed-loop information flow; an LLM/diffusion-based mixed reasoning backbone; and a non-degenerate generative reconstruction objective whose fidelity is ``dampable'' to balance fine-grained detail against semantic saliency. Compared to several existing systems, PAN demonstrates advantages beyond standard video generation in action-conditioned world simulation, long-horizon forecasting, and simulative reasoning and planning, capabilities we argue should serve as the primary criteria for evaluating world models.",
+    "abstract_zh": "世界模型是对真实世界环境的认知模拟器，使生物智能体能够推理世界如何演化——无论是自发演化还是响应其动作而演化——并据此进行规划和制定策略。在构建人工智能（AI）系统时，世界模型代表着超越大语言模型（LLM）的下一个前沿，可赋能AI智能体的物理智能与具身智能，使其通过模拟推理进行决策，并通过模拟试验进行强化学习。近年来，世界建模在视频生成、三维场景演化、机器人动力学和游戏模拟方面取得了显著进展，但在通用、开放域、动作驱动的预测，长时程一致性，以及抽象推理与规划方面仍存在局限。此外，无论是状态表示、信息流还是训练目标，基础架构问题仍未解决。本文提出PAN，一种基于生成式潜在预测（Generative Latent Prediction, GLP）架构构建的世界模型。GLP结合了世界状态的有状态潜在表示；编码器—解码器闭环信息流；基于LLM/扩散的混合推理骨干；以及一种非退化的生成式重建目标，其保真度可“衰减”以在细粒度细节与语义显著性之间取得平衡。与若干现有系统相比，PAN在动作条件世界模拟、长时程预测以及模拟推理与规划方面展现出超越标准视频生成的优势；我们认为这些能力应作为评估世界模型的主要标准。",
+    "tldr_zh": "提出基于生成式潜在预测架构的世界模型PAN，通过闭环信息流与混合推理骨干提升动作条件模拟、长时程预测和规划能力。",
+    "why_zh": "适合关注世界模型、具身智能与模拟推理的研究者阅读；其GLP架构对状态表示、信息流和训练目标的讨论，可为长时程一致性与动作驱动预测提供设计参考。",
+    "abs_url": "https://arxiv.org/abs/2511.09057",
+    "pdf_url": "https://arxiv.org/pdf/2511.09057",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 82,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 74,
+    "citations_per_year": 66.7,
+    "recent_citations": 74,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 69
+    },
+    "momentum": null,
+    "importance_score": 3.83,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.6,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.58,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 3.94
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.15720",
+    "arxiv_id": "2508.15720",
+    "doi": "10.48550/arXiv.2508.15720",
+    "title": "WorldWeaver: Generating Long-Horizon Video Worlds via Rich Perception",
+    "authors": [
+      "Zhiheng Liu",
+      "Xueqing Deng",
+      "Shoufa Chen",
+      "Angtian Wang",
+      "Qiushan Guo",
+      "Mingfei Han",
+      "Zeyue Xue",
+      "Mengzhao Chen",
+      "Ping Luo",
+      "Linjie Yang"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "ByteDance (China)",
+      "University of Technology Sydney",
+      "Commonwealth Scientific and Industrial Research Organisation"
+    ],
+    "published": "2025-08-21",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generative video modeling has made significant strides, yet ensuring structural and temporal consistency over long sequences remains a challenge. Current methods predominantly rely on RGB signals, leading to accumulated errors in object structure and motion over extended durations. To address these issues, we introduce WorldWeaver, a robust framework for long video generation that jointly models RGB frames and perceptual conditions within a unified long-horizon modeling scheme. Our training framework offers three key advantages. First, by jointly predicting perceptual conditions and color information from a unified representation, it significantly enhances temporal consistency and motion dynamics. Second, by leveraging depth cues, which we observe to be more resistant to drift than RGB, we construct a memory bank that preserves clearer contextual information, improving quality in long-horizon video generation. Third, we employ segmented noise scheduling for training prediction groups, which further mitigates drift and reduces computational cost. Extensive experiments on both diffusion- and rectified flow-based models demonstrate the effectiveness of WorldWeaver in reducing temporal drift and improving the fidelity of generated videos.",
+    "abstract_zh": "生成式视频建模已取得显著进展，但在长序列中保持结构与时间一致性仍具挑战。现有方法主要依赖RGB信号，导致在长时间跨度下物体结构与运动误差不断累积。为解决上述问题，我们提出WorldWeaver，一种面向长视频生成的鲁棒框架，在统一的长时程建模方案中联合建模RGB帧与感知条件。我们的训练框架具有三大核心优势：第一，通过从统一表征中联合预测感知条件与颜色信息，显著增强了时间一致性与运动动态；第二，利用深度线索（我们观察到其比RGB更不易漂移），构建记忆库以保留更清晰的上下文信息，从而提升长时程视频生成的质量；第三，采用分段噪声调度策略训练预测组，进一步缓解漂移并降低计算开销。在基于扩散模型和整流流（rectified flow）模型的广泛实验中，WorldWeaver在减少时间漂移和提升生成视频保真度方面均展现出有效性。",
+    "tldr_zh": "WorldWeaver通过联合建模RGB与感知条件、利用深度线索构建记忆库及分段噪声调度，有效缓解长视频生成中的时间漂移问题。",
+    "why_zh": "适合关注长视频生成中时间一致性与漂移问题的研究者；其深度线索抗漂移观察、记忆库设计及分段噪声调度策略对扩散与整流流模型均有借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2508.15720",
+    "pdf_url": "https://arxiv.org/pdf/2508.15720",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=qI64pCXNXn",
+    "openreview_average": null,
+    "citation_count": 23,
+    "citations_per_year": 17.2,
+    "recent_citations": 23,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 2,
+      "2026": 21
+    },
+    "momentum": null,
+    "importance_score": 3.77,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.65,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 2.9
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.17800",
+    "arxiv_id": "2606.17800",
+    "doi": "10.48550/arXiv.2606.17800",
+    "title": "MaineCoon: Pursuing A Real-Time Audio-Visual Social World Model",
+    "authors": [
+      "Lichen Bai",
+      "Tianhao Zhang",
+      "Shitong Shao",
+      "Dingwei Tan",
+      "Qiyu Zhong",
+      "Zhengpeng Xie",
+      "Haopeng Li",
+      "Qinghao Huang",
+      "Dandan Shen",
+      "Tengjiao Ji",
+      "Wei Wang",
+      "Peicheng Wu"
+    ],
+    "affiliations": [],
+    "published": "2026-06-16",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "As an increasing majority of global video content is consumed on social platforms for interactive social purposes, video generation models built for social worlds are important but largely overlooked by previous studies. In this work, we define the position of social world models and build a prototype model as the first step towards this goal. While previous world models successfully simulate physical environments or gaming world exploration, they remain fundamentally detached from human-centric social dynamics. To bridge this gap as the first step to social world models, we present MaineCoon, the first real-time audio-visual autoregressive model that has 22B parameters and is capable of real-time streaming generation and sub-second interaction, with a record-breaking frame rate of up to 47.5 FPS, on a single GPU. To the best of our knowledge, MaineCoon is also the first real-time audio-visual generation model specifically optimized for social-interactive applications. To enable efficient and stable training, we introduce several novel techniques into MaineCoon, including self-resampling, cross-modal representation alignment, domain-aware preference optimization, and reinforced online-policy distillation (ROPD). We also design the first agentic streaming inference framework that supports thousand-second-scale or even longer generation while mitigating drift with agentic cache management and prompt planing. These innovations significantly accelerate training while optimizing real-time inference performance. We believe this work not only sets a new state-of-the-art (SOTA) performance benchmark for high-quality, low-latency, and long-horizon audio-visual autoregressive models, but also points out the paradigm shift desired for next-generation AI-native social platforms.",
+    "abstract_zh": "随着全球越来越多的视频内容在社交平台上以互动社交目的被消费，面向社交世界的视频生成模型日益重要，但在以往研究中却 largely 被忽视。本文定义了社交世界模型（social world model）的定位，并构建了一个原型模型作为迈向该目标的第一步。尽管先前的世界模型已成功模拟物理环境或游戏世界探索，但它们从根本上与以人为中心的社交动态相脱节。为弥合这一差距并作为社交世界模型的第一步，我们提出了 MaineCoon——首个具备 22B 参数的实时音视频自回归模型，能够在单张 GPU 上实现实时流式生成与亚秒级交互，帧率最高达 47.5 FPS，创下纪录。据我们所知，MaineCoon 也是首个专为社交交互应用优化的实时音视频生成模型。为实现高效稳定的训练，我们在 MaineCoon 中引入了多项新技术，包括自重采样（self-resampling）、跨模态表征对齐、领域感知偏好优化以及强化在线策略蒸馏（ROPD）。我们还设计了首个智能体流式推理框架，支持千秒级乃至更长时间的生成，并通过智能体缓存管理和提示规划来缓解漂移。这些创新显著加速了训练，同时优化了实时推理性能。我们相信，本工作不仅为高质量、低延迟、长时程音视频自回归模型树立了新的 SOTA 性能基准，也为下一代 AI 原生社交平台指明了所需的范式转变。",
+    "tldr_zh": "提出首个22B参数实时音视频自回归模型MaineCoon，单GPU达47.5 FPS，面向社交交互场景实现流式生成与亚秒级交互。",
+    "why_zh": "适合关注实时音视频生成、世界模型及AI社交平台的研究者；其自重采样、ROPD及智能体流式推理框架对长时程低延迟生成有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2606.17800",
+    "pdf_url": "https://arxiv.org/pdf/2606.17800",
+    "github_repo": "catnip-ai-tech/MaineCoon",
+    "github_stars": 120,
+    "hf_repo": "catnip-ai-tech/MaineCoon",
+    "hf_likes": 11,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=aF7D2OBXxZ",
+    "openreview_average": null,
+    "citation_count": 11,
+    "citations_per_year": 21.3,
+    "recent_citations": 11,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 11
+    },
+    "momentum": null,
+    "importance_score": 3.68,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.07,
+      "github_star": 4.15,
+      "huggingface_downloads": 1.45,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 2.26
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "u_79",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+    "authors": [
+      "Tencent Hunyuan Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "published": "2025-12-17",
+    "venue": "Technical Report 2025",
+    "categories": [],
+    "abstract": "While HunyuanWorld 1.0 is capable of generating immersive and traversable 3D worlds, it relies on a lengthy offline generation process and lacks real-time interaction. HY-World 1.5 bridges this gap with WorldPlay, a streaming video diffusion model that enables real-time, interactive world modeling with long-term geometric consistency, resolving the trade-off between speed and memory that limits current methods. Our model draws power from four key designs. 1) We use a Dual Action Representation to enable robust action control in response to the user's keyboard and mouse inputs. 2) To enforce long-term consistency, our Reconstituted Context Memory dynamically rebuilds context from past frames and uses temporal reframing to keep geometrically important but long-past frames accessible, effectively alleviating memory attenuation. 3) We design WorldCompass, a novel Reinforcement Learning (RL) post-training framework designed to directly improve the action-following and visual quality of the long-horizon, autoregressive video model. 4) We also propose Context Forcing, a novel distillation method designed for memory-aware models. Aligning memory context between the teacher and student preserves the student's capacity to use long-range information, enabling real-time speeds while preventing error drift. Taken together, HY-World 1.5 generates long-horizon streaming video at 24 FPS with superior consistency, comparing favorably with existing techniques. Our model shows strong generalization across diverse scenes, supporting first-person and third-person perspectives in both real-world and stylized environments, enabling versatile applications such as 3D reconstruction, promptable events, and infinite world extension.",
+    "abstract_zh": "尽管 HunyuanWorld 1.0 能够生成沉浸式且可遍历的 3D 世界，但其依赖冗长的离线生成流程且缺乏实时交互能力。HY-World 1.5 通过 WorldPlay——一种流式视频扩散模型——弥合了这一差距，实现了具有长期几何一致性的实时交互式世界建模，解决了当前方法中速度与记忆之间的权衡问题。本模型得益于四项关键设计：1）采用 Dual Action Representation（双动作表征）以实现对用户键盘和鼠标输入的鲁棒动作控制；2）为强制长期一致性，Reconstituted Context Memory（重构上下文记忆）从历史帧动态重建上下文，并利用时间重映射使几何上重要但时间久远的帧保持可访问，有效缓解记忆衰减；3）设计 WorldCompass，一种新型强化学习（RL）后训练框架，旨在直接提升长时序自回归视频模型的动作跟随能力与视觉质量；4）提出 Context Forcing（上下文强制），一种面向记忆感知模型的新型蒸馏方法，通过对齐教师与学生之间的记忆上下文，保留学生模型利用长程信息的能力，在实现实时速度的同时防止误差漂移。综合以上设计，HY-World 1.5 以 24 FPS 生成具有优异一致性的长时序流式视频，与现有技术相比表现更优。本模型在多样场景中展现出强泛化能力，支持第一人称与第三人称视角，适用于真实世界与风格化环境，可实现 3D 重建、可提示事件及无限世界扩展等多种应用。",
+    "tldr_zh": "HY-World 1.5 通过 WorldPlay 流式扩散模型及双动作表征、重构上下文记忆、WorldCompass RL 后训练与 Context Forcing 蒸馏四项设计，实现 24 FPS 实时交互式世界建模并保持长期几何一致性。",
+    "why_zh": "适合关注交互式世界生成、视频扩散模型实时化及长时序一致性建模的研究者；其记忆重构与蒸馏策略对缓解自回归生成中的误差累积问题具有直接参考价值。",
+    "abs_url": "https://3d.hunyuan.tencent.com/sceneTo3D",
+    "pdf_url": "",
+    "github_repo": "Tencent-Hunyuan/HY-WorldPlay",
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.25,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.64,
+      "velocity": 0.0
+    },
+    "tags": [
+      "World Models & Interactive Simulation"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "2112.10752",
+    "arxiv_id": "2112.10752",
+    "doi": "10.1109/CVPR52688.2022.01042",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "authors": [
+      "Robin Rombach",
+      "Andreas Blattmann",
+      "Dominik Lorenz",
+      "Patrick Esser",
+      "Björn Ommer"
+    ],
+    "affiliations": [
+      "Heidelberg University",
+      "Ludwig-Maximilians-Universität München"
+    ],
+    "published": "2021-12-20",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models (DMs) achieve state-of-the-art synthesis results on image data and beyond. Additionally, their formulation allows for a guiding mechanism to control the image generation process without retraining. However, since these models typically operate directly in pixel space, optimization of powerful DMs often consumes hundreds of GPU days and inference is expensive due to sequential evaluations. To enable DM training on limited computational resources while retaining their quality and flexibility, we apply them in the latent space of powerful pretrained autoencoders. In contrast to previous work, training diffusion models on such a representation allows for the first time to reach a near-optimal point between complexity reduction and detail preservation, greatly boosting visual fidelity. By introducing cross-attention layers into the model architecture, we turn diffusion models into powerful and flexible generators for general conditioning inputs such as text or bounding boxes and high-resolution synthesis becomes possible in a convolutional manner. Our latent diffusion models (LDMs) achieve a new state of the art for image inpainting and highly competitive performance on various tasks, including unconditional image generation, semantic scene synthesis, and super-resolution, while significantly reducing computational requirements compared to pixel-based DMs. Code is available at https://github.com/CompVis/latent-diffusion .",
+    "abstract_zh": "通过将图像形成过程分解为去噪自编码器的顺序应用，扩散模型（DMs）在图像数据及其他领域取得了最先进的合成结果。此外，其公式化表述允许一种无需重新训练的引导机制来控制图像生成过程。然而，由于这些模型通常直接在像素空间中运行，优化强大的DM往往消耗数百个GPU天，并且由于顺序评估，推理成本高昂。为了在有限计算资源上实现DM训练，同时保持其质量和灵活性，我们将它们应用于强大的预训练自编码器的潜在空间中。与先前工作相比，在这种表示上训练扩散模型首次能够在复杂度降低和细节保留之间达到接近最优的平衡点，从而大幅提升视觉保真度。通过将交叉注意力层引入模型架构，我们将扩散模型转变为强大且灵活的生成器，适用于文本或边界框等通用条件输入，并且以卷积方式实现高分辨率合成成为可能。我们的潜在扩散模型（LDMs）在图像修复方面取得了新的最先进水平，并在包括无条件图像生成、语义场景合成和超分辨率在内的各种任务上具有高度竞争力，同时与基于像素的DM相比显著降低了计算需求。代码可在 https://github.com/CompVis/latent-diffusion 获取。",
+    "tldr_zh": "提出潜在扩散模型，将扩散训练移至预训练自编码器潜空间，并用交叉注意力支持文本等条件控制，降低计算开销并提升高分辨率合成质量。",
+    "why_zh": "适合关注生成模型效率与高分辨率合成的读者。论文清晰展示潜空间扩散如何平衡细节保留与计算复杂度，并说明交叉注意力条件控制的设计，可为图像生成、修复和超分辨率研究提供方法借鉴。",
+    "abs_url": "https://arxiv.org/abs/2112.10752",
+    "pdf_url": "https://arxiv.org/pdf/2112.10752",
+    "github_repo": "CompVis/latent-diffusion",
+    "github_stars": 14188,
+    "hf_repo": "stabilityai/stable-diffusion-xl-base-1.0",
+    "hf_likes": 17,
+    "hf_downloads": 4865657,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 40607,
+    "citations_per_year": 8113.6,
+    "recent_citations": 28719,
+    "influential_citations": 6116,
+    "counts_by_year": {
+      "2017": 1,
+      "2019": 4,
+      "2020": 1,
+      "2021": 4,
+      "2022": 184,
+      "2023": 3270,
+      "2024": 8402,
+      "2025": 13112,
+      "2026": 15607
+    },
+    "momentum": 5.0,
+    "importance_score": 8.45,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 8.85,
+      "github_star": 8.27,
+      "huggingface_downloads": 8.99,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 9.36
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2105.05233",
+    "arxiv_id": "2105.05233",
+    "doi": "10.48550/arXiv.2105.05233",
+    "title": "Diffusion Models Beat GANs on Image Synthesis",
+    "authors": [
+      "Prafulla Dhariwal",
+      "Alex Nichol"
+    ],
+    "affiliations": [
+      "OpenAI (United States)"
+    ],
+    "published": "2021-05-11",
+    "venue": "NeurIPS 2021",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "abstract": "We show that diffusion models can achieve image sample quality superior to the current state-of-the-art generative models. We achieve this on unconditional image synthesis by finding a better architecture through a series of ablations. For conditional image synthesis, we further improve sample quality with classifier guidance: a simple, compute-efficient method for trading off diversity for fidelity using gradients from a classifier. We achieve an FID of 2.97 on ImageNet 128$\\times$128, 4.59 on ImageNet 256$\\times$256, and 7.72 on ImageNet 512$\\times$512, and we match BigGAN-deep even with as few as 25 forward passes per sample, all while maintaining better coverage of the distribution. Finally, we find that classifier guidance combines well with upsampling diffusion models, further improving FID to 3.94 on ImageNet 256$\\times$256 and 3.85 on ImageNet 512$\\times$512. We release our code at https://github.com/openai/guided-diffusion",
+    "abstract_zh": "我们证明扩散模型在图像样本质量上可以超越当前最先进的生成模型。在无条件图像合成中，我们通过一系列消融实验找到了更优的网络架构。在条件图像合成中，我们进一步利用分类器引导（classifier guidance）提升样本质量：这是一种简单且计算高效的方法，利用分类器的梯度在多样性与保真度之间进行权衡。我们在 ImageNet 128×128 上取得了 2.97 的 FID，在 ImageNet 256×256 上取得了 4.59 的 FID，在 ImageNet 512×512 上取得了 7.72 的 FID，并且仅用每个样本 25 次前向传播即可与 BigGAN-deep 相媲美，同时保持对数据分布更好的覆盖。最后，我们发现分类器引导与上采样扩散模型结合良好，进一步将 ImageNet 256×256 上的 FID 提升至 3.94，ImageNet 512×512 上的 FID 提升至 3.85。我们的代码已发布于 https://github.com/openai/guided-diffusion。",
+    "tldr_zh": "提出分类器引导机制，使扩散模型在ImageNet图像合成上以FID 2.97超越GAN，并与上采样模型结合进一步提升质量。",
+    "why_zh": "本文是扩散模型在图像生成质量上超越GAN的里程碑工作，分类器引导机制简洁且计算高效，适合关注生成模型质量与多样性权衡、或希望理解扩散模型条件生成原理的研究者阅读。",
+    "abs_url": "https://arxiv.org/abs/2105.05233",
+    "pdf_url": "https://arxiv.org/pdf/2105.05233",
+    "github_repo": "openai/guided-diffusion",
+    "github_stars": 7453,
+    "hf_repo": "lowlevelware/512x512_diffusion_unconditional_ImageNet",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 6998,
+    "citations_per_year": 1246.2,
+    "recent_citations": 4179,
+    "influential_citations": 1260,
+    "counts_by_year": {
+      "2021": 37,
+      "2022": 151,
+      "2023": 900,
+      "2024": 1728,
+      "2025": 2200,
+      "2026": 1979
+    },
+    "momentum": 3.12,
+    "importance_score": 6.89,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.38,
+      "github_star": 7.71,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 7.6
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2112.10741",
+    "arxiv_id": "2112.10741",
+    "doi": "10.48550/arXiv.2112.10741",
+    "title": "GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models",
+    "authors": [
+      "Alex Nichol",
+      "Prafulla Dhariwal",
+      "Aditya Ramesh",
+      "Pranav Shyam",
+      "Pamela Mishkin",
+      "Bob McGrew",
+      "Ilya Sutskever",
+      "Mark Chen"
+    ],
+    "affiliations": [
+      "OpenAI (United States)"
+    ],
+    "published": "2021-12-20",
+    "venue": "ICML 2021",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "Diffusion models have recently been shown to generate high-quality synthetic images, especially when paired with a guidance technique to trade off diversity for fidelity. We explore diffusion models for the problem of text-conditional image synthesis and compare two different guidance strategies: CLIP guidance and classifier-free guidance. We find that the latter is preferred by human evaluators for both photorealism and caption similarity, and often produces photorealistic samples. Samples from a 3.5 billion parameter text-conditional diffusion model using classifier-free guidance are favored by human evaluators to those from DALL-E, even when the latter uses expensive CLIP reranking. Additionally, we find that our models can be fine-tuned to perform image inpainting, enabling powerful text-driven image editing. We train a smaller model on a filtered dataset and release the code and weights at https://github.com/openai/glide-text2im.",
+    "abstract_zh": "扩散模型已被证明能够生成高质量的合成图像，尤其是与一种以多样性换取保真度的引导技术结合使用时。本文探索了扩散模型在文本条件图像合成问题上的应用，并比较了两种不同的引导策略：CLIP引导与无分类器引导（classifier-free guidance）。我们发现，在照片真实感和标题相似度方面，人类评估者更偏好后者，且后者常能生成照片级真实的样本。使用无分类器引导的35亿参数文本条件扩散模型的样本，在人类评估中优于DALL-E的样本，即使后者使用了昂贵的CLIP重排序。此外，我们发现该模型可通过微调执行图像修复（inpainting），从而实现强大的文本驱动图像编辑。我们在一个经过筛选的数据集上训练了一个较小的模型，并在 https://github.com/openai/glide-text2im 开源了代码与权重。",
+    "tldr_zh": "提出GLIDE，利用35亿参数文本条件扩散模型结合classifier-free guidance，在人类评估中超越DALL-E，并支持文本驱动的图像编辑。",
+    "why_zh": "适合关注文本到图像生成与编辑的研究者。文中对CLIP引导与classifier-free guidance的系统对比及人类评估结果，对设计扩散模型引导策略具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2112.10741",
+    "pdf_url": "https://arxiv.org/pdf/2112.10741",
+    "github_repo": "openai/glide-text2im",
+    "github_stars": 3682,
+    "hf_repo": "fusing/glide-base",
+    "hf_likes": 4,
+    "hf_downloads": 1,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5411,
+    "citations_per_year": 1081.2,
+    "recent_citations": 2592,
+    "influential_citations": 365,
+    "counts_by_year": {
+      "2019": 2,
+      "2021": 3,
+      "2022": 166,
+      "2023": 979,
+      "2024": 1665,
+      "2025": 1594,
+      "2026": 998
+    },
+    "momentum": 2.83,
+    "importance_score": 6.68,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.17,
+      "github_star": 7.1,
+      "huggingface_downloads": 0.94,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 7.16
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2508.02324",
+    "arxiv_id": "2508.02324",
+    "doi": "10.48550/arXiv.2508.02324",
+    "title": "Qwen-Image Technical Report",
+    "authors": [
+      "Chenfei Wu",
+      "Jiahao Li",
+      "Jingren Zhou",
+      "Junyang Lin",
+      "Kaiyuan Gao",
+      "Kun Yan",
+      "Sheng-ming Yin",
+      "Shuai Bai",
+      "Xiao Xu",
+      "Yilei Chen",
+      "Yuxiang Chen",
+      "Zecheng Tang"
+    ],
+    "affiliations": [],
+    "published": "2025-08-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Qwen-Image, an image generation foundation model in the Qwen series that achieves significant advances in complex text rendering and precise image editing. To address the challenges of complex text rendering, we design a comprehensive data pipeline that includes large-scale data collection, filtering, annotation, synthesis, and balancing. Moreover, we adopt a progressive training strategy that starts with non-text-to-text rendering, evolves from simple to complex textual inputs, and gradually scales up to paragraph-level descriptions. This curriculum learning approach substantially enhances the model's native text rendering capabilities. As a result, Qwen-Image not only performs exceptionally well in alphabetic languages such as English, but also achieves remarkable progress on more challenging logographic languages like Chinese. To enhance image editing consistency, we introduce an improved multi-task training paradigm that incorporates not only traditional text-to-image (T2I) and text-image-to-image (TI2I) tasks but also image-to-image (I2I) reconstruction, effectively aligning the latent representations between Qwen2.5-VL and MMDiT. Furthermore, we separately feed the original image into Qwen2.5-VL and the VAE encoder to obtain semantic and reconstructive representations, respectively. This dual-encoding mechanism enables the editing module to strike a balance between preserving semantic consistency and maintaining visual fidelity. Qwen-Image achieves state-of-the-art performance, demonstrating its strong capabilities in both image generation and editing across multiple benchmarks.",
+    "abstract_zh": "我们提出 Qwen-Image，这是 Qwen 系列中的一个图像生成基础模型，在复杂文本渲染和精确图像编辑方面取得了显著进展。为应对复杂文本渲染的挑战，我们设计了一套全面的数据管线，涵盖大规模数据收集、过滤、标注、合成与平衡。此外，我们采用渐进式训练策略，从非文本到文本渲染起步，由简单文本输入逐步演进至复杂文本输入，并逐步扩展至段落级描述。这种课程学习方法显著增强了模型的原生文本渲染能力。因此，Qwen-Image 不仅在英语等字母文字语言上表现优异，在中文等更具挑战性的表意文字语言上也取得了显著进步。为提升图像编辑的一致性，我们引入了改进的多任务训练范式，不仅包含传统的文本到图像（T2I）和文本-图像到图像（TI2I）任务，还加入了图像到图像（I2I）重建任务，有效对齐了 Qwen2.5-VL 与 MMDiT 之间的潜在表示。此外，我们分别将原始图像输入 Qwen2.5-VL 和 VAE 编码器，以获取语义表示和重建表示。这种双编码机制使编辑模块能够在保持语义一致性与维持视觉保真度之间取得平衡。Qwen-Image 在多个基准测试中取得了最先进的性能，展示了其在图像生成和编辑方面的强大能力。",
+    "tldr_zh": "Qwen-Image 通过课程学习式文本渲染训练与 Qwen2.5-VL + MMDiT 双编码多任务编辑范式，在复杂文字渲染和图像编辑一致性上达到 SOTA。",
+    "why_zh": "适合关注文生图模型中文本渲染与编辑一致性的研究者；其渐进式课程学习策略和双编码对齐方案对多模态生成模型的数据管线与训练设计有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2508.02324",
+    "pdf_url": "https://arxiv.org/pdf/2508.02324",
+    "github_repo": "QwenLM/Qwen-Image",
+    "github_stars": 8556,
+    "hf_repo": "Qwen/Qwen-Image",
+    "hf_likes": 277,
+    "hf_downloads": 385489,
+    "openreview_url": "https://openreview.net/forum?id=7AHShhv6X5",
+    "openreview_average": null,
+    "citation_count": 2190,
+    "citations_per_year": 1584.0,
+    "recent_citations": 2189,
+    "influential_citations": 361,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 139,
+      "2026": 2050
+    },
+    "momentum": 5.0,
+    "importance_score": 6.68,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.41,
+      "github_star": 7.83,
+      "huggingface_downloads": 7.51,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.57,
+      "velocity": 7.01
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2401.08740",
+    "arxiv_id": "2401.08740",
+    "doi": "10.48550/arXiv.2401.08740",
+    "title": "SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers",
+    "authors": [
+      "Nanye Ma",
+      "Mark Goldstein",
+      "Michael S. Albergo",
+      "Nicholas M. Boffi",
+      "Eric Vanden-Eijnden",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "New York University"
+    ],
+    "published": "2024-01-16",
+    "venue": "ECCV 2024",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We present Scalable Interpolant Transformers (SiT), a family of generative models built on the backbone of Diffusion Transformers (DiT). The interpolant framework, which allows for connecting two distributions in a more flexible way than standard diffusion models, makes possible a modular study of various design choices impacting generative models built on dynamical transport: learning in discrete or continuous time, the objective function, the interpolant that connects the distributions, and deterministic or stochastic sampling. By carefully introducing the above ingredients, SiT surpasses DiT uniformly across model sizes on the conditional ImageNet 256x256 and 512x512 benchmark using the exact same model structure, number of parameters, and GFLOPs. By exploring various diffusion coefficients, which can be tuned separately from learning, SiT achieves an FID-50K score of 2.06 and 2.62, respectively.",
+    "abstract_zh": "本文提出可扩展插值Transformer（SiT），这是一系列基于扩散Transformer（DiT）骨干架构的生成模型。插值框架允许以比标准扩散模型更灵活的方式连接两个分布，从而使得对基于动态传输构建的生成模型中各种设计选择的模块化研究成为可能，包括：离散或连续时间学习、目标函数、连接分布的插值路径，以及确定性或随机采样。通过精心引入上述要素，SiT在条件ImageNet 256×256和512×512基准上，使用完全相同的模型结构、参数量和GFLOPs，在所有模型规模上均一致超越DiT。通过探索各种扩散系数（可与学习过程独立调节），SiT分别取得了2.06和2.62的FID-50K分数。",
+    "tldr_zh": "基于DiT骨干提出SiT，利用插值框架模块化研究动态传输生成模型的设计选择，在相同参数与算力下全面超越DiT，FID-50K达2.06。",
+    "why_zh": "适合关注扩散与流匹配生成模型架构设计的读者，可借鉴其将时间离散化、目标函数、插值路径与采样策略解耦的模块化实验范式，以及扩散系数独立调优的思路。",
+    "abs_url": "https://arxiv.org/abs/2401.08740",
+    "pdf_url": "https://arxiv.org/pdf/2401.08740",
+    "github_repo": "willisma/SiT",
+    "github_stars": 1234,
+    "hf_repo": "cloneofsimo/imagenet.int8",
+    "hf_likes": 13,
+    "hf_downloads": 973,
+    "openreview_url": "https://openreview.net/forum?id=kI3WgWl6N1",
+    "openreview_average": null,
+    "citation_count": 1136,
+    "citations_per_year": 387.4,
+    "recent_citations": 1078,
+    "influential_citations": 203,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 57,
+      "2025": 294,
+      "2026": 784
+    },
+    "momentum": 5.0,
+    "importance_score": 6.46,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.87,
+      "github_star": 6.16,
+      "huggingface_downloads": 4.02,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 6.37
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2212.09748",
+    "arxiv_id": "2212.09748",
+    "doi": "10.1109/ICCV51070.2023.00387",
+    "title": "Scalable Diffusion Models with Transformers",
+    "authors": [
+      "William Peebles",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "New York University"
+    ],
+    "published": "2022-12-19",
+    "venue": "WWW 2022",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "We explore a new class of diffusion models based on the transformer architecture. We train latent diffusion models of images, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches. We analyze the scalability of our Diffusion Transformers (DiTs) through the lens of forward pass complexity as measured by Gflops. We find that DiTs with higher Gflops -- through increased transformer depth/width or increased number of input tokens -- consistently have lower FID. In addition to possessing good scalability properties, our largest DiT-XL/2 models outperform all prior diffusion models on the class-conditional ImageNet 512x512 and 256x256 benchmarks, achieving a state-of-the-art FID of 2.27 on the latter.",
+    "abstract_zh": "我们探索了一类基于 Transformer 架构的新型扩散模型。我们训练图像的潜在扩散模型，将常用的 U-Net 骨干网络替换为在潜在 patch 上运行的 Transformer。我们从以 Gflops 衡量的前向传播复杂度角度分析了 Diffusion Transformers（DiTs）的可扩展性。我们发现，具有更高 Gflops 的 DiT——通过增加 Transformer 深度/宽度或增加输入 token 数量——始终具有更低的 FID。除了具备良好的可扩展性之外，我们最大的 DiT-XL/2 模型在类条件 ImageNet 512×512 和 256×256 基准上超越了所有先前的扩散模型，在后者上达到了 2.27 的最先进 FID。",
+    "tldr_zh": "提出以 Transformer 替代 U-Net 构建潜在扩散模型（DiT），验证其随 Gflops 增加 FID 持续下降的可扩展性，并在 ImageNet 256×256 上取得 FID 2.27 的最优结果。",
+    "why_zh": "适合关注扩散模型架构设计与缩放规律的研究者；DiT 将 Transformer 引入潜在扩散框架的思路及 Gflops–FID 分析范式，可为后续模型规模实验提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2212.09748",
+    "pdf_url": "https://arxiv.org/pdf/2212.09748",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "cloneofsimo/imagenet.int8",
+    "hf_likes": 17,
+    "hf_downloads": 973,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 11267,
+    "citations_per_year": 2811.0,
+    "recent_citations": 10243,
+    "influential_citations": 994,
+    "counts_by_year": {
+      "2022": 2,
+      "2023": 112,
+      "2024": 906,
+      "2025": 3190,
+      "2026": 7053
+    },
+    "momentum": 5.0,
+    "importance_score": 6.33,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.78,
+      "github_star": 0.0,
+      "huggingface_downloads": 4.02,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 8.42
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.22699",
+    "arxiv_id": "2511.22699",
+    "doi": "10.48550/arXiv.2511.22699",
+    "title": "Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer",
+    "authors": [
+      "Z-Image Team",
+      "Huanqia Cai",
+      "Sihan Cao",
+      "Ruoyi Du",
+      "Peng Gao",
+      "Aiming Hao",
+      "Steven Hoi",
+      "Zhaohui Hou",
+      "Shijie Huang",
+      "Dengyang Jiang",
+      "Yuming Jiang",
+      "Xin Jin"
+    ],
+    "affiliations": [],
+    "published": "2025-11-27",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The landscape of high-performance image generation models is currently dominated by proprietary systems, such as Nano Banana Pro and Seedream 4.0. Leading open-source alternatives, including Qwen-Image, Hunyuan-Image-3.0 and FLUX.2, are characterized by massive parameter counts (20B to 80B), making them impractical for inference, and fine-tuning on consumer-grade hardware. To address this gap, we propose Z-Image, an efficient 6B-parameter foundation generative model built upon a Scalable Single-Stream Diffusion Transformer (S3-DiT) architecture that challenges the \"scale-at-all-costs\" paradigm. By systematically optimizing the entire model lifecycle -- from a curated data infrastructure to a streamlined training curriculum -- we complete the full training workflow in just 314K H800 GPU hours (approx. $630K). Our few-step distillation scheme with reward post-training further yields Z-Image-Turbo, offering both sub-second inference latency on an enterprise-grade H800 GPU and compatibility with consumer-grade hardware (<16GB VRAM). Additionally, our omni-pre-training paradigm also enables efficient training of Z-Image-Edit, an editing model with impressive instruction-following capabilities. Both qualitative and quantitative experiments demonstrate that our model achieves performance comparable to or surpassing that of leading competitors across various dimensions. Most notably, Z-Image exhibits exceptional capabilities in photorealistic image generation and bilingual text rendering, delivering results that rival top-tier commercial models, thereby demonstrating that state-of-the-art results are achievable with significantly reduced computational overhead. We publicly release our code, weights, and online demo to foster the development of accessible, budget-friendly, yet state-of-the-art generative models.",
+    "abstract_zh": "当前高性能图像生成模型领域由专有系统主导，例如 Nano Banana Pro 和 Seedream 4.0。领先的开源替代方案，包括 Qwen-Image、Hunyuan-Image-3.0 和 FLUX.2，以庞大的参数量（20B 至 80B）为特征，使其难以在消费级硬件上进行推理和微调。为填补这一空白，我们提出 Z-Image，一个高效的 6B 参数基础生成模型，构建于可扩展单流扩散 Transformer（S3-DiT）架构之上，挑战“不惜一切代价扩大规模”的范式。通过系统优化整个模型生命周期——从精选数据基础设施到精简训练课程——我们仅用 314K H800 GPU 小时（约 63 万美元）完成完整训练流程。我们的少步蒸馏方案结合奖励后训练进一步得到 Z-Image-Turbo，既能在企业级 H800 GPU 上实现亚秒级推理延迟，也兼容消费级硬件（<16GB 显存）。此外，我们的 omni-pre-training 范式还支持高效训练 Z-Image-Edit，这是一个具有出色指令遵循能力的编辑模型。定性和定量实验均表明，我们的模型在多个维度上达到与领先竞争者相当或超越的性能。最值得注意的是，Z-Image 在照片级真实图像生成和双语文本渲染方面展现出卓越能力，其结果可与顶级商业模型媲美，从而表明以显著降低的计算开销也能实现最先进的结果。我们公开发布代码、权重和在线演示，以促进可及、经济实惠且达到最先进水平的生成模型的发展。",
+    "tldr_zh": "提出6B参数Z-Image，基于S3-DiT并优化全生命周期，实现高效训练、亚秒级推理及媲美顶级商业模型的性能。",
+    "why_zh": "适合关注高效图像生成、扩散Transformer与模型压缩/蒸馏的研究者阅读；可借鉴其数据与训练流程优化、少步蒸馏和奖励后训练，以及6B模型在真实感与双语文本渲染上的评估思路。",
+    "abs_url": "https://arxiv.org/abs/2511.22699",
+    "pdf_url": "https://arxiv.org/pdf/2511.22699",
+    "github_repo": "Tongyi-MAI/Z-Image",
+    "github_stars": 12308,
+    "hf_repo": "unsloth/Z-Image-Turbo-GGUF",
+    "hf_likes": 245,
+    "hf_downloads": 1279446,
+    "openreview_url": "https://openreview.net/forum?id=jUGD3e9U0a",
+    "openreview_average": null,
+    "citation_count": 465,
+    "citations_per_year": 435.5,
+    "recent_citations": 465,
+    "influential_citations": 62,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 456
+    },
+    "momentum": null,
+    "importance_score": 6.26,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.12,
+      "github_star": 8.15,
+      "huggingface_downloads": 8.21,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 5.6
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2401.11708",
+    "arxiv_id": "2401.11708",
+    "doi": "10.48550/arXiv.2401.11708",
+    "title": "Mastering Text-to-Image Diffusion: Recaptioning, Planning, and Generating with Multimodal LLMs",
+    "authors": [
+      "Ling Yang",
+      "Zhaochen Yu",
+      "Chenlin Meng",
+      "Minkai Xu",
+      "Stefano Ermon",
+      "Bin Cui"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Stanford University"
+    ],
+    "published": "2024-01-22",
+    "venue": "ICML 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Diffusion models have exhibit exceptional performance in text-to-image generation and editing. However, existing methods often face challenges when handling complex text prompts that involve multiple objects with multiple attributes and relationships. In this paper, we propose a brand new training-free text-to-image generation/editing framework, namely Recaption, Plan and Generate (RPG), harnessing the powerful chain-of-thought reasoning ability of multimodal LLMs to enhance the compositionality of text-to-image diffusion models. Our approach employs the MLLM as a global planner to decompose the process of generating complex images into multiple simpler generation tasks within subregions. We propose complementary regional diffusion to enable region-wise compositional generation. Furthermore, we integrate text-guided image generation and editing within the proposed RPG in a closed-loop fashion, thereby enhancing generalization ability. Extensive experiments demonstrate our RPG outperforms state-of-the-art text-to-image diffusion models, including DALL-E 3 and SDXL, particularly in multi-category object composition and text-image semantic alignment. Notably, our RPG framework exhibits wide compatibility with various MLLM architectures (e.g., MiniGPT-4) and diffusion backbones (e.g., ControlNet). Our code is available at: https://github.com/YangLing0818/RPG-DiffusionMaster",
+    "abstract_zh": "扩散模型在文本到图像生成与编辑任务中已展现出卓越性能。然而，现有方法在处理涉及多对象、多属性及对象间关系的复杂文本提示时仍面临挑战。本文提出一种全新的免训练文本到图像生成/编辑框架——Recaption, Plan and Generate（RPG），借助多模态大语言模型（MLLM）强大的链式思维推理能力，增强文本到图像扩散模型的组合生成能力。该方法将MLLM用作全局规划器，将复杂图像的生成过程分解为子区域内的多个简单生成任务。我们提出互补的区域扩散机制，以实现区域级的组合生成。此外，我们将文本引导的图像生成与编辑以闭环方式集成到RPG框架中，从而提升泛化能力。大量实验表明，RPG优于当前最先进的文本到图像扩散模型（包括DALL-E 3和SDXL），尤其在多类别对象组合与文本-图像语义对齐方面表现突出。值得注意的是，RPG框架与多种MLLM架构（如MiniGPT-4）及扩散骨干网络（如ControlNet）具有良好的兼容性。代码已开源：https://github.com/YangLing0818/RPG-DiffusionMaster",
+    "tldr_zh": "提出免训练框架RPG，利用多模态LLM的链式思维将复杂图像生成分解为子区域任务，结合互补区域扩散实现组合生成，在对象组合与语义对齐上超越DALL-E 3和SDXL。",
+    "why_zh": "适合关注文本到图像组合生成与区域级可控生成的研究者。其免训练、闭环编辑及与多种MLLM/扩散骨干兼容的设计思路，可为构建模块化生成流水线提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2401.11708",
+    "pdf_url": "https://arxiv.org/pdf/2401.11708",
+    "github_repo": "YangLing0818/RPG-DiffusionMaster",
+    "github_stars": 1845,
+    "hf_repo": "BitStarWalkin/RPG_models",
+    "hf_likes": 30,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=DgLFkAPwuZ",
+    "openreview_average": null,
+    "citation_count": 329,
+    "citations_per_year": 112.8,
+    "recent_citations": 274,
+    "influential_citations": 30,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 53,
+      "2025": 125,
+      "2026": 149
+    },
+    "momentum": 4.63,
+    "importance_score": 5.84,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.83,
+      "github_star": 6.5,
+      "huggingface_downloads": 2.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.7,
+      "velocity": 5.12
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.05741",
+    "arxiv_id": "2504.05741",
+    "doi": "10.1109/CVPR54509.2026.03786",
+    "title": "DDT: Decoupled Diffusion Transformer",
+    "authors": [
+      "Shuai Wang",
+      "Zhi Tian",
+      "Weilin Huang",
+      "Limin Wang"
+    ],
+    "affiliations": [
+      "Nanjing University",
+      "ByteDance (China)"
+    ],
+    "published": "2025-04-08",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Diffusion transformers have demonstrated remarkable generation quality, albeit requiring longer training iterations and numerous inference steps. In each denoising step, diffusion transformers encode the noisy inputs to extract the lower-frequency semantic component and then decode the higher frequency with identical modules. This scheme creates an inherent optimization dilemma: encoding low-frequency semantics necessitates reducing high-frequency components, creating tension between semantic encoding and high-frequency decoding. To resolve this challenge, we propose a new \\textbf{\\color{ddt}D}ecoupled \\textbf{\\color{ddt}D}iffusion \\textbf{\\color{ddt}T}ransformer~(\\textbf{\\color{ddt}DDT}), with a decoupled design of a dedicated condition encoder for semantic extraction alongside a specialized velocity decoder. Our experiments reveal that a more substantial encoder yields performance improvements as model size increases. For ImageNet $256\\times256$, Our DDT-XL/2 achieves a new state-of-the-art performance of {1.31 FID}~(nearly $4\\times$ faster training convergence compared to previous diffusion transformers). For ImageNet $512\\times512$, Our DDT-XL/2 achieves a new state-of-the-art FID of 1.28. Additionally, as a beneficial by-product, our decoupled architecture enhances inference speed by enabling the sharing self-condition between adjacent denoising steps. To minimize performance degradation, we propose a novel statistical dynamic programming approach to identify optimal sharing strategies.",
+    "abstract_zh": "扩散Transformer展现了卓越的生成质量，但需要更长的训练迭代和更多的推理步骤。在每个去噪步骤中，扩散Transformer对含噪输入进行编码以提取低频语义分量，随后使用相同模块解码高频分量。这一方案造成了固有的优化困境：编码低频语义需要抑制高频分量，从而在语义编码与高频解码之间产生张力。为解决这一挑战，我们提出了一种新的解耦扩散Transformer（DDT），采用专用条件编码器进行语义提取与专用速度解码器的解耦设计。实验表明，随着模型规模增大，更强大的编码器能带来性能提升。在ImageNet 256×256上，DDT-XL/2达到了1.31 FID的新最优性能（训练收敛速度较此前扩散Transformer快近4倍）。在ImageNet 512×512上，DDT-XL/2达到了1.28 FID的新最优性能。此外，作为有益的副产品，解耦架构通过允许相邻去噪步骤间共享自条件来提升推理速度。为最小化性能损失，我们提出了一种新颖的统计动态规划方法以确定最优共享策略。",
+    "tldr_zh": "提出解耦扩散Transformer（DDT），将语义编码与高频解码分离，在ImageNet上达到1.31 FID并实现近4倍训练加速。",
+    "why_zh": "适合关注扩散模型架构设计与训练效率的研究者；其解耦编码-解码思路及统计动态规划共享策略可为生成模型的结构优化与推理加速提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2504.05741",
+    "pdf_url": "https://arxiv.org/pdf/2504.05741",
+    "github_repo": "MCG-NJU/DDT",
+    "github_stars": 425,
+    "hf_repo": "MCG-NJU/DDT-XL-22en6de-R512",
+    "hf_likes": 78,
+    "hf_downloads": 120,
+    "openreview_url": "https://openreview.net/forum?id=MTHHKMTKGo",
+    "openreview_average": null,
+    "citation_count": 182,
+    "citations_per_year": 106.7,
+    "recent_citations": 182,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 173
+    },
+    "momentum": null,
+    "importance_score": 5.56,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.34,
+      "github_star": 5.24,
+      "huggingface_downloads": 2.8,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 4.75
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.02507",
+    "arxiv_id": "2406.02507",
+    "doi": "10.48550/arXiv.2406.02507",
+    "title": "Guiding a Diffusion Model with a Bad Version of Itself",
+    "authors": [
+      "Tero Karras",
+      "Miika Aittala",
+      "Tuomas Kynkäänniemi",
+      "Jaakko Lehtinen",
+      "Timo Aila",
+      "Samuli Laine"
+    ],
+    "affiliations": [
+      "Nvidia (United States)",
+      "Aalto University"
+    ],
+    "published": "2024-06-04",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.NE",
+      "stat.ML"
+    ],
+    "abstract": "The primary axes of interest in image-generating diffusion models are image quality, the amount of variation in the results, and how well the results align with a given condition, e.g., a class label or a text prompt. The popular classifier-free guidance approach uses an unconditional model to guide a conditional model, leading to simultaneously better prompt alignment and higher-quality images at the cost of reduced variation. These effects seem inherently entangled, and thus hard to control. We make the surprising observation that it is possible to obtain disentangled control over image quality without compromising the amount of variation by guiding generation using a smaller, less-trained version of the model itself rather than an unconditional model. This leads to significant improvements in ImageNet generation, setting record FIDs of 1.01 for 64x64 and 1.25 for 512x512, using publicly available networks. Furthermore, the method is also applicable to unconditional diffusion models, drastically improving their quality.",
+    "abstract_zh": "图像生成扩散模型关注的主要维度是图像质量、结果的变化量，以及结果与给定条件（如类别标签或文本提示）的对齐程度。流行的无分类器引导方法使用无条件模型来引导条件模型，从而同时获得更好的提示对齐和更高质量的图像，但代价是变化量减少。这些效应似乎内在纠缠，因此难以控制。我们做出一个令人惊讶的观察：通过使用模型自身更小、训练更少的版本而非无条件模型来引导生成，可以在不损害变化量的情况下实现对图像质量的解耦控制。这显著改进了 ImageNet 生成，使用公开可用的网络在 64x64 上创下 1.01、在 512x512 上创下 1.25 的 FID 纪录。此外，该方法也适用于无条件扩散模型，大幅提升其质量。",
+    "tldr_zh": "用模型自身更小、训练更少的版本替代无条件模型进行引导，解耦图像质量与多样性控制，并在 ImageNet 生成上刷新 FID 纪录。",
+    "why_zh": "适合关注扩散模型引导与质量-多样性权衡的研究者。方法简单且适用于条件与无条件生成，可借鉴其用弱化自身模型实现解耦控制的思路，并参考 ImageNet 上的 FID 结果。",
+    "abs_url": "https://arxiv.org/abs/2406.02507",
+    "pdf_url": "https://arxiv.org/pdf/2406.02507",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "Logolabs/agate-preview-003",
+    "hf_likes": 16,
+    "hf_downloads": 132,
+    "openreview_url": "https://openreview.net/forum?id=bg6fVPVs3s",
+    "openreview_average": null,
+    "citation_count": 426,
+    "citations_per_year": 167.1,
+    "recent_citations": 415,
+    "influential_citations": 87,
+    "counts_by_year": {
+      "2024": 11,
+      "2025": 127,
+      "2026": 288
+    },
+    "momentum": 5.0,
+    "importance_score": 5.27,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 5.05,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.85,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.71,
+      "velocity": 5.5
+    },
+    "tags": [
+      "Oral",
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.00482",
+    "arxiv_id": "2505.00482",
+    "doi": "10.1109/ICCV51701.2025.02343",
+    "title": "JointDiT: Enhancing RGB-Depth Joint Modeling with Diffusion Transformers",
+    "authors": [
+      "Kwon Byung-Ki",
+      "Qi Dai",
+      "Lee Hyoseok",
+      "Chong Luo",
+      "Tae-Hyun Oh"
+    ],
+    "affiliations": [
+      "Pohang University of Science and Technology",
+      "Microsoft Research Asia (China)",
+      "Korea Advanced Institute of Science and Technology"
+    ],
+    "published": "2025-05-01",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We present JointDiT, a diffusion transformer that models the joint distribution of RGB and depth. By leveraging the architectural benefit and outstanding image prior of the state-of-the-art diffusion transformer, JointDiT not only generates high-fidelity images but also produces geometrically plausible and accurate depth maps. This solid joint distribution modeling is achieved through two simple yet effective techniques that we propose, namely, adaptive scheduling weights, which depend on the noise levels of each modality, and the unbalanced timestep sampling strategy. With these techniques, we train our model across all noise levels for each modality, enabling JointDiT to naturally handle various combinatorial generation tasks, including joint generation, depth estimation, and depth-conditioned image generation by simply controlling the timesteps of each branch. JointDiT demonstrates outstanding joint generation performance. Furthermore, it achieves comparable results in depth estimation and depth-conditioned image generation, suggesting that joint distribution modeling can serve as a viable alternative to conditional generation. The project page is available at https://byungki-k.github.io/JointDiT/.",
+    "abstract_zh": "我们提出JointDiT，一种对RGB与深度联合分布进行建模的扩散Transformer。通过利用当前最先进扩散Transformer的架构优势及其出色的图像先验，JointDiT不仅能生成高保真图像，还能产生几何上合理且精确的深度图。这一坚实的联合分布建模通过我们提出的两种简单而有效的技术实现：依赖于各模态噪声水平的自适应调度权重，以及非均衡时间步采样策略。借助这些技术，我们在每个模态的所有噪声水平上训练模型，使JointDiT能够通过简单控制各分支的时间步，自然地处理多种组合生成任务，包括联合生成、深度估计和深度条件图像生成。JointDiT在联合生成方面展现出卓越性能。此外，它在深度估计和深度条件图像生成方面取得了可比的结果，表明联合分布建模可作为条件生成的一种可行替代方案。项目页面见 https://byungki-k.github.io/JointDiT/。",
+    "tldr_zh": "JointDiT利用自适应调度权重与非均衡时间步采样，在扩散Transformer中建模RGB-深度联合分布，统一支持联合生成、深度估计与深度条件图像生成。",
+    "why_zh": "适合关注多模态联合生成与深度估计的研究者。其以统一联合分布建模替代传统条件生成的思路，以及自适应调度权重和非均衡时间步采样两项轻量技术，可为多模态扩散模型设计提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2505.00482",
+    "pdf_url": "https://arxiv.org/pdf/2505.00482",
+    "github_repo": "kaist-ami/JointDiT",
+    "github_stars": 36,
+    "hf_repo": "byungki-kwon/JointDiT",
+    "hf_likes": 2,
+    "hf_downloads": 146,
+    "openreview_url": "https://openreview.net/forum?id=tJRjzHUSRW",
+    "openreview_average": null,
+    "citation_count": 23,
+    "citations_per_year": 14.0,
+    "recent_citations": 23,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 22
+    },
+    "momentum": null,
+    "importance_score": 4.52,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.65,
+      "github_star": 3.12,
+      "huggingface_downloads": 2.91,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 2.9
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.24176",
+    "arxiv_id": "2512.24176",
+    "doi": "10.1109/CVPR54509.2026.01077",
+    "title": "Guiding a Diffusion Transformer with the Internal Dynamics of Itself",
+    "authors": [
+      "Xingyu Zhou",
+      "Qifan Li",
+      "Xiaobin Hu",
+      "Hai Chen",
+      "Shuhang Gu"
+    ],
+    "affiliations": [
+      "University of Electronic Science and Technology of China",
+      "National University of Singapore",
+      "Sun Yat-sen University"
+    ],
+    "published": "2025-12-30",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "The diffusion model presents a powerful ability to capture the entire (conditional) data distribution. However, due to the lack of sufficient training and data to learn to cover low-probability areas, the model will be penalized for failing to generate high-quality images corresponding to these areas. To achieve better generation quality, guidance strategies such as classifier free guidance (CFG) can guide the samples to the high-probability areas during the sampling stage. However, the standard CFG often leads to over-simplified or distorted samples. On the other hand, the alternative line of guiding diffusion model with its bad version is limited by carefully designed degradation strategies, extra training and additional sampling steps. In this paper, we proposed a simple yet effective strategy Internal Guidance (IG), which introduces an auxiliary supervision on the intermediate layer during training process and extrapolates the intermediate and deep layer's outputs to obtain generative results during sampling process. This simple strategy yields significant improvements in both training efficiency and generation quality on various baselines. On ImageNet 256x256, SiT-XL/2+IG achieves FID=5.31 and FID=1.75 at 80 and 800 epochs. More impressively, LightningDiT-XL/1+IG achieves FID=1.34 which achieves a large margin between all of these methods. Combined with CFG, LightningDiT-XL/1+IG achieves the current state-of-the-art FID of 1.19.",
+    "abstract_zh": "扩散模型具有捕获完整（条件）数据分布的强大能力。然而，由于缺乏足够的训练和数据来学习覆盖低概率区域，模型会因无法生成对应这些区域的高质量图像而受到惩罚。为了获得更好的生成质量，无分类器引导（CFG）等引导策略可以在采样阶段将样本引导至高概率区域，但标准CFG往往导致样本过度简化或失真。另一方面，利用扩散模型的退化版本进行引导的替代路线则受限于精心设计的退化策略、额外训练和额外的采样步骤。本文提出了一种简单而有效的策略——内部引导（Internal Guidance, IG），该策略在训练过程中对中间层引入辅助监督，并在采样过程中外推中间层与深层的输出以获得生成结果。这一简单策略在多种基线方法上均带来了训练效率和生成质量的显著提升。在ImageNet 256×256上，SiT-XL/2+IG在80和800个epoch时分别达到FID=5.31和FID=1.75。更令人印象深刻的是，LightningDiT-XL/1+IG达到了FID=1.34，在所有方法中取得大幅领先。结合CFG后，LightningDiT-XL/1+IG达到了当前最优的FID=1.19。",
+    "tldr_zh": "提出内部引导（IG）策略，通过训练时对中间层施加辅助监督、采样时外推中间层与深层输出，显著提升扩散Transformer的生成质量与训练效率。",
+    "why_zh": "适合关注扩散模型采样引导与训练效率的研究者；IG无需额外采样步骤或退化策略，可与CFG正交组合，对DiT类架构的改进具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2512.24176",
+    "pdf_url": "https://arxiv.org/pdf/2512.24176",
+    "github_repo": "CVL-UESTC/Internal-Guidance",
+    "github_stars": 90,
+    "hf_repo": "CVLUESTC/Internal-Guidance",
+    "hf_likes": 8,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=HTLrnOiCeE",
+    "openreview_average": null,
+    "citation_count": 22,
+    "citations_per_year": 22.5,
+    "recent_citations": 22,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 22
+    },
+    "momentum": null,
+    "importance_score": 4.46,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.61,
+      "github_star": 3.9,
+      "huggingface_downloads": 1.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.59,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.20427",
+    "arxiv_id": "2509.20427",
+    "doi": "10.48550/arXiv.2509.20427",
+    "title": "Seedream 4.0: Toward Next-generation Multimodal Image Generation",
+    "authors": [
+      "Team Seedream",
+      ":",
+      "Yunpeng Chen",
+      "Yu Gao",
+      "Lixue Gong",
+      "Meng Guo",
+      "Qiushan Guo",
+      "Zhiyao Guo",
+      "Xiaoxia Hou",
+      "Weilin Huang",
+      "Yixuan Huang",
+      "Xiaowen Jian"
+    ],
+    "affiliations": [],
+    "published": "2025-09-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Seedream 4.0, an efficient and high-performance multimodal image generation system that unifies text-to-image (T2I) synthesis, image editing, and multi-image composition within a single framework. We develop a highly efficient diffusion transformer with a powerful VAE which also can reduce the number of image tokens considerably. This allows for efficient training of our model, and enables it to fast generate native high-resolution images (e.g., 1K-4K). Seedream 4.0 is pretrained on billions of text-image pairs spanning diverse taxonomies and knowledge-centric concepts. Comprehensive data collection across hundreds of vertical scenarios, coupled with optimized strategies, ensures stable and large-scale training, with strong generalization. By incorporating a carefully fine-tuned VLM model, we perform multi-modal post-training for training both T2I and image editing tasks jointly. For inference acceleration, we integrate adversarial distillation, distribution matching, and quantization, as well as speculative decoding. It achieves an inference time of up to 1.8 seconds for generating a 2K image (without a LLM/VLM as PE model). Comprehensive evaluations reveal that Seedream 4.0 can achieve state-of-the-art results on both T2I and multimodal image editing. In particular, it demonstrates exceptional multimodal capabilities in complex tasks, including precise image editing and in-context reasoning, and also allows for multi-image reference, and can generate multiple output images. This extends traditional T2I systems into an more interactive and multidimensional creative tool, pushing the boundary of generative AI for both creativity and professional applications. We further scale our model and data as Seedream 4.5. Seedream 4.0 and Seedream 4.5 are accessible on Volcano Engine https://www.volcengine.com/experience/ark?launch=seedream.",
+    "abstract_zh": "我们提出 Seedream 4.0，一个高效且高性能的多模态图像生成系统，在单一框架内统一了文本到图像（T2I）合成、图像编辑和多图像组合。我们开发了一种高效的扩散 Transformer，配合强大的 VAE，可大幅减少图像 token 数量，从而实现模型的高效训练，并支持快速生成原生高分辨率图像（如 1K-4K）。Seedream 4.0 在涵盖多样分类体系和知识中心概念的数十亿图文对上进行预训练。跨数百个垂直场景的全面数据收集，结合优化策略，确保了稳定且大规模的训练，并具备强泛化能力。通过引入经过精心微调的 VLM 模型，我们进行多模态后训练，联合训练 T2I 和图像编辑任务。在推理加速方面，我们集成了对抗蒸馏、分布匹配、量化以及推测解码，生成一张 2K 图像的推理时间最快可达 1.8 秒（无需 LLM/VLM 作为提示增强模型）。综合评估表明，Seedream 4.0 在 T2I 和多模态图像编辑上均达到最先进（SOTA）水平。特别是在复杂任务中展现出卓越的多模态能力，包括精确图像编辑和上下文推理，同时支持多图像参考并可生成多张输出图像。这将传统 T2I 系统拓展为更具交互性和多维度的创意工具，推动了生成式 AI 在创意和专业应用方面的边界。我们进一步将模型和数据扩展为 Seedream 4.5。Seedream 4.0 和 Seedream 4.5 可在火山引擎上访问：https://www.volcengine.com/experience/ark?launch=seedream。",
+    "tldr_zh": "Seedream 4.0 以高效扩散 Transformer 统一 T2I、图像编辑与多图组合，结合 VLM 后训练与多种推理加速，实现 2K 图 1.8 秒生成并达 SOTA。",
+    "why_zh": "适合关注多模态图像生成、扩散模型效率优化及推理加速的研究者；可借鉴其 VAE token 压缩、VLM 联合后训练及对抗蒸馏与推测解码的工程实践。",
+    "abs_url": "https://arxiv.org/abs/2509.20427",
+    "pdf_url": "https://arxiv.org/pdf/2509.20427",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 90,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=hcP0By9dBI",
+    "openreview_average": null,
+    "citation_count": 363,
+    "citations_per_year": 292.0,
+    "recent_citations": 362,
+    "influential_citations": 76,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 27,
+      "2026": 335
+    },
+    "momentum": 5.0,
+    "importance_score": 4.38,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.92,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.63,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.58,
+      "velocity": 5.37
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2604.09168",
+    "arxiv_id": "2604.09168",
+    "doi": "10.48550/arXiv.2604.09168",
+    "title": "ELT: Elastic Looped Transformers for Visual Generation",
+    "authors": [
+      "Sahil Goyal",
+      "Swayam Agrawal",
+      "Gautham Govind Anil",
+      "Prateek Jain",
+      "Sujoy Paul",
+      "Aditya Kusupati"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "published": "2026-04-10",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Elastic Looped Transformers (ELT), a highly parameter-efficient class of visual generative models based on a recurrent transformer architecture. While conventional generative models rely on deep stacks of unique transformer layers, our approach employs iterative, weight-shared transformer blocks to drastically reduce parameter counts while maintaining high synthesis quality. To effectively train these models for image and video generation, we propose the idea of Intra-Loop Self Distillation (ILSD), where student configurations (intermediate loops) are distilled from the teacher configuration (maximum training loops) to ensure consistency across the model's depth in a single training step. Our framework yields a family of elastic models from a single training run, enabling Any-Time inference capability with dynamic trade-offs between computational cost and generation quality, with the same parameter count. ELT significantly shifts the efficiency frontier for visual synthesis. With $4\\times$ reduction in parameter count under iso-inference-compute settings, ELT achieves a competitive FID of $2.0$ on class-conditional ImageNet $256 \\times 256$ and FVD of $72.8$ on class-conditional UCF-101.",
+    "abstract_zh": "我们提出弹性循环Transformer（Elastic Looped Transformers, ELT），这是一类基于循环Transformer架构的高参数效率视觉生成模型。传统生成模型依赖由独特Transformer层构成的深层堆叠，而我们的方法采用迭代式、权重共享的Transformer模块，在大幅减少参数量的同时保持高合成质量。为有效训练这些模型用于图像和视频生成，我们提出了循环内自蒸馏（Intra-Loop Self Distillation, ILSD）的思想，即从教师配置（最大训练循环数）中蒸馏学生配置（中间循环数），以确保模型在单次训练步骤中跨深度的输出一致性。我们的框架从单次训练中产出一族弹性模型，实现Any-Time推理能力，在相同参数量下动态权衡计算成本与生成质量。ELT显著推动了视觉合成的效率前沿。在等推理计算量设置下，参数量减少4倍，ELT在类条件ImageNet 256×256上达到2.0的FID，在类条件UCF-101上达到72.8的FVD。",
+    "tldr_zh": "提出ELT，利用权重共享循环Transformer与循环内自蒸馏（ILSD），在参数量减少4倍下实现FID 2.0和FVD 72.8的高质量视觉生成。",
+    "why_zh": "适合关注视觉生成模型参数效率与推理灵活性的研究者；其循环内自蒸馏机制和Any-Time推理设计可为轻量化生成模型的训练与部署提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2604.09168",
+    "pdf_url": "https://arxiv.org/pdf/2604.09168",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 23,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=7DB1Xc8e7o",
+    "openreview_average": null,
+    "citation_count": 40,
+    "citations_per_year": 57.1,
+    "recent_citations": 40,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 40
+    },
+    "momentum": null,
+    "importance_score": 4.14,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.1,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.86,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 3.38
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.20879",
+    "arxiv_id": "2506.20879",
+    "doi": "10.48550/arXiv.2506.20879",
+    "title": "MultiHuman-Testbench: Benchmarking Image Generation for Multiple Humans",
+    "authors": [
+      "Shubhankar Borse",
+      "Seokeon Choi",
+      "Sunghyun Park",
+      "Jeongho Kim",
+      "Shreya Kadambi",
+      "Risheek Garrepalli",
+      "Sungrack Yun",
+      "Munawar Hayat",
+      "Fatih Porikli"
+    ],
+    "affiliations": [
+      "Qualcomm (United States)",
+      "Korea Advanced Institute of Science and Technology",
+      "Australian National University",
+      "Huawei Technologies (China)"
+    ],
+    "published": "2025-06-25",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generation of images containing multiple humans, performing complex actions, while preserving their facial identities, is a significant challenge. A major factor contributing to this is the lack of a dedicated benchmark. To address this, we introduce MultiHuman-Testbench, a novel benchmark for rigorously evaluating generative models for multi-human generation. The benchmark comprises 1,800 samples, including carefully curated text prompts, describing a range of simple to complex human actions. These prompts are matched with a total of 5,550 unique human face images, sampled uniformly to ensure diversity across age, ethnic background, and gender. Alongside captions, we provide human-selected pose conditioning images which accurately match the prompt. We propose a multi-faceted evaluation suite employing four key metrics to quantify face count, ID similarity, prompt alignment, and action detection. We conduct a thorough evaluation of a diverse set of models, including zero-shot approaches and training-based methods, with and without regional priors. We also propose novel techniques to incorporate image and region isolation using human segmentation and Hungarian matching, significantly improving ID similarity. Our proposed benchmark and key findings provide valuable insights and a standardized tool for advancing research in multi-human image generation. The dataset and evaluation codes will be available at https://github.com/Qualcomm-AI-research/MultiHuman-Testbench.",
+    "abstract_zh": "生成包含多个人物、执行复杂动作同时保持其面部身份一致的图像是一项重大挑战。造成这一挑战的重要因素之一是缺乏专门的基准测试。为解决这一问题，我们提出了MultiHuman-Testbench，一个用于严格评估多人生成模型的生成模型的新基准。该基准包含1,800个样本，涵盖精心策划的文本提示，描述了从简单到复杂的多种人类动作。这些提示与总共5,550张独特的人脸图像相匹配，图像经过均匀采样以确保在年龄、种族背景和性别方面的多样性。除文本描述外，我们还提供了人工选择的、与提示精确匹配的姿态条件图像。我们提出了一套多维度评估方案，采用四个关键指标来量化人脸数量、身份相似度、提示对齐度和动作检测。我们对包括零样本方法和基于训练的方法在内的多种模型进行了全面评估，涵盖有无区域先验的情况。我们还提出了利用人体分割和匈牙利匹配实现图像与区域隔离的新方法，显著提升了身份相似度。我们提出的基准和关键发现为多人生成图像研究提供了有价值的见解和标准化工具。数据集和评估代码将在 https://github.com/Qualcomm-AI-research/MultiHuman-Testbench 公开。",
+    "tldr_zh": "提出MultiHuman-Testbench基准（1800样本、5550张人脸），含四维评估指标，并引入人体分割与匈牙利匹配的区域隔离方法以提升身份相似度。",
+    "why_zh": "适合从事多人生成、身份保持生成及生成模型评估的研究者；其四维指标设计与区域隔离策略可直接借鉴，基准数据亦可用于模型对比实验。",
+    "abs_url": "https://arxiv.org/abs/2506.20879",
+    "pdf_url": "https://arxiv.org/pdf/2506.20879",
+    "github_repo": "Qualcomm-AI-research/MultiHuman-Testbench",
+    "github_stars": 13,
+    "hf_repo": null,
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=3Wb4WuTUVc",
+    "openreview_average": null,
+    "citation_count": 13,
+    "citations_per_year": 8.7,
+    "recent_citations": 13,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.2,
+      "github_star": 2.28,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.64,
+      "velocity": 2.41
+    },
+    "tags": [
+      "Datasets & Benchmarks",
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.22899",
+    "arxiv_id": "2506.22899",
+    "doi": "10.1145/3799902.3811053",
+    "title": "Neural Cellular Automata: From Cells to Pixels",
+    "authors": [
+      "Ehsan Pajouheshgar",
+      "Yitao Xu",
+      "Ali Abbasi",
+      "Alexander Mordvintsev",
+      "Wenzel Jakob",
+      "Sabine Süsstrunk"
+    ],
+    "affiliations": [
+      "École Polytechnique Fédérale de Lausanne",
+      "Google (Switzerland)"
+    ],
+    "published": "2025-06-28",
+    "venue": "SIGGRAPH 2026",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG",
+      "cs.MA",
+      "eess.IV"
+    ],
+    "abstract": "Neural Cellular Automata (NCAs) are bio-inspired dynamical systems in which identical cells iteratively apply a learned local update rule to self-organize into complex patterns, exhibiting regeneration, robustness, and spontaneous dynamics. Despite their success in texture synthesis and morphogenesis, NCAs remain largely confined to low-resolution outputs. This limitation stems from (1) training time and memory requirements that grow quadratically with grid size, (2) the strictly local propagation of information that impedes long-range cell communication, and (3) the heavy compute demands of real-time inference at high resolution. In this work, we overcome this limitation by pairing an NCA that evolves on a coarse grid with a lightweight implicit decoder that maps cell states and local coordinates to appearance attributes, enabling the same model to render outputs at arbitrary resolution. Moreover, because both the decoder and NCA updates are local, inference remains highly parallelizable. To supervise high-resolution outputs efficiently, we introduce task-specific losses for morphogenesis (growth from a seed) and texture synthesis with minimal additional memory and computation overhead. Our experiments across 2D/3D grids and mesh domains demonstrate that our hybrid models produce high-resolution outputs in real-time, and preserve the characteristic self-organizing behavior of NCAs.",
+    "abstract_zh": "神经细胞自动机（Neural Cellular Automata, NCAs）是一类受生物学启发的动力系统，其中相同的细胞迭代地应用学习到的局部更新规则来自组织成复杂图案，展现出再生、鲁棒性和自发动力学等特性。尽管NCAs在纹理合成和形态发生方面取得了成功，但其输出仍主要局限于低分辨率。这一局限源于：（1）训练时间和内存需求随网格尺寸二次增长；（2）信息的严格局部传播阻碍了长距离细胞通信；（3）高分辨率实时推理的计算开销巨大。本工作通过将粗网格上演化的NCA与轻量级隐式解码器配对来克服这一限制，该解码器将细胞状态和局部坐标映射为外观属性，使同一模型能够以任意分辨率渲染输出。此外，由于解码器和NCA更新均为局部操作，推理过程具有高度可并行性。为高效监督高分辨率输出，我们针对形态发生（从种子生长）和纹理合成分别引入任务特定损失，仅带来极小的额外内存和计算开销。在2D/3D网格及网格域上的实验表明，我们的混合模型能够实时生成高分辨率输出，同时保留NCA特有的自组织行为。",
+    "tldr_zh": "将粗网格NCA与轻量隐式解码器结合，实现任意分辨率实时渲染，同时保留自组织特性。",
+    "why_zh": "适合关注神经细胞自动机可扩展性与高分辨率生成的研究者；其粗网格NCA与隐式解码器的解耦设计对需要任意分辨率输出的生成任务具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2506.22899",
+    "pdf_url": "https://arxiv.org/pdf/2506.22899",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 16,
+    "citations_per_year": 10.8,
+    "recent_citations": 16,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.66,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.36,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 2.58
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.21573",
+    "arxiv_id": "2605.21573",
+    "doi": "10.48550/arXiv.2605.21573",
+    "title": "Lens: Rethinking Training Efficiency for Foundational Text-to-Image Models",
+    "authors": [
+      "Dong Chen",
+      "Fangyun Wei",
+      "Ziyu Wan",
+      "Dongdong Chen",
+      "Jiawei Zhang",
+      "Jinjing Zhao",
+      "Sirui Zhang",
+      "Yang Yue",
+      "Zhiyang Liang",
+      "Baining Guo",
+      "Chong Luo",
+      "Jianmin Bao"
+    ],
+    "affiliations": [],
+    "published": "2026-05-20",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce Lens, a 3.8B-parameter T2I model that achieves performance competitive with, and in several cases surpassing, state-of-the-art models with more than 6B parameters across various benchmarks, while requiring significantly less training compute. For example, Lens requires only about 19.3% of the training compute used by Z-Image. The training efficiency of Lens stems from two key strategies beyond its compact model size. First, we maximize data information density per training batch by (i) training on Lens-800M, a dataset of 800M densely captioned image-text pairs whose captions are generated by GPT-4.1 and contain approximately 109 words on average, providing richer semantic supervision than conventional short captions, and (ii) constructing each batch from images with multiple resolutions and diverse aspect ratios, thereby enlarging the effective visual coverage of each optimization step. Second, we improve convergence speed through careful architectural choices, including adopting a semantic VAE that provides better latent representations and employing a strong language encoder that accelerates optimization while enabling multilingual generalization from English-only training data. After pre-training, we apply RL with taxonomy-driven prompts (Lens-RL-8K) and structured reward rubrics to suppress artifacts and improve visual quality, a reasoner module with training-free system prompt search to better align user requests with the model, and distillation-based acceleration for 4-step inference. Through efficient training and systematic optimization, Lens generalizes to arbitrary aspect ratios from 1:2 to 2:1 and resolutions up to 1440^2, and supports prompts in several commonly used languages. Thanks to its compact size, Lens generates a 1024^2 image in 3.15 seconds on a single NVIDIA H100 GPU, while its distilled turbo version performs 4-step generation in 0.84 seconds.",
+    "abstract_zh": "我们提出Lens，一个38亿参数的文本到图像（T2I）模型，在多个基准测试中性能与超过60亿参数的最先进模型相当，并在部分场景下超越它们，同时所需训练计算量显著降低。例如，Lens仅需Z-Image约19.3%的训练计算量。Lens的训练效率源于紧凑模型规模之外的两项关键策略。第一，通过以下方式最大化每个训练批次的数据信息密度：(i) 在Lens-800M上训练，该数据集包含8亿对密集标注的图文对，其描述由GPT-4.1生成，平均约109个词，提供比传统短描述更丰富的语义监督；(ii) 从多种分辨率和多样宽高比的图像中构建每个批次，从而扩大每次优化步骤的有效视觉覆盖范围。第二，通过精心的架构选择提升收敛速度，包括采用语义VAE以提供更好的潜在表示，以及使用强语言编码器以加速优化并实现仅用英文训练数据即可泛化到多语言。预训练后，我们应用基于分类学驱动提示（Lens-RL-8K）和结构化奖励评分标准的强化学习以抑制伪影并提升视觉质量，采用带有免训练系统提示搜索的推理器模块以更好地对齐用户请求与模型，以及基于蒸馏的加速实现4步推理。通过高效训练和系统性优化，Lens可泛化至1:2到2:1的任意宽高比及最高1440²的分辨率，并支持多种常用语言的提示。得益于紧凑的模型规模，Lens在单张NVIDIA H100 GPU上生成一张1024²图像仅需3.15秒，其蒸馏turbo版本以4步生成仅需0.84秒。",
+    "tldr_zh": "提出38亿参数T2I模型Lens，通过密集标注数据、多分辨率批次及语义VAE等策略，以约19.3%训练计算量达到并超越6B+参数模型性能。",
+    "why_zh": "适合关注文生图模型训练效率与数据工程的研究者；其密集标注数据构建、多分辨率批次采样及RL后训练流程可为资源受限场景下的高效模型训练提供可借鉴方案。",
+    "abs_url": "https://arxiv.org/abs/2605.21573",
+    "pdf_url": "https://arxiv.org/pdf/2605.21573",
+    "github_repo": "microsoft/Lens",
+    "github_stars": 3,
+    "hf_repo": "vantagewithai/Lens-Turbo-GGUF-ComfyUI",
+    "hf_likes": 109,
+    "hf_downloads": 2403,
+    "openreview_url": "https://openreview.net/forum?id=0gu3KpSpPm",
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 23.7,
+    "recent_citations": 14,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.63,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 1.2,
+      "huggingface_downloads": 4.54,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.58,
+      "velocity": 2.47
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.14700",
+    "arxiv_id": "2606.14700",
+    "doi": "10.48550/arXiv.2606.14700",
+    "title": "RepFusion: Leveraging Multimodal Priors for Denoising in Representation Space",
+    "authors": [
+      "Xichen Pan",
+      "Aashu Singh",
+      "Satya Narayan Shukla",
+      "Xiangjun Fan",
+      "Shlok Kumar Mishra",
+      "Saining Xie"
+    ],
+    "affiliations": [
+      "Meta (United States)",
+      "New York University"
+    ],
+    "published": "2026-06-12",
+    "venue": "NeurIPS 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Large language models (LLMs) are widely used in text-to-image (T2I) systems, but they are typically limited to text encoding, while denoising is handled by newly trained generative backbones. The emergence of representation autoencoders (RAEs) shifts the generation target toward semantically structured visual representations, creating a latent space that is more compatible with pretrained LLM priors. Inspired by multimodal LLMs (MLLMs), where an MLP projector is sufficient to align clean visual representations with a pretrained LLM, we repurpose the MLLM itself as a noisy representation encoder, extending this mechanism from clean to noisy inputs. We present RepFusion, which uses the resulting MLLM outputs as the conditioning signal for a diffusion transformer. In controlled comparisons at similar inference budgets, RepFusion outperforms baselines that devote comparable capacity to newly initialized denoisers. Reusing MLLM outputs across denoising steps further accelerates inference while retaining performance comparable to per-step MLLM recomputation. These results demonstrate that MLLMs provide strong priors for denoising visual representations.",
+    "abstract_zh": "大语言模型（LLM）被广泛应用于文本到图像（T2I）系统中，但通常仅限于文本编码，去噪则由新训练的生成主干网络完成。表征自编码器（RAE）的出现将生成目标转向语义结构化的视觉表征，从而构建了一个与预训练LLM先验更为兼容的潜空间。受多模态大语言模型（MLLM）的启发——其中仅用一个MLP投影器即可将干净的视觉表征与预训练LLM对齐——本文将MLLM本身重新用作噪声表征编码器，将该机制从干净输入扩展至噪声输入。我们提出RepFusion，将MLLM的输出作为扩散Transformer的条件信号。在推理预算相近的受控对比中，RepFusion优于将相当容量分配给新初始化去噪器的基线方法。跨去噪步骤复用MLLM输出可进一步加速推理，同时保持与逐步重新计算MLLM相当的性能。这些结果表明，MLLM为视觉表征去噪提供了强大的先验。",
+    "tldr_zh": "将MLLM复用为噪声表征编码器，以MLLM输出作为扩散Transformer的条件信号，在相近推理预算下优于新训练去噪器基线。",
+    "why_zh": "适合关注T2I生成中预训练模型复用与去噪架构设计的读者；其将MLLM从干净对齐扩展至噪声编码的思路，对降低生成模型训练成本有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2606.14700",
+    "pdf_url": "https://arxiv.org/pdf/2606.14700",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 16,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=O3nA8awPs4",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 15.1,
+    "recent_citations": 8,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 3.59,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.65,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.23543",
+    "arxiv_id": "2506.23543",
+    "doi": "10.48550/arXiv.2506.23543",
+    "title": "Pyramidal Patchification Flow for Visual Generation",
+    "authors": [
+      "Hui Li",
+      "Baoyou Chen",
+      "Liwei Zhang",
+      "Jiaye Li",
+      "Jingdong Wang",
+      "Siyu Zhu"
+    ],
+    "affiliations": [
+      "Fudan University",
+      "Shanghai Innovation Institute",
+      "Baidu (China)"
+    ],
+    "published": "2025-06-30",
+    "venue": "ICLR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion transformers (DiTs) adopt Patchify, mapping patch representations to token representations through linear projections, to adjust the number of tokens input to DiT blocks and thus the computation cost. Instead of a single patch size for all the timesteps, we introduce a Pyramidal Patchification Flow (PPFlow) approach: Large patch sizes are used for high noise timesteps and small patch sizes for low noise timesteps; Linear projections are learned for each patch size; and Unpatchify is accordingly modified. Unlike Pyramidal Flow, our approach operates over full latent representations other than pyramid representations, and adopts the normal denoising process without requiring the renoising trick. We demonstrate the effectiveness of our approach through two training manners. Training from scratch achieves a $1.6\\times$ ($2.0\\times$) inference speed over SiT-B/2 for 2-level (3-level) pyramid patchification with slightly lower training FLOPs and similar image generation performance. Training from pretrained normal DiTs achieves even better performance with small training time. The code and checkpoint are at https://github.com/fudan-generative-vision/PPFlow.",
+    "abstract_zh": "扩散Transformer（DiT）采用Patchify操作，通过线性投影将patch表示映射为token表示，以调整输入DiT块的token数量从而控制计算开销。不同于在所有时间步使用单一patch尺寸，我们提出了金字塔式Patchification流（PPFlow）方法：在高噪声时间步使用较大的patch尺寸，在低噪声时间步使用较小的patch尺寸；为每种patch尺寸分别学习线性投影；并相应地修改Unpatchify操作。与Pyramidal Flow不同，我们的方法在完整潜空间表示上操作而非金字塔表示，且采用标准去噪过程，无需renoising技巧。我们通过两种训练方式验证了方法的有效性。从头训练时，2级（3级）金字塔patchification相比SiT-B/2实现了1.6×（2.0×）的推理加速，训练FLOPs略低，图像生成性能相当。从预训练的标准DiT微调则可获得更优性能且训练时间更短。代码和模型权重见 https://github.com/fudan-generative-vision/PPFlow。",
+    "tldr_zh": "提出PPFlow，在DiT中按噪声水平动态调整patch尺寸，于完整潜空间实现最高2.0×推理加速且生成性能相当。",
+    "why_zh": "适合关注DiT推理效率与多尺度token化策略的研究者；其按噪声水平分配patch尺寸的设计及从预训练DiT低成本微调的方案具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2506.23543",
+    "pdf_url": "https://arxiv.org/pdf/2506.23543",
+    "github_repo": "fudan-generative-vision/PPFlow",
+    "github_stars": 9,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=TSv5OEEpTY",
+    "openreview_average": null,
+    "citation_count": 5,
+    "citations_per_year": 3.4,
+    "recent_citations": 5,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 3.58,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.49,
+      "github_star": 1.99,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 1.63
+    },
+    "tags": [
+      "Image Generation Foundation Models"
+    ],
+    "note_href": null
+  }
+]

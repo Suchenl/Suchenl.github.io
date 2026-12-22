@@ -1,0 +1,461 @@
+[
+  {
+    "id": "1805.08974",
+    "arxiv_id": "1805.08974",
+    "doi": "10.1109/CVPR.2019.00277",
+    "title": "Do Better ImageNet Models Transfer Better?",
+    "authors": [
+      "Simon Kornblith",
+      "Jonathon Shlens",
+      "Quoc V. Le"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2018-05-23",
+    "venue": "CVPR 2019",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Transfer learning is a cornerstone of computer vision, yet little work has been done to evaluate the relationship between architecture and transfer. An implicit hypothesis in modern computer vision research is that models that perform better on ImageNet necessarily perform better on other vision tasks. However, this hypothesis has never been systematically tested. Here, we compare the performance of 16 classification networks on 12 image classification datasets. We find that, when networks are used as fixed feature extractors or fine-tuned, there is a strong correlation between ImageNet accuracy and transfer accuracy ($r = 0.99$ and $0.96$, respectively). In the former setting, we find that this relationship is very sensitive to the way in which networks are trained on ImageNet; many common forms of regularization slightly improve ImageNet accuracy but yield penultimate layer features that are much worse for transfer learning. Additionally, we find that, on two small fine-grained image classification datasets, pretraining on ImageNet provides minimal benefits, indicating the learned features from ImageNet do not transfer well to fine-grained tasks. Together, our results show that ImageNet architectures generalize well across datasets, but ImageNet features are less general than previously suggested.",
+    "abstract_zh": "迁移学习是计算机视觉的基石，但鲜有研究评估架构与迁移性能之间的关系。现代计算机视觉研究中存在一个隐含假设：在ImageNet上表现更好的模型在其他视觉任务上也必然表现更好。然而，这一假设从未被系统性地验证。本文比较了16个分类网络在12个图像分类数据集上的表现。我们发现，当网络被用作固定特征提取器或进行微调时，ImageNet准确率与迁移准确率之间存在强相关性（分别为r=0.99和r=0.96）。在固定特征提取器的设定下，我们发现这种关系对网络在ImageNet上的训练方式非常敏感；许多常见的正则化方法虽能略微提升ImageNet准确率，但产生的倒数第二层特征对迁移学习而言质量显著下降。此外，我们发现在两个小型细粒度图像分类数据集上，ImageNet预训练带来的收益极为有限，表明从ImageNet学到的特征难以有效迁移到细粒度任务。综合来看，我们的结果表明ImageNet架构在不同数据集间具有良好的泛化性，但ImageNet特征的通用性不如此前所认为的那样强。",
+    "tldr_zh": "通过16个网络在12个数据集上的系统实验，发现ImageNet架构泛化良好但其特征通用性有限，且正则化方式显著影响迁移性能。",
+    "why_zh": "适合关注迁移学习、预训练策略及特征提取的研究者。本文以大规模对照实验揭示了ImageNet准确率与迁移性能之间的细微差异，对选择预训练模型和正则化方案具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1805.08974",
+    "pdf_url": "https://arxiv.org/pdf/1805.08974",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2133,
+    "citations_per_year": 248.5,
+    "recent_citations": 726,
+    "influential_citations": 142,
+    "counts_by_year": {
+      "2014": 1,
+      "2017": 1,
+      "2018": 21,
+      "2019": 106,
+      "2020": 175,
+      "2021": 264,
+      "2022": 276,
+      "2023": 271,
+      "2024": 289,
+      "2025": 293,
+      "2026": 433
+    },
+    "momentum": 1.88,
+    "importance_score": 5.3,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 6.39,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.6,
+      "velocity": 6.01
+    },
+    "tags": [
+      "Oral",
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2106.03721",
+    "arxiv_id": "2106.03721",
+    "doi": "10.1109/CVPR52688.2022.00779",
+    "title": "OoD-Bench: Quantifying and Understanding Two Dimensions of Out-of-Distribution Generalization",
+    "authors": [
+      "Nanyang Ye",
+      "Kaican Li",
+      "Haoyue Bai",
+      "Runpeng Yu",
+      "Lanqing Hong",
+      "Fengwei Zhou",
+      "Zhenguo Li",
+      "Jun Zhu"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Hong Kong University of Science and Technology",
+      "Tsinghua University"
+    ],
+    "published": "2021-06-07",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Deep learning has achieved tremendous success with independent and identically distributed (i.i.d.) data. However, the performance of neural networks often degenerates drastically when encountering out-of-distribution (OoD) data, i.e., when training and test data are sampled from different distributions. While a plethora of algorithms have been proposed for OoD generalization, our understanding of the data used to train and evaluate these algorithms remains stagnant. In this work, we first identify and measure two distinct kinds of distribution shifts that are ubiquitous in various datasets. Next, through extensive experiments, we compare OoD generalization algorithms across two groups of benchmarks, each dominated by one of the distribution shifts, revealing their strengths on one shift as well as limitations on the other shift. Overall, we position existing datasets and algorithms from different research areas seemingly unconnected into the same coherent picture. It may serve as a foothold that can be resorted to by future OoD generalization research. Our code is available at https://github.com/ynysjtu/ood_bench.",
+    "abstract_zh": "深度学习在独立同分布（i.i.d.）数据上取得了巨大成功。然而，当神经网络遇到分布外（OoD）数据时，即训练数据与测试数据来自不同分布时，其性能往往会急剧退化。尽管已有大量算法被提出用于OoD泛化，但我们对训练和评估这些算法所用数据的理解仍然停滞不前。在本工作中，我们首先识别并度量了在各种数据集中普遍存在的两种不同类型的分布偏移。随后，通过大量实验，我们在两组基准上比较了OoD泛化算法，每组基准分别由一种分布偏移主导，揭示了算法在一种偏移上的优势以及在另一种偏移上的局限性。总体而言，我们将来自看似不相关的不同研究领域的现有数据集和算法置于同一连贯的框架中，可作为未来OoD泛化研究可依托的基础。代码已开源：https://github.com/ynysjtu/ood_bench。",
+    "tldr_zh": "提出OoD-Bench，识别并度量两种分布偏移，系统比较OoD泛化算法在两类偏移主导的基准上的表现差异。",
+    "why_zh": "适合关注分布外泛化、域适应或模型鲁棒性的研究者；可借鉴其将不同领域数据集统一纳入同一分析框架的方法论，以及按偏移类型分组对比实验的设计思路。",
+    "abs_url": "https://arxiv.org/abs/2106.03721",
+    "pdf_url": "https://arxiv.org/pdf/2106.03721",
+    "github_repo": "ynysjtu/ood_bench",
+    "github_stars": 49,
+    "hf_repo": null,
+    "hf_likes": 1,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 223,
+    "citations_per_year": 40.2,
+    "recent_citations": 89,
+    "influential_citations": 17,
+    "counts_by_year": {
+      "2021": 2,
+      "2022": 28,
+      "2023": 55,
+      "2024": 49,
+      "2025": 61,
+      "2026": 28
+    },
+    "momentum": 1.82,
+    "importance_score": 5.09,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 4.51,
+      "github_star": 3.38,
+      "huggingface_downloads": 0.4,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.63,
+      "velocity": 4.1
+    },
+    "tags": [
+      "Oral",
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1907.02893",
+    "arxiv_id": "1907.02893",
+    "doi": "10.48550/arXiv.1907.02893",
+    "title": "Invariant Risk Minimization",
+    "authors": [
+      "Martin Arjovsky",
+      "Léon Bottou",
+      "Ishaan Gulrajani",
+      "David Lopez-Paz"
+    ],
+    "affiliations": [],
+    "published": "2019-07-05",
+    "venue": "",
+    "categories": [
+      "stat.ML",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "We introduce Invariant Risk Minimization (IRM), a learning paradigm to estimate invariant correlations across multiple training distributions. To achieve this goal, IRM learns a data representation such that the optimal classifier, on top of that data representation, matches for all training distributions. Through theory and experiments, we show how the invariances learned by IRM relate to the causal structures governing the data and enable out-of-distribution generalization.",
+    "abstract_zh": "我们提出不变风险最小化（Invariant Risk Minimization, IRM），一种在多个训练分布间估计不变相关性的学习范式。为实现这一目标，IRM学习一种数据表征，使得基于该表征的最优分类器在所有训练分布上保持一致。通过理论与实验，我们展示了IRM所学习到的不变性如何与支配数据的因果结构相关联，并实现分布外泛化。",
+    "tldr_zh": "提出IRM学习范式，通过约束最优分类器跨分布一致来学习不变表征，实现分布外泛化。",
+    "why_zh": "适合关注因果推断与分布外泛化的研究者；其将不变性与因果结构关联的理论框架及IRM优化目标设计，可为跨域鲁棒学习提供方法论参考。",
+    "abs_url": "https://arxiv.org/abs/1907.02893",
+    "pdf_url": "https://arxiv.org/pdf/1907.02893",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "webzuweb/epoche-shortcut-experiment",
+    "hf_likes": 0,
+    "hf_downloads": 48,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3800,
+    "citations_per_year": 509.0,
+    "recent_citations": 1778,
+    "influential_citations": 672,
+    "counts_by_year": {
+      "2016": 1,
+      "2019": 8,
+      "2020": 116,
+      "2021": 220,
+      "2022": 454,
+      "2023": 595,
+      "2024": 625,
+      "2025": 693,
+      "2026": 1085
+    },
+    "momentum": 2.4,
+    "importance_score": 5.03,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.87,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.27,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.79,
+      "velocity": 6.82
+    },
+    "tags": [
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1802.03601",
+    "arxiv_id": "1802.03601",
+    "doi": "10.1016/j.neucom.2018.05.083",
+    "title": "Deep Visual Domain Adaptation: A Survey",
+    "authors": [
+      "Mei Wang",
+      "Weihong Deng"
+    ],
+    "affiliations": [
+      "Beijing University of Posts and Telecommunications"
+    ],
+    "published": "2018-02-10",
+    "venue": "Neurocomputing 2018",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Deep domain adaption has emerged as a new learning technique to address the lack of massive amounts of labeled data. Compared to conventional methods, which learn shared feature subspaces or reuse important source instances with shallow representations, deep domain adaption methods leverage deep networks to learn more transferable representations by embedding domain adaptation in the pipeline of deep learning. There have been comprehensive surveys for shallow domain adaption, but few timely reviews the emerging deep learning based methods. In this paper, we provide a comprehensive survey of deep domain adaptation methods for computer vision applications with four major contributions. First, we present a taxonomy of different deep domain adaption scenarios according to the properties of data that define how two domains are diverged. Second, we summarize deep domain adaption approaches into several categories based on training loss, and analyze and compare briefly the state-of-the-art methods under these categories. Third, we overview the computer vision applications that go beyond image classification, such as face recognition, semantic segmentation and object detection. Fourth, some potential deficiencies of current methods and several future directions are highlighted.",
+    "abstract_zh": "深度域自适应作为一种新兴学习技术，旨在解决大规模标注数据匮乏的问题。与传统方法（通过浅层表示学习共享特征子空间或复用重要源域样本）不同，深度域自适应方法将域自适应嵌入深度学习流程中，利用深度网络学习更具可迁移性的表示。已有针对浅层域自适应的全面综述，但鲜有及时回顾基于深度学习的新兴方法。本文对面向计算机视觉应用的深度域自适应方法进行了全面综述，包含四项主要贡献。第一，根据定义两个域之间差异方式的数据属性，提出了不同深度域自适应场景的分类体系。第二，基于训练损失将深度域自适应方法归纳为若干类别，并对各类别下的最先进方法进行了简要分析与比较。第三，概述了超越图像分类的计算机视觉应用，如人脸识别、语义分割和目标检测。第四，指出了当前方法的一些潜在不足并展望了若干未来研究方向。",
+    "tldr_zh": "本文系统综述了面向计算机视觉的深度域自适应方法，涵盖场景分类、基于训练损失的方法归类、超越图像分类的应用及未来方向。",
+    "why_zh": "适合从事域自适应或迁移学习研究的学者，可快速了解深度域自适应方法的全景分类、代表性方法对比及在语义分割、目标检测等任务中的应用现状。",
+    "abs_url": "https://arxiv.org/abs/1802.03601",
+    "pdf_url": "https://arxiv.org/pdf/1802.03601",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2866,
+    "citations_per_year": 323.4,
+    "recent_citations": 759,
+    "influential_citations": 59,
+    "counts_by_year": {
+      "2018": 16,
+      "2019": 108,
+      "2020": 263,
+      "2021": 361,
+      "2022": 432,
+      "2023": 515,
+      "2024": 410,
+      "2025": 363,
+      "2026": 396
+    },
+    "momentum": 1.21,
+    "importance_score": 4.75,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.64,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.59,
+      "velocity": 6.05
+    },
+    "tags": [
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2111.13839",
+    "arxiv_id": "2111.13839",
+    "doi": "10.1109/CVPR52688.2022.00786",
+    "title": "Towards Principled Disentanglement for Domain Generalization",
+    "authors": [
+      "Hanlin Zhang",
+      "Yi-Fan Zhang",
+      "Weiyang Liu",
+      "Adrian Weller",
+      "Bernhard Schölkopf",
+      "Eric P. Xing"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Chinese Academy of Sciences",
+      "University of Cambridge",
+      "Max Planck Institute for Intelligent Systems"
+    ],
+    "published": "2021-11-27",
+    "venue": "CVPR 2022",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "A fundamental challenge for machine learning models is generalizing to out-of-distribution (OOD) data, in part due to spurious correlations. To tackle this challenge, we first formalize the OOD generalization problem as constrained optimization, called Disentanglement-constrained Domain Generalization (DDG). We relax this non-trivial constrained optimization problem to a tractable form with finite-dimensional parameterization and empirical approximation. Then a theoretical analysis of the extent to which the above transformations deviates from the original problem is provided. Based on the transformation, we propose a primal-dual algorithm for joint representation disentanglement and domain generalization. In contrast to traditional approaches based on domain adversarial training and domain labels, DDG jointly learns semantic and variation encoders for disentanglement, enabling flexible manipulation and augmentation on training data. DDG aims to learn intrinsic representations of semantic concepts that are invariant to nuisance factors and generalizable across domains. Comprehensive experiments on popular benchmarks show that DDG can achieve competitive OOD performance and uncover interpretable salient structures within data.",
+    "abstract_zh": "机器学习模型面临的一个根本性挑战是向分布外（OOD）数据的泛化，部分原因在于虚假相关性。为应对这一挑战，我们首先将OOD泛化问题形式化为约束优化问题，称为解耦约束域泛化（Disentanglement-constrained Domain Generalization, DDG）。我们将这一非平凡的约束优化问题松弛为具有有限维参数化和经验近似的可处理形式，并对上述变换偏离原始问题的程度提供了理论分析。基于该变换，我们提出了一种用于联合表示解耦与域泛化的原始-对偶算法。与基于域对抗训练和域标签的传统方法不同，DDG联合学习语义编码器和变化编码器以实现解耦，从而支持对训练数据进行灵活的操控与增强。DDG旨在学习语义概念的内在表示，使其对干扰因素不变且能跨域泛化。在多个主流基准上的全面实验表明，DDG能够取得有竞争力的OOD性能，并揭示数据中可解释的显著结构。",
+    "tldr_zh": "提出DDG框架，将域泛化形式化为解耦约束优化问题，通过原始-对偶算法联合学习语义与变化编码器，实现跨域泛化与可解释表示。",
+    "why_zh": "适合关注域泛化与表示解耦交叉方向的研究者；其将OOD泛化建模为约束优化并给出松弛与理论分析的思路，可为设计新型泛化算法提供方法论参考。",
+    "abs_url": "https://arxiv.org/abs/2111.13839",
+    "pdf_url": "https://arxiv.org/pdf/2111.13839",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 201,
+    "citations_per_year": 39.7,
+    "recent_citations": 89,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2021": 1,
+      "2022": 12,
+      "2023": 43,
+      "2024": 56,
+      "2025": 52,
+      "2026": 37
+    },
+    "momentum": 1.86,
+    "importance_score": 4.55,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 4.43,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.72,
+      "velocity": 4.1
+    },
+    "tags": [
+      "Oral",
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2108.13624",
+    "arxiv_id": "2108.13624",
+    "doi": "10.48550/arXiv.2108.13624",
+    "title": "Towards Out-Of-Distribution Generalization: A Survey",
+    "authors": [
+      "Jiashuo Liu",
+      "Zheyan Shen",
+      "Yue He",
+      "Xingxuan Zhang",
+      "Renzhe Xu",
+      "Han Yu",
+      "Peng Cui"
+    ],
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "published": "2021-08-31",
+    "venue": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Traditional machine learning paradigms are based on the assumption that both training and test data follow the same statistical pattern, which is mathematically referred to as Independent and Identically Distributed ($i.i.d.$). However, in real-world applications, this $i.i.d.$ assumption often fails to hold due to unforeseen distributional shifts, leading to considerable degradation in model performance upon deployment. This observed discrepancy indicates the significance of investigating the Out-of-Distribution (OOD) generalization problem. OOD generalization is an emerging topic of machine learning research that focuses on complex scenarios wherein the distributions of the test data differ from those of the training data. This paper represents the first comprehensive, systematic review of OOD generalization, encompassing a spectrum of aspects from problem definition, methodological development, and evaluation procedures, to the implications and future directions of the field. Our discussion begins with a precise, formal characterization of the OOD generalization problem. Following that, we categorize existing methodologies into three segments: unsupervised representation learning, supervised model learning, and optimization, according to their positions within the overarching learning process. We provide an in-depth discussion on representative methodologies for each category, further elucidating the theoretical links between them. Subsequently, we outline the prevailing benchmark datasets employed in OOD generalization studies. To conclude, we overview the existing body of work in this domain and suggest potential avenues for future research on OOD generalization. A summary of the OOD generalization methodologies surveyed in this paper can be accessed at http://out-of-distribution-generalization.com.",
+    "abstract_zh": "传统机器学习范式基于训练数据与测试数据服从相同统计分布的假设，即数学上的独立同分布（i.i.d.）假设。然而，在实际应用中，由于不可预见的分布偏移，这一 i.i.d. 假设往往不成立，导致模型部署后性能显著下降。这一现象凸显了研究分布外（Out-of-Distribution, OOD）泛化问题的重要性。OOD 泛化是机器学习领域的一个新兴研究方向，聚焦于测试数据分布与训练数据分布不同的复杂场景。本文是对 OOD 泛化的首篇全面、系统性综述，涵盖问题定义、方法发展、评估流程以及该领域的影响与未来方向等多个层面。我们首先对 OOD 泛化问题进行了精确的形式化刻画，随后按照方法在整个学习流程中的位置，将现有方法划分为三大类：无监督表示学习、有监督模型学习和优化。我们对每一类中的代表性方法进行了深入讨论，并进一步阐明了它们之间的理论联系。接着，我们梳理了 OOD 泛化研究中常用的基准数据集。最后，我们对该领域的现有工作进行了总结，并提出了 OOD 泛化未来研究的潜在方向。本文所综述的 OOD 泛化方法汇总可访问 http://out-of-distribution-generalization.com 获取。",
+    "tldr_zh": "本文是OOD泛化领域首篇系统性综述，将方法按无监督表示学习、有监督模型学习和优化三类梳理，阐明其理论联系与未来方向。",
+    "why_zh": "适合关注模型鲁棒性与分布偏移问题的研究者；可作为OOD泛化方法分类、基准数据集及理论框架的快速索引，也可借鉴其问题形式化定义与未来方向讨论。",
+    "abs_url": "https://arxiv.org/abs/2108.13624",
+    "pdf_url": "https://arxiv.org/pdf/2108.13624",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 959,
+    "citations_per_year": 180.6,
+    "recent_citations": 459,
+    "influential_citations": 30,
+    "counts_by_year": {
+      "2016": 1,
+      "2021": 7,
+      "2022": 100,
+      "2023": 179,
+      "2024": 212,
+      "2025": 246,
+      "2026": 213
+    },
+    "momentum": 2.46,
+    "importance_score": 4.32,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.74,
+      "velocity": 5.59
+    },
+    "tags": [
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_tmm.2023.3263549",
+    "arxiv_id": "",
+    "doi": "10.1109/tmm.2023.3263549",
+    "title": "Knowledge Distillation-Based Domain-Invariant Representation Learning for Domain Generalization",
+    "authors": [
+      "Ziwei Niu",
+      "Junkun Yuan",
+      "Xu Ma",
+      "Yingying Xu",
+      "Jing Liu",
+      "Yen‐Wei Chen",
+      "Ruofeng Tong",
+      "Lanfen Lin"
+    ],
+    "affiliations": [
+      "Zhejiang University",
+      "Zhejiang Lab",
+      "Ritsumeikan University"
+    ],
+    "published": "2023-04-05",
+    "venue": "TMM 2023",
+    "categories": [],
+    "abstract": "Domain generalization (DG) aims to generalize the knowledge learned from multiple source domains to unseen target domains. Existing DG techniques can be subsumed under two broad categories, i.e., domain-invariant representation learning and domain manipulation. Nevertheless, it is extremely difficult to explicitly augment or generate the unseen target data. And when source domain variety increases, developing a domain-invariant model by simply aligning more domain-specific information becomes more challenging. In this paper, we propose a simple yet effective method for domain generalization, named Knowledge Distillation based Domain-invariant Representation Learning (KDDRL), that learns domain-invariant representation while encouraging the model to maintain domain-specific features, which recently turned out to be effective for domain generalization. To this end, our method incorporates multiple auxiliary student models and one student leader model to perform a two-stage distillation. In the first-stage distillation, each domain-specific auxiliary student treats the ensemble of other auxiliary students' predictions as a target, which helps to excavate the domain-invariant representation. Also, we present an error removal module to prevent the transfer of faulty information by eliminating incorrect predictions compared to the true labels. In the second-stage distillation, the student leader model with domain-specific features combines the domain-invariant representation learned from the group of auxiliary students to make the final prediction. Extensive experiments and in-depth analysis on popular DG benchmark datasets demonstrate that our KDDRL significantly outperforms the current state-of-the-art methods.",
+    "abstract_zh": "领域泛化（Domain Generalization, DG）旨在将从多个源域学到的知识泛化到未见过的目标域。现有的DG技术可归为两大类，即域不变表征学习和域操控。然而，显式地增强或生成未见目标域数据极为困难；且随着源域多样性的增加，仅通过对齐更多域特定信息来构建域不变模型变得更具挑战性。本文提出了一种简单而有效的领域泛化方法，称为基于知识蒸馏的域不变表征学习（KDDRL），该方法在学习域不变表征的同时鼓励模型保留域特定特征，而后者近期被证明对领域泛化有效。为此，我们的方法引入多个辅助学生模型和一个学生领导者模型来执行两阶段蒸馏。在第一阶段蒸馏中，每个域特定的辅助学生将其他辅助学生预测的集成作为目标，从而有助于挖掘域不变表征。同时，我们提出了一个误差去除模块，通过消除与真实标签相比的错误预测来防止错误信息的传递。在第二阶段蒸馏中，具有域特定特征的学生领导者模型结合从辅助学生群体中学到的域不变表征来进行最终预测。在主流DG基准数据集上的大量实验和深入分析表明，我们的KDDRL显著优于当前最先进的方法。",
+    "tldr_zh": "提出KDDRL方法，通过多辅助学生模型与领导者模型的两阶段知识蒸馏，在挖掘域不变表征的同时保留域特定特征，在DG基准上显著超越SOTA。",
+    "why_zh": "适合关注领域泛化与知识蒸馏交叉方向的研究者；其两阶段蒸馏框架及误差去除模块为兼顾域不变性与域特定信息提供了可借鉴的设计思路。",
+    "abs_url": "https://doi.org/10.1109/tmm.2023.3263549",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=QXxFsPL6lg",
+    "openreview_average": null,
+    "citation_count": 66,
+    "citations_per_year": 17.8,
+    "recent_citations": 53,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2021": 1,
+      "2023": 6,
+      "2024": 17,
+      "2025": 28,
+      "2026": 25
+    },
+    "momentum": 3.5,
+    "importance_score": 3.68,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.51,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.66,
+      "velocity": 3.64
+    },
+    "tags": [
+      "OOD Generalization & Domain Adaptation"
+    ],
+    "note_href": null
+  }
+]

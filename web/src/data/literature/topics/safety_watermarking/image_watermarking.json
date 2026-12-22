@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "2410.18775",
+    "arxiv_id": "2410.18775",
+    "doi": "10.48550/arXiv.2410.18775",
+    "title": "Robust Watermarking Using Generative Priors Against Image Editing: From Benchmarking to Advances",
+    "authors": [
+      "Shilin Lu",
+      "Zihan Zhou",
+      "Jiayou Lu",
+      "Yuanzhi Zhu",
+      "Adams Wai-Kin Kong"
+    ],
+    "affiliations": [
+      "Nanyang Technological University",
+      "ETH Zurich"
+    ],
+    "published": "2024-10-24",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "abstract": "Current image watermarking methods are vulnerable to advanced image editing techniques enabled by large-scale text-to-image models. These models can distort embedded watermarks during editing, posing significant challenges to copyright protection. In this work, we introduce W-Bench, the first comprehensive benchmark designed to evaluate the robustness of watermarking methods against a wide range of image editing techniques, including image regeneration, global editing, local editing, and image-to-video generation. Through extensive evaluations of eleven representative watermarking methods against prevalent editing techniques, we demonstrate that most methods fail to detect watermarks after such edits. To address this limitation, we propose VINE, a watermarking method that significantly enhances robustness against various image editing techniques while maintaining high image quality. Our approach involves two key innovations: (1) we analyze the frequency characteristics of image editing and identify that blurring distortions exhibit similar frequency properties, which allows us to use them as surrogate attacks during training to bolster watermark robustness; (2) we leverage a large-scale pretrained diffusion model SDXL-Turbo, adapting it for the watermarking task to achieve more imperceptible and robust watermark embedding. Experimental results show that our method achieves outstanding watermarking performance under various image editing techniques, outperforming existing methods in both image quality and robustness. Code is available at https://github.com/Shilin-LU/VINE.",
+    "abstract_zh": "当前图像水印方法在面对由大规模文本到图像模型所赋能的先进图像编辑技术时表现脆弱。这些模型在编辑过程中可能破坏嵌入的水印，对版权保护构成重大挑战。本文提出了W-Bench，这是首个旨在评估水印方法对广泛图像编辑技术鲁棒性的综合基准，涵盖图像再生、全局编辑、局部编辑和图像到视频生成等任务。通过对11种代表性水印方法在主流编辑技术下的广泛评估，我们表明大多数方法在经历此类编辑后无法检测到水印。为解决这一局限，我们提出了VINE，一种在保持高图像质量的同时显著提升对各类图像编辑技术鲁棒性的水印方法。我们的方法包含两项关键创新：（1）我们分析了图像编辑的频率特性，发现模糊失真表现出相似的频率属性，从而允许我们在训练过程中将其用作替代攻击以增强水印鲁棒性；（2）我们利用大规模预训练扩散模型SDXL-Turbo，将其适配于水印任务，以实现更不可感知且更鲁棒的水印嵌入。实验结果表明，我们的方法在各种图像编辑技术下均取得了优异的水印性能，在图像质量和鲁棒性两方面均优于现有方法。代码已开源。",
+    "tldr_zh": "提出W-Bench基准与VINE水印方法，利用模糊替代攻击和SDXL-Turbo扩散模型适配，显著提升水印对图像编辑的鲁棒性。",
+    "why_zh": "适合关注图像版权保护与水印鲁棒性的研究者；W-Bench提供了系统评估框架，VINE中频率分析与扩散模型适配的思路可迁移至其他对抗训练场景。",
+    "abs_url": "https://arxiv.org/abs/2410.18775",
+    "pdf_url": "https://arxiv.org/pdf/2410.18775",
+    "github_repo": "Shilin-LU/VINE",
+    "github_stars": 391,
+    "hf_repo": "Shilin-LU/W-Bench",
+    "hf_likes": 9,
+    "hf_downloads": 7253,
+    "openreview_url": "https://openreview.net/forum?id=16O8GCm8Wn",
+    "openreview_average": null,
+    "citation_count": 197,
+    "citations_per_year": 91.2,
+    "recent_citations": 197,
+    "influential_citations": 29,
+    "counts_by_year": {
+      "2025": 64,
+      "2026": 133
+    },
+    "momentum": null,
+    "importance_score": 5.79,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.41,
+      "github_star": 5.16,
+      "huggingface_downloads": 5.19,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.57,
+      "velocity": 4.82
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2411.07231",
+    "arxiv_id": "2411.07231",
+    "doi": "10.48550/arXiv.2411.07231",
+    "title": "Watermark Anything with Localized Messages",
+    "authors": [
+      "Tom Sander",
+      "Pierre Fernandez",
+      "Alain Durmus",
+      "Teddy Furon",
+      "Matthijs Douze"
+    ],
+    "affiliations": [
+      "École Polytechnique",
+      "Centre de Mathématiques Appliquées de l'École polytechnique",
+      "Centre Inria de l'Université de Rennes",
+      "Université de Rennes"
+    ],
+    "published": "2024-11-11",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.CR"
+    ],
+    "abstract": "Image watermarking methods are not tailored to handle small watermarked areas. This restricts applications in real-world scenarios where parts of the image may come from different sources or have been edited. We introduce a deep-learning model for localized image watermarking, dubbed the Watermark Anything Model (WAM). The WAM embedder imperceptibly modifies the input image, while the extractor segments the received image into watermarked and non-watermarked areas and recovers one or several hidden messages from the areas found to be watermarked. The models are jointly trained at low resolution and without perceptual constraints, then post-trained for imperceptibility and multiple watermarks. Experiments show that WAM is competitive with state-of-the art methods in terms of imperceptibility and robustness, especially against inpainting and splicing, even on high-resolution images. Moreover, it offers new capabilities: WAM can locate watermarked areas in spliced images and extract distinct 32-bit messages with less than 1 bit error from multiple small regions -- no larger than 10% of the image surface -- even for small 256x256 images. Training and inference code and model weights are available at https://github.com/facebookresearch/watermark-anything.",
+    "abstract_zh": "现有图像水印方法并非为小面积水印区域而设计，这限制了其在图像部分区域来源不同或经过编辑等真实场景中的应用。本文提出了一种用于局部图像水印的深度学习模型，称为 Watermark Anything Model（WAM）。WAM 的嵌入器对输入图像进行不可感知修改，而提取器将接收到的图像分割为含水印区域和不含水印区域，并从检测到的含水印区域中恢复一个或多个隐藏消息。模型在低分辨率下联合训练且不施加感知约束，随后针对不可感知性和多水印进行后训练。实验表明，WAM 在不可感知性和鲁棒性方面与最先进方法相当，尤其在对抗修复（inpainting）和拼接（splicing）攻击时表现突出，即使在高分辨率图像上也是如此。此外，WAM 提供了新的能力：它能够在拼接图像中定位含水印区域，并从多个小区域（面积不超过图像表面的 10%）中提取不同的 32 位消息，误码率低于 1 bit，即使对于 256×256 的小图像同样有效。训练与推理代码及模型权重可在 https://github.com/facebookresearch/watermark-anything 获取。",
+    "tldr_zh": "提出 WAM 模型，实现局部图像水印的嵌入与提取，可在拼接图像中定位含水印区域并从多个小区域恢复 32 位消息，误码率低于 1 bit。",
+    "why_zh": "适合关注图像水印鲁棒性与局部水印嵌入的研究者。其联合训练与后训练策略、对拼接和修复攻击的鲁棒性评估，以及小面积多消息提取的实验设计，可为相关方法设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2411.07231",
+    "pdf_url": "https://arxiv.org/pdf/2411.07231",
+    "github_repo": "facebookresearch/watermark-anything",
+    "github_stars": 1134,
+    "hf_repo": "facebook/watermark-anything",
+    "hf_likes": 21,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=IkZVDzdC8M",
+    "openreview_average": null,
+    "citation_count": 133,
+    "citations_per_year": 63.0,
+    "recent_citations": 132,
+    "influential_citations": 17,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 27,
+      "2026": 105
+    },
+    "momentum": 5.0,
+    "importance_score": 5.46,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.08,
+      "github_star": 6.08,
+      "huggingface_downloads": 1.8,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 4.46
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1807.09937",
+    "arxiv_id": "1807.09937",
+    "doi": "10.48550/arXiv.1807.09937",
+    "title": "HiDDeN: Hiding Data With Deep Networks",
+    "authors": [
+      "Jiren Zhu",
+      "Russell Kaplan",
+      "Justin Johnson",
+      "Li Fei-Fei"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2018-07-26",
+    "venue": "ECCV 2018",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Recent work has shown that deep neural networks are highly sensitive to tiny perturbations of input images, giving rise to adversarial examples. Though this property is usually considered a weakness of learned models, we explore whether it can be beneficial. We find that neural networks can learn to use invisible perturbations to encode a rich amount of useful information. In fact, one can exploit this capability for the task of data hiding. We jointly train encoder and decoder networks, where given an input message and cover image, the encoder produces a visually indistinguishable encoded image, from which the decoder can recover the original message. We show that these encodings are competitive with existing data hiding algorithms, and further that they can be made robust to noise: our models learn to reconstruct hidden information in an encoded image despite the presence of Gaussian blurring, pixel-wise dropout, cropping, and JPEG compression. Even though JPEG is non-differentiable, we show that a robust model can be trained using differentiable approximations. Finally, we demonstrate that adversarial training improves the visual quality of encoded images.",
+    "abstract_zh": "近期研究表明，深度神经网络对输入图像的微小扰动高度敏感，由此产生了对抗样本。尽管这一特性通常被视为学习模型的弱点，我们探索了其是否具有积极用途。我们发现神经网络能够学会利用不可见扰动来编码大量有用信息。事实上，可以利用这一能力完成数据隐藏任务。我们联合训练编码器与解码器网络：给定输入消息和载体图像，编码器生成视觉上不可区分的编码图像，解码器则从中恢复原始消息。我们证明这些编码方案与现有数据隐藏算法具有竞争力，并且可以使其对噪声具有鲁棒性：我们的模型能够在高斯模糊、逐像素丢弃、裁剪和JPEG压缩等干扰下重建隐藏信息。尽管JPEG不可微，我们证明可以使用可微近似来训练鲁棒模型。最后，我们展示了对抗训练能够提升编码图像的视觉质量。",
+    "tldr_zh": "提出HiDDeN框架，联合训练编码器与解码器网络，利用深度网络的对抗扰动特性实现鲁棒数据隐藏，可抵御模糊、裁剪及JPEG压缩等噪声。",
+    "why_zh": "适合关注信息隐藏、对抗鲁棒性及可微近似训练的研究者；其联合训练范式与JPEG可微近似策略对设计抗干扰编码方案具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/1807.09937",
+    "pdf_url": "https://arxiv.org/pdf/1807.09937",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1800,
+    "citations_per_year": 214.1,
+    "recent_citations": 1012,
+    "influential_citations": 311,
+    "counts_by_year": {
+      "2012": 1,
+      "2019": 28,
+      "2020": 67,
+      "2021": 94,
+      "2022": 121,
+      "2023": 180,
+      "2024": 297,
+      "2025": 386,
+      "2026": 626
+    },
+    "momentum": 3.43,
+    "importance_score": 5.16,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.25,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.62,
+      "velocity": 6.31
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.14055",
+    "arxiv_id": "2404.14055",
+    "doi": "10.48550/arXiv.2404.14055",
+    "title": "RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification",
+    "authors": [
+      "Hai Ci",
+      "Pei Yang",
+      "Yiren Song",
+      "Mike Zheng Shou"
+    ],
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "published": "2024-04-22",
+    "venue": "ECCV 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We revisit Tree-Ring Watermarking, a recent diffusion model watermarking method that demonstrates great robustness to various attacks. We conduct an in-depth study on it and reveal that the distribution shift unintentionally introduced by the watermarking process, apart from watermark pattern matching, contributes to its exceptional robustness. Our investigation further exposes inherent flaws in its original design, particularly in its ability to identify multiple distinct keys, where distribution shift offers no assistance. Based on these findings and analysis, we present RingID for enhanced multi-key identification. It consists of a novel multi-channel heterogeneous watermarking approach designed to seamlessly amalgamate distinctive advantages from diverse watermarks. Coupled with a series of suggested enhancements, RingID exhibits substantial advancements in multi-key identification. Github Page: https://github.com/showlab/RingID",
+    "abstract_zh": "我们重新审视了 Tree-Ring Watermarking，这是一种近期提出的扩散模型水印方法，对多种攻击展现出极强的鲁棒性。我们对其进行了深入研究，发现水印过程无意间引入的分布偏移（distribution shift），除水印模式匹配外，同样对其卓越的鲁棒性有所贡献。我们的研究进一步揭示了其原始设计中的固有缺陷，尤其是在识别多个不同密钥方面的能力不足，而分布偏移在此场景下无法提供帮助。基于上述发现与分析，我们提出了 RingID 以增强多密钥识别能力。该方法包含一种新颖的多通道异构水印方案，旨在无缝融合不同水印各自的独特优势。结合一系列改进建议，RingID 在多密钥识别方面展现出显著提升。GitHub 页面：https://github.com/showlab/RingID",
+    "tldr_zh": "揭示 Tree-Ring 水印鲁棒性部分源于分布偏移，提出多通道异构水印方案 RingID 以增强多密钥识别能力。",
+    "why_zh": "适合关注扩散模型水印鲁棒性机理与多密钥识别的研究者；其分布偏移分析与多通道异构设计思路可为水印方案改进提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2404.14055",
+    "pdf_url": "https://arxiv.org/pdf/2404.14055",
+    "github_repo": "showlab/RingID",
+    "github_stars": 43,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=Ybz2ru1cdo",
+    "openreview_average": null,
+    "citation_count": 183,
+    "citations_per_year": 68.6,
+    "recent_citations": 174,
+    "influential_citations": 31,
+    "counts_by_year": {
+      "2024": 9,
+      "2025": 59,
+      "2026": 115
+    },
+    "momentum": 5.0,
+    "importance_score": 4.99,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.35,
+      "github_star": 3.27,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.79,
+      "velocity": 4.71
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "1904.05343",
+    "arxiv_id": "1904.05343",
+    "doi": "10.48550/arXiv.1904.05343",
+    "title": "StegaStamp: Invisible Hyperlinks in Physical Photographs",
+    "authors": [
+      "Matthew Tancik",
+      "Ben Mildenhall",
+      "Ren Ng"
+    ],
+    "affiliations": [
+      "University of California, Berkeley"
+    ],
+    "published": "2019-04-10",
+    "venue": "CVPR 2020",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Printed and digitally displayed photos have the ability to hide imperceptible digital data that can be accessed through internet-connected imaging systems. Another way to think about this is physical photographs that have unique QR codes invisibly embedded within them. This paper presents an architecture, algorithms, and a prototype implementation addressing this vision. Our key technical contribution is StegaStamp, a learned steganographic algorithm to enable robust encoding and decoding of arbitrary hyperlink bitstrings into photos in a manner that approaches perceptual invisibility. StegaStamp comprises a deep neural network that learns an encoding/decoding algorithm robust to image perturbations approximating the space of distortions resulting from real printing and photography. We demonstrates real-time decoding of hyperlinks in photos from in-the-wild videos that contain variation in lighting, shadows, perspective, occlusion and viewing distance. Our prototype system robustly retrieves 56 bit hyperlinks after error correction - sufficient to embed a unique code within every photo on the internet.",
+    "abstract_zh": "印刷和数字显示的照片能够隐藏不可感知的数字数据，这些数据可通过联网成像系统访问。另一种理解方式是：物理照片中不可见地嵌入了唯一的二维码。本文提出了一种架构、算法及原型实现来应对这一愿景。我们的核心技术贡献是 StegaStamp，一种学习型隐写算法，能够在接近感知不可见的前提下，将任意超链接比特串鲁棒地编码到照片中并从中解码。StegaStamp 包含一个深度神经网络，该网络学习一种对图像扰动具有鲁棒性的编码/解码算法，这些扰动近似于真实打印和拍摄所产生的失真空间。我们展示了在包含光照、阴影、透视、遮挡和观看距离变化的野外视频中实时解码照片超链接的能力。我们的原型系统在纠错后能够鲁棒地检索 56 位超链接——足以在互联网上的每张照片中嵌入唯一编码。",
+    "tldr_zh": "提出 StegaStamp 学习型隐写算法，利用深度神经网络将超链接比特串不可见地嵌入照片，并在真实打印拍摄条件下鲁棒解码 56 位超链接。",
+    "why_zh": "适合关注图像隐写、打印-拍摄鲁棒性及物理-数字信息桥接的研究者；其端到端学习编码/解码框架及对抗真实失真的训练策略具有方法论参考价值。",
+    "abs_url": "https://arxiv.org/abs/1904.05343",
+    "pdf_url": "https://arxiv.org/pdf/1904.05343",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 957,
+    "citations_per_year": 124.3,
+    "recent_citations": 585,
+    "influential_citations": 157,
+    "counts_by_year": {
+      "2012": 1,
+      "2019": 2,
+      "2020": 15,
+      "2021": 32,
+      "2022": 57,
+      "2023": 107,
+      "2024": 158,
+      "2025": 223,
+      "2026": 362
+    },
+    "momentum": 4.2,
+    "importance_score": 4.98,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.72,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.79,
+      "velocity": 5.81
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2305.20030",
+    "arxiv_id": "2305.20030",
+    "doi": "10.48550/arXiv.2305.20030",
+    "title": "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust",
+    "authors": [
+      "Yuxin Wen",
+      "John Kirchenbauer",
+      "Jonas Geiping",
+      "Tom Goldstein"
+    ],
+    "affiliations": [
+      "University of Maryland, College Park"
+    ],
+    "published": "2023-05-31",
+    "venue": "",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "cs.CV"
+    ],
+    "abstract": "Watermarking the outputs of generative models is a crucial technique for tracing copyright and preventing potential harm from AI-generated content. In this paper, we introduce a novel technique called Tree-Ring Watermarking that robustly fingerprints diffusion model outputs. Unlike existing methods that perform post-hoc modifications to images after sampling, Tree-Ring Watermarking subtly influences the entire sampling process, resulting in a model fingerprint that is invisible to humans. The watermark embeds a pattern into the initial noise vector used for sampling. These patterns are structured in Fourier space so that they are invariant to convolutions, crops, dilations, flips, and rotations. After image generation, the watermark signal is detected by inverting the diffusion process to retrieve the noise vector, which is then checked for the embedded signal. We demonstrate that this technique can be easily applied to arbitrary diffusion models, including text-conditioned Stable Diffusion, as a plug-in with negligible loss in FID. Our watermark is semantically hidden in the image space and is far more robust than watermarking alternatives that are currently deployed. Code is available at https://github.com/YuxinWenRick/tree-ring-watermark.",
+    "abstract_zh": "对生成模型的输出进行水印标记是追溯版权并防止AI生成内容潜在危害的关键技术。本文提出一种名为Tree-Ring Watermarking的新技术，可对扩散模型输出进行稳健的指纹标记。与现有在采样后对图像进行事后修改的方法不同，Tree-Ring Watermarking会微妙地影响整个采样过程，从而产生人类不可见的模型指纹。该水印将一种模式嵌入用于采样的初始噪声向量中。这些模式在傅里叶空间中构造，因此对卷积、裁剪、膨胀、翻转和旋转具有不变性。图像生成后，通过反转扩散过程以检索噪声向量来检测水印信号，随后检查其中嵌入的信号。我们证明，该技术可作为即插即用模块轻松应用于任意扩散模型，包括文本条件Stable Diffusion，且FID损失可忽略。我们的水印在图像空间中语义隐藏，并且比当前部署的水印替代方案稳健得多。代码见 https://github.com/YuxinWenRick/tree-ring-watermark。",
+    "tldr_zh": "提出Tree-Ring水印，将傅里叶空间模式嵌入扩散采样初始噪声，通过反转扩散检测，实现不可见且抗变换的模型指纹。",
+    "why_zh": "适合关注生成内容溯源、版权保护与扩散模型水印的研究者阅读；其将水印嵌入初始噪声并在傅里叶空间构造的思路，以及反转扩散检测和即插即用、FID损失可忽略的评估，可为稳健不可见水印设计提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2305.20030",
+    "pdf_url": "https://arxiv.org/pdf/2305.20030",
+    "github_repo": "YuxinWenRick/tree-ring-watermark",
+    "github_stars": 369,
+    "hf_repo": null,
+    "hf_likes": 9,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 327,
+    "citations_per_year": 91.8,
+    "recent_citations": 245,
+    "influential_citations": 64,
+    "counts_by_year": {
+      "2023": 12,
+      "2024": 70,
+      "2025": 95,
+      "2026": 150
+    },
+    "momentum": 2.32,
+    "importance_score": 4.94,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.83,
+      "github_star": 5.11,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.72,
+      "velocity": 5.02
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2404.04956",
+    "arxiv_id": "2404.04956",
+    "doi": "10.1109/CVPR52733.2024.01156",
+    "title": "Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models",
+    "authors": [
+      "Zijin Yang",
+      "Kai Zeng",
+      "Kejiang Chen",
+      "Han Fang",
+      "Weiming Zhang",
+      "Nenghai Yu"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "National University of Singapore"
+    ],
+    "published": "2024-04-07",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.CR"
+    ],
+    "abstract": "Ethical concerns surrounding copyright protection and inappropriate content generation pose challenges for the practical implementation of diffusion models. One effective solution involves watermarking the generated images. However, existing methods often compromise the model performance or require additional training, which is undesirable for operators and users. To address this issue, we propose Gaussian Shading, a diffusion model watermarking technique that is both performance-lossless and training-free, while serving the dual purpose of copyright protection and tracing of offending content. Our watermark embedding is free of model parameter modifications and thus is plug-and-play. We map the watermark to latent representations following a standard Gaussian distribution, which is indistinguishable from latent representations obtained from the non-watermarked diffusion model. Therefore we can achieve watermark embedding with lossless performance, for which we also provide theoretical proof. Furthermore, since the watermark is intricately linked with image semantics, it exhibits resilience to lossy processing and erasure attempts. The watermark can be extracted by Denoising Diffusion Implicit Models (DDIM) inversion and inverse sampling. We evaluate Gaussian Shading on multiple versions of Stable Diffusion, and the results demonstrate that Gaussian Shading not only is performance-lossless but also outperforms existing methods in terms of robustness.",
+    "abstract_zh": "围绕版权保护与不当内容生成的伦理问题给扩散模型的实际部署带来了挑战。对生成图像进行水印嵌入是一种有效的解决方案，但现有方法往往会损害模型性能或需要额外训练，这对运营者和用户而言均不可取。为解决这一问题，我们提出了 Gaussian Shading，一种兼具性能无损与免训练特性的扩散模型水印技术，同时服务于版权保护与违规内容溯源的双重目标。我们的水印嵌入不涉及模型参数修改，因此即插即用。我们将水印映射为服从标准高斯分布的潜在表示，该表示与非水印扩散模型所获得的潜在表示不可区分，从而实现了无损性能的水印嵌入，并为此提供了理论证明。此外，由于水印与图像语义紧密关联，其对有损处理和擦除攻击具有鲁棒性。水印可通过去噪扩散隐式模型（DDIM）反演与逆采样进行提取。我们在多个版本的 Stable Diffusion 上评估了 Gaussian Shading，结果表明该方法不仅性能无损，而且在鲁棒性方面优于现有方法。",
+    "tldr_zh": "提出 Gaussian Shading，通过将水印映射为标准高斯分布的潜在表示，实现扩散模型免训练、性能无损的图像水印嵌入与提取。",
+    "why_zh": "适合关注扩散模型安全与版权保护的研究者。其将水印编码为高斯潜在表示的思路及无损性理论证明，可为设计免训练、即插即用的生成模型水印方案提供参考。",
+    "abs_url": "https://arxiv.org/abs/2404.04956",
+    "pdf_url": "https://arxiv.org/pdf/2404.04956",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=U7et9xBcrp",
+    "openreview_average": null,
+    "citation_count": 408,
+    "citations_per_year": 150.7,
+    "recent_citations": 386,
+    "influential_citations": 51,
+    "counts_by_year": {
+      "2024": 22,
+      "2025": 98,
+      "2026": 288
+    },
+    "momentum": 4.45,
+    "importance_score": 4.76,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.01,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 5.43
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2312.08883",
+    "arxiv_id": "2312.08883",
+    "doi": "10.1109/CVPR52733.2024.01137",
+    "title": "EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection",
+    "authors": [
+      "Xuanyu Zhang",
+      "Runyi Li",
+      "Jiwen Yu",
+      "Youmin Xu",
+      "Weiqi Li",
+      "Jian Zhang"
+    ],
+    "affiliations": [
+      "Peking University"
+    ],
+    "published": "2023-12-12",
+    "venue": "CVPR 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In the era where AI-generated content (AIGC) models can produce stunning and lifelike images, the lingering shadow of unauthorized reproductions and malicious tampering poses imminent threats to copyright integrity and information security. Current image watermarking methods, while widely accepted for safeguarding visual content, can only protect copyright and ensure traceability. They fall short in localizing increasingly realistic image tampering, potentially leading to trust crises, privacy violations, and legal disputes. To solve this challenge, we propose an innovative proactive forensics framework EditGuard, to unify copyright protection and tamper-agnostic localization, especially for AIGC-based editing methods. It can offer a meticulous embedding of imperceptible watermarks and precise decoding of tampered areas and copyright information. Leveraging our observed fragility and locality of image-into-image steganography, the realization of EditGuard can be converted into a united image-bit steganography issue, thus completely decoupling the training process from the tampering types. Extensive experiments demonstrate that our EditGuard balances the tamper localization accuracy, copyright recovery precision, and generalizability to various AIGC-based tampering methods, especially for image forgery that is difficult for the naked eye to detect. The project page is available at https://xuanyuzhang21.github.io/project/editguard/.",
+    "abstract_zh": "在AI生成内容（AIGC）模型能够生成逼真图像的时代，未经授权的复制和恶意篡改给版权完整性和信息安全带来了迫在眉睫的威胁。现有的图像水印方法虽被广泛用于保护视觉内容，但仅能实现版权保护和溯源，无法定位日益逼真的图像篡改，可能导致信任危机、隐私侵犯和法律纠纷。为解决这一挑战，我们提出了一种创新的主动取证框架EditGuard，将版权保护与篡改无关的定位统一起来，尤其针对基于AIGC的编辑方法。该框架能够实现不可感知水印的精细嵌入以及篡改区域和版权信息的精确解码。基于我们观察到的图像到图像隐写的脆弱性和局部性，EditGuard的实现可转化为统一的图像-比特隐写问题，从而将训练过程与篡改类型完全解耦。大量实验表明，EditGuard在篡改定位精度、版权恢复精度以及对各种基于AIGC的篡改方法的泛化性之间取得了平衡，尤其针对肉眼难以检测的图像伪造。项目页面见 https://xuanyuzhang21.github.io/project/editguard/。",
+    "tldr_zh": "提出EditGuard框架，利用图像到图像隐写的脆弱性与局部性，将版权保护与篡改定位统一为图像-比特隐写问题，实现对AIGC篡改的通用检测。",
+    "why_zh": "适合关注图像取证、水印嵌入与AIGC安全的研究者。其将篡改定位与版权保护解耦为统一隐写问题的建模思路，以及不依赖特定篡改类型的训练范式，对设计通用主动取证方案具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2312.08883",
+    "pdf_url": "https://arxiv.org/pdf/2312.08883",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 292,
+    "citations_per_year": 96.4,
+    "recent_citations": 272,
+    "influential_citations": 33,
+    "counts_by_year": {
+      "2020": 1,
+      "2024": 19,
+      "2025": 97,
+      "2026": 175
+    },
+    "momentum": 5.0,
+    "importance_score": 4.66,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.74,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.8,
+      "velocity": 5.11
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2311.18297",
+    "arxiv_id": "2311.18297",
+    "doi": "10.48550/arXiv.2311.18297",
+    "title": "TrustMark: Universal Watermarking for Arbitrary Resolution Images",
+    "authors": [
+      "Tu Bui",
+      "Shruti Agarwal",
+      "John Collomosse"
+    ],
+    "affiliations": [
+      "University of Surrey",
+      "Adobe Systems (United States)"
+    ],
+    "published": "2023-11-30",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Imperceptible digital watermarking is important in copyright protection, misinformation prevention, and responsible generative AI. We propose TrustMark - a GAN-based watermarking method with novel design in architecture and spatio-spectra losses to balance the trade-off between watermarked image quality with the watermark recovery accuracy. Our model is trained with robustness in mind, withstanding various in- and out-place perturbations on the encoded image. Additionally, we introduce TrustMark-RM - a watermark remover method useful for re-watermarking. Our methods achieve state-of-art performance on 3 benchmarks comprising arbitrary resolution images.",
+    "abstract_zh": "不可感知数字水印在版权保护、虚假信息防范和负责任的生成式AI中具有重要意义。我们提出TrustMark——一种基于GAN的水印方法，在架构设计与空谱联合损失函数上进行了创新，以平衡含水印图像质量与水印恢复精度之间的权衡。我们的模型在训练时充分考虑鲁棒性，能够抵御对编码图像施加的各种原位（in-place）和离位（out-of-place）扰动。此外，我们引入TrustMark-RM——一种用于重新加水印的水印移除方法。我们的方法在包含任意分辨率图像的3个基准测试上取得了最先进（state-of-the-art）的性能。",
+    "tldr_zh": "提出GAN架构的通用图像水印方法TrustMark，以空谱联合损失平衡画质与恢复精度，支持任意分辨率并配套水印移除器TrustMark-RM。",
+    "why_zh": "适合关注数字水印鲁棒性与生成式AI安全的研究者；其空谱联合损失设计与任意分辨率适配策略对多尺度水印任务有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2311.18297",
+    "pdf_url": "https://arxiv.org/pdf/2311.18297",
+    "github_repo": "adobe/trustmark",
+    "github_stars": 209,
+    "hf_repo": "jean-is/trustmark-onnx",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 108,
+    "citations_per_year": 35.3,
+    "recent_citations": 100,
+    "influential_citations": 24,
+    "counts_by_year": {
+      "2024": 7,
+      "2025": 35,
+      "2026": 65
+    },
+    "momentum": 5.0,
+    "importance_score": 4.4,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.91,
+      "github_star": 4.62,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.77,
+      "velocity": 4.21
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.01615",
+    "arxiv_id": "2412.01615",
+    "doi": "10.1109/CVPR52734.2025.00286",
+    "title": "OmniGuard: Hybrid Manipulation Localization via Augmented Versatile Deep Image Watermarking",
+    "authors": [
+      "Xuanyu Zhang",
+      "Zecheng Tang",
+      "Zhipei Xu",
+      "Runyi Li",
+      "Youmin Xu",
+      "Bin Chen",
+      "Feng Gao",
+      "Jian Zhang"
+    ],
+    "affiliations": [
+      "Peking University"
+    ],
+    "published": "2024-12-02",
+    "venue": "CVPR 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "With the rapid growth of generative AI and its widespread application in image editing, new risks have emerged regarding the authenticity and integrity of digital content. Existing versatile watermarking approaches suffer from trade-offs between tamper localization precision and visual quality. Constrained by the limited flexibility of previous framework, their localized watermark must remain fixed across all images. Under AIGC-editing, their copyright extraction accuracy is also unsatisfactory. To address these challenges, we propose OmniGuard, a novel augmented versatile watermarking approach that integrates proactive embedding with passive, blind extraction for robust copyright protection and tamper localization. OmniGuard employs a hybrid forensic framework that enables flexible localization watermark selection and introduces a degradation-aware tamper extraction network for precise localization under challenging conditions. Additionally, a lightweight AIGC-editing simulation layer is designed to enhance robustness across global and local editing. Extensive experiments show that OmniGuard achieves superior fidelity, robustness, and flexibility. Compared to the recent state-of-the-art approach EditGuard, our method outperforms it by 4.25dB in PSNR of the container image, 20.7% in F1-Score under noisy conditions, and 14.8% in average bit accuracy.",
+    "abstract_zh": "随着生成式AI的快速发展及其在图像编辑中的广泛应用，数字内容的真实性与完整性面临新的风险。现有的通用水印方法在篡改定位精度与视觉质量之间存在权衡。受限于先前框架的有限灵活性，其定位水印必须在所有图像中保持固定。在AIGC编辑条件下，其版权提取准确率也不尽如人意。为应对这些挑战，我们提出了OmniGuard，一种新颖的增强型通用水印方法，将主动嵌入与被动盲提取相结合，实现鲁棒的版权保护与篡改定位。OmniGuard采用混合取证框架，支持灵活的选择性定位水印，并引入退化感知的篡改提取网络，以在具有挑战性的条件下实现精确定位。此外，设计了一个轻量级的AIGC编辑模拟层，以增强对全局和局部编辑的鲁棒性。大量实验表明，OmniGuard在保真度、鲁棒性和灵活性方面均取得了优越性能。与近期最先进的方法EditGuard相比，我们的方法在容器图像的PSNR上高出4.25dB，在噪声条件下的F1-Score上高出20.7%，在平均比特准确率上高出14.8%。",
+    "tldr_zh": "OmniGuard提出混合取证框架，融合主动嵌入与被动盲提取，借助退化感知篡改提取网络与AIGC编辑模拟层，实现灵活且鲁棒的图像篡改定位与版权保护。",
+    "why_zh": "适合关注图像水印、篡改取证及AIGC内容安全的研究者。其混合取证框架中灵活水印选择与退化感知提取的设计思路，可为多场景鲁棒水印系统设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2412.01615",
+    "pdf_url": "https://arxiv.org/pdf/2412.01615",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=OHfWbONr9X",
+    "openreview_average": null,
+    "citation_count": 123,
+    "citations_per_year": 59.9,
+    "recent_citations": 123,
+    "influential_citations": 10,
+    "counts_by_year": {
+      "2025": 19,
+      "2026": 104
+    },
+    "momentum": null,
+    "importance_score": 4.35,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.02,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 4.39
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.23484",
+    "arxiv_id": "2506.23484",
+    "doi": "10.1109/ICCV51701.2025.01553",
+    "title": "TAG-WM: Tamper-Aware Generative Image Watermarking via Diffusion Inversion Sensitivity",
+    "authors": [
+      "Yuzhuo Chen",
+      "Zehua Ma",
+      "Han Fang",
+      "Weiming Zhang",
+      "Nenghai Yu"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "National University of Singapore"
+    ],
+    "published": "2025-06-30",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.MM",
+      "cs.CV",
+      "eess.IV"
+    ],
+    "abstract": "AI-generated content (AIGC) enables efficient visual creation but raises copyright and authenticity risks. As a common technique for integrity verification and source tracing, digital image watermarking is regarded as a potential solution to above issues. However, the widespread adoption and advancing capabilities of generative image editing tools have amplified malicious tampering risks, while simultaneously posing new challenges to passive tampering detection and watermark robustness. To address these challenges, this paper proposes a Tamper-Aware Generative image WaterMarking method named TAG-WM. The proposed method comprises four key modules: a dual-mark joint sampling (DMJS) algorithm for embedding copyright and localization watermarks into the latent space while preserving generative quality, the watermark latent reconstruction (WLR) utilizing reversed DMJS, a dense variation region detector (DVRD) leveraging diffusion inversion sensitivity to identify tampered areas via statistical deviation analysis, and the tamper-aware decoding (TAD) guided by localization results. The experimental results demonstrate that TAG-WM achieves state-of-the-art performance in both tampering robustness and localization capability even under distortion, while preserving lossless generation quality and maintaining a watermark capacity of 256 bits. The code is available at: https://github.com/Suchenl/TAG-WM.",
+    "abstract_zh": "AI生成内容（AIGC）在提升视觉创作效率的同时，也带来了版权与真实性方面的风险。数字图像水印作为完整性验证与来源追踪的常用技术，被视为应对上述问题的潜在方案。然而，生成式图像编辑工具的广泛普及及其能力的持续提升，放大了恶意篡改风险，同时对被动篡改检测和水印鲁棒性提出了新的挑战。为应对这些挑战，本文提出了一种篡改感知的生成式图像水印方法TAG-WM。该方法包含四个关键模块：双标记联合采样（DMJS）算法，在潜空间中同时嵌入版权水印与定位水印并保持生成质量；水印潜空间重建（WLR），利用反向DMJS实现；密集变化区域检测器（DVRD），借助扩散反演敏感性，通过统计偏差分析识别篡改区域；篡改感知解码（TAD），由定位结果引导。实验结果表明，TAG-WM在存在失真的条件下，于篡改鲁棒性和定位能力两方面均达到当前最优性能，同时保持无损生成质量，水印容量为256比特。代码已开源。",
+    "tldr_zh": "提出TAG-WM方法，利用扩散反演敏感性实现生成图像中版权与定位水印的联合嵌入及篡改区域检测，在鲁棒性与定位精度上达到SOTA。",
+    "why_zh": "适合关注AIGC版权保护与图像篡改检测的研究者。其将扩散反演敏感性引入水印定位的思路，以及双标记联合采样设计，可为生成式水印与被动取证方向的方案设计提供可借鉴的技术路径。",
+    "abs_url": "https://arxiv.org/abs/2506.23484",
+    "pdf_url": "https://arxiv.org/pdf/2506.23484",
+    "github_repo": "Suchenl/TAG-WM",
+    "github_stars": 22,
+    "hf_repo": "Suchenl/TAG-WM",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=kx5HntnsMJ",
+    "openreview_average": null,
+    "citation_count": 23,
+    "citations_per_year": 15.6,
+    "recent_citations": 23,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2025": 1,
+      "2026": 22
+    },
+    "momentum": null,
+    "importance_score": 4.18,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.65,
+      "github_star": 2.71,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 2.9
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1109_83.951542",
+    "arxiv_id": "",
+    "doi": "10.1109/83.951542",
+    "title": "Multipurpose watermarking for image authentication and protection",
+    "authors": [
+      "Chun-Shien Lu",
+      "H.-Y.M. Liao"
+    ],
+    "affiliations": [
+      "Institute of Information Science, Academia Sinica"
+    ],
+    "published": "2001-01-01",
+    "venue": "TIP 2001",
+    "categories": [],
+    "abstract": "We propose a novel multipurpose watermarking scheme, in which robust and fragile watermarks are simultaneously embedded, for copyright protection and content authentication. By quantizing a host image's wavelet coefficients as masking threshold units (MTUs), two complementary watermarks are embedded using cocktail watermarking and they can be blindly extracted without access to the host image. For the purpose of image protection, the new scheme guarantees that, no matter what kind of attack is encountered, at least one watermark can survive well. On the other hand, for the purpose of image authentication, our approach can locate the part of the image that has been tampered with and tolerate some incidental processes that have been executed. Experimental results show that the performance of our multipurpose watermarking scheme is indeed superb in terms of robustness and fragility.",
+    "abstract_zh": "本文提出一种新型多用途水印方案，同时嵌入鲁棒水印和脆弱水印，用于版权保护和内容认证。通过将宿主图像的小波系数量化为掩蔽阈值单元（MTUs），利用鸡尾酒水印方法嵌入两种互补水印，且无需访问宿主图像即可盲提取。在图像保护方面，该方案保证无论遭遇何种攻击，至少有一种水印能够良好存活。另一方面，在图像认证方面，本方法能够定位图像中被篡改的区域，并容忍某些已执行的偶然性处理。实验结果表明，该多用途水印方案在鲁棒性和脆弱性方面的性能确实优异。",
+    "tldr_zh": "提出一种同时嵌入鲁棒与脆弱水印的多用途方案，基于小波系数量化为MTU并以鸡尾酒水印实现盲提取，兼顾版权保护与篡改定位。",
+    "why_zh": "适合从事数字水印、图像认证与版权保护研究的读者；其鲁棒与脆弱水印互补嵌入及盲提取机制可为多用途水印系统设计提供参考。",
+    "abs_url": "https://doi.org/10.1109/83.951542",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 376,
+    "citations_per_year": 14.5,
+    "recent_citations": 17,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2012": 21,
+      "2013": 22,
+      "2014": 11,
+      "2015": 17,
+      "2016": 20,
+      "2017": 17,
+      "2018": 14,
+      "2019": 10,
+      "2020": 13,
+      "2021": 14,
+      "2022": 15,
+      "2023": 6,
+      "2024": 9,
+      "2025": 9,
+      "2026": 8
+    },
+    "momentum": 0.62,
+    "importance_score": 4.09,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.95,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.91,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1609_aaai.v38i6.28344",
+    "arxiv_id": "",
+    "doi": "10.1609/aaai.v38i6.28344",
+    "title": "MuST: Robust Image Watermarking for Multi-Source Tracing",
+    "authors": [
+      "Guanjie Wang",
+      "Zehua Ma",
+      "Chang Liu",
+      "Xi Yang",
+      "Han Fang",
+      "Weiming Zhang",
+      "Nenghai Yu"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "National University of Singapore"
+    ],
+    "published": "2024-03-24",
+    "venue": "AAAI 2024",
+    "categories": [],
+    "abstract": "In recent years, with the popularity of social media applications, massive digital images are available online, which brings great convenience to image recreation. However, the use of unauthorized image materials in multi-source composite images is still inadequately regulated, which may cause significant loss and discouragement to the copyright owners of the source image materials. Ideally, deep watermarking techniques could provide a solution for protecting these copyrights based on their encoder-noise-decoder training strategy. Yet existing image watermarking schemes, which are mostly designed for single images, cannot well address the copyright protection requirements in this scenario, since the multi-source image composing process commonly includes distortions that are not well investigated in previous methods, e.g., the extreme downsizing. To meet such demands, we propose MuST, a multi-source tracing robust watermarking scheme, whose architecture includes a multi-source image detector and minimum external rectangle operation for multiple watermark resynchronization and extraction. Furthermore, we constructed an image material dataset covering common image categories and designed the simulation model of the multi-source image composing process as the noise layer. Experiments demonstrate the excellent performance of MuST in tracing sources of image materials from the composite images compared with SOTA watermarking methods, which could maintain the extraction accuracy above 98% to trace the sources of at least 3 different image materials while keeping the average PSNR of watermarked image materials higher than 42.51 dB. We released our code on https://github.com/MrCrims/MuST",
+    "abstract_zh": "近年来，随着社交媒体应用的普及，大量数字图像可在线获取，这为图像再创作带来了极大便利。然而，多源合成图像中未授权图像素材的使用仍缺乏有效监管，可能给源图像素材的版权所有者造成重大损失与打击。理想情况下，深度水印技术可基于其编码器-噪声-解码器训练策略为这些版权保护提供解决方案。然而，现有图像水印方案大多针对单幅图像设计，无法很好地满足该场景下的版权保护需求，因为多源图像合成过程通常包含先前方法未充分研究的失真，例如极端缩小。为满足这些需求，我们提出了MuST，一种多源追踪鲁棒水印方案，其架构包含多源图像检测器和最小外接矩形操作，用于多水印重同步与提取。此外，我们构建了一个涵盖常见图像类别的图像素材数据集，并将多源图像合成过程的仿真模型设计为噪声层。实验表明，与SOTA水印方法相比，MuST在从合成图像中追踪图像素材来源方面表现优异，能够在保持水印图像素材平均PSNR高于42.51 dB的同时，维持98%以上的提取准确率以追踪至少3种不同图像素材的来源。我们已在 https://github.com/MrCrims/MuST 上开源了代码。",
+    "tldr_zh": "提出MuST多源追踪鲁棒水印方案，利用多源图像检测器与最小外接矩形操作实现多水印重同步提取，追踪≥3种素材来源准确率超98%。",
+    "why_zh": "适合关注图像版权保护与鲁棒水印的研究者。其将多源合成过程建模为噪声层、以最小外接矩形实现多水印重同步的思路，可为多素材溯源场景提供可借鉴的技术路径。",
+    "abs_url": "https://doi.org/10.1609/aaai.v38i6.28344",
+    "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28344/28675",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 56,
+    "citations_per_year": 20.4,
+    "recent_citations": 50,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 6,
+      "2025": 20,
+      "2026": 30
+    },
+    "momentum": 3.33,
+    "importance_score": 4.05,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.37,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.58
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2409.00089",
+    "arxiv_id": "2409.00089",
+    "doi": "10.1007/s10462-025-11474-6",
+    "title": "Watermarking Techniques for Large Language Models: A Survey",
+    "authors": [
+      "Yuqing Liang",
+      "Jiancheng Xiao",
+      "Wensheng Gan",
+      "Philip S. Yu"
+    ],
+    "affiliations": [
+      "Jinan University",
+      "University of Illinois Chicago"
+    ],
+    "published": "2024-08-26",
+    "venue": "Artificial Intelligence Review 2024",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "abstract": "With the rapid advancement and extensive application of artificial intelligence technology, large language models (LLMs) are extensively used to enhance production, creativity, learning, and work efficiency across various domains. However, the abuse of LLMs also poses potential harm to human society, such as intellectual property rights issues, academic misconduct, false content, and hallucinations. Relevant research has proposed the use of LLM watermarking to achieve IP protection for LLMs and traceability of multimedia data output by LLMs. To our knowledge, this is the first thorough review that investigates and analyzes LLM watermarking technology in detail. This review begins by recounting the history of traditional watermarking technology, then analyzes the current state of LLM watermarking research, and thoroughly examines the inheritance and relevance of these techniques. By analyzing their inheritance and relevance, this review can provide research with ideas for applying traditional digital watermarking techniques to LLM watermarking, to promote the cross-integration and innovation of watermarking technology. In addition, this review examines the pros and cons of LLM watermarking. Considering the current multimodal development trend of LLMs, it provides a detailed analysis of emerging multimodal LLM watermarking, such as visual and audio data, to offer more reference ideas for relevant research. This review delves into the challenges and future prospects of current watermarking technologies, offering valuable insights for future LLM watermarking research and applications.",
+    "abstract_zh": "随着人工智能技术的快速发展和广泛应用，大语言模型（LLMs）已被广泛用于提升各领域的生产、创作、学习和工作效率。然而，LLMs的滥用也对人类社会构成潜在危害，如知识产权问题、学术不端、虚假内容和幻觉等。相关研究提出利用LLM水印技术实现LLMs的知识产权保护及LLMs输出多媒体数据的可追溯性。据我们所知，这是首篇对LLM水印技术进行深入调查与分析的综述。本综述首先回顾了传统水印技术的发展历史，随后分析了LLM水印研究的现状，并深入考察了这些技术之间的继承性与关联性。通过分析其继承性与关联性，本综述可为研究者提供将传统数字水印技术应用于LLM水印的思路，以促进水印技术的交叉融合与创新。此外，本综述审视了LLM水印的优缺点。考虑到当前LLMs的多模态发展趋势，本文对新兴的多模态LLM水印（如视觉和音频数据）进行了详细分析，为相关研究提供更多参考思路。本综述还深入探讨了当前水印技术面临的挑战与未来展望，为未来的LLM水印研究与应用提供有价值的见解。",
+    "tldr_zh": "首篇系统综述LLM水印技术，梳理传统水印到LLM水印的继承关系，并分析多模态水印的新进展与挑战。",
+    "why_zh": "适合关注AI生成内容溯源与版权保护的研究者；可借鉴传统水印向LLM水印迁移的技术思路，以及多模态水印的设计方向。",
+    "abs_url": "https://arxiv.org/abs/2409.00089",
+    "pdf_url": "https://arxiv.org/pdf/2409.00089",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 73,
+    "citations_per_year": 31.4,
+    "recent_citations": 73,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2025": 22,
+      "2026": 51
+    },
+    "momentum": null,
+    "importance_score": 3.78,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 3.59,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.73,
+      "velocity": 3.92
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1609_aaai.v39i18.34128",
+    "arxiv_id": "",
+    "doi": "10.1609/aaai.v39i18.34128",
+    "title": "RoPaSS: Robust Watermarking for Partial Screen-Shooting Scenarios",
+    "authors": [
+      "Zehua Ma",
+      "Han Fang",
+      "Xi Yang",
+      "Kejiang Chen",
+      "Weiming Zhang"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "National University of Singapore",
+      "Jinan University"
+    ],
+    "published": "2025-04-11",
+    "venue": "AAAI 2025",
+    "categories": [],
+    "abstract": "Screen-shooting robust watermarking is an effective means of preventing screen content leakage from unauthorized camera shooting, as it can trace the leaked source through the watermark extraction thereby providing an effective deterrent. However, current screen-shooting resilient watermarking schemes rely on the image's contours to synchronize and then extract the watermark. While in practical applications, it's common for only a portion of the image to be captured, resulting in a limited performance of the previous watermarking schemes. To address this problem, we propose the RoPaSS: a robust watermarking scheme for partial screen-shooting scenarios, which effectively constructs symmetric characteristics on the embedding watermark to handle the sticky re-synchronization issue. Specifically, RoPaSS consists of a watermark encoder, a decoder, and three estimators, which are trained in two stages. In the first training stage, RoPaSS integrates the flipping operation into the watermark encoder and decoder training to increase the redundancy of watermark messages and artificially guide the generation of symmetric watermarks. In the second stage, estimators utilize the watermark symmetry as an additional reference to estimate the restoration parameters to resynchronize the partially captured watermarked image. Experiments have demonstrated the excellent performance of RoPaSS in partial screen-shooting traceability, with extraction accuracy of above 93% in frontal shooting and above 86% in 30° shooting even if only 50% of the image content is captured.",
+    "abstract_zh": "屏幕翻拍鲁棒水印是防止屏幕内容被未授权拍摄泄露的有效手段，它能够通过水印提取追溯泄露来源，从而提供有效的威慑。然而，现有的抗屏幕翻拍水印方案依赖图像轮廓进行同步和水印提取。而在实际应用中，通常只有图像的一部分被拍摄到，导致先前水印方案的性能受限。为解决这一问题，我们提出了RoPaSS：一种面向部分屏幕翻拍场景的鲁棒水印方案，通过在嵌入水印上构建对称特性来有效处理粘滞重同步问题。具体而言，RoPaSS由一个水印编码器、一个解码器和三个估计器组成，分两个阶段进行训练。在第一训练阶段，RoPaSS将翻转操作整合到水印编码器和解码器的训练中，以增加水印消息的冗余度并人工引导对称水印的生成。在第二阶段，估计器利用水印对称性作为额外参考来估计恢复参数，从而对部分拍摄到的含水印图像进行重同步。实验表明，RoPaSS在部分屏幕翻拍溯源中表现优异，即使仅捕获50%的图像内容，正面拍摄下的提取准确率仍超过93%，30°拍摄下仍超过86%。",
+    "tldr_zh": "RoPaSS通过在水印中构建对称特性并结合两阶段训练，解决了部分屏幕翻拍场景下的重同步难题，50%图像捕获下提取准确率仍超86%。",
+    "why_zh": "适合关注屏幕内容防泄露与鲁棒水印同步机制的研究者。其对称水印设计与两阶段训练策略为部分遮挡或裁剪场景下的水印恢复提供了可借鉴思路。",
+    "abs_url": "https://doi.org/10.1609/aaai.v39i18.34128",
+    "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34128/36283",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 22,
+    "citations_per_year": 13.0,
+    "recent_citations": 22,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 3,
+      "2026": 19
+    },
+    "momentum": null,
+    "importance_score": 3.77,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.61,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.74,
+      "velocity": 2.86
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_3664647.3681220",
+    "arxiv_id": "",
+    "doi": "10.1145/3664647.3681220",
+    "title": "DERO: Diffusion-Model-Erasure Robust Watermarking",
+    "authors": [
+      "Han Fang",
+      "Kejiang Chen",
+      "Yupeng Qiu",
+      "Zehua Ma",
+      "Weiming Zhang",
+      "Ee‐Chien Chang"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "University of Science and Technology of China"
+    ],
+    "published": "2024-10-28",
+    "venue": "ACM MM 2024",
+    "categories": [],
+    "abstract": "The effective denoising demonstrated by the latent diffusion model poses a new threat to image watermarking, as attackers can erase the watermark by performing a forward diffusion, followed by backward denoising. While such denoising might introduce large distortion in the pixel domain, the image semantics remain similar. Unfortunately, most existing robust watermarking methods fail to tackle such an erasure attack since they are primarily designed for traditional channel distortions. To address such issue, this paper proposed DERO, a diffusion-model-erasure robust watermarking framework. Based on the frequency domain analysis of the diffusion model's denoising process, we designed a destruction and compensation noise layer (DCNL) to approximate the distortion effects caused by latent diffusion model erasure (LDE). In detail, DCNL consists of a multi-scale low-pass filtering and a white noise compensation process, where the high-frequency components of the image are first obliterated, and then full-frequency components are enriched with white noise. Such a process broadly simulates the LDE distortions. Besides, on the extraction side, we cascaded a pre-trained variational autoencoder before the decoder to extract the watermark in the latent domain, which closely adapts to the operation domain of the LDE process. Meanwhile, to improve the robustness of the decoder, we also design a latent feature augmentation (LFA) operation on the latent feature. Throughout the end-to-end training with the DCNL and LFA, DERO can successfully achieve robustness against LDE. Our experimental results demonstrate the effectiveness and the generalizability of the proposed framework. The LDE robustness is significantly improved from 75% with SOTA methods to an impressive 96% with DERO.",
+    "abstract_zh": "潜在扩散模型所展现的有效去噪能力对图像水印构成了新的威胁，因为攻击者可以通过执行前向扩散再后向去噪来擦除水印。尽管此类去噪可能在像素域引入较大失真，但图像语义仍保持相似。遗憾的是，大多数现有鲁棒水印方法主要针对传统信道失真设计，无法应对此类擦除攻击。为解决这一问题，本文提出了DERO——一种面向扩散模型擦除的鲁棒水印框架。基于对扩散模型去噪过程的频域分析，我们设计了破坏与补偿噪声层（DCNL）来近似潜在扩散模型擦除（LDE）所造成的失真效果。具体而言，DCNL由多尺度低通滤波和白噪声补偿过程组成，首先消除图像的高频分量，然后以白噪声丰富全频分量，从而广泛模拟LDE失真。此外，在提取端，我们在解码器前级联了一个预训练变分自编码器，以在潜空间域提取水印，从而紧密适配LDE过程的操作域。同时，为提升解码器的鲁棒性，我们还在潜特征上设计了潜特征增强（LFA）操作。通过结合DCNL和LFA的端到端训练，DERO能够成功实现对LDE的鲁棒性。实验结果证明了所提框架的有效性和泛化性。LDE鲁棒性从SOTA方法的75%显著提升至DERO的96%。",
+    "tldr_zh": "提出DERO框架，利用频域破坏与补偿噪声层（DCNL）及潜空间特征增强（LFA），将扩散模型擦除攻击下的水印鲁棒性从75%提升至96%。",
+    "why_zh": "适合关注图像水印鲁棒性与扩散模型安全的研究者；其频域噪声层建模与潜空间提取策略可为应对生成式模型擦除攻击提供可迁移的设计思路。",
+    "abs_url": "https://doi.org/10.1145/3664647.3681220",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=ktMvfLYFas",
+    "openreview_average": null,
+    "citation_count": 12,
+    "citations_per_year": 5.6,
+    "recent_citations": 19,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2025": 6,
+      "2026": 13
+    },
+    "momentum": null,
+    "importance_score": 3.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.14,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.68,
+      "velocity": 2.73
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.20202",
+    "arxiv_id": "2410.20202",
+    "doi": "10.1016/j.eswa.2026.133172",
+    "title": "An Efficient Watermarking Method for Latent Diffusion Models via Low-Rank Adaptation and Dynamic Loss Weighting",
+    "authors": [
+      "Dongdong Lin",
+      "Yue Li",
+      "Benedetta Tondi",
+      "Kaiqing Lin",
+      "Bin Li",
+      "Mauro Barni"
+    ],
+    "affiliations": [
+      "Huaqiao University",
+      "University of Siena",
+      "Shenzhen University"
+    ],
+    "published": "2024-10-26",
+    "venue": "Expert Systems with Applications 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The rapid proliferation of Deep Neural Networks (DNNs) is driving a surge in model watermarking technologies, as the trained models themselves constitute valuable intellectual property. Existing watermarking approaches primarily focus on modifying model parameters or altering sampling behaviors. However, with the emergence of increasingly large models, improving the efficiency of watermark embedding becomes essential to manage increasing computational demands. Prioritizing efficiency not only optimizes resource utilization, making the watermarking process more applicable for large models, but also mitigates potential degradation of model performance. In this paper, we propose an efficient watermarking method for Latent Diffusion Models (LDMs) based on Low-Rank Adaptation (LoRA). The core idea is to introduce trainable low-rank parameters into the frozen LDM to embed watermark, thereby preserving the integrity of the original model weights. Furthermore, a dynamic loss weight scheduler is designed to adaptively balance the objectives of generative quality and watermark fidelity, enabling the model to achieve effective watermark embedding with minimal impact on quality of the generated images. Experimental results show that the proposed method ensures fast and accurate watermark embedding and a high quality of the generated images, at the same time maintaining a level of robustness aligned - in some cases superior - with state-of-the-art approaches. Moreover, the method generalizes well across different datasets and base LDMs. Codes are available at: https://github.com/MrDongdongLin/EW-LoRA.",
+    "abstract_zh": "深度神经网络（DNN）的快速普及推动了模型水印技术的蓬勃发展，因为训练好的模型本身构成有价值的知识产权。现有水印方法主要聚焦于修改模型参数或改变采样行为。然而，随着模型规模日益增大，提升水印嵌入效率以应对不断增长的算力需求变得至关重要。优先考虑效率不仅优化了资源利用，使水印过程更适用于大规模模型，还能减轻对模型性能的潜在损害。本文提出了一种基于低秩自适应（LoRA）的潜在扩散模型（LDM）高效水印方法。其核心思想是在冻结的LDM中引入可训练的低秩参数以嵌入水印，从而保持原始模型权重的完整性。此外，设计了动态损失权重调度器来自适应地平衡生成质量与水印保真度两个目标，使模型在最小化对生成图像质量影响的同时实现有效的水印嵌入。实验结果表明，所提方法能够确保快速、准确的水印嵌入和高质量的生成图像，同时保持与最先进方法相当（在某些情况下更优）的鲁棒性。此外，该方法在不同数据集和基础LDM上均具有良好的泛化能力。代码已开源。",
+    "tldr_zh": "提出基于LoRA与动态损失权重调度器的LDM高效水印方法，在冻结模型中嵌入低秩参数，兼顾生成质量与水印鲁棒性。",
+    "why_zh": "适合关注扩散模型知识产权保护的研究者；其LoRA嵌入策略与动态损失调度设计可为大规模模型的高效水印方案提供工程参考。",
+    "abs_url": "https://arxiv.org/abs/2410.20202",
+    "pdf_url": "https://arxiv.org/pdf/2410.20202",
+    "github_repo": "MrDongdongLin/EW-LoRA",
+    "github_stars": 3,
+    "hf_repo": "Donnyll/EW-LoRA",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 18,
+    "citations_per_year": 8.4,
+    "recent_citations": 17,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 4,
+      "2026": 13
+    },
+    "momentum": 4.0,
+    "importance_score": 3.45,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 2.45,
+      "github_star": 1.2,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.61,
+      "velocity": 2.63
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2509.17773",
+    "arxiv_id": "2509.17773",
+    "doi": "10.1007/978-3-032-37450-9_13",
+    "title": "LoT-Pass: Long-term-robust Image Watermarking for Image to Video Generation",
+    "authors": [
+      "Guanjie Wang",
+      "Zehua Ma",
+      "Han Fang",
+      "Weiming Zhang"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "published": "2025-09-22",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The rapid progress of image-guided video generation (I2V) has raised concerns about its potential misuse in misinformation and fraud, underscoring the urgent need for effective digital watermarking. While existing watermarking methods demonstrate robustness within a single modality, they fail to trace source images in I2V settings. To address this gap, we introduce the concept of Robust Diffusion Distance, which measures the temporal persistence of watermark signals in generated videos. Building on this, we propose I2VWM, a cross-modal watermarking framework designed to enhance watermark robustness across time. I2VWM leverages a video-simulation noise layer during training and employs an optical-flow-based alignment module during inference. Experiments on both open-source and commercial I2V models demonstrate that I2VWM significantly improves robustness while maintaining imperceptibility, establishing a new paradigm for cross-modal watermarking in the era of generative video. \\href{https://github.com/MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation}{Code Released.}",
+    "abstract_zh": "图像引导视频生成（I2V）的快速进展引发了对其在虚假信息和欺诈中被滥用的担忧，凸显了有效数字水印的迫切需求。现有水印方法虽在单一模态内表现出鲁棒性，但在I2V场景下无法追溯源图像。为弥补这一空白，我们提出了鲁棒扩散距离（Robust Diffusion Distance）的概念，用于度量水印信号在生成视频中的时间持续性。在此基础上，我们提出I2VWM，一种旨在增强水印跨时间鲁棒性的跨模态水印框架。I2VWM在训练阶段利用视频模拟噪声层，在推理阶段采用基于光流的对齐模块。在开源及商用I2V模型上的实验表明，I2VWM在保持不可感知性的同时显著提升了鲁棒性，为生成式视频时代的跨模态水印确立了新范式。代码已开源。",
+    "tldr_zh": "提出鲁棒扩散距离概念与I2VWM跨模态水印框架，借助视频模拟噪声层和光流对齐模块实现图像水印在I2V生成视频中的长期鲁棒追踪。",
+    "why_zh": "适合关注生成式视频安全与跨模态水印的研究者；其视频模拟噪声层训练策略和光流对齐推理设计可为跨模态信号持久性建模提供可借鉴思路。",
+    "abs_url": "https://arxiv.org/abs/2509.17773",
+    "pdf_url": "https://arxiv.org/pdf/2509.17773",
+    "github_repo": "MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation",
+    "github_stars": 20,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=XvrRMkFfLO",
+    "openreview_average": null,
+    "citation_count": 2,
+    "citations_per_year": 1.6,
+    "recent_citations": 2,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 2
+    },
+    "momentum": null,
+    "importance_score": 3.42,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 0.92,
+      "github_star": 2.63,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 1.0
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.11945",
+    "arxiv_id": "2503.11945",
+    "doi": "10.1109/ICCV51701.2025.01539",
+    "title": "Your Text Encoder Can Be An Object-Level Watermarking Controller",
+    "authors": [
+      "Naresh Kumar Devulapally",
+      "Mingzhen Huang",
+      "Vishal Asnani",
+      "Shruti Agarwal",
+      "Siwei Lyu",
+      "Vishnu Suresh Lokhande"
+    ],
+    "affiliations": [
+      "University at Buffalo, State University of New York",
+      "Adobe Systems (United States)"
+    ],
+    "published": "2025-03-15",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "abstract": "Invisible watermarking of AI-generated images can help with copyright protection, enabling detection and identification of AI-generated media. In this work, we present a novel approach to watermark images of T2I Latent Diffusion Models (LDMs). By only fine-tuning text token embeddings $W_*$, we enable watermarking in selected objects or parts of the image, offering greater flexibility compared to traditional full-image watermarking. Our method leverages the text encoder's compatibility across various LDMs, allowing plug-and-play integration for different LDMs. Moreover, introducing the watermark early in the encoding stage improves robustness to adversarial perturbations in later stages of the pipeline. Our approach achieves $99\\%$ bit accuracy ($48$ bits) with a $10^5 \\times$ reduction in model parameters, enabling efficient watermarking.",
+    "abstract_zh": "对AI生成图像进行不可见水印有助于版权保护，使AI生成媒体的检测与识别成为可能。本文提出了一种针对文本到图像（T2I）潜在扩散模型（LDM）生成图像的新型水印方法。通过仅微调文本词元嵌入 $W_*$，我们实现了对图像中选定对象或局部区域的水印嵌入，相比传统全图水印提供了更高的灵活性。该方法利用文本编码器在不同LDM之间的兼容性，支持即插即用式集成。此外，在编码阶段早期引入水印信息，可提升对流水线后续阶段对抗扰动的鲁棒性。我们的方法在48位信息下实现了99%的比特准确率，同时模型参数量减少$10^5$倍，实现了高效水印嵌入。",
+    "tldr_zh": "通过仅微调文本编码器中的词元嵌入，实现T2I扩散模型生成图像的物体级不可见水印，参数量降低10^5倍且比特准确率达99%。",
+    "why_zh": "适合关注AI生成内容溯源与版权保护的研究者。其将水印控制前移至文本编码阶段、以极小参数量实现物体级水印的思路，可为扩散模型水印的轻量化与鲁棒性设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2503.11945",
+    "pdf_url": "https://arxiv.org/pdf/2503.11945",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=zHlZoVe620",
+    "openreview_average": null,
+    "citation_count": 5,
+    "citations_per_year": 2.8,
+    "recent_citations": 5,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 3.29,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.49,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 1.63
+    },
+    "tags": [
+      "Image & Generative Watermarking"
+    ],
+    "note_href": null
+  }
+]

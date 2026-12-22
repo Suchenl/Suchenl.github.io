@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "2103.00020",
+    "arxiv_id": "2103.00020",
+    "doi": "10.48550/arXiv.2103.00020",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "authors": [
+      "Alec Radford",
+      "Jong Wook Kim",
+      "Chris Hallacy",
+      "Aditya Ramesh",
+      "Gabriel Goh",
+      "Sandhini Agarwal",
+      "Girish Sastry",
+      "Amanda Askell",
+      "Pamela Mishkin",
+      "Jack Clark",
+      "Gretchen Krueger",
+      "Ilya Sutskever"
+    ],
+    "affiliations": [
+      "OpenAI (United States)"
+    ],
+    "published": "2021-02-26",
+    "venue": "ICML 2021",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet. After pre-training, natural language is used to reference learned visual concepts (or describe new ones) enabling zero-shot transfer of the model to downstream tasks. We study the performance of this approach by benchmarking on over 30 different existing computer vision datasets, spanning tasks such as OCR, action recognition in videos, geo-localization, and many types of fine-grained object classification. The model transfers non-trivially to most tasks and is often competitive with a fully supervised baseline without the need for any dataset specific training. For instance, we match the accuracy of the original ResNet-50 on ImageNet zero-shot without needing to use any of the 1.28 million training examples it was trained on. We release our code and pre-trained model weights at https://github.com/OpenAI/CLIP.",
+    "abstract_zh": "当前最先进的计算机视觉系统被训练来预测一组固定的预定义物体类别。这种受限的监督形式限制了其通用性和可用性，因为指定任何其他视觉概念都需要额外的标注数据。直接从关于图像的原始文本中学习是一种有前景的替代方案，它利用了更广泛的监督来源。我们证明，预测哪段描述与哪张图像相匹配这一简单的预训练任务，是一种高效且可扩展的方式，能够在从互联网收集的4亿（图像，文本）对数据集上从零开始学习最先进的图像表征。预训练完成后，自然语言可用于引用已学习的视觉概念（或描述新概念），从而实现模型向下游任务的零样本迁移。我们通过在一个涵盖OCR、视频动作识别、地理定位以及多种细粒度物体分类等任务的30多个现有计算机视觉数据集上进行基准测试来研究该方法的表现。该模型在大多数任务上实现了非平凡的迁移，且通常无需任何数据集特定的训练即可与全监督基线相媲美。例如，我们在ImageNet上零样本匹配了原始ResNet-50的准确率，而无需使用其训练所用的128万个训练样本。我们在 https://github.com/OpenAI/CLIP 发布了代码和预训练模型权重。",
+    "tldr_zh": "提出CLIP，以4亿图文对的图文匹配预训练学习视觉表征，实现零样本迁移至30余下游任务，ImageNet零样本匹配ResNet-50。",
+    "why_zh": "适合关注多模态预训练、零样本迁移及视觉表征学习的读者；其图文对比预训练范式与大规模弱监督数据利用策略对设计通用视觉模型具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2103.00020",
+    "pdf_url": "https://arxiv.org/pdf/2103.00020",
+    "github_repo": "OpenAI/CLIP",
+    "github_stars": 34749,
+    "hf_repo": "openai/clip-vit-large-patch14",
+    "hf_likes": 23,
+    "hf_downloads": 4728869,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 69249,
+    "citations_per_year": 11902.7,
+    "recent_citations": 46899,
+    "influential_citations": 11361,
+    "counts_by_year": {
+      "2013": 1,
+      "2016": 10,
+      "2017": 5,
+      "2018": 8,
+      "2019": 17,
+      "2020": 24,
+      "2021": 405,
+      "2022": 2033,
+      "2023": 6454,
+      "2024": 13363,
+      "2025": 20659,
+      "2026": 26240
+    },
+    "momentum": 5.0,
+    "importance_score": 8.73,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 9.29,
+      "github_star": 9.04,
+      "huggingface_downloads": 8.97,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.56,
+      "velocity": 9.8
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.13923",
+    "arxiv_id": "2502.13923",
+    "doi": "10.48550/arXiv.2502.13923",
+    "title": "Qwen2.5-VL Technical Report",
+    "authors": [
+      "Shuai Bai",
+      "Keqin Chen",
+      "Xuejing Liu",
+      "Jialin Wang",
+      "Wenbin Ge",
+      "Sibo Song",
+      "Kai Dang",
+      "Peng Wang",
+      "Shijie Wang",
+      "Jun Tang",
+      "Humen Zhong",
+      "Yuanzhi Zhu"
+    ],
+    "affiliations": [],
+    "published": "2025-02-19",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "abstract": "We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities. Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehension. A standout feature of Qwen2.5-VL is its ability to localize objects using bounding boxes or points accurately. It provides robust structured data extraction from invoices, forms, and tables, as well as detailed analysis of charts, diagrams, and layouts. To handle complex inputs, Qwen2.5-VL introduces dynamic resolution processing and absolute time encoding, enabling it to process images of varying sizes and videos of extended durations (up to hours) with second-level event localization. This allows the model to natively perceive spatial scales and temporal dynamics without relying on traditional normalization techniques. By training a native dynamic-resolution Vision Transformer (ViT) from scratch and incorporating Window Attention, we reduce computational overhead while maintaining native resolution. As a result, Qwen2.5-VL excels not only in static image and document understanding but also as an interactive visual agent capable of reasoning, tool usage, and task execution in real-world scenarios such as operating computers and mobile devices. Qwen2.5-VL is available in three sizes, addressing diverse use cases from edge AI to high-performance computing. The flagship Qwen2.5-VL-72B model matches state-of-the-art models like GPT-4o and Claude 3.5 Sonnet, particularly excelling in document and diagram understanding. Additionally, Qwen2.5-VL maintains robust linguistic performance, preserving the core language competencies of the Qwen2.5 LLM.",
+    "abstract_zh": "我们推出 Qwen2.5-VL，这是 Qwen 视觉-语言系列的最新旗舰模型，在基础能力与创新功能两方面均实现了显著进步。Qwen2.5-VL 通过增强的视觉识别、精确的目标定位、稳健的文档解析以及长视频理解，在认知和交互世界方面实现了重大跨越。其突出特性在于能够以边界框或关键点精确地定位目标，并支持从发票、表单和表格中提取结构化数据，以及对图表、示意图和版面布局进行细致分析。为处理复杂输入，Qwen2.5-VL 引入了动态分辨率处理和绝对时间编码，使其能够处理不同尺寸的图像和时长可达数小时的视频，并实现秒级事件定位，从而无需依赖传统归一化技术即可原生感知空间尺度与时间动态。通过从零开始训练原生动态分辨率 Vision Transformer（ViT）并引入 Window Attention，我们在保持原生分辨率的同时降低了计算开销。因此，Qwen2.5-VL 不仅在静态图像和文档理解方面表现出色，还能作为交互式视觉智能体，在操作计算机和移动设备等真实场景中完成推理、工具调用与任务执行。Qwen2.5-VL 提供三种规模，覆盖从边缘 AI 到高性能计算的多样化应用场景。旗舰模型 Qwen2.5-VL-72B 在性能上与 GPT-4o 和 Claude 3.5 Sonnet 等前沿模型相当，尤其在文档和示意图理解方面表现突出。此外，Qwen2.5-VL 保持了稳健的语言能力，完整保留了 Qwen2.5 LLM 的核心语言竞争力。",
+    "tldr_zh": "提出 Qwen2.5-VL，通过原生动态分辨率 ViT 与绝对时间编码实现多尺度图像及小时级视频的秒级理解，并作为视觉智能体完成设备操控等任务。",
+    "why_zh": "适合关注多模态大模型架构设计与视觉智能体落地的研究者。其原生动态分辨率 ViT 训练方案、Window Attention 降开销策略及绝对时间编码机制，对长视频理解与文档解析方向具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2502.13923",
+    "pdf_url": "https://arxiv.org/pdf/2502.13923",
+    "github_repo": "QwenLM/Qwen2.5-VL",
+    "github_stars": 20358,
+    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "hf_likes": 214,
+    "hf_downloads": 2748929,
+    "openreview_url": "https://openreview.net/forum?id=9YK1IundBE",
+    "openreview_average": null,
+    "citation_count": 11706,
+    "citations_per_year": 6372.0,
+    "recent_citations": 11683,
+    "influential_citations": 1587,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 20,
+      "2025": 2662,
+      "2026": 9021
+    },
+    "momentum": 5.0,
+    "importance_score": 7.5,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.81,
+      "github_star": 8.58,
+      "huggingface_downloads": 8.66,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 8.54
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2409.12191",
+    "arxiv_id": "2409.12191",
+    "doi": "10.48550/arXiv.2409.12191",
+    "title": "Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution",
+    "authors": [
+      "Peng Wang",
+      "Shuai Bai",
+      "Sinan Tan",
+      "Shijie Wang",
+      "Zhihao Fan",
+      "Jinze Bai",
+      "Keqin Chen",
+      "Xuejing Liu",
+      "Jialin Wang",
+      "Wenbin Ge",
+      "Yang Fan",
+      "Kai Dang"
+    ],
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "published": "2024-09-18",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "We present the Qwen2-VL Series, an advanced upgrade of the previous Qwen-VL models that redefines the conventional predetermined-resolution approach in visual processing. Qwen2-VL introduces the Naive Dynamic Resolution mechanism, which enables the model to dynamically process images of varying resolutions into different numbers of visual tokens. This approach allows the model to generate more efficient and accurate visual representations, closely aligning with human perceptual processes. The model also integrates Multimodal Rotary Position Embedding (M-RoPE), facilitating the effective fusion of positional information across text, images, and videos. We employ a unified paradigm for processing both images and videos, enhancing the model's visual perception capabilities. To explore the potential of large multimodal models, Qwen2-VL investigates the scaling laws for large vision-language models (LVLMs). By scaling both the model size-with versions at 2B, 8B, and 72B parameters-and the amount of training data, the Qwen2-VL Series achieves highly competitive performance. Notably, the Qwen2-VL-72B model achieves results comparable to leading models such as GPT-4o and Claude3.5-Sonnet across various multimodal benchmarks, outperforming other generalist models. Code is available at https://github.com/QwenLM/Qwen2-VL .",
+    "abstract_zh": "我们提出 Qwen2-VL 系列，这是此前 Qwen-VL 模型的进阶升级，重新定义了视觉处理中传统的预设分辨率方法。Qwen2-VL 引入了朴素动态分辨率（Naive Dynamic Resolution）机制，使模型能够将不同分辨率的图像动态处理为不同数量的视觉 token。该方法使模型能够生成更高效、更准确的视觉表征，更贴近人类感知过程。模型还集成了多模态旋转位置编码（Multimodal Rotary Position Embedding, M-RoPE），以促进文本、图像和视频之间位置信息的有效融合。我们采用统一范式同时处理图像和视频，增强了模型的视觉感知能力。为探索大型多模态模型的潜力，Qwen2-VL 研究了大型视觉语言模型（LVLMs）的缩放定律。通过同时扩展模型规模（提供 2B、8B 和 72B 参数版本）和训练数据量，Qwen2-VL 系列取得了极具竞争力的性能。值得注意的是，Qwen2-VL-72B 模型在多项多模态基准测试中取得了与 GPT-4o 和 Claude3.5-Sonnet 等领先模型相当的结果，优于其他通用模型。代码已开源：https://github.com/QwenLM/Qwen2-VL。",
+    "tldr_zh": "提出朴素动态分辨率机制与M-RoPE，实现任意分辨率视觉token化，72B版本在多项多模态基准上达到GPT-4o与Claude3.5-Sonnet水平。",
+    "why_zh": "适合关注多模态大模型架构设计与缩放实验的研究者，可借鉴其动态分辨率token化策略、M-RoPE跨模态位置编码方案及LVLM规模扩展方法论。",
+    "abs_url": "https://arxiv.org/abs/2409.12191",
+    "pdf_url": "https://arxiv.org/pdf/2409.12191",
+    "github_repo": "QwenLM/Qwen2-VL",
+    "github_stars": 20358,
+    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "hf_likes": 83,
+    "hf_downloads": 2748929,
+    "openreview_url": "https://openreview.net/forum?id=0BVdsoRCcr",
+    "openreview_average": null,
+    "citation_count": 6806,
+    "citations_per_year": 3013.2,
+    "recent_citations": 6687,
+    "influential_citations": 741,
+    "counts_by_year": {
+      "2019": 1,
+      "2023": 2,
+      "2024": 115,
+      "2025": 2674,
+      "2026": 4013
+    },
+    "momentum": 5.0,
+    "importance_score": 7.3,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.36,
+      "github_star": 8.58,
+      "huggingface_downloads": 8.66,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 8.03
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2308.12966",
+    "arxiv_id": "2308.12966",
+    "doi": "10.48550/arXiv.2308.12966",
+    "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+    "authors": [
+      "Jinze Bai",
+      "Shuai Bai",
+      "Shusheng Yang",
+      "Shijie Wang",
+      "Sinan Tan",
+      "Peng Wang",
+      "Junyang Lin",
+      "Chang Zhou",
+      "Jingren Zhou"
+    ],
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "published": "2023-08-24",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "abstract": "In this work, we introduce the Qwen-VL series, a set of large-scale vision-language models (LVLMs) designed to perceive and understand both texts and images. Starting from the Qwen-LM as a foundation, we endow it with visual capacity by the meticulously designed (i) visual receptor, (ii) input-output interface, (iii) 3-stage training pipeline, and (iv) multilingual multimodal cleaned corpus. Beyond the conventional image description and question-answering, we implement the grounding and text-reading ability of Qwen-VLs by aligning image-caption-box tuples. The resulting models, including Qwen-VL and Qwen-VL-Chat, set new records for generalist models under similar model scales on a broad range of visual-centric benchmarks (e.g., image captioning, question answering, visual grounding) and different settings (e.g., zero-shot, few-shot). Moreover, on real-world dialog benchmarks, our instruction-tuned Qwen-VL-Chat also demonstrates superiority compared to existing vision-language chatbots. Code, demo and models are available at https://github.com/QwenLM/Qwen-VL.",
+    "abstract_zh": "本文提出Qwen-VL系列，这是一组大规模视觉-语言模型（LVLMs），旨在同时感知和理解文本与图像。以Qwen-LM为基础，我们通过精心设计的（i）视觉感受器、（ii）输入-输出接口、（iii）三阶段训练流程以及（iv）多语言多模态清洗语料库赋予其视觉能力。除传统的图像描述与视觉问答外，我们通过对齐image-caption-box三元组实现了Qwen-VL的视觉定位（grounding）与文本阅读能力。所得模型Qwen-VL和Qwen-VL-Chat在相近模型规模下，于图像描述、视觉问答、视觉定位等多种以视觉为中心的基准测试及零样本、少样本等不同设置中，为通用模型刷新了最高纪录。此外，在真实场景对话基准上，经指令微调的Qwen-VL-Chat相较于现有视觉-语言聊天机器人也展现出优越性能。代码、演示及模型已开源。",
+    "tldr_zh": "基于Qwen-LM构建Qwen-VL系列视觉-语言模型，通过三阶段训练与image-caption-box对齐实现视觉定位与文本阅读，在多项基准上刷新同规模通用模型纪录。",
+    "why_zh": "适合关注多模态大模型架构设计与训练流程的研究者。其视觉感受器设计、三阶段训练策略及grounding数据对齐方案对构建具备定位与OCR能力的LVLM具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2308.12966",
+    "pdf_url": "https://arxiv.org/pdf/2308.12966",
+    "github_repo": "QwenLM/Qwen-VL",
+    "github_stars": 6731,
+    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "hf_likes": 13,
+    "hf_downloads": 2748929,
+    "openreview_url": "https://openreview.net/forum?id=qrGjFJVl3m",
+    "openreview_average": null,
+    "citation_count": 5697,
+    "citations_per_year": 1711.2,
+    "recent_citations": 4715,
+    "influential_citations": 362,
+    "counts_by_year": {
+      "2023": 53,
+      "2024": 929,
+      "2025": 2273,
+      "2026": 2442
+    },
+    "momentum": 4.63,
+    "importance_score": 7.07,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.21,
+      "github_star": 7.62,
+      "huggingface_downloads": 8.66,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.69,
+      "velocity": 7.71
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.21631",
+    "arxiv_id": "2511.21631",
+    "doi": "10.48550/arXiv.2511.21631",
+    "title": "Qwen3-VL Technical Report",
+    "authors": [
+      "Shuai Bai",
+      "Yuxuan Cai",
+      "Ruizhe Chen",
+      "Keqin Chen",
+      "Xionghui Chen",
+      "Zesen Cheng",
+      "Lianghao Deng",
+      "Wei Ding",
+      "Chang Gao",
+      "Chunjiang Ge",
+      "Wenbin Ge",
+      "Zhifang Guo"
+    ],
+    "affiliations": [],
+    "published": "2025-11-26",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We introduce Qwen3-VL, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks. It natively supports interleaved contexts of up to 256K tokens, seamlessly integrating text, images, and video. The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants to accommodate diverse latency-quality trade-offs. Qwen3-VL delivers three core pillars: (i) markedly stronger pure-text understanding, surpassing comparable text-only backbones in several cases; (ii) robust long-context comprehension with a native 256K-token window for both text and interleaved multimodal inputs, enabling faithful retention, retrieval, and cross-referencing across long documents and videos; and (iii) advanced multimodal reasoning across single-image, multi-image, and video tasks, demonstrating leading performance on comprehensive evaluations such as MMMU and visual-math benchmarks (e.g., MathVista and MathVision). Architecturally, we introduce three key upgrades: (i) an enhanced interleaved-MRoPE for stronger spatial-temporal modeling across images and video; (ii) DeepStack integration, which effectively leverages multi-level ViT features to tighten vision-language alignment; and (iii) text-based time alignment for video, evolving from T-RoPE to explicit textual timestamp alignment for more precise temporal grounding. Under comparable token budgets and latency constraints, Qwen3-VL achieves superior performance in both dense and Mixture-of-Experts (MoE) architectures. We envision Qwen3-VL serving as a foundational engine for image-grounded reasoning, agentic decision-making, and multimodal code intelligence in real-world workflows.",
+    "abstract_zh": "我们推出 Qwen3-VL，这是 Qwen 系列迄今能力最强的视觉-语言模型，在广泛的多模态基准测试中取得了卓越性能。该模型原生支持长达 256K token 的交错上下文，无缝整合文本、图像和视频。模型家族包含稠密（2B/4B/8B/32B）和混合专家（30B-A3B/235B-A22B）两种架构变体，以适应不同的延迟-质量权衡需求。Qwen3-VL 具备三大核心优势：(i) 显著更强的纯文本理解能力，在多个场景下超越同规模纯文本基座模型；(ii) 稳健的长上下文理解能力，原生支持 256K token 窗口，可同时处理文本和交错多模态输入，实现对长文档和长视频的忠实记忆、检索与交叉引用；(iii) 在单图、多图和视频任务上的高级多模态推理能力，在 MMMU 及视觉数学基准（如 MathVista 和 MathVision）等综合评测中展现出领先性能。在架构层面，我们引入三项关键升级：(i) 增强的交错 MRoPE（interleaved-MRoPE），以强化图像和视频的空间-时间建模；(ii) DeepStack 集成，有效利用多层级 ViT 特征以收紧视觉-语言对齐；(iii) 基于文本的视频时间对齐，从 T-RoPE 演进为显式文本时间戳对齐，实现更精确的时间定位。在可比的 token 预算和延迟约束下，Qwen3-VL 在稠密和混合专家（MoE）架构中均取得了优越性能。我们期望 Qwen3-VL 成为图像锚定推理、智能体决策和真实工作流中多模态代码智能的基础引擎。",
+    "tldr_zh": "Qwen3-VL 通过交错 MRoPE、DeepStack 多层级特征融合与文本时间戳对齐三项架构升级，在 256K 长上下文多模态推理上实现领先性能。",
+    "why_zh": "适合关注多模态大模型架构设计与长上下文处理的读者；其 DeepStack 多层级 ViT 特征融合与文本时间戳对齐方案对视频理解及视觉-语言对齐研究有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2511.21631",
+    "pdf_url": "https://arxiv.org/pdf/2511.21631",
+    "github_repo": "QwenLM/Qwen3-VL",
+    "github_stars": 20358,
+    "hf_repo": "FunAILab/TVBench",
+    "hf_likes": 165,
+    "hf_downloads": 5373,
+    "openreview_url": "https://openreview.net/forum?id=bZwSHFf7zs",
+    "openreview_average": null,
+    "citation_count": 7363,
+    "citations_per_year": 6878.1,
+    "recent_citations": 7359,
+    "influential_citations": 847,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 86,
+      "2026": 7273
+    },
+    "momentum": 5.0,
+    "importance_score": 6.98,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.42,
+      "github_star": 8.58,
+      "huggingface_downloads": 5.01,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.65,
+      "velocity": 8.12
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": "/research/papers/2025/qwen3-vl/"
+  },
+  {
+    "id": "2311.10122",
+    "arxiv_id": "2311.10122",
+    "doi": "10.48550/arXiv.2311.10122",
+    "title": "Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
+    "authors": [
+      "Bin Lin",
+      "Yang Ye",
+      "Bin Zhu",
+      "Jiaxi Cui",
+      "Munan Ning",
+      "Peng Jin",
+      "Li Yuan"
+    ],
+    "affiliations": [
+      "Peking University"
+    ],
+    "published": "2023-11-16",
+    "venue": "EMNLP 2023",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The Large Vision-Language Model (LVLM) has enhanced the performance of various downstream tasks in visual-language understanding. Most existing approaches encode images and videos into separate feature spaces, which are then fed as inputs to large language models. However, due to the lack of unified tokenization for images and videos, namely misalignment before projection, it becomes challenging for a Large Language Model (LLM) to learn multi-modal interactions from several poor projection layers. In this work, we unify visual representation into the language feature space to advance the foundational LLM towards a unified LVLM. As a result, we establish a simple but robust LVLM baseline, Video-LLaVA, which learns from a mixed dataset of images and videos, mutually enhancing each other. Video-LLaVA achieves superior performances on a broad range of 9 image benchmarks across 5 image question-answering datasets and 4 image benchmark toolkits. Additionally, our Video-LLaVA also outperforms Video-ChatGPT by 5.8%, 9.9%, 18.6%, and 10.1% on MSRVTT, MSVD, TGIF, and ActivityNet, respectively. Notably, extensive experiments demonstrate that Video-LLaVA mutually benefits images and videos within a unified visual representation, outperforming models designed specifically for images or videos. We aim for this work to provide modest insights into the multi-modal inputs for the LLM. Code address: \\href{https://github.com/PKU-YuanGroup/Video-LLaVA}",
+    "abstract_zh": "大型视觉-语言模型（LVLM）提升了多种视觉-语言理解下游任务的性能。大多数现有方法将图像和视频编码到各自独立的特征空间中，再将其作为输入送入大语言模型。然而，由于缺乏对图像和视频的统一 tokenization，即在投影之前存在未对齐（misalignment before projection），大语言模型（LLM）难以从若干较弱的投影层中学习多模态交互。在本工作中，我们将视觉表示统一到语言特征空间中，以推动基础 LLM 迈向统一的 LVLM。由此，我们建立了一个简单但稳健的 LVLM 基线 Video-LLaVA，它从图像和视频的混合数据集中学习，二者相互增强。Video-LLaVA 在 5 个图像问答数据集和 4 个图像基准工具包中的 9 个图像基准上取得了优越性能。此外，我们的 Video-LLaVA 在 MSRVTT、MSVD、TGIF 和 ActivityNet 上分别比 Video-ChatGPT 高出 5.8%、9.9%、18.6% 和 10.1%。值得注意的是，大量实验表明，Video-LLaVA 在统一视觉表示下使图像和视频相互受益，优于专为图像或视频设计的模型。我们希望本工作能为 LLM 的多模态输入提供些许启示。代码地址：https://github.com/PKU-YuanGroup/Video-LLaVA",
+    "tldr_zh": "提出 Video-LLaVA，通过投影前对齐将图像与视频统一到语言特征空间，并以混合数据训练，在多项图像和视频基准上优于专用模型。",
+    "why_zh": "适合关注多模态大模型统一表示与训练策略的研究者阅读；其“投影前对齐”思路和图像-视频混合训练实验，可为构建统一 LVLM、分析跨模态相互增益提供可借鉴的基线。",
+    "abs_url": "https://arxiv.org/abs/2311.10122",
+    "pdf_url": "https://arxiv.org/pdf/2311.10122",
+    "github_repo": "PKU-YuanGroup/Video-LLaVA",
+    "github_stars": 3507,
+    "hf_repo": "LanguageBind/Video-LLaVA-7B-hf",
+    "hf_likes": 28,
+    "hf_downloads": 8462,
+    "openreview_url": "https://openreview.net/forum?id=miF13SNGpI",
+    "openreview_average": null,
+    "citation_count": 2300,
+    "citations_per_year": 742.1,
+    "recent_citations": 2061,
+    "influential_citations": 238,
+    "counts_by_year": {
+      "2023": 3,
+      "2024": 236,
+      "2025": 857,
+      "2026": 1204
+    },
+    "momentum": 5.0,
+    "importance_score": 6.93,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.45,
+      "github_star": 7.06,
+      "huggingface_downloads": 5.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 6.96
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2311.03079",
+    "arxiv_id": "2311.03079",
+    "doi": "10.48550/arXiv.2311.03079",
+    "title": "CogVLM: Visual Expert for Pretrained Language Models",
+    "authors": [
+      "Weihan Wang",
+      "Qingsong Lv",
+      "Wenmeng Yu",
+      "Wenyi Hong",
+      "Ji Qi",
+      "Yan Wang",
+      "Junhui Ji",
+      "Zhuoyi Yang",
+      "Lei Zhao",
+      "Xixuan Song",
+      "Jiazheng Xu",
+      "Bin Xu"
+    ],
+    "affiliations": [
+      "Zhipu AI (China)",
+      "Tsinghua University"
+    ],
+    "published": "2023-11-06",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We introduce CogVLM, a powerful open-source visual language foundation model. Different from the popular shallow alignment method which maps image features into the input space of language model, CogVLM bridges the gap between the frozen pretrained language model and image encoder by a trainable visual expert module in the attention and FFN layers. As a result, CogVLM enables deep fusion of vision language features without sacrificing any performance on NLP tasks. CogVLM-17B achieves state-of-the-art performance on 10 classic cross-modal benchmarks, including NoCaps, Flicker30k captioning, RefCOCO, RefCOCO+, RefCOCOg, Visual7W, GQA, ScienceQA, VizWiz VQA and TDIUC, and ranks the 2nd on VQAv2, OKVQA, TextVQA, COCO captioning, etc., surpassing or matching PaLI-X 55B. Codes and checkpoints are available at https://github.com/THUDM/CogVLM.",
+    "abstract_zh": "我们提出CogVLM，一个强大的开源视觉语言基础模型。不同于将图像特征映射到语言模型输入空间的流行浅层对齐方法，CogVLM通过在注意力层和前馈网络（FFN）层中引入可训练的视觉专家模块，桥接了冻结的预训练语言模型与图像编码器之间的差距。由此，CogVLM实现了视觉与语言特征的深度融合，同时不牺牲任何NLP任务上的性能。CogVLM-17B在10个经典跨模态基准上取得了最先进（state-of-the-art）性能，包括NoCaps、Flicker30k captioning、RefCOCO、RefCOCO+、RefCOCOg、Visual7W、GQA、ScienceQA、VizWiz VQA和TDIUC，并在VQAv2、OKVQA、TextVQA、COCO captioning等基准上排名第二，超越或匹敌PaLI-X 55B。代码与模型权重已开源，地址为 https://github.com/THUDM/CogVLM。",
+    "tldr_zh": "CogVLM在冻结预训练语言模型的注意力与FFN层中嵌入可训练视觉专家模块，实现视觉-语言深度融合，以17B参数在10个跨模态基准上达到SOTA。",
+    "why_zh": "适合关注多模态大模型架构设计的读者。其视觉专家模块在冻结LLM内部实现深度融合而非浅层对齐的思路，对设计兼顾视觉理解与NLP能力的模型具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2311.03079",
+    "pdf_url": "https://arxiv.org/pdf/2311.03079",
+    "github_repo": "THUDM/CogVLM",
+    "github_stars": 6736,
+    "hf_repo": "zai-org/glm-4v-9b",
+    "hf_likes": 25,
+    "hf_downloads": 10417,
+    "openreview_url": "https://openreview.net/forum?id=6dYBP3BIwx",
+    "openreview_average": null,
+    "citation_count": 1538,
+    "citations_per_year": 491.9,
+    "recent_citations": 1155,
+    "influential_citations": 66,
+    "counts_by_year": {
+      "2023": 10,
+      "2024": 373,
+      "2025": 696,
+      "2026": 459
+    },
+    "momentum": 3.63,
+    "importance_score": 6.86,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.12,
+      "github_star": 7.62,
+      "huggingface_downloads": 5.4,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.71,
+      "velocity": 6.43
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.14786",
+    "arxiv_id": "2502.14786",
+    "doi": "10.48550/arXiv.2502.14786",
+    "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+    "authors": [
+      "Michael Tschannen",
+      "Alexey Gritsenko",
+      "Xiao Wang",
+      "Muhammad Ferjad Naeem",
+      "Ibrahim Alabdulmohsin",
+      "Nikhil Parthasarathy",
+      "Talfan Evans",
+      "Lucas Beyer",
+      "Ye Xia",
+      "Basil Mustafa",
+      "Olivier Hénaff",
+      "Jeremiah Harmsen"
+    ],
+    "affiliations": [],
+    "published": "2025-02-20",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "We introduce SigLIP 2, a family of new multilingual vision-language encoders that build on the success of the original SigLIP. In this second iteration, we extend the original image-text training objective with several prior, independently developed techniques into a unified recipe -- this includes captioning-based pretraining, self-supervised losses (self-distillation, masked prediction) and online data curation. With these changes, SigLIP 2 models outperform their SigLIP counterparts at all model scales in core capabilities, including zero-shot classification, image-text retrieval, and transfer performance when extracting visual representations for Vision-Language Models (VLMs). Furthermore, the new training recipe leads to significant improvements on localization and dense prediction tasks. We also train variants which support multiple resolutions and preserve the input's native aspect ratio. Finally, we train on a more diverse data-mixture that includes de-biasing techniques, leading to much better multilingual understanding and improved fairness. To allow users to trade off inference cost with performance, we release model checkpoints at four sizes: ViT-B (86M), L (303M), So400m (400M), and g (1B).",
+    "abstract_zh": "我们提出 SigLIP 2，这是一系列新的多语言视觉-语言编码器，在原始 SigLIP 的成功基础上进一步发展。在第二代迭代中，我们将原始的图文训练目标与多项此前独立开发的技术整合为统一的训练方案——包括基于描述（captioning）的预训练、自监督损失（自蒸馏、掩码预测）以及在线数据筛选。通过这些改进，SigLIP 2 模型在所有模型规模上的核心能力均优于对应的 SigLIP 模型，涵盖零样本分类、图文检索，以及为视觉-语言模型（VLM）提取视觉表示时的迁移性能。此外，新的训练方案在定位和密集预测任务上带来了显著提升。我们还训练了支持多种分辨率并保持输入原始宽高比的变体。最后，我们在包含去偏技术的更多样化数据混合上进行训练，从而实现了更好的多语言理解和公平性提升。为使用户能够在推理成本与性能之间进行权衡，我们发布了四种规模的模型检查点：ViT-B（86M）、L（303M）、So400m（400M）和 g（1B）。",
+    "tldr_zh": "SigLIP 2 将图文对比、描述预训练与自监督损失统一为多语言视觉-语言编码器训练方案，全面超越前代并显著提升定位与密集预测能力。",
+    "why_zh": "适合关注多语言视觉-语言预训练、VLM 视觉骨干选型及密集预测任务的研究者；其统一训练配方与多分辨率变体设计可直接借鉴于实际部署中的性能-成本权衡。",
+    "abs_url": "https://arxiv.org/abs/2502.14786",
+    "pdf_url": "https://arxiv.org/pdf/2502.14786",
+    "github_repo": "google-research/big_vision",
+    "github_stars": 3590,
+    "hf_repo": "google/siglip2-base-patch16-224",
+    "hf_likes": 170,
+    "hf_downloads": 1475146,
+    "openreview_url": "https://openreview.net/forum?id=UMYki5QwMj",
+    "openreview_average": null,
+    "citation_count": 2310,
+    "citations_per_year": 1259.3,
+    "recent_citations": 2304,
+    "influential_citations": 271,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 343,
+      "2026": 1961
+    },
+    "momentum": 5.0,
+    "importance_score": 6.66,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.46,
+      "github_star": 7.08,
+      "huggingface_downloads": 8.29,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 7.06
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2310.03744",
+    "arxiv_id": "2310.03744",
+    "doi": "10.1109/CVPR52733.2024.02484",
+    "title": "Improved Baselines with Visual Instruction Tuning",
+    "authors": [
+      "Haotian Liu",
+      "Chunyuan Li",
+      "Yuheng Li",
+      "Yong Jae Lee"
+    ],
+    "affiliations": [
+      "University of Wisconsin–Madison"
+    ],
+    "published": "2023-10-05",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "Large multimodal models (LMM) have recently shown encouraging progress with visual instruction tuning. In this note, we show that the fully-connected vision-language cross-modal connector in LLaVA is surprisingly powerful and data-efficient. With simple modifications to LLaVA, namely, using CLIP-ViT-L-336px with an MLP projection and adding academic-task-oriented VQA data with simple response formatting prompts, we establish stronger baselines that achieve state-of-the-art across 11 benchmarks. Our final 13B checkpoint uses merely 1.2M publicly available data, and finishes full training in ~1 day on a single 8-A100 node. We hope this can make state-of-the-art LMM research more accessible. Code and model will be publicly available.",
+    "abstract_zh": "大型多模态模型（LMM）近期在视觉指令微调方面展现出令人鼓舞的进展。本文指出，LLaVA 中全连接式的视觉-语言跨模态连接器出人意料地强大且数据高效。通过对 LLaVA 进行简单修改——即采用 CLIP-ViT-L-336px 配合 MLP 投影层，并加入学术任务导向的 VQA 数据及简单的回复格式提示——我们建立了更强的基线，在 11 项基准测试上取得了最先进（state-of-the-art）的性能。最终的 13B 模型仅使用 120 万条公开数据，在单个 8-A100 节点上约 1 天即可完成完整训练。我们希望这能使最先进水平的 LMM 研究更加易于开展。代码与模型将公开发布。",
+    "tldr_zh": "通过简单修改 LLaVA 的视觉连接器与训练数据，仅用 120 万公开数据即在 11 项基准上刷新 SOTA。",
+    "why_zh": "适合关注多模态模型高效训练与基线复现的研究者；其极简架构改动与数据策略对资源受限场景下的 LMM 实验设计有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2310.03744",
+    "pdf_url": "https://arxiv.org/pdf/2310.03744",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "llava-hf/llava-v1.6-mistral-7b-hf",
+    "hf_likes": 39,
+    "hf_downloads": 130821,
+    "openreview_url": "https://openreview.net/forum?id=FA0vQYfmr4",
+    "openreview_average": null,
+    "citation_count": 7504,
+    "citations_per_year": 2334.6,
+    "recent_citations": 6242,
+    "influential_citations": 1044,
+    "counts_by_year": {
+      "2023": 52,
+      "2024": 1209,
+      "2025": 2811,
+      "2026": 3431
+    },
+    "momentum": 4.46,
+    "importance_score": 6.46,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 7.44,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.88,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.75,
+      "velocity": 7.97
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2311.17043",
+    "arxiv_id": "2311.17043",
+    "doi": "10.48550/arXiv.2311.17043",
+    "title": "LLaMA-VID: An Image is Worth 2 Tokens in Large Language Models",
+    "authors": [
+      "Yanwei Li",
+      "Chengyao Wang",
+      "Jiaya Jia"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong"
+    ],
+    "published": "2023-11-28",
+    "venue": "ECCV 2023",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "abstract": "In this work, we present a novel method to tackle the token generation challenge in Vision Language Models (VLMs) for video and image understanding, called LLaMA-VID. Current VLMs, while proficient in tasks like image captioning and visual question answering, face computational burdens when processing long videos due to the excessive visual tokens. LLaMA-VID addresses this issue by representing each frame with two distinct tokens, namely context token and content token. The context token encodes the overall image context based on user input, whereas the content token encapsulates visual cues in each frame. This dual-token strategy significantly reduces the overload of long videos while preserving critical information. Generally, LLaMA-VID empowers existing frameworks to support hour-long videos and pushes their upper limit with an extra context token. It is proved to surpass previous methods on most of video- or image-based benchmarks. Code is available https://github.com/dvlab-research/LLaMA-VID}{https://github.com/dvlab-research/LLaMA-VID",
+    "abstract_zh": "本文提出了一种名为LLaMA-VID的新方法，用于解决视觉语言模型（VLM）在视频和图像理解中的token生成挑战。当前VLM在图像描述和视觉问答等任务上表现优异，但在处理长视频时因视觉token过多而面临计算负担。LLaMA-VID通过为每一帧分配两个不同的token来解决这一问题，即context token和content token。其中，context token基于用户输入编码整体图像上下文，content token则封装每帧中的视觉线索。这种双token策略在保留关键信息的同时显著降低了长视频的计算开销。总体而言，LLaMA-VID使现有框架能够支持小时级视频，并通过额外的context token拓展其性能上限。实验证明，该方法在大多数视频和图像基准测试上超越了先前方法。代码已开源：https://github.com/dvlab-research/LLaMA-VID",
+    "tldr_zh": "LLaMA-VID为每帧仅用context token和content token两个token表示，大幅降低长视频计算开销，使VLM支持小时级视频并在多数基准上超越先前方法。",
+    "why_zh": "适合关注VLM长视频理解效率的研究者。其双token压缩策略设计简洁、对现有框架改动小，可作为降低视觉token冗余的参考方案。",
+    "abs_url": "https://arxiv.org/abs/2311.17043",
+    "pdf_url": "https://arxiv.org/pdf/2311.17043",
+    "github_repo": "dvlab-research/LLaMA-VID",
+    "github_stars": 863,
+    "hf_repo": "YanweiLi/llama-vid-7b-full-224-video-fps-1",
+    "hf_likes": 0,
+    "hf_downloads": 61,
+    "openreview_url": "https://openreview.net/forum?id=6GLzpViiuG",
+    "openreview_average": null,
+    "citation_count": 990,
+    "citations_per_year": 322.9,
+    "recent_citations": 881,
+    "influential_citations": 68,
+    "counts_by_year": {
+      "2023": 1,
+      "2024": 108,
+      "2025": 399,
+      "2026": 482
+    },
+    "momentum": 5.0,
+    "importance_score": 6.18,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.75,
+      "github_star": 5.85,
+      "huggingface_downloads": 2.41,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 6.18
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2203.12119",
+    "arxiv_id": "2203.12119",
+    "doi": "10.48550/arXiv.2203.12119",
+    "title": "Visual Prompt Tuning",
+    "authors": [
+      "Menglin Jia",
+      "Luming Tang",
+      "Bor-Chun Chen",
+      "Claire Cardie",
+      "Serge Belongie",
+      "Bharath Hariharan",
+      "Ser-Nam Lim"
+    ],
+    "affiliations": [
+      "Cornell University",
+      "Meta (United States)",
+      "University of Copenhagen"
+    ],
+    "published": "2022-03-23",
+    "venue": "ECCV 2022",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The current modus operandi in adapting pre-trained models involves updating all the backbone parameters, ie, full fine-tuning. This paper introduces Visual Prompt Tuning (VPT) as an efficient and effective alternative to full fine-tuning for large-scale Transformer models in vision. Taking inspiration from recent advances in efficiently tuning large language models, VPT introduces only a small amount (less than 1% of model parameters) of trainable parameters in the input space while keeping the model backbone frozen. Via extensive experiments on a wide variety of downstream recognition tasks, we show that VPT achieves significant performance gains compared to other parameter efficient tuning protocols. Most importantly, VPT even outperforms full fine-tuning in many cases across model capacities and training data scales, while reducing per-task storage cost.",
+    "abstract_zh": "当前适配预训练模型的主流做法是更新全部骨干网络参数，即全量微调。本文提出视觉提示微调（Visual Prompt Tuning, VPT），作为视觉领域大规模Transformer模型全量微调的高效且有效的替代方案。受近期大语言模型高效微调进展的启发，VPT仅在输入空间中引入少量可训练参数（不足模型参数的1%），同时保持模型骨干网络冻结。通过在多种下游识别任务上的大量实验，我们表明VPT相较于其他参数高效微调协议取得了显著的性能提升。最重要的是，在不同模型容量和训练数据规模下，VPT在许多情况下甚至优于全量微调，同时降低了单任务存储成本。",
+    "tldr_zh": "提出视觉提示微调VPT，仅在输入空间引入不足1%的可训练参数并冻结骨干网络，在多种视觉识别任务上性能超越全量微调且降低存储成本。",
+    "why_zh": "适合关注视觉大模型参数高效微调的研究者；VPT的输入空间提示设计思路可迁移至其他模态，其跨模型容量与数据规模的对比实验对选择微调策略有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2203.12119",
+    "pdf_url": "https://arxiv.org/pdf/2203.12119",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
+    "hf_likes": 1,
+    "hf_downloads": 11,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 3953,
+    "citations_per_year": 832.2,
+    "recent_citations": 2670,
+    "influential_citations": 454,
+    "counts_by_year": {
+      "2022": 33,
+      "2023": 356,
+      "2024": 892,
+      "2025": 1237,
+      "2026": 1433
+    },
+    "momentum": 2.9,
+    "importance_score": 5.63,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.9,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.45,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 7.19
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2205.01917",
+    "arxiv_id": "2205.01917",
+    "doi": "10.48550/arXiv.2205.01917",
+    "title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+    "authors": [
+      "Jiahui Yu",
+      "Zirui Wang",
+      "Vijay Vasudevan",
+      "Legg Yeung",
+      "Mojtaba Seyedhosseini",
+      "Yonghui Wu"
+    ],
+    "affiliations": [
+      "Google (United States)"
+    ],
+    "published": "2022-05-04",
+    "venue": "TMLR 2022",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.MM"
+    ],
+    "abstract": "Exploring large-scale pretrained foundation models is of significant interest in computer vision because these models can be quickly transferred to many downstream tasks. This paper presents Contrastive Captioner (CoCa), a minimalist design to pretrain an image-text encoder-decoder foundation model jointly with contrastive loss and captioning loss, thereby subsuming model capabilities from contrastive approaches like CLIP and generative methods like SimVLM. In contrast to standard encoder-decoder transformers where all decoder layers attend to encoder outputs, CoCa omits cross-attention in the first half of decoder layers to encode unimodal text representations, and cascades the remaining decoder layers which cross-attend to the image encoder for multimodal image-text representations. We apply a contrastive loss between unimodal image and text embeddings, in addition to a captioning loss on the multimodal decoder outputs which predicts text tokens autoregressively. By sharing the same computational graph, the two training objectives are computed efficiently with minimal overhead. CoCa is pretrained end-to-end and from scratch on both web-scale alt-text data and annotated images by treating all labels simply as text, seamlessly unifying natural language supervision for representation learning. Empirically, CoCa achieves state-of-the-art performance with zero-shot transfer or minimal task-specific adaptation on a broad range of downstream tasks, spanning visual recognition (ImageNet, Kinetics-400/600/700, Moments-in-Time), crossmodal retrieval (MSCOCO, Flickr30K, MSR-VTT), multimodal understanding (VQA, SNLI-VE, NLVR2), and image captioning (MSCOCO, NoCaps). Notably on ImageNet classification, CoCa obtains 86.3% zero-shot top-1 accuracy, 90.6% with a frozen encoder and learned classification head, and new state-of-the-art 91.0% top-1 accuracy on ImageNet with a finetuned encoder.",
+    "abstract_zh": "探索大规模预训练基础模型在计算机视觉领域具有重要意义，因为这些模型可以快速迁移到众多下游任务。本文提出对比式描述生成器（Contrastive Captioner, CoCa），这是一种极简设计，通过对比损失与描述生成损失联合预训练图像-文本编码器-解码器基础模型，从而统一了CLIP等对比方法和SimVLM等生成式方法的模型能力。与标准编码器-解码器Transformer中所有解码器层均关注编码器输出不同，CoCa省略了前半部分解码器层的交叉注意力以编码单模态文本表示，并将剩余解码器层级联，使其通过交叉注意力关注图像编码器以生成多模态图像-文本表示。我们在单模态图像与文本嵌入之间施加对比损失，同时在多模态解码器输出上施加自回归预测文本词元的描述生成损失。通过共享同一计算图，两个训练目标以极小的额外开销高效计算。CoCa将网络规模的alt-text数据和标注图像的所有标签统一视为文本，端到端、从零开始进行预训练，无缝地将自然语言监督统一用于表示学习。实验表明，CoCa在零样本迁移或最小任务特定适配下，在广泛的下游任务上取得了最先进的性能，涵盖视觉识别（ImageNet、Kinetics-400/600/700、Moments-in-Time）、跨模态检索（MSCOCO、Flickr30K、MSR-VTT）、多模态理解（VQA、SNLI-VE、NLVR2）和图像描述生成（MSCOCO、NoCaps）。值得注意的是，在ImageNet分类任务上，CoCa取得了86.3%的零样本top-1准确率，冻结编码器并学习分类头时达到90.6%，微调编码器后在ImageNet上取得91.0%的top-1准确率新纪录。",
+    "tldr_zh": "CoCa通过对比损失与描述生成损失联合训练图像-文本编码器-解码器模型，统一CLIP与SimVLM能力，ImageNet零样本分类达86.3%。",
+    "why_zh": "适合关注多模态基础模型架构与预训练策略的研究者。其省略前半解码器交叉注意力以分离单模态/多模态表示的设计，以及共享计算图联合优化对比与生成目标的训练范式，对设计高效多任务预训练模型具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2205.01917",
+    "pdf_url": "https://arxiv.org/pdf/2205.01917",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "google/magenta-realtime-2",
+    "hf_likes": 6,
+    "hf_downloads": 46619,
+    "openreview_url": "https://openreview.net/forum?id=Ee277P3AYC",
+    "openreview_average": null,
+    "citation_count": 2451,
+    "citations_per_year": 528.8,
+    "recent_citations": 1238,
+    "influential_citations": 155,
+    "counts_by_year": {
+      "2022": 89,
+      "2023": 488,
+      "2024": 636,
+      "2025": 679,
+      "2026": 559
+    },
+    "momentum": 1.68,
+    "importance_score": 5.47,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.51,
+      "github_star": 0.0,
+      "huggingface_downloads": 6.28,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.63,
+      "velocity": 6.49
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2506.23825",
+    "arxiv_id": "2506.23825",
+    "doi": "10.1109/ICCV51701.2025.01957",
+    "title": "Flash-VStream: Efficient Real-Time Understanding for Long Video Streams",
+    "authors": [
+      "Haoji Zhang",
+      "Yiqin Wang",
+      "Yansong Tang",
+      "Yong Liu",
+      "Jiashi Feng",
+      "Xiaojie Jin"
+    ],
+    "affiliations": [
+      "Tsinghua Shenzhen International Graduate School",
+      "Tsinghua University",
+      "ByteDance (China)",
+      "Beijing Jiaotong University"
+    ],
+    "published": "2025-06-30",
+    "venue": "ICCV 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Benefiting from the advances in large language models and cross-modal alignment, existing multimodal large language models have achieved prominent performance in image and short video understanding. However, the understanding of long videos is still challenging, as their long-context nature results in significant computational and memory overhead. Most existing work treats long videos in the same way as short videos, which is inefficient for real-world applications and hard to generalize to even longer videos. To address these issues, we propose Flash-VStream, an efficient video language model capable of processing extremely long videos and responding to user queries in real time. Particularly, we design a Flash Memory module, containing a low-capacity context memory to aggregate long-context temporal information and model the distribution of information density, and a high-capacity augmentation memory to retrieve detailed spatial information based on this distribution. Compared to existing models, Flash-VStream achieves significant reductions in inference latency. Extensive experiments on long video benchmarks and comprehensive video benchmarks, i.e., EgoSchema, MLVU, LVBench, MVBench and Video-MME, demonstrate the state-of-the-art performance and outstanding efficiency of our method. Code is available at https://github.com/IVGSZ/Flash-VStream.",
+    "abstract_zh": "得益于大语言模型和跨模态对齐技术的进步，现有多模态大语言模型在图像和短视频理解方面已取得显著性能。然而，长视频理解仍具挑战性，因为其长上下文特性导致显著的计算和内存开销。现有大多数工作将长视频与短视频同等处理，这对实际应用效率低下，且难以泛化到更长的视频。为解决这些问题，我们提出Flash-VStream，一种能够处理极长视频并实时响应用户查询的高效视频语言模型。具体而言，我们设计了Flash Memory模块，包含一个低容量上下文记忆，用于聚合长上下文时序信息并建模信息密度分布，以及一个高容量增强记忆，用于基于该分布检索详细的空间信息。与现有模型相比，Flash-VStream在推理延迟上实现了显著降低。在长视频基准和综合视频基准（即EgoSchema、MLVU、LVBench、MVBench和Video-MME）上的大量实验表明，我们的方法达到了最先进的性能并展现出卓越的效率。代码已开源：https://github.com/IVGSZ/Flash-VStream。",
+    "tldr_zh": "提出Flash-VStream，利用Flash Memory模块分离时序聚合与空间检索，实现极长视频实时理解，在多个基准上达到SOTA并大幅降低推理延迟。",
+    "why_zh": "适合关注长视频理解效率与实时推理的研究者。其Flash Memory中信息密度建模与分层记忆检索的设计思路，可为长上下文多模态模型的显存优化提供借鉴。",
+    "abs_url": "https://arxiv.org/abs/2506.23825",
+    "pdf_url": "https://arxiv.org/pdf/2506.23825",
+    "github_repo": "IVGSZ/Flash-VStream",
+    "github_stars": 294,
+    "hf_repo": "zhang9302002/Flash-VStream-Qwen-7b",
+    "hf_likes": 0,
+    "hf_downloads": 68,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 185,
+    "citations_per_year": 125.1,
+    "recent_citations": 185,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 6,
+      "2026": 179
+    },
+    "momentum": null,
+    "importance_score": 5.47,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 4.36,
+      "github_star": 4.92,
+      "huggingface_downloads": 2.47,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.58,
+      "velocity": 4.76
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2401.13601",
+    "arxiv_id": "2401.13601",
+    "doi": "10.48550/arXiv.2401.13601",
+    "title": "MM-LLMs: Recent Advances in MultiModal Large Language Models",
+    "authors": [
+      "Duzhen Zhang",
+      "Yahan Yu",
+      "Jiahua Dong",
+      "Chenxing Li",
+      "Dan Su",
+      "Chenhui Chu",
+      "Dong Yu"
+    ],
+    "affiliations": [
+      "Tencent (China)",
+      "Kyoto University",
+      "Mohamed bin Zayed University of Artificial Intelligence"
+    ],
+    "published": "2024-01-24",
+    "venue": "ACL 2024",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "In the past year, MultiModal Large Language Models (MM-LLMs) have undergone substantial advancements, augmenting off-the-shelf LLMs to support MM inputs or outputs via cost-effective training strategies. The resulting models not only preserve the inherent reasoning and decision-making capabilities of LLMs but also empower a diverse range of MM tasks. In this paper, we provide a comprehensive survey aimed at facilitating further research of MM-LLMs. Initially, we outline general design formulations for model architecture and training pipeline. Subsequently, we introduce a taxonomy encompassing 126 MM-LLMs, each characterized by its specific formulations. Furthermore, we review the performance of selected MM-LLMs on mainstream benchmarks and summarize key training recipes to enhance the potency of MM-LLMs. Finally, we explore promising directions for MM-LLMs while concurrently maintaining a real-time tracking website for the latest developments in the field. We hope that this survey contributes to the ongoing advancement of the MM-LLMs domain.",
+    "abstract_zh": "过去一年，多模态大语言模型（MM-LLMs）取得了显著进展，通过低成本训练策略增强现成LLM以支持多模态输入或输出。所得模型不仅保留了LLM固有的推理与决策能力，还赋能了多样化的多模态任务。本文提供了一项全面综述，旨在促进MM-LLMs的进一步研究。首先，我们概述了模型架构与训练流程的通用设计范式。随后，我们引入了涵盖126个MM-LLMs的分类体系，并对每个模型的具体设计范式进行了刻画。此外，我们回顾了所选MM-LLMs在主流基准上的性能表现，并总结了增强MM-LLMs效能的关键训练配方。最后，我们探讨了MM-LLMs的有前景研究方向，同时维护一个实时追踪该领域最新进展的网站。我们希望本综述能为MM-LLMs领域的持续发展做出贡献。",
+    "tldr_zh": "本文系统综述了126个多模态大语言模型，梳理其架构与训练范式、基准性能及关键训练配方，并展望未来研究方向。",
+    "why_zh": "适合关注多模态大模型架构设计与训练策略的研究者，可快速掌握126个MM-LLMs的分类体系与训练配方，为模型选型及实验设计提供系统性参考。",
+    "abs_url": "https://arxiv.org/abs/2401.13601",
+    "pdf_url": "https://arxiv.org/pdf/2401.13601",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 46,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=2Hmm9Wx5oS",
+    "openreview_average": null,
+    "citation_count": 862,
+    "citations_per_year": 296.2,
+    "recent_citations": 724,
+    "influential_citations": 8,
+    "counts_by_year": {
+      "2023": 2,
+      "2024": 136,
+      "2025": 379,
+      "2026": 345
+    },
+    "momentum": 5.0,
+    "importance_score": 5.23,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.64,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.25,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.72,
+      "velocity": 6.0
+    },
+    "tags": [
+      "Findings",
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1093_nsr_nwae403",
+    "arxiv_id": "",
+    "doi": "10.1093/nsr/nwae403",
+    "title": "A survey on multimodal large language models",
+    "authors": [
+      "Shukang Yin",
+      "Chaoyou Fu",
+      "Sirui Zhao",
+      "Ke Li",
+      "Xing Wei Sun",
+      "Tong Xu",
+      "Enhong Chen"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Nanjing University",
+      "Tencent (China)"
+    ],
+    "published": "2024-11-12",
+    "venue": "National Science Review 2024",
+    "categories": [],
+    "abstract": "Recently, the multimodal large language model (MLLM) represented by GPT-4V has been a new rising research hotspot, which uses powerful large language models (LLMs) as a brain to perform multimodal tasks. The surprising emergent capabilities of the MLLM, such as writing stories based on images and optical character recognition-free math reasoning, are rare in traditional multimodal methods, suggesting a potential path to artificial general intelligence. To this end, both academia and industry have endeavored to develop MLLMs that can compete with or even outperform GPT-4V, pushing the limit of research at a surprising speed. In this paper, we aim to trace and summarize the recent progress of MLLMs. First, we present the basic formulation of the MLLM and delineate its related concepts, including architecture, training strategy and data, as well as evaluation. Then, we introduce research topics about how MLLMs can be extended to support more granularity, modalities, languages and scenarios. We continue with multimodal hallucination and extended techniques, including multimodal in-context learning, multimodal chain of thought and LLM-aided visual reasoning. To conclude the paper, we discuss existing challenges and point out promising research directions.",
+    "abstract_zh": "近年来，以GPT-4V为代表的多模态大语言模型（MLLM）已成为新兴研究热点，其以强大的大语言模型（LLM）作为“大脑”来执行多模态任务。MLLM令人惊讶的涌现能力，例如基于图像写故事以及无需光学字符识别（OCR）的数学推理，在传统多模态方法中较为罕见，这提示了通向通用人工智能的一条潜在路径。为此，学术界和产业界都致力于开发能够与GPT-4V竞争甚至超越它的MLLM，以惊人的速度推动研究极限。本文旨在追溯并总结MLLM的近期进展。首先，我们给出MLLM的基本形式化表述，并界定其相关概念，包括架构、训练策略与数据以及评估。然后，我们介绍关于如何将MLLM扩展以支持更细粒度、更多模态、语言和场景的研究主题。接着讨论多模态幻觉及扩展技术，包括多模态上下文学习、多模态思维链和LLM辅助的视觉推理。最后，我们讨论现有挑战并指出有前景的研究方向。",
+    "tldr_zh": "系统综述多模态大语言模型的基本形式、扩展方向、幻觉与推理技术，并展望挑战与方向。",
+    "why_zh": "适合多模态大模型研究者与入门读者阅读；可快速建立MLLM的架构、训练数据、评估及扩展技术框架，并了解幻觉、上下文学习、思维链与视觉推理等议题。",
+    "abs_url": "https://doi.org/10.1093/nsr/nwae403",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1925,
+    "citations_per_year": 913.1,
+    "recent_citations": 2280,
+    "influential_citations": 64,
+    "counts_by_year": {
+      "2020": 1,
+      "2023": 50,
+      "2024": 384,
+      "2025": 910,
+      "2026": 1370
+    },
+    "momentum": 5.0,
+    "importance_score": 4.95,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 6.3,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.64,
+      "velocity": 7.05
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.12255",
+    "arxiv_id": "2603.12255",
+    "doi": "10.48550/arXiv.2603.12255",
+    "title": "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training",
+    "authors": [
+      "Fangfu Liu",
+      "Diankun Wu",
+      "Jiawei Chi",
+      "Yimo Cai",
+      "Yi-Hsin Hung",
+      "Xumin Yu",
+      "Hao Li",
+      "Han Hu",
+      "Yongming Rao",
+      "Yueqi Duan"
+    ],
+    "affiliations": [
+      "Tsinghua University",
+      "Tencent (China)",
+      "Nanyang Technological University"
+    ],
+    "published": "2026-03-12",
+    "venue": "ECCV 2026",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Humans perceive and understand real-world spaces through a stream of visual observations. Therefore, the ability to streamingly maintain and update spatial evidence from potentially unbounded video streams is essential for spatial intelligence. The core challenge is not simply longer context windows but how spatial information is selected, organized, and retained over time. In this paper, we propose Spatial-TTT towards streaming visual-based spatial intelligence with test-time training (TTT), which adapts a subset of parameters (fast weights) to capture and organize spatial evidence over long-horizon scene videos. Specifically, we design a hybrid architecture and adopt large-chunk updates parallel with sliding-window attention for efficient spatial video processing. To further promote spatial awareness, we introduce a spatial-predictive mechanism applied to TTT layers with 3D spatiotemporal convolution, which encourages the model to capture geometric correspondence and temporal continuity across frames. Beyond architecture design, we construct a dataset with dense 3D spatial descriptions, which guides the model to update its fast weights to memorize and organize global 3D spatial signals in a structured manner. Extensive experiments demonstrate that Spatial-TTT improves long-horizon spatial understanding and achieves state-of-the-art performance on video spatial benchmarks. Project page: https://liuff19.github.io/Spatial-TTT.",
+    "abstract_zh": "人类通过连续的视觉观察来感知和理解真实世界空间。因此，从可能无限长的视频流中流式地维护和更新空间证据的能力，对于空间智能至关重要。其核心挑战并非简单地扩展上下文窗口，而是空间信息如何随时间被选择、组织和保留。本文提出 Spatial-TTT，通过测试时训练（Test-Time Training, TTT）实现流式视觉空间智能，其中适配一组参数子集（快权重，fast weights）以在长时序场景视频中捕获和组织空间证据。具体而言，我们设计了一种混合架构，采用大分块更新与滑动窗口注意力并行处理，以实现高效的空间视频处理。为进一步增强空间感知能力，我们在 TTT 层中引入了一种结合 3D 时空卷积的空间预测机制，促使模型捕获跨帧的几何对应关系和时间连续性。除架构设计外，我们还构建了一个包含稠密 3D 空间描述的数据集，引导模型以结构化方式更新其快权重，从而记忆和组织全局 3D 空间信号。大量实验表明，Spatial-TTT 提升了长时序空间理解能力，并在视频空间基准测试上取得了最先进的性能。项目主页：https://liuff19.github.io/Spatial-TTT。",
+    "tldr_zh": "提出Spatial-TTT，通过测试时训练适配快权重并引入3D时空卷积空间预测机制，实现流式长时序视频空间理解，在视频空间基准上达到SOTA。",
+    "why_zh": "适合关注长时序视频理解与空间智能的研究者。其快权重适配机制与3D时空卷积结合的设计思路，可为流式场景建模和高效长视频处理提供架构参考。",
+    "abs_url": "https://arxiv.org/abs/2603.12255",
+    "pdf_url": "https://arxiv.org/pdf/2603.12255",
+    "github_repo": "THU-SI/Spatial-TTT",
+    "github_stars": 287,
+    "hf_repo": "Wuuu3511/TraingTangTian",
+    "hf_likes": 84,
+    "hf_downloads": 352,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 26,
+    "citations_per_year": 33.3,
+    "recent_citations": 26,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 26
+    },
+    "momentum": null,
+    "importance_score": 4.88,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.75,
+      "github_star": 4.9,
+      "huggingface_downloads": 3.42,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.0
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.16870",
+    "arxiv_id": "2603.16870",
+    "doi": "10.1007/978-3-032-37086-0_17",
+    "title": "Demystifying Video Reasoning",
+    "authors": [
+      "Ruisi Wang",
+      "Zhongang Cai",
+      "Fanyi Pu",
+      "Junxiang Xu",
+      "Wanqi Yin",
+      "Maijunxian Wang",
+      "Ran Ji",
+      "Chenyang Gu",
+      "Bo Li",
+      "Ziqi Huang",
+      "Hokin Deng",
+      "Dahua Lin"
+    ],
+    "affiliations": [
+      "Sensetime (China)",
+      "Nanyang Technological University",
+      "University of California, Berkeley",
+      "University of California San Diego"
+    ],
+    "published": "2026-03-17",
+    "venue": "WWW 2026",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Recent advances in video generation have revealed an unexpected phenomenon: diffusion-based video models exhibit non-trivial reasoning capabilities. Prior work attributes this to a Chain-of-Frames (CoF) mechanism, where reasoning is assumed to unfold sequentially across video frames. In this work, we challenge this assumption and uncover a fundamentally different mechanism. We show that reasoning in video models instead primarily emerges along the diffusion denoising steps. Through qualitative analysis and targeted probing experiments, we find that models explore multiple candidate solutions in early denoising steps and progressively converge to a final answer, a process we term Chain-of-Steps (CoS). Beyond this core mechanism, we identify several emergent reasoning behaviors critical to model performance: (1) working memory that supports tasks requiring consistent reference, such as object permanence; (2) self-correction and enhancement, allowing recovery from incorrect intermediate solutions; and (3) perception before action, where early steps establish semantic grounding and later steps perform structured manipulation. Moreover, analysis of Diffusion Transformer layers shows that middle layers conduct key reasoning procedures. Motivated by these insights, we present a simple Training-Free Ensemble (TFE) as a proof-of-concept, demonstrating how reasoning can be improved by ensembling latent trajectories from identical models with different random seeds. Overall, our work provides the first systematic dissection of the mechanisms underlying video reasoning, offering a foundation to guide future research in better exploiting the inherent reasoning dynamics of video models as a new substrate for intelligence.",
+    "abstract_zh": "近期视频生成领域的进展揭示了一个意外现象：基于扩散的视频模型展现出非平凡的推理能力。先前工作将此归因于帧间链式推理（Chain-of-Frames, CoF）机制，即假设推理在视频帧间顺序展开。本文挑战这一假设，揭示了一种根本不同的机制。我们发现，视频模型中的推理主要沿扩散去噪步骤涌现。通过定性分析和定向探测实验，我们发现模型在早期去噪步骤中探索多个候选解，并逐步收敛至最终答案，我们将这一过程称为步骤链式推理（Chain-of-Steps, CoS）。除这一核心机制外，我们还识别出若干对模型性能至关重要的涌现推理行为：（1）支持需要一致引用任务（如物体恒常性）的工作记忆；（2）自我纠正与增强，使模型能够从错误的中间解中恢复；（3）先感知后行动，即早期步骤建立语义基础，后续步骤执行结构化操作。此外，对Diffusion Transformer各层的分析表明，中间层执行关键推理过程。基于这些发现，我们提出了一种免训练集成（Training-Free Ensemble, TFE）方法作为概念验证，展示了如何通过集成相同模型在不同随机种子下的潜在轨迹来提升推理能力。总体而言，本文为视频推理的底层机制提供了首次系统性剖析，为未来研究更好地利用视频模型固有的推理动态作为智能新基底奠定了基础。",
+    "tldr_zh": "本文揭示视频扩散模型的推理主要沿去噪步骤（CoS）而非帧间（CoF）展开，并发现工作记忆、自我纠正等涌现推理行为。",
+    "why_zh": "适合关注视频生成模型可解释性与推理机制的研究者。本文首次系统拆解扩散去噪过程中的推理动态，其CoS机制、层级分析及TFE方法可为模型改进与智能基底设计提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2603.16870",
+    "pdf_url": "https://arxiv.org/pdf/2603.16870",
+    "github_repo": "OpenSenseNova/Demystifying_Video_Reasoning",
+    "github_stars": 50,
+    "hf_repo": null,
+    "hf_likes": 100,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 31,
+    "citations_per_year": 40.4,
+    "recent_citations": 31,
+    "influential_citations": 3,
+    "counts_by_year": {
+      "2026": 31
+    },
+    "momentum": null,
+    "importance_score": 4.65,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.89,
+      "github_star": 3.4,
+      "huggingface_downloads": 2.69,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.16
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.19536",
+    "arxiv_id": "2505.19536",
+    "doi": "10.48550/arXiv.2505.19536",
+    "title": "FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models",
+    "authors": [
+      "Jintao Tong",
+      "Wenwei Jin",
+      "Pengda Qin",
+      "Anqi Li",
+      "Yixiong Zou",
+      "Yuhong Li",
+      "Yuhua Li",
+      "Ruixuan Li"
+    ],
+    "affiliations": [
+      "Huazhong University of Science and Technology",
+      "Xiaohongshu (Little Red Book) (China)",
+      "Tencent (China)",
+      "Shanghai Jiao Tong University"
+    ],
+    "published": "2025-05-26",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Large vision-language models (LVLMs) excel at multimodal understanding but suffer from high computational costs due to redundant vision tokens. Existing pruning methods typically rely on single-layer attention scores to rank and prune redundant visual tokens to solve this inefficiency. However, as the interaction between tokens and layers is complicated, this raises a basic question: Is such a simple single-layer criterion sufficient to identify redundancy? To answer this question, we rethink the emergence of redundant visual tokens from a fundamental perspective: information flow, which models the interaction between tokens and layers by capturing how information moves between tokens across layers. We find (1) the CLS token acts as an information relay, which can simplify the complicated flow analysis; (2) the redundancy emerges progressively and dynamically via layer-wise attention concentration; and (3) relying solely on attention scores from single layers can lead to contradictory redundancy identification. Based on this, we propose FlowCut, an information-flow-aware pruning framework, mitigating the insufficiency of the current criterion for identifying redundant tokens and better aligning with the model's inherent behaviors. Extensive experiments show that FlowCut achieves superior results, outperforming SoTA by 1.6% on LLaVA-1.5-7B with 88.9% token reduction, and by 4.3% on LLaVA-NeXT-7B with 94.4% reduction, delivering 3.2x speed-up in the prefilling stage. Our code is available at https://github.com/TungChintao/FlowCut",
+    "abstract_zh": "大型视觉语言模型（LVLMs）在多模态理解方面表现出色，但由于冗余视觉token导致计算成本高昂。现有剪枝方法通常依赖单层注意力分数对冗余视觉token进行排序和剪枝以解决这一低效问题。然而，由于token与层之间的交互关系复杂，这引出了一个基本问题：如此简单的单层准则是否足以识别冗余？为回答这一问题，我们从信息流这一根本视角重新审视冗余视觉token的产生机制，信息流通过捕捉信息如何在token之间跨层流动来建模token与层之间的交互。我们发现：（1）CLS token充当信息中继，可简化复杂的流分析；（2）冗余通过逐层注意力集中渐进且动态地产生；（3）仅依赖单层注意力分数可能导致冗余识别的矛盾。基于此，我们提出FlowCut，一种信息流感知的剪枝框架，缓解了当前冗余token识别准则的不足，并更好地契合模型的固有行为。大量实验表明，FlowCut取得了优异结果：在LLaVA-1.5-7B上以88.9%的token削减率超越SoTA 1.6%，在LLaVA-NeXT-7B上以94.4%的削减率超越SoTA 4.3%，在预填充阶段实现3.2倍加速。代码已开源。",
+    "tldr_zh": "提出FlowCut，从信息流视角建模跨层token交互以识别视觉冗余，在LLaVA系列上以近90%的token削减率超越现有最优方法。",
+    "why_zh": "适合关注多模态模型推理加速与token剪枝的研究者；其信息流分析框架为理解视觉token冗余的跨层动态演化提供了新视角，可借鉴于其他Transformer架构的冗余识别设计。",
+    "abs_url": "https://arxiv.org/abs/2505.19536",
+    "pdf_url": "https://arxiv.org/pdf/2505.19536",
+    "github_repo": "TungChintao/FlowCut",
+    "github_stars": 34,
+    "hf_repo": "JosephTong/llava-v1.5-7b-flowcut192",
+    "hf_likes": 0,
+    "hf_downloads": 8,
+    "openreview_url": "https://openreview.net/forum?id=M6zQNbCaLl",
+    "openreview_average": null,
+    "citation_count": 47,
+    "citations_per_year": 29.9,
+    "recent_citations": 47,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2025": 4,
+      "2026": 43
+    },
+    "momentum": null,
+    "importance_score": 4.61,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.23,
+      "github_star": 3.07,
+      "huggingface_downloads": 1.28,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 3.53
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.16997",
+    "arxiv_id": "2403.16997",
+    "doi": "10.1109/CVPR52733.2024.02540",
+    "title": "Composed Video Retrieval via Enriched Context and Discriminative Embeddings",
+    "authors": [
+      "Omkar Thawakar",
+      "Muzammal Naseer",
+      "Rao Muhammad Anwer",
+      "Salman Khan",
+      "Michael Felsberg",
+      "Mubarak Shah",
+      "Fahad Shahbaz Khan"
+    ],
+    "affiliations": [
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "Aalto University",
+      "Australian National University",
+      "Linköping University"
+    ],
+    "published": "2024-03-25",
+    "venue": "CVPR 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Composed video retrieval (CoVR) is a challenging problem in computer vision which has recently highlighted the integration of modification text with visual queries for more sophisticated video search in large databases. Existing works predominantly rely on visual queries combined with modification text to distinguish relevant videos. However, such a strategy struggles to fully preserve the rich query-specific context in retrieved target videos and only represents the target video using visual embedding. We introduce a novel CoVR framework that leverages detailed language descriptions to explicitly encode query-specific contextual information and learns discriminative embeddings of vision only, text only and vision-text for better alignment to accurately retrieve matched target videos. Our proposed framework can be flexibly employed for both composed video (CoVR) and image (CoIR) retrieval tasks. Experiments on three datasets show that our approach obtains state-of-the-art performance for both CovR and zero-shot CoIR tasks, achieving gains as high as around 7% in terms of recall@K=1 score. Our code, models, detailed language descriptions for WebViD-CoVR dataset are available at \\url{https://github.com/OmkarThawakar/composed-video-retrieval}",
+    "abstract_zh": "组合视频检索（Composed Video Retrieval, CoVR）是计算机视觉中一项具有挑战性的问题，近年来其研究重点在于将修改文本与视觉查询相结合，以在大规模数据库中实现更精细的视频搜索。现有工作主要依赖视觉查询与修改文本的组合来区分相关视频，然而该策略难以充分保留检索目标视频中丰富的查询特定上下文信息，且仅使用视觉嵌入来表示目标视频。我们提出了一种新颖的CoVR框架，利用详细的语言描述显式编码查询特定的上下文信息，并学习仅视觉、仅文本以及视觉-文本的判别性嵌入以实现更好的对齐，从而准确检索匹配的目标视频。所提出的框架可灵活应用于组合视频检索（CoVR）和组合图像检索（CoIR）任务。在三个数据集上的实验表明，该方法在CoVR和零样本CoIR任务上均取得了最先进的性能，在recall@K=1指标上最高提升约7%。我们的代码、模型及WebViD-CoVR数据集的详细语言描述已开源。",
+    "tldr_zh": "利用详细语言描述编码查询上下文并学习视觉、文本及视觉-文本判别性嵌入，在CoVR和零样本CoIR上达SOTA，recall@1提升约7%。",
+    "why_zh": "适合关注组合检索与多模态对齐的研究者。其将详细语言描述引入上下文编码、分离视觉/文本/联合嵌入进行判别性学习的设计思路，对改进跨模态检索中上下文保留不足的问题有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2403.16997",
+    "pdf_url": "https://arxiv.org/pdf/2403.16997",
+    "github_repo": "OmkarThawakar/composed-video-retrieval",
+    "github_stars": 62,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=belI4GHeIZ",
+    "openreview_average": null,
+    "citation_count": 53,
+    "citations_per_year": 19.3,
+    "recent_citations": 51,
+    "influential_citations": 6,
+    "counts_by_year": {
+      "2024": 2,
+      "2025": 19,
+      "2026": 32
+    },
+    "momentum": 5.0,
+    "importance_score": 4.59,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.33,
+      "github_star": 3.58,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.66,
+      "velocity": 3.6
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2603.22387",
+    "arxiv_id": "2603.22387",
+    "doi": "10.48550/arXiv.2603.22387",
+    "title": "Efficient Universal Perception Encoder",
+    "authors": [
+      "Chenchen Zhu",
+      "Saksham Suri",
+      "Cijo Jose",
+      "Maxime Oquab",
+      "Marc Szafraniec",
+      "Wei Wen",
+      "Yunyang Xiong",
+      "Patrick Labatut",
+      "Piotr Bojanowski",
+      "Raghuraman Krishnamoorthi",
+      "Vikas Chandra"
+    ],
+    "affiliations": [],
+    "published": "2026-03-23",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Running AI models on smart edge devices can unlock versatile user experiences, but presents challenges due to limited compute and the need to handle multiple tasks simultaneously. This requires a vision encoder with small size but powerful and versatile representations. We present our method, Efficient Universal Perception Encoder (EUPE), which offers both inference efficiency and universally good representations for diverse downstream tasks. We achieve this by distilling from multiple domain-expert foundation vision encoders. Unlike previous agglomerative methods that directly scale down from multiple teachers to an efficient encoder, we demonstrate the importance of first scaling up to a large proxy teacher and then scaling down from this single teacher. Experiments show that EUPE achieves on-par or better performance than individual domain experts of the same size on diverse task domains and also outperforms previous agglomerative encoders. We release the full family of EUPE models and the code to foster future research.",
+    "abstract_zh": "在智能边缘设备上运行 AI 模型可以解锁多样化的用户体验，但由于计算资源有限以及需要同时处理多个任务，这也带来了挑战。这需要一个规模小但具有强大且通用表征能力的视觉编码器。我们提出方法 Efficient Universal Perception Encoder（EUPE），它为多种下游任务同时提供推理效率和普遍良好的表征。我们通过从多个领域专家基础视觉编码器进行蒸馏来实现这一点。与先前直接从多个教师模型缩减到高效编码器的聚合方法不同，我们证明了先扩展到一个大型代理教师模型、再从这一单一教师模型缩减的重要性。实验表明，EUPE 在不同任务领域达到与同规模单个领域专家相当或更好的性能，并且优于先前的聚合编码器。我们发布完整的 EUPE 模型系列和代码，以促进未来研究。",
+    "tldr_zh": "提出 EUPE，通过先扩展大型代理教师再蒸馏至小型编码器，实现高效且通用的视觉表征。",
+    "why_zh": "适合关注边缘端视觉编码器与多教师蒸馏的研究者阅读；其“先扩展代理教师再缩减”的蒸馏路径及跨领域评测，可为高效通用表征设计提供参考。",
+    "abs_url": "https://arxiv.org/abs/2603.22387",
+    "pdf_url": "https://arxiv.org/pdf/2603.22387",
+    "github_repo": "facebookresearch/EUPE",
+    "github_stars": 742,
+    "hf_repo": "collections/facebook",
+    "hf_likes": 11,
+    "hf_downloads": 2134,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 29,
+    "citations_per_year": 38.7,
+    "recent_citations": 29,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 29
+    },
+    "momentum": null,
+    "importance_score": 4.55,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.84,
+      "github_star": 5.72,
+      "huggingface_downloads": 4.48,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.66,
+      "velocity": 3.1
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2405.20339",
+    "arxiv_id": "2405.20339",
+    "doi": "10.48550/arXiv.2405.20339",
+    "title": "Visual Perception by Large Language Model's Weights",
+    "authors": [
+      "Feipeng Ma",
+      "Hongwei Xue",
+      "Guangting Wang",
+      "Yizhou Zhou",
+      "Fengyun Rao",
+      "Shilin Yan",
+      "Yueyi Zhang",
+      "Siying Wu",
+      "Mike Zheng Shou",
+      "Xiaoyan Sun"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Tencent (China)",
+      "National University of Singapore",
+      "Fudan University"
+    ],
+    "published": "2024-05-30",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Existing Multimodal Large Language Models (MLLMs) follow the paradigm that perceives visual information by aligning visual features with the input space of Large Language Models (LLMs), and concatenating visual tokens with text tokens to form a unified sequence input for LLMs. These methods demonstrate promising results on various vision-language tasks but are limited by the high computational effort due to the extended input sequence resulting from the involvement of visual tokens. In this paper, instead of input space alignment, we propose a novel parameter space alignment paradigm that represents visual information as model weights. For each input image, we use a vision encoder to extract visual features, convert features into perceptual weights, and merge the perceptual weights with LLM's weights. In this way, the input of LLM does not require visual tokens, which reduces the length of the input sequence and greatly improves efficiency. Following this paradigm, we propose VLoRA with the perceptual weights generator. The perceptual weights generator is designed to convert visual features to perceptual weights with low-rank property, exhibiting a form similar to LoRA. The experimental results show that our VLoRA achieves comparable performance on various benchmarks for MLLMs, while significantly reducing the computational costs for both training and inference. The code and models will be made open-source.",
+    "abstract_zh": "现有多模态大语言模型（MLLMs）遵循一种范式：通过将视觉特征与大语言模型（LLMs）的输入空间对齐，并将视觉token与文本token拼接为统一序列输入供LLM处理。这些方法在各类视觉-语言任务上展现了良好效果，但由于视觉token的引入导致输入序列延长，计算开销较大。本文提出一种新颖的参数空间对齐范式，将视觉信息表示为模型权重。对于每张输入图像，使用视觉编码器提取视觉特征，将其转换为感知权重，并与LLM的权重进行合并。由此，LLM的输入不再需要视觉token，从而缩短了输入序列长度并显著提升效率。基于该范式，本文提出VLoRA及其感知权重生成器。感知权重生成器旨在将视觉特征转换为具有低秩性质的感知权重，其形式类似于LoRA。实验结果表明，VLoRA在多个MLLM基准上取得了可比性能，同时显著降低了训练和推理的计算成本。代码与模型将开源发布。",
+    "tldr_zh": "提出参数空间对齐范式VLoRA，将视觉特征转换为类LoRA低秩感知权重并与LLM权重合并，免除视觉token输入，在保持性能的同时大幅降低计算开销。",
+    "why_zh": "适合关注多模态模型效率优化与参数高效微调的研究者。其将视觉信息编码为权重而非token的思路，为MLLM轻量化设计提供了新视角，可借鉴其低秩感知权重生成器的架构设计。",
+    "abs_url": "https://arxiv.org/abs/2405.20339",
+    "pdf_url": "https://arxiv.org/pdf/2405.20339",
+    "github_repo": "FeipengMa6/VLoRA",
+    "github_stars": 57,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=JPtobPtxKT",
+    "openreview_average": null,
+    "citation_count": 34,
+    "citations_per_year": 13.3,
+    "recent_citations": 32,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2024": 2,
+      "2025": 20,
+      "2026": 12
+    },
+    "momentum": 5.0,
+    "importance_score": 4.41,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.96,
+      "github_star": 3.51,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.61,
+      "velocity": 3.19
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2406.08085",
+    "arxiv_id": "2406.08085",
+    "doi": "10.48550/arXiv.2406.08085",
+    "title": "Flash-VStream: Memory-Based Real-Time Understanding for Long Video Streams",
+    "authors": [
+      "Haoji Zhang",
+      "Yiqin Wang",
+      "Yansong Tang",
+      "Yong Liu",
+      "Jiashi Feng",
+      "Jifeng Dai",
+      "Xiaojie Jin"
+    ],
+    "affiliations": [
+      "Tsinghua Shenzhen International Graduate School",
+      "Tsinghua University",
+      "ByteDance (China)"
+    ],
+    "published": "2024-06-12",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Benefiting from the advancements in large language models and cross-modal alignment, existing multi-modal video understanding methods have achieved prominent performance in offline scenario. However, online video streams, as one of the most common media forms in the real world, have seldom received attention. Compared to offline videos, the 'dynamic' nature of online video streams poses challenges for the direct application of existing models and introduces new problems, such as the storage of extremely long-term information, interaction between continuous visual content and 'asynchronous' user questions. Therefore, in this paper we present Flash-VStream, a video-language model that simulates the memory mechanism of human. Our model is able to process extremely long video streams in real-time and respond to user queries simultaneously. Compared to existing models, Flash-VStream achieves significant reductions in inference latency and VRAM consumption, which is intimately related to performing understanding of online streaming video. In addition, given that existing video understanding benchmarks predominantly concentrate on offline scenario, we propose VStream-QA, a novel question answering benchmark specifically designed for online video streaming understanding. Comparisons with popular existing methods on the proposed benchmark demonstrate the superiority of our method for such challenging setting. To verify the generalizability of our approach, we further evaluate it on existing video understanding benchmarks and achieves state-of-the-art performance in offline scenarios as well. All code, models, and datasets are available at the https://invinciblewyq.github.io/vstream-page/",
+    "abstract_zh": "受益于大语言模型和跨模态对齐的进展，现有多模态视频理解方法在离线场景中取得了显著性能。然而，在线视频流作为现实世界中最常见的媒体形式之一，却很少受到关注。与离线视频相比，在线视频流的“动态”特性给现有模型的直接应用带来挑战，并引入新问题，例如超长期信息的存储、连续视觉内容与“异步”用户问题之间的交互。因此，本文提出 Flash-VStream，一种模拟人类记忆机制的视频-语言模型。我们的模型能够实时处理极长视频流并同时响应用户查询。与现有模型相比，Flash-VStream 显著降低了推理延迟和显存消耗，这与在线流式视频理解密切相关。此外，鉴于现有视频理解基准主要集中于离线场景，我们提出 VStream-QA，一个专门为在线视频流理解设计的新问答基准。在所提出基准上与流行现有方法的比较表明，我们的方法在此类挑战性设置下具有优越性。为验证方法的泛化性，我们进一步在现有视频理解基准上评估，并在离线场景中也取得最先进性能。所有代码、模型和数据集均可在 https://invinciblewyq.github.io/vstream-page/ 获取。",
+    "tldr_zh": "提出模拟人类记忆机制的 Flash-VStream，可实时处理超长视频流并同步回答异步提问，显著降低延迟与显存，并构建 VStream-QA 基准。",
+    "why_zh": "适合关注在线视频流理解、长视频记忆机制与高效推理的研究者阅读；可借鉴其记忆模拟设计、延迟与显存优化思路，以及面向异步提问的 VStream-QA 评测基准。",
+    "abs_url": "https://arxiv.org/abs/2406.08085",
+    "pdf_url": "https://arxiv.org/pdf/2406.08085",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "IVGSZ/VStream-QA",
+    "hf_likes": 13,
+    "hf_downloads": 591,
+    "openreview_url": "https://openreview.net/forum?id=x4bukqpcsL",
+    "openreview_average": null,
+    "citation_count": 226,
+    "citations_per_year": 89.4,
+    "recent_citations": 220,
+    "influential_citations": 23,
+    "counts_by_year": {
+      "2024": 6,
+      "2025": 65,
+      "2026": 155
+    },
+    "momentum": 5.0,
+    "importance_score": 4.32,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.52,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.73,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.62,
+      "velocity": 4.92
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.00741",
+    "arxiv_id": "2410.00741",
+    "doi": "10.48550/arXiv.2410.00741",
+    "title": "VideoCLIP-XL: Advancing Long Description Understanding for Video CLIP Models",
+    "authors": [
+      "Jiapeng Wang",
+      "Chengyu Wang",
+      "Kunzhe Huang",
+      "Jun Huang",
+      "Lianwen Jin"
+    ],
+    "affiliations": [
+      "South China University of Technology",
+      "Alibaba Group (China)"
+    ],
+    "published": "2024-10-01",
+    "venue": "EMNLP 2024",
+    "categories": [
+      "cs.CL",
+      "cs.CV",
+      "cs.MM"
+    ],
+    "abstract": "Contrastive Language-Image Pre-training (CLIP) has been widely studied and applied in numerous applications. However, the emphasis on brief summary texts during pre-training prevents CLIP from understanding long descriptions. This issue is particularly acute regarding videos given that videos often contain abundant detailed contents. In this paper, we propose the VideoCLIP-XL (eXtra Length) model, which aims to unleash the long-description understanding capability of video CLIP models. Firstly, we establish an automatic data collection system and gather a large-scale VILD pre-training dataset with VIdeo and Long-Description pairs. Then, we propose Text-similarity-guided Primary Component Matching (TPCM) to better learn the distribution of feature space while expanding the long description capability. We also introduce two new tasks namely Detail-aware Description Ranking (DDR) and Hallucination-aware Description Ranking (HDR) for further understanding improvement. Finally, we construct a Long Video Description Ranking (LVDR) benchmark for evaluating the long-description capability more comprehensively. Extensive experimental results on widely-used text-video retrieval benchmarks with both short and long descriptions and our LVDR benchmark can fully demonstrate the effectiveness of our method.",
+    "abstract_zh": "对比语言-图像预训练（CLIP）已被广泛研究并应用于众多场景。然而，预训练阶段对简短摘要文本的侧重使CLIP难以理解长描述。这一问题在视频领域尤为突出，因为视频通常包含丰富的细节内容。本文提出VideoCLIP-XL（eXtra Length）模型，旨在释放视频CLIP模型的长描述理解能力。首先，我们建立了自动数据收集系统，构建了包含视频与长描述配对的大规模VILD预训练数据集。其次，我们提出文本相似度引导的主成分匹配（TPCM），在扩展长描述能力的同时更好地学习特征空间分布。此外，我们引入两个新任务——细节感知描述排序（DDR）和幻觉感知描述排序（HDR），以进一步提升理解能力。最后，我们构建了长视频描述排序（LVDR）基准，以更全面地评估长描述能力。在广泛使用的文本-视频检索基准（涵盖短描述与长描述）及LVDR基准上的大量实验结果充分验证了本方法的有效性。",
+    "tldr_zh": "提出VideoCLIP-XL模型，借助VILD数据集、TPCM特征匹配及DDR/HDR排序任务，显著增强视频CLIP的长描述理解能力。",
+    "why_zh": "适合关注视频-文本检索及CLIP长文本适配的研究者；其数据构建流程、TPCM特征对齐策略及LVDR评测基准均可直接借鉴。",
+    "abs_url": "https://arxiv.org/abs/2410.00741",
+    "pdf_url": "https://arxiv.org/pdf/2410.00741",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": "alibaba-pai/VideoCLIP-XL",
+    "hf_likes": 2,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=CfwstvEWBw",
+    "openreview_average": null,
+    "citation_count": 71,
+    "citations_per_year": 31.9,
+    "recent_citations": 70,
+    "influential_citations": 7,
+    "counts_by_year": {
+      "2024": 1,
+      "2025": 23,
+      "2026": 47
+    },
+    "momentum": 5.0,
+    "importance_score": 4.22,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.57,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.64,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.63,
+      "velocity": 3.89
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2403.19596",
+    "arxiv_id": "2403.19596",
+    "doi": "10.48550/arXiv.2403.19596",
+    "title": "LocCa: Visual Pretraining with Location-aware Captioners",
+    "authors": [
+      "Bo Wan",
+      "Michael Tschannen",
+      "Yongqin Xian",
+      "Filip Pavetic",
+      "Ibrahim Alabdulmohsin",
+      "Xiao Wang",
+      "André Susano Pinto",
+      "Andreas Steiner",
+      "Lucas Beyer",
+      "Xiaohua Zhai"
+    ],
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "KU Leuven",
+      "Google (Switzerland)"
+    ],
+    "published": "2024-03-28",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Image captioning has been shown as an effective pretraining method similar to contrastive pretraining. However, the incorporation of location-aware information into visual pretraining remains an area with limited research. In this paper, we propose a simple visual pretraining method with location-aware captioners (LocCa). LocCa uses a simple image captioner task interface, to teach a model to read out rich information, i.e. bounding box coordinates, and captions, conditioned on the image pixel input. Thanks to the multitask capabilities of an encoder-decoder architecture, we show that an image captioner can easily handle multiple tasks during pretraining. Our experiments demonstrate that LocCa outperforms standard captioners significantly on localization downstream tasks while maintaining comparable performance on holistic tasks.",
+    "abstract_zh": "图像描述（Image Captioning）已被证明是一种与对比预训练类似的有效预训练方法。然而，将位置感知信息融入视觉预训练仍是一个研究较少的领域。本文提出了一种基于位置感知描述器（Location-aware Captioners）的简单视觉预训练方法（LocCa）。LocCa 采用简单的图像描述任务接口，使模型能够以图像像素输入为条件，读出丰富的信息，即边界框坐标和描述文本。得益于编码器-解码器架构的多任务能力，我们表明图像描述器在预训练过程中可以轻松处理多个任务。实验表明，LocCa 在定位下游任务上显著优于标准描述器，同时在整体性任务上保持了相当的性能。",
+    "tldr_zh": "提出LocCa方法，利用编码器-解码器架构的多任务能力，在图像描述预训练中同时学习边界框坐标与描述文本，显著提升定位下游任务性能。",
+    "why_zh": "适合关注视觉预训练与多任务学习的读者；其将定位信息融入描述器预训练的简洁设计，可为需要兼顾定位与整体理解能力的视觉模型提供低成本借鉴方案。",
+    "abs_url": "https://arxiv.org/abs/2403.19596",
+    "pdf_url": "https://arxiv.org/pdf/2403.19596",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jfHkAEgKwH",
+    "openreview_average": null,
+    "citation_count": 51,
+    "citations_per_year": 18.6,
+    "recent_citations": 48,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2024": 3,
+      "2025": 15,
+      "2026": 33
+    },
+    "momentum": 5.0,
+    "importance_score": 4.04,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.29,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.73,
+      "velocity": 3.55
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2610.07987",
+    "arxiv_id": "2610.07987",
+    "doi": "10.48550/arXiv.2610.07987",
+    "title": "VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs",
+    "authors": [
+      "Yuan Feng",
+      "Qize Yang",
+      "Ruizhe Chen",
+      "Sibo Song",
+      "Haolin He",
+      "Muzhi Zhu",
+      "Zihan Liu",
+      "Yunfei Chu",
+      "Xize Cheng",
+      "Yuxuan Wang",
+      "Jin Xu",
+      "Xike Xie"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Alibaba Group (China)",
+      "Chinese University of Hong Kong",
+      "Zhejiang University"
+    ],
+    "published": "2026-10-06",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Multimodal large language models have become the dominant paradigm for visual understanding, but incur substantial costs by encoding inputs into dense, fixed-size patch tokens. However, visual information is unevenly distributed: some regions require fine-grained detail, while others admit compact representations. Downsampling sacrifices this detail, while existing token pruning and adaptive approaches remain limited in content-adaptive granularity, task generalization, and integration with modern MLLMs and serving infrastructure. Overcoming these limitations calls for foundation models that learn, end to end, where-and at what granularity-to allocate visual representations, a native capability we term elastic visual representation weaving. We introduce VisionWeave, establishing this capability in frontier-level MLLMs through large-scale training. It combines two components: a gated spatial pooler constructs coarse-grained representations alongside native fine-grained representations within a shared MRoPE coordinate, while a granularity router learns their content-adaptive allocation. Through self-distillation alone, we validate this capability on Qwen3.5-4B and scale to Qwen3.8-27B with over 30K A100 GPU-hours. Based on Qwen3.8-27B, VisionWeave adaptively adjusts token savings to visual content, saving 43.0% tokens on average while retaining 98.9% native performance across eight benchmarks, versus only 88% performance preserved for token pruning baselines with a fixed 50% savings target. Extensive evaluations confirm robust efficiency-quality trade-offs across diverse tasks, resolutions and video frames. When deployed on SGLang serving engine, our method achieves a 2.3x throughput gain while reducing mean TTFT by 54.4% and mean TPOT by 60.6%. Together, we believe these results position elastic visual weaving as a promising capability for next-generation multimodal models.",
+    "abstract_zh": "多模态大语言模型已成为视觉理解的主流范式，但将输入编码为稠密、固定尺寸的patch token带来了显著开销。然而，视觉信息的分布并不均匀：某些区域需要细粒度细节，而另一些区域则可采用紧凑表示。下采样会牺牲细节，而现有的token剪枝和自适应方法在内容自适应粒度、任务泛化性以及与现代MLLM和服务基础设施的集成方面仍存在局限。突破这些限制需要基础模型端到端地学习在何处、以何种粒度分配视觉表示——我们将这一原生能力称为弹性视觉表示编织（elastic visual representation weaving）。我们提出VisionWeave，通过大规模训练在前沿级MLLM中建立这一能力。它结合两个组件：门控空间池化器在共享的MRoPE坐标系内构建粗粒度表示与原生细粒度表示，而粒度路由器学习其内容自适应分配。仅通过自蒸馏，我们在Qwen3.5-4B上验证了该能力，并以超过30K A100 GPU-hours扩展至Qwen3.8-27B。基于Qwen3.8-27B，VisionWeave根据视觉内容自适应调整token节省量，在八个基准上平均节省43.0%的token，同时保留98.9%的原生性能；相比之下，固定50%节省目标的token剪枝基线仅保留88%的性能。大量评估证实了该方法在多样任务、分辨率和视频帧上稳健的效率-质量权衡。部署于SGLang推理引擎时，该方法实现2.3倍吞吐量提升，同时将平均TTFT降低54.4%、平均TPOT降低60.6%。综合来看，我们相信这些结果将弹性视觉编织定位为下一代多模态模型的一项有前景的能力。",
+    "tldr_zh": "VisionWeave通过门控空间池化器与粒度路由器实现端到端弹性视觉表示分配，在Qwen3.8-27B上平均节省43% token并保留98.9%性能。",
+    "why_zh": "适合关注MLLM推理效率与token压缩的研究者；其自蒸馏训练范式、MRoPE坐标下多粒度表示设计及SGLang部署实测数据可为多模态服务优化提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2610.07987",
+    "pdf_url": "https://arxiv.org/pdf/2610.07987",
+    "github_repo": "FFY0/VisionWeave",
+    "github_stars": 111,
+    "hf_repo": "YanFang/VisionWeave-Qwen3.5-4B-BF16",
+    "hf_likes": 59,
+    "hf_downloads": 3,
+    "openreview_url": "https://openreview.net/forum?id=fWZhqCfsio",
+    "openreview_average": null,
+    "citation_count": 4,
+    "citations_per_year": 8.0,
+    "recent_citations": 4,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 4
+    },
+    "momentum": null,
+    "importance_score": 3.46,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.34,
+      "github_star": 4.08,
+      "huggingface_downloads": 2.39,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 1.47
+    },
+    "tags": [
+      "Vision-Language Models"
+    ],
+    "note_href": null
+  }
+]

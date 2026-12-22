@@ -1,0 +1,51 @@
+[
+  {
+    "id": "u_15",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "ChaCha, a variant of Salsa20",
+    "authors": [
+      "Daniel J. Bernstein"
+    ],
+    "affiliations": [
+      "University of Illinois at Chicago"
+    ],
+    "published": "2008-01-20",
+    "venue": "SASC 2008",
+    "categories": [],
+    "abstract": "ChaCha8 is a 256-bit stream cipher based on the 8-round cipher Salsa20/8. The changes from Salsa20/8 to ChaCha8 are designed to improve diffusion per round, conjecturally increasing resistance to cryptanalysis, while preserving—and often improving—time per round. ChaCha12 and ChaCha20 are analogous modifications of the 12-round and 20-round ciphers Salsa20/12 and Salsa20/20. This paper presents the ChaCha family and explains the differences between Salsa20 and ChaCha.",
+    "abstract_zh": "ChaCha8 是一种基于 8 轮密码 Salsa20/8 的 256 位流密码。从 Salsa20/8 到 ChaCha8 的改动旨在提升每轮的扩散性，推测性地增强对密码分析的抵抗能力，同时保持——并往往改善——每轮的计算时间。ChaCha12 和 ChaCha20 分别是对 12 轮和 20 轮密码 Salsa20/12 与 Salsa20/20 的类似修改。本文介绍了 ChaCha 密码族，并阐述了 Salsa20 与 ChaCha 之间的差异。",
+    "tldr_zh": "提出 ChaCha 流密码族（ChaCha8/12/20），通过改进每轮扩散性增强抗密码分析能力，同时保持或提升每轮计算效率。",
+    "why_zh": "本文是理解 ChaCha 密码设计动机及其与 Salsa20 差异的基础文献，适合从事对称密码设计、实现优化或密码分析的研究者阅读，可作为评估流密码扩散性与性能权衡的参考。",
+    "abs_url": "https://cr.yp.to/chacha.html",
+    "pdf_url": "https://cr.yp.to/chacha/chacha-20080128.pdf",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.29,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.94,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Security & Cryptography Foundations"
+    ],
+    "note_href": null
+  }
+]

@@ -1,0 +1,1261 @@
+[
+  {
+    "id": "2307.04725",
+    "arxiv_id": "2307.04725",
+    "doi": "10.48550/arXiv.2307.04725",
+    "title": "AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning",
+    "authors": [
+      "Yuwei Guo",
+      "Ceyuan Yang",
+      "Anyi Rao",
+      "Zhengyang Liang",
+      "Yaohui Wang",
+      "Yu Qiao",
+      "Maneesh Agrawala",
+      "Dahua Lin",
+      "Bo Dai"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Stanford University"
+    ],
+    "published": "2023-07-10",
+    "venue": "ICLR 2023",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "With the advance of text-to-image (T2I) diffusion models (e.g., Stable Diffusion) and corresponding personalization techniques such as DreamBooth and LoRA, everyone can manifest their imagination into high-quality images at an affordable cost. However, adding motion dynamics to existing high-quality personalized T2Is and enabling them to generate animations remains an open challenge. In this paper, we present AnimateDiff, a practical framework for animating personalized T2I models without requiring model-specific tuning. At the core of our framework is a plug-and-play motion module that can be trained once and seamlessly integrated into any personalized T2Is originating from the same base T2I. Through our proposed training strategy, the motion module effectively learns transferable motion priors from real-world videos. Once trained, the motion module can be inserted into a personalized T2I model to form a personalized animation generator. We further propose MotionLoRA, a lightweight fine-tuning technique for AnimateDiff that enables a pre-trained motion module to adapt to new motion patterns, such as different shot types, at a low training and data collection cost. We evaluate AnimateDiff and MotionLoRA on several public representative personalized T2I models collected from the community. The results demonstrate that our approaches help these models generate temporally smooth animation clips while preserving the visual quality and motion diversity. Codes and pre-trained weights are available at https://github.com/guoyww/AnimateDiff.",
+    "abstract_zh": "随着文本到图像（T2I）扩散模型（如 Stable Diffusion）及 DreamBooth、LoRA 等个性化技术的发展，每个人都能以较低成本将想象转化为高质量图像。然而，为现有高质量个性化 T2I 模型添加运动动态并使其生成动画仍是一个开放挑战。本文提出 AnimateDiff，一个无需模型特定调优即可为个性化 T2I 模型添加动画的实用框架。其核心是一个即插即用的运动模块，仅需训练一次即可无缝集成到源自同一基础 T2I 的任意个性化模型中。通过所提出的训练策略，运动模块能从真实视频中有效学习可迁移的运动先验。训练完成后，该运动模块可插入个性化 T2I 模型，形成个性化动画生成器。我们进一步提出 MotionLoRA，一种面向 AnimateDiff 的轻量级微调技术，使预训练运动模块能以较低的训练和数据收集成本适应新的运动模式（如不同镜头类型）。我们在多个社区收集的公开代表性个性化 T2I 模型上评估了 AnimateDiff 和 MotionLoRA，结果表明这些方法能帮助模型生成时间上平滑的动画片段，同时保持视觉质量和运动多样性。代码和预训练权重可在 https://github.com/guoyww/AnimateDiff 获取。",
+    "tldr_zh": "提出即插即用的运动模块 AnimateDiff，无需特定调优即可将个性化 T2I 模型转化为动画生成器，并通过 MotionLoRA 低成本适配新运动模式。",
+    "why_zh": "适合关注扩散模型动画生成与个性化 T2I 应用的研究者；其即插即用运动模块设计与 MotionLoRA 轻量微调策略对降低动画生成门槛有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2307.04725",
+    "pdf_url": "https://arxiv.org/pdf/2307.04725",
+    "github_repo": "guoyww/AnimateDiff",
+    "github_stars": 12347,
+    "hf_repo": "ByteDance/LatentSync-1.5",
+    "hf_likes": 65,
+    "hf_downloads": 361797,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1958,
+    "citations_per_year": 567.1,
+    "recent_citations": 1568,
+    "influential_citations": 247,
+    "counts_by_year": {
+      "2023": 20,
+      "2024": 369,
+      "2025": 762,
+      "2026": 806
+    },
+    "momentum": 3.92,
+    "importance_score": 7.24,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 6.32,
+      "github_star": 8.15,
+      "huggingface_downloads": 7.47,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.65,
+      "velocity": 6.71
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.20314",
+    "arxiv_id": "2503.20314",
+    "doi": "10.48550/arXiv.2503.20314",
+    "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "authors": [
+      "Team Wan",
+      "Ang Wang",
+      "Baole Ai",
+      "Bin Wen",
+      "Chaojie Mao",
+      "Chen-Wei Xie",
+      "Di Chen",
+      "Feiwu Yu",
+      "Haiming Zhao",
+      "Jianxiao Yang",
+      "Jianyuan Zeng",
+      "Jiayu Wang"
+    ],
+    "affiliations": [],
+    "published": "2025-03-26",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This report presents Wan, a comprehensive and open suite of video foundation models designed to push the boundaries of video generation. Built upon the mainstream diffusion transformer paradigm, Wan achieves significant advancements in generative capabilities through a series of innovations, including our novel VAE, scalable pre-training strategies, large-scale data curation, and automated evaluation metrics. These contributions collectively enhance the model's performance and versatility. Specifically, Wan is characterized by four key features: Leading Performance: The 14B model of Wan, trained on a vast dataset comprising billions of images and videos, demonstrates the scaling laws of video generation with respect to both data and model size. It consistently outperforms the existing open-source models as well as state-of-the-art commercial solutions across multiple internal and external benchmarks, demonstrating a clear and significant performance superiority. Comprehensiveness: Wan offers two capable models, i.e., 1.3B and 14B parameters, for efficiency and effectiveness respectively. It also covers multiple downstream applications, including image-to-video, instruction-guided video editing, and personal video generation, encompassing up to eight tasks. Consumer-Grade Efficiency: The 1.3B model demonstrates exceptional resource efficiency, requiring only 8.19 GB VRAM, making it compatible with a wide range of consumer-grade GPUs. Openness: We open-source the entire series of Wan, including source code and all models, with the goal of fostering the growth of the video generation community. This openness seeks to significantly expand the creative possibilities of video production in the industry and provide academia with high-quality video foundation models. All the code and models are available at https://github.com/Wan-Video/Wan2.1.",
+    "abstract_zh": "本报告介绍了 Wan，一套全面且开源的视频基础模型套件，旨在突破视频生成的边界。Wan 基于主流的扩散 Transformer 范式构建，通过一系列创新实现了生成能力的显著提升，包括我们提出的新型 VAE、可扩展的预训练策略、大规模数据整理以及自动化评估指标。这些贡献共同增强了模型的性能与通用性。具体而言，Wan 具有以下四个关键特征：领先性能：Wan 的 14B 模型在包含数十亿图像和视频的大规模数据集上训练，展示了视频生成在数据规模和模型规模方面的扩展定律，在多个内部和外部基准测试中持续优于现有开源模型及最先进的商业方案，展现出明确且显著的性能优势。全面性：Wan 提供 1.3B 和 14B 两个模型，分别兼顾效率与效果，并覆盖图像到视频、指令引导视频编辑、个性化视频生成等多个下游应用，涵盖多达八项任务。消费级效率：1.3B 模型展现出卓越的资源效率，仅需 8.19 GB 显存，兼容广泛的消费级 GPU。开放性：我们开源了 Wan 全系列，包括源代码和所有模型，旨在促进视频生成社区的发展。这一开放性旨在显著拓展行业中视频创作的创意可能性，并为学术界提供高质量的视频基础模型。所有代码和模型均可在 https://github.com/Wan-Video/Wan2.1 获取。",
+    "tldr_zh": "Wan 基于扩散 Transformer 范式，通过新型 VAE 与可扩展预训练策略，开源 1.3B/14B 两档视频生成模型，多项基准超越开源及商业方案。",
+    "why_zh": "适合关注视频生成基础模型架构、扩散 Transformer 训练策略及开源视频生成生态的研究者；其 VAE 设计、数据整理流程与自动化评估方法具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2503.20314",
+    "pdf_url": "https://arxiv.org/pdf/2503.20314",
+    "github_repo": "Wan-Video/Wan2.1",
+    "github_stars": 17776,
+    "hf_repo": "Wan-AI/Wan2.2-Animate-14B",
+    "hf_likes": 75,
+    "hf_downloads": 126727,
+    "openreview_url": "https://openreview.net/forum?id=adLgNoYFaX",
+    "openreview_average": null,
+    "citation_count": 4658,
+    "citations_per_year": 2675.1,
+    "recent_citations": 4655,
+    "influential_citations": 1093,
+    "counts_by_year": {
+      "2024": 3,
+      "2025": 540,
+      "2026": 4115
+    },
+    "momentum": 5.0,
+    "importance_score": 6.97,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 7.04,
+      "github_star": 8.46,
+      "huggingface_downloads": 6.86,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.56,
+      "velocity": 7.7
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2412.03603",
+    "arxiv_id": "2412.03603",
+    "doi": "10.48550/arXiv.2412.03603",
+    "title": "HunyuanVideo: A Systematic Framework For Large Video Generative Models",
+    "authors": [
+      "Weijie Kong",
+      "Qi Tian",
+      "Zijian Zhang",
+      "Rox Min",
+      "Zuozhuo Dai",
+      "Jin Zhou",
+      "Jiangfeng Xiong",
+      "Xin Li",
+      "Bo Wu",
+      "Jianwei Zhang",
+      "Kathrina Wu",
+      "Qin Lin"
+    ],
+    "affiliations": [],
+    "published": "2024-12-03",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent advancements in video generation have significantly impacted daily life for both individuals and industries. However, the leading video generation models remain closed-source, resulting in a notable performance gap between industry capabilities and those available to the public. In this report, we introduce HunyuanVideo, an innovative open-source video foundation model that demonstrates performance in video generation comparable to, or even surpassing, that of leading closed-source models. HunyuanVideo encompasses a comprehensive framework that integrates several key elements, including data curation, advanced architectural design, progressive model scaling and training, and an efficient infrastructure tailored for large-scale model training and inference. As a result, we successfully trained a video generative model with over 13 billion parameters, making it the largest among all open-source models. We conducted extensive experiments and implemented a series of targeted designs to ensure high visual quality, motion dynamics, text-video alignment, and advanced filming techniques. According to evaluations by professionals, HunyuanVideo outperforms previous state-of-the-art models, including Runway Gen-3, Luma 1.6, and three top-performing Chinese video generative models. By releasing the code for the foundation model and its applications, we aim to bridge the gap between closed-source and open-source communities. This initiative will empower individuals within the community to experiment with their ideas, fostering a more dynamic and vibrant video generation ecosystem. The code is publicly available at https://github.com/Tencent/HunyuanVideo.",
+    "abstract_zh": "近期视频生成技术的进步对个人生活和各行业产生了显著影响。然而，领先的视频生成模型仍为闭源，导致行业能力与公众可用能力之间存在显著的性能差距。本报告介绍HunyuanVideo，一种创新的开源视频基础模型，其视频生成性能可与领先的闭源模型相媲美甚至超越。HunyuanVideo涵盖一个综合框架，整合了若干关键要素，包括数据整理、先进架构设计、渐进式模型缩放与训练，以及面向大规模模型训练和推理的高效基础设施。由此，我们成功训练了一个参数量超过130亿的视频生成模型，使其成为所有开源模型中规模最大的。我们开展了大量实验，并实施了一系列针对性设计，以确保高视觉质量、运动动态、文本-视频对齐以及高级拍摄技术。根据专业人员的评估，HunyuanVideo优于此前最先进的模型，包括Runway Gen-3、Luma 1.6以及三个表现最佳的中文视频生成模型。通过发布基础模型及其应用的代码，我们旨在弥合闭源与开源社区之间的差距。这一举措将赋能社区内的个人进行创意实验，促进更加活跃和充满活力的视频生成生态系统。代码已公开于 https://github.com/Tencent/HunyuanVideo。",
+    "tldr_zh": "提出开源视频基础模型HunyuanVideo（130亿参数），通过数据整理、架构设计与渐进式训练等系统性框架，在专业评估中超越Runway Gen-3等闭源模型。",
+    "why_zh": "适合关注视频生成模型架构设计与大规模训练工程的研究者。其数据整理策略、渐进式缩放训练流程及高效推理基础设施的设计细节，对构建同类开源模型具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2412.03603",
+    "pdf_url": "https://arxiv.org/pdf/2412.03603",
+    "github_repo": "Tencent/HunyuanVideo",
+    "github_stars": 12959,
+    "hf_repo": "tencent/HunyuanVideo",
+    "hf_likes": 15,
+    "hf_downloads": 10809,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 2373,
+    "citations_per_year": 1157.2,
+    "recent_citations": 2366,
+    "influential_citations": 299,
+    "counts_by_year": {
+      "2024": 7,
+      "2025": 577,
+      "2026": 1789
+    },
+    "momentum": 5.0,
+    "importance_score": 6.56,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 6.48,
+      "github_star": 8.19,
+      "huggingface_downloads": 5.42,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 7.08
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2405.01434",
+    "arxiv_id": "2405.01434",
+    "doi": "10.48550/arXiv.2405.01434",
+    "title": "StoryDiffusion: Consistent Self-Attention for Long-Range Image and Video Generation",
+    "authors": [
+      "Yupeng Zhou",
+      "Daquan Zhou",
+      "Ming-Ming Cheng",
+      "Jiashi Feng",
+      "Qibin Hou"
+    ],
+    "affiliations": [
+      "Nankai University",
+      "ByteDance (China)"
+    ],
+    "published": "2024-05-02",
+    "venue": "NeurIPS 2024",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "For recent diffusion-based generative models, maintaining consistent content across a series of generated images, especially those containing subjects and complex details, presents a significant challenge. In this paper, we propose a new way of self-attention calculation, termed Consistent Self-Attention, that significantly boosts the consistency between the generated images and augments prevalent pretrained diffusion-based text-to-image models in a zero-shot manner. To extend our method to long-range video generation, we further introduce a novel semantic space temporal motion prediction module, named Semantic Motion Predictor. It is trained to estimate the motion conditions between two provided images in the semantic spaces. This module converts the generated sequence of images into videos with smooth transitions and consistent subjects that are significantly more stable than the modules based on latent spaces only, especially in the context of long video generation. By merging these two novel components, our framework, referred to as StoryDiffusion, can describe a text-based story with consistent images or videos encompassing a rich variety of contents. The proposed StoryDiffusion encompasses pioneering explorations in visual story generation with the presentation of images and videos, which we hope could inspire more research from the aspect of architectural modifications. Our code is made publicly available at https://github.com/HVision-NKU/StoryDiffusion.",
+    "abstract_zh": "对于近期基于扩散的生成模型，在一系列生成图像中保持内容一致性（尤其是包含主体和复杂细节的图像）是一项重大挑战。本文提出了一种新的自注意力计算方式，称为一致自注意力（Consistent Self-Attention），显著提升了生成图像之间的一致性，并以零样本方式增强了现有的预训练文本到图像扩散模型。为将方法扩展至长程视频生成，我们进一步引入了一个新颖的语义空间时序运动预测模块，命名为语义运动预测器（Semantic Motion Predictor）。该模块被训练用于在语义空间中估计两张给定图像之间的运动条件。该模块将生成的图像序列转化为具有平滑过渡和一致主体的视频，其稳定性显著优于仅基于潜空间的模块，尤其在长视频生成场景中。通过融合这两个新颖组件，我们的框架（称为StoryDiffusion）能够以一致的图像或视频描述基于文本的故事，涵盖丰富的内容类型。所提出的StoryDiffusion在视觉故事生成（以图像和视频呈现）方面进行了开创性探索，我们希望这能从架构修改的角度激发更多研究。代码已在 https://github.com/HVision-NKU/StoryDiffusion 公开。",
+    "tldr_zh": "提出一致自注意力与语义运动预测器两个模块，以零样本方式实现长程图像与视频中主体和内容的跨帧一致性生成。",
+    "why_zh": "适合关注扩散模型架构改进与视觉叙事生成的研究者；其零样本增强策略和语义空间运动建模思路可为多帧一致性生成提供可借鉴的设计范式。",
+    "abs_url": "https://arxiv.org/abs/2405.01434",
+    "pdf_url": "https://arxiv.org/pdf/2405.01434",
+    "github_repo": "HVision-NKU/StoryDiffusion",
+    "github_stars": 6532,
+    "hf_repo": "remyxai/story-diffusion-flux-modular",
+    "hf_likes": 52,
+    "hf_downloads": 21,
+    "openreview_url": "https://openreview.net/forum?id=VFqzxhINFU",
+    "openreview_average": null,
+    "citation_count": 378,
+    "citations_per_year": 143.2,
+    "recent_citations": 356,
+    "influential_citations": 49,
+    "counts_by_year": {
+      "2024": 22,
+      "2025": 138,
+      "2026": 218
+    },
+    "momentum": 5.0,
+    "importance_score": 6.2,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 4.95,
+      "github_star": 7.6,
+      "huggingface_downloads": 2.32,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.62,
+      "velocity": 5.36
+    },
+    "tags": [
+      "Spotlight",
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2410.05954",
+    "arxiv_id": "2410.05954",
+    "doi": "10.48550/arXiv.2410.05954",
+    "title": "Pyramidal Flow Matching for Efficient Video Generative Modeling",
+    "authors": [
+      "Yang Jin",
+      "Zhicheng Sun",
+      "Ningyuan Li",
+      "Kun Xu",
+      "Kun Xu",
+      "Hao Jiang",
+      "Nan Zhuang",
+      "Quzhe Huang",
+      "Yang Song",
+      "Yadong Mu",
+      "Zhouchen Lin"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Beijing University of Posts and Telecommunications",
+      "Kuaishou (China)"
+    ],
+    "published": "2024-10-08",
+    "venue": "ICLR 2025",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Video generation requires modeling a vast spatiotemporal space, which demands significant computational resources and data usage. To reduce the complexity, the prevailing approaches employ a cascaded architecture to avoid direct training with full resolution latent. Despite reducing computational demands, the separate optimization of each sub-stage hinders knowledge sharing and sacrifices flexibility. This work introduces a unified pyramidal flow matching algorithm. It reinterprets the original denoising trajectory as a series of pyramid stages, where only the final stage operates at the full resolution, thereby enabling more efficient video generative modeling. Through our sophisticated design, the flows of different pyramid stages can be interlinked to maintain continuity. Moreover, we craft autoregressive video generation with a temporal pyramid to compress the full-resolution history. The entire framework can be optimized in an end-to-end manner and with a single unified Diffusion Transformer (DiT). Extensive experiments demonstrate that our method supports generating high-quality 5-second (up to 10-second) videos at 768p resolution and 24 FPS within 20.7k A100 GPU training hours. All code and models are open-sourced at https://pyramid-flow.github.io.",
+    "abstract_zh": "视频生成需要对庞大的时空空间进行建模，这对计算资源和数据量提出了很高的要求。为降低复杂度，主流方法采用级联架构以避免在全分辨率潜空间上直接训练。尽管级联架构降低了计算需求，但各子阶段的独立优化阻碍了知识共享并牺牲了灵活性。本文提出了一种统一的金字塔流匹配（Pyramidal Flow Matching）算法，将原始去噪轨迹重新诠释为一系列金字塔阶段，其中仅最终阶段在全分辨率上运行，从而实现更高效的视频生成建模。通过精心设计，不同金字塔阶段的流可以相互关联以保持连续性。此外，我们设计了基于时间金字塔的自回归视频生成方法，以压缩全分辨率历史。整个框架可以端到端优化，并采用单一统一的 Diffusion Transformer（DiT）。大量实验表明，我们的方法在 20.7k A100 GPU 训练小时内即可生成 768p 分辨率、24 FPS 的高质量 5 秒（最长 10 秒）视频。所有代码和模型已在 https://pyramid-flow.github.io 开源。",
+    "tldr_zh": "提出统一的金字塔流匹配算法，将去噪轨迹分解为多分辨率金字塔阶段并以单一DiT端到端优化，在20.7k A100 GPU小时内生成768p/24FPS高质量视频。",
+    "why_zh": "适合关注视频生成效率与架构设计的读者。其将级联多分辨率训练统一为端到端流匹配的思路，对降低视频扩散模型训练成本、设计多尺度生成框架具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2410.05954",
+    "pdf_url": "https://arxiv.org/pdf/2410.05954",
+    "github_repo": "jy0205/Pyramid-Flow",
+    "github_stars": 3217,
+    "hf_repo": "rain1011/pyramid-flow-sd3",
+    "hf_likes": 41,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=66NzcRQuOq",
+    "openreview_average": null,
+    "citation_count": 486,
+    "citations_per_year": 220.5,
+    "recent_citations": 482,
+    "influential_citations": 48,
+    "counts_by_year": {
+      "2024": 4,
+      "2025": 153,
+      "2026": 329
+    },
+    "momentum": 5.0,
+    "importance_score": 6.1,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 5.16,
+      "github_star": 6.99,
+      "huggingface_downloads": 2.18,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 5.63
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2505.13389",
+    "arxiv_id": "2505.13389",
+    "doi": "10.48550/arXiv.2505.13389",
+    "title": "VSA: Faster Video Diffusion with Trainable Sparse Attention",
+    "authors": [
+      "Peiyuan Zhang",
+      "Yongqi Chen",
+      "Haofeng Huang",
+      "Will Lin",
+      "Zhengzhong Liu",
+      "Ion Stoica",
+      "Eric Xing",
+      "Hao Zhang"
+    ],
+    "affiliations": [
+      "University of California San Diego",
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "University of California, Berkeley"
+    ],
+    "published": "2025-05-19",
+    "venue": "NeurIPS 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Scaling video diffusion transformers (DiTs) is limited by their quadratic 3D attention, even though most of the attention mass concentrates on a small subset of positions. We turn this observation into VSA, a trainable, hardware-efficient sparse attention that replaces full attention at \\emph{both} training and inference. In VSA, a lightweight coarse stage pools tokens into tiles and identifies high-weight \\emph{critical tokens}; a fine stage computes token-level attention only inside those tiles subjecting to block computing layout to ensure hard efficiency. This leads to a single differentiable kernel that trains end-to-end, requires no post-hoc profiling, and sustains 85\\% of FlashAttention3 MFU. We perform a large sweep of ablation studies and scaling-law experiments by pretraining DiTs from 60M to 1.4B parameters. VSA reaches a Pareto point that cuts training FLOPS by 2.53$\\times$ with no drop in diffusion loss. Retrofitting the open-source Wan-2.1 model speeds up attention time by 6$\\times$ and lowers end-to-end generation time from 31s to 18s with comparable quality. These results establish trainable sparse attention as a practical alternative to full attention and a key enabler for further scaling of video diffusion models. Code will be available at https://github.com/hao-ai-lab/FastVideo.",
+    "abstract_zh": "视频扩散Transformer（DiT）的扩展受限于其二次复杂度的3D注意力机制，尽管大部分注意力权重集中在少量位置上。我们将这一观察转化为VSA——一种可训练的、硬件高效的稀疏注意力机制，在训练和推理阶段均替代全注意力。在VSA中，轻量级的粗粒度阶段将token池化为tile并识别高权重的关键token；细粒度阶段仅在这些tile内部计算token级注意力，并受限于块计算布局以确保硬性效率。这形成了一个可微分的单一kernel，支持端到端训练，无需事后性能分析，并维持FlashAttention3 85%的MFU。我们通过从60M到1.4B参数的DiT预训练进行了大规模消融实验和缩放定律实验。VSA达到了一个帕累托最优点，将训练FLOPS降低2.53倍且扩散损失无下降。对开源Wan-2.1模型的改造使注意力计算加速6倍，端到端生成时间从31秒降至18秒，质量相当。这些结果确立了可训练稀疏注意力作为全注意力的实用替代方案，以及视频扩散模型进一步扩展的关键推动力。代码将在 https://github.com/hao-ai-lab/FastVideo 发布。",
+    "tldr_zh": "VSA通过粗-细两阶段可训练稀疏注意力替代全注意力，在训练与推理中均实现硬件高效加速，训练FLOPS降低2.53倍且扩散损失无损。",
+    "why_zh": "适合关注视频生成模型效率与可扩展性的研究者；其两阶段稀疏注意力设计及端到端可微kernel实现可为扩散模型加速提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2505.13389",
+    "pdf_url": "https://arxiv.org/pdf/2505.13389",
+    "github_repo": "hao-ai-lab/FastVideo",
+    "github_stars": 4899,
+    "hf_repo": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+    "hf_likes": 39,
+    "hf_downloads": 116022,
+    "openreview_url": "https://openreview.net/forum?id=VrYCLQ5inI",
+    "openreview_average": null,
+    "citation_count": 101,
+    "citations_per_year": 63.4,
+    "recent_citations": 101,
+    "influential_citations": 13,
+    "counts_by_year": {
+      "2025": 9,
+      "2026": 92
+    },
+    "momentum": null,
+    "importance_score": 6.07,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.86,
+      "github_star": 7.35,
+      "huggingface_downloads": 6.81,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.69,
+      "velocity": 4.22
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2503.09642",
+    "arxiv_id": "2503.09642",
+    "doi": "10.48550/arXiv.2503.09642",
+    "title": "Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k",
+    "authors": [
+      "Zangwei Zheng",
+      "Xiangyu Peng",
+      "Yuxuan Lou",
+      "Chenhui Shen",
+      "Tom Young",
+      "Xinying Guo",
+      "Binluo Wang",
+      "Hang Xu",
+      "Hongxin Liu",
+      "Mingyan Jiang",
+      "Wenjun Li",
+      "Yuhui Wang"
+    ],
+    "affiliations": [],
+    "published": "2025-03-12",
+    "venue": "",
+    "categories": [
+      "cs.GR",
+      "cs.AI"
+    ],
+    "abstract": "Video generation models have achieved remarkable progress in the past year. The quality of AI video continues to improve, but at the cost of larger model size, increased data quantity, and greater demand for training compute. In this report, we present Open-Sora 2.0, a commercial-level video generation model trained for only $200k. With this model, we demonstrate that the cost of training a top-performing video generation model is highly controllable. We detail all techniques that contribute to this efficiency breakthrough, including data curation, model architecture, training strategy, and system optimization. According to human evaluation results and VBench scores, Open-Sora 2.0 is comparable to global leading video generation models including the open-source HunyuanVideo and the closed-source Runway Gen-3 Alpha. By making Open-Sora 2.0 fully open-source, we aim to democratize access to advanced video generation technology, fostering broader innovation and creativity in content creation. All resources are publicly available at: https://github.com/hpcaitech/Open-Sora.",
+    "abstract_zh": "过去一年，视频生成模型取得了显著进展。AI视频质量持续提升，但代价是更大的模型规模、更多的数据量以及更高的训练算力需求。本报告提出Open-Sora 2.0，一个仅以20万美元训练成本实现的商用级视频生成模型。通过该模型，我们证明训练顶级视频生成模型的成本是高度可控的。我们详细阐述了促成这一效率突破的所有技术，包括数据筛选、模型架构、训练策略和系统优化。根据人工评估结果和VBench评分，Open-Sora 2.0可与全球领先的视频生成模型相媲美，包括开源的HunyuanVideo和闭源的Runway Gen-3 Alpha。通过将Open-Sora 2.0完全开源，我们旨在使先进视频生成技术的获取更加普惠，促进内容创作领域更广泛的创新与创造力。所有资源已公开发布于：https://github.com/hpcaitech/Open-Sora。",
+    "tldr_zh": "以仅20万美元训练成本实现商用级视频生成模型Open-Sora 2.0，性能与HunyuanVideo及Runway Gen-3 Alpha相当。",
+    "why_zh": "适合关注视频生成模型训练效率与成本控制的研究者和工程师，可借鉴其在数据筛选、模型架构、训练策略及系统优化方面的具体实践与消融分析。",
+    "abs_url": "https://arxiv.org/abs/2503.09642",
+    "pdf_url": "https://arxiv.org/pdf/2503.09642",
+    "github_repo": "hpcaitech/Open-Sora",
+    "github_stars": 30004,
+    "hf_repo": "hpcai-tech/Open-Sora-v2",
+    "hf_likes": 20,
+    "hf_downloads": 8298,
+    "openreview_url": "https://openreview.net/forum?id=tsKk1H1DvG",
+    "openreview_average": null,
+    "citation_count": 249,
+    "citations_per_year": 139.9,
+    "recent_citations": 249,
+    "influential_citations": 31,
+    "counts_by_year": {
+      "2025": 47,
+      "2026": 202
+    },
+    "momentum": null,
+    "importance_score": 5.87,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.6,
+      "github_star": 8.92,
+      "huggingface_downloads": 5.27,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.7,
+      "velocity": 5.03
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2511.18870",
+    "arxiv_id": "2511.18870",
+    "doi": "10.48550/arXiv.2511.18870",
+    "title": "HunyuanVideo 1.5 Technical Report",
+    "authors": [
+      "Bing Wu",
+      "Chang Zou",
+      "Changlin Li",
+      "Duojun Huang",
+      "Fang Yang",
+      "Hao Tan",
+      "Jack Peng",
+      "Jianbing Wu",
+      "Jiangfeng Xiong",
+      "Jie Jiang",
+      "Linus",
+      "Patrol"
+    ],
+    "affiliations": [],
+    "published": "2025-11-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present HunyuanVideo 1.5, a lightweight yet powerful open-source video generation model that achieves state-of-the-art visual quality and motion coherence with only 8.3 billion parameters, enabling efficient inference on consumer-grade GPUs. This achievement is built upon several key components, including meticulous data curation, an advanced DiT architecture featuring selective and sliding tile attention (SSTA), enhanced bilingual understanding through glyph-aware text encoding, progressive pre-training and post-training, and an efficient video super-resolution network. Leveraging these designs, we developed a unified framework capable of high-quality text-to-video and image-to-video generation across multiple durations and resolutions. Extensive experiments demonstrate that this compact and proficient model establishes a new state-of-the-art among open-source video generation models. By releasing the code and model weights, we provide the community with a high-performance foundation that lowers the barrier to video creation and research, making advanced video generation accessible to a broader audience. All open-source assets are publicly available at https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5.",
+    "abstract_zh": "我们提出 HunyuanVideo 1.5，一个轻量而强大的开源视频生成模型，仅以 83 亿参数即可实现最先进的视觉质量与运动连贯性，支持在消费级 GPU 上进行高效推理。这一成果建立在若干关键组件之上，包括精细的数据筛选、采用选择性滑动分块注意力（SSTA）的先进 DiT 架构、通过字形感知文本编码增强的双语理解能力、渐进式预训练与后训练，以及高效的视频超分辨率网络。基于上述设计，我们构建了一个统一框架，能够在多种时长和分辨率下实现高质量的文生视频与图生视频生成。大量实验表明，这一紧凑而高效的模型在开源视频生成模型中确立了新的最先进水平。通过开源代码与模型权重，我们为社区提供了一个高性能基础，降低了视频创作与研究的门槛，使先进的视频生成技术惠及更广泛的用户群体。所有开源资源已公开发布于 https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5。",
+    "tldr_zh": "HunyuanVideo 1.5 以 83 亿参数结合 SSTA 注意力与字形感知编码等设计，在消费级 GPU 上实现开源视频生成新 SOTA。",
+    "why_zh": "适合关注高效视频生成架构与开源模型部署的研究者；其 SSTA 注意力、字形感知编码及渐进式训练策略对资源受限场景下的视频生成系统设计具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2511.18870",
+    "pdf_url": "https://arxiv.org/pdf/2511.18870",
+    "github_repo": "Tencent-Hunyuan/HunyuanVideo-1.5",
+    "github_stars": 4642,
+    "hf_repo": "tencent/HunyuanVideo-1.5",
+    "hf_likes": 29,
+    "hf_downloads": 2067,
+    "openreview_url": "https://openreview.net/forum?id=t9rlqAgJtt",
+    "openreview_average": null,
+    "citation_count": 333,
+    "citations_per_year": 309.5,
+    "recent_citations": 333,
+    "influential_citations": 35,
+    "counts_by_year": {
+      "2025": 5,
+      "2026": 328
+    },
+    "momentum": null,
+    "importance_score": 5.63,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.84,
+      "github_star": 7.3,
+      "huggingface_downloads": 4.46,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 5.3
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2510.22200",
+    "arxiv_id": "2510.22200",
+    "doi": "10.48550/arXiv.2510.22200",
+    "title": "LongCat-Video Technical Report",
+    "authors": [
+      "Meituan LongCat Team",
+      "Xunliang Cai",
+      "Qilong Huang",
+      "Zhuoliang Kang",
+      "Hongyu Li",
+      "Shijun Liang",
+      "Liya Ma",
+      "Siyu Ren",
+      "Xiaoming Wei",
+      "Rixu Xie",
+      "Tong Zhang"
+    ],
+    "affiliations": [],
+    "published": "2025-10-25",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation is a critical pathway toward world models, with efficient long video inference as a key capability. Toward this end, we introduce LongCat-Video, a foundational video generation model with 13.6B parameters, delivering strong performance across multiple video generation tasks. It particularly excels in efficient and high-quality long video generation, representing our first step toward world models. Key features include: Unified architecture for multiple tasks: Built on the Diffusion Transformer (DiT) framework, LongCat-Video supports Text-to-Video, Image-to-Video, and Video-Continuation tasks with a single model; Long video generation: Pretraining on Video-Continuation tasks enables LongCat-Video to maintain high quality and temporal coherence in the generation of minutes-long videos; Efficient inference: LongCat-Video generates 720p, 30fps videos within minutes by employing a coarse-to-fine generation strategy along both the temporal and spatial axes. Block Sparse Attention further enhances efficiency, particularly at high resolutions; Strong performance with multi-reward RLHF: Multi-reward RLHF training enables LongCat-Video to achieve performance on par with the latest closed-source and leading open-source models. Code and model weights are publicly available to accelerate progress in the field.",
+    "abstract_zh": "视频生成是迈向世界模型的关键路径，高效的长视频推理是其中的核心能力。为此，我们提出LongCat-Video，一个拥有13.6B参数的基础视频生成模型，在多项视频生成任务上表现优异，尤其在高效、高质量的长视频生成方面表现突出，代表我们迈向世界模型的第一步。主要特性包括：多任务统一架构——基于扩散Transformer（DiT）框架，LongCat-Video以单一模型支持文本到视频（Text-to-Video）、图像到视频（Image-to-Video）和视频续写（Video-Continuation）任务；长视频生成——通过在视频续写任务上的预训练，LongCat-Video能够在生成分钟级视频时保持高质量与时间连贯性；高效推理——LongCat-Video采用沿时间和空间两个维度的由粗到细生成策略，可在数分钟内生成720p、30fps的视频；块稀疏注意力（Block Sparse Attention）进一步提升了效率，尤其在高分辨率场景下；多奖励RLHF带来的强劲性能——多奖励RLHF训练使LongCat-Video达到与最新闭源及领先开源模型相当的水平。代码与模型权重已公开，以推动该领域的进展。",
+    "tldr_zh": "LongCat-Video基于DiT架构统一支持文生视频、图生视频与视频续写，通过块稀疏注意力和由粗到细策略实现分钟级720p/30fps高效长视频生成。",
+    "why_zh": "适合关注视频生成与世界模型的研究者。其统一多任务架构、块稀疏注意力加速方案及多奖励RLHF训练策略对长视频生成效率优化有直接参考价值，且代码与权重开源便于复现与二次开发。",
+    "abs_url": "https://arxiv.org/abs/2510.22200",
+    "pdf_url": "https://arxiv.org/pdf/2510.22200",
+    "github_repo": "meituan-longcat/LongCat-Video",
+    "github_stars": 9979,
+    "hf_repo": "meituan-longcat/LongCat-Video",
+    "hf_likes": 44,
+    "hf_downloads": 8835,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 158,
+    "citations_per_year": 136.4,
+    "recent_citations": 158,
+    "influential_citations": 12,
+    "counts_by_year": {
+      "2025": 6,
+      "2026": 152
+    },
+    "momentum": null,
+    "importance_score": 5.55,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.23,
+      "github_star": 7.96,
+      "huggingface_downloads": 5.3,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.58,
+      "velocity": 4.62
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2402.17177",
+    "arxiv_id": "2402.17177",
+    "doi": "10.48550/arXiv.2402.17177",
+    "title": "Sora: A Review on Background, Technology, Limitations, and Opportunities of Large Vision Models",
+    "authors": [
+      "Yixin Liu",
+      "Kai Zhang",
+      "Yuan Li",
+      "Zhiling Yan",
+      "Chujie Gao",
+      "Ruoxi Chen",
+      "Zhengqing Yuan",
+      "Yue Huang",
+      "Hanchi Sun",
+      "Jianfeng Gao",
+      "Lifang He",
+      "Lichao Sun"
+    ],
+    "affiliations": [
+      "Lehigh University",
+      "Microsoft (United States)"
+    ],
+    "published": "2024-02-27",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Sora is a text-to-video generative AI model, released by OpenAI in February 2024. The model is trained to generate videos of realistic or imaginative scenes from text instructions and show potential in simulating the physical world. Based on public technical reports and reverse engineering, this paper presents a comprehensive review of the model's background, related technologies, applications, remaining challenges, and future directions of text-to-video AI models. We first trace Sora's development and investigate the underlying technologies used to build this \"world simulator\". Then, we describe in detail the applications and potential impact of Sora in multiple industries ranging from film-making and education to marketing. We discuss the main challenges and limitations that need to be addressed to widely deploy Sora, such as ensuring safe and unbiased video generation. Lastly, we discuss the future development of Sora and video generation models in general, and how advancements in the field could enable new ways of human-AI interaction, boosting productivity and creativity of video generation.",
+    "abstract_zh": "Sora 是 OpenAI 于 2024 年 2 月发布的文本到视频生成式 AI 模型。该模型经训练可根据文本指令生成逼真或富有想象力的场景视频，并展现出模拟物理世界的潜力。基于公开技术报告和逆向工程，本文对文本到视频 AI 模型的背景、相关技术、应用、剩余挑战和未来方向进行了全面综述。我们首先追溯 Sora 的发展历程，并研究用于构建这一“世界模拟器”的底层技术。然后，我们详细描述 Sora 在从电影制作、教育到营销等多个行业中的应用和潜在影响。我们讨论为广泛部署 Sora 需要解决的主要挑战和局限，例如确保安全且无偏见的视频生成。最后，我们讨论 Sora 及视频生成模型的未来发展，以及该领域的进步如何能够实现人机交互的新方式，提升视频生成的生产力和创造力。",
+    "tldr_zh": "综述Sora的背景、底层技术、行业应用与局限，并展望文本到视频模型的人机交互与生产力前景。",
+    "why_zh": "适合关注生成式视频与世界模型的研究者阅读；可系统了解Sora的技术脉络、应用场景、安全偏见等部署挑战及未来方向，为相关研究提供框架性参考。",
+    "abs_url": "https://arxiv.org/abs/2402.17177",
+    "pdf_url": "https://arxiv.org/pdf/2402.17177",
+    "github_repo": "lichao-sun/SoraReview",
+    "github_stars": 501,
+    "hf_repo": null,
+    "hf_likes": 87,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=iquwLuJePV",
+    "openreview_average": null,
+    "citation_count": 947,
+    "citations_per_year": 336.1,
+    "recent_citations": 766,
+    "influential_citations": 35,
+    "counts_by_year": {
+      "2023": 7,
+      "2024": 172,
+      "2025": 386,
+      "2026": 380
+    },
+    "momentum": 4.31,
+    "importance_score": 5.51,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 5.71,
+      "github_star": 5.38,
+      "huggingface_downloads": 2.61,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.78,
+      "velocity": 6.05
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2502.02492",
+    "arxiv_id": "2502.02492",
+    "doi": "10.48550/arXiv.2502.02492",
+    "title": "VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion Generation in Video Models",
+    "authors": [
+      "Hila Chefer",
+      "Uriel Singer",
+      "Amit Zohar",
+      "Yuval Kirstain",
+      "Adam Polyak",
+      "Yaniv Taigman",
+      "Lior Wolf",
+      "Shelly Sheynin"
+    ],
+    "affiliations": [
+      "Tel Aviv University",
+      "Meta (United States)"
+    ],
+    "published": "2025-02-04",
+    "venue": "ICML 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Despite tremendous recent progress, generative video models still struggle to capture real-world motion, dynamics, and physics. We show that this limitation arises from the conventional pixel reconstruction objective, which biases models toward appearance fidelity at the expense of motion coherence. To address this, we introduce VideoJAM, a novel framework that instills an effective motion prior to video generators, by encouraging the model to learn a joint appearance-motion representation. VideoJAM is composed of two complementary units. During training, we extend the objective to predict both the generated pixels and their corresponding motion from a single learned representation. During inference, we introduce Inner-Guidance, a mechanism that steers the generation toward coherent motion by leveraging the model's own evolving motion prediction as a dynamic guidance signal. Notably, our framework can be applied to any video model with minimal adaptations, requiring no modifications to the training data or scaling of the model. VideoJAM achieves state-of-the-art performance in motion coherence, surpassing highly competitive proprietary models while also enhancing the perceived visual quality of the generations. These findings emphasize that appearance and motion can be complementary and, when effectively integrated, enhance both the visual quality and the coherence of video generation. Project website: https://hila-chefer.github.io/videojam-paper.github.io/",
+    "abstract_zh": "尽管生成式视频模型近期取得了巨大进展，但在捕捉真实世界的运动、动力学和物理规律方面仍存在困难。我们发现，这一局限源于传统的像素重建目标，该目标使模型偏向外观保真度而牺牲了运动连贯性。为解决这一问题，我们提出VideoJAM，一种新颖的框架，通过鼓励模型学习联合外观-运动表征，为视频生成器注入有效的运动先验。VideoJAM由两个互补单元组成。在训练阶段，我们将目标扩展为从单一学习表征同时预测生成像素及其对应的运动。在推理阶段，我们引入Inner-Guidance机制，利用模型自身演化的运动预测作为动态引导信号，将生成过程导向连贯的运动。值得注意的是，该框架可应用于任何视频模型，仅需极少的适配，无需修改训练数据或扩展模型规模。VideoJAM在运动连贯性方面达到了最先进性能，超越了极具竞争力的专有模型，同时提升了生成结果的感知视觉质量。这些发现表明，外观与运动可以互补，当有效整合时，能够同时提升视频生成的视觉质量与连贯性。项目主页：https://hila-chefer.github.io/videojam-paper.github.io/",
+    "tldr_zh": "VideoJAM通过联合外观-运动表征训练及Inner-Guidance推理机制，在不修改数据或扩展模型的前提下显著提升视频生成的运动连贯性。",
+    "why_zh": "适合关注视频生成中运动建模与物理一致性的研究者；其训练目标扩展与Inner-Guidance推理机制设计简洁、即插即用，可为改进现有视频生成模型的运动质量提供直接参考。",
+    "abs_url": "https://arxiv.org/abs/2502.02492",
+    "pdf_url": "https://arxiv.org/pdf/2502.02492",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 66,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=yMJcHWcb2Z",
+    "openreview_average": null,
+    "citation_count": 156,
+    "citations_per_year": 83.1,
+    "recent_citations": 156,
+    "influential_citations": 14,
+    "counts_by_year": {
+      "2025": 35,
+      "2026": 121
+    },
+    "momentum": null,
+    "importance_score": 4.88,
+    "venue_score": 9.0,
+    "cis_components": {
+      "citation": 4.22,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.45,
+      "openreview": 5.0,
+      "venue": 9.0,
+      "novelty": 9.65,
+      "velocity": 4.61
+    },
+    "tags": [
+      "Oral",
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "10.1145_3641519.3657407",
+    "arxiv_id": "",
+    "doi": "10.1145/3641519.3657407",
+    "title": "I2V-Adapter: A General Image-to-Video Adapter for Diffusion Models",
+    "authors": [
+      "Xun Guo",
+      "Mingwu Zheng",
+      "Liang Hou",
+      "Yuan Gao",
+      "Yufan Deng",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Yufan Liu",
+      "Weiming Hu",
+      "Zheng-Jun Zha",
+      "Haibin Huang",
+      "Chongyang Ma"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Kuaishou (China)",
+      "Chinese Academy of Sciences",
+      "Institute of Automation"
+    ],
+    "published": "2024-07-13",
+    "venue": "SIGGRAPH 2024",
+    "categories": [],
+    "abstract": "Text-guided image-to-video (I2V) generation aims to generate a coherent video that preserves the identity of the input image and semantically aligns with the input prompt. Existing methods typically augment pretrained text-to-video (T2V) models by either concatenating the image with noised video frames channel-wise before being fed into the model or injecting the image embedding produced by pretrained image encoders in cross-attention modules. However, the former approach often necessitates altering the fundamental weights of pretrained T2V models, thus restricting the model’s compatibility within the open-source communities and disrupting the model’s prior knowledge. Meanwhile, the latter typically fails to preserve the identity of the input image. We present I2V-Adapter to overcome such limitations. I2V-Adapter adeptly propagates the unnoised input image to subsequent noised frames through a cross-frame attention mechanism, maintaining the identity of the input image without any changes to the pretrained T2V model. Notably, I2V-Adapter only introduces a few trainable parameters, significantly alleviating the training cost and also ensures compatibility with existing community-driven personalized models and control tools. Moreover, we propose a novel Frame Similarity Prior to balance the motion amplitude and the stability of generated videos through two adjustable control coefficients. Our experimental results demonstrate that I2V-Adapter is capable of producing high-quality videos. This performance, coupled with its agility and adaptability, represents a substantial advancement in the field of I2V, particularly for personalized and controllable applications.",
+    "abstract_zh": "文本引导的图像到视频（I2V）生成旨在生成一段连贯的视频，既保留输入图像的身份特征，又在语义上与输入提示对齐。现有方法通常通过两种方式增强预训练的文本到视频（T2V）模型：一是将图像与加噪视频帧在通道维度拼接后输入模型，二是在交叉注意力模块中注入预训练图像编码器生成的图像嵌入。然而，前者往往需要修改预训练T2V模型的基础权重，从而限制了模型在开源社区中的兼容性并破坏了模型的先验知识；后者则通常无法有效保留输入图像的身份特征。我们提出I2V-Adapter以克服上述局限。I2V-Adapter通过跨帧注意力机制将未加噪的输入图像有效地传播至后续加噪帧，在不对预训练T2V模型做任何修改的前提下保持输入图像的身份特征。值得注意的是，I2V-Adapter仅引入少量可训练参数，显著降低了训练成本，同时确保与现有社区驱动的个性化模型及控制工具的兼容性。此外，我们提出了一种新颖的帧相似度先验（Frame Similarity Prior），通过两个可调控制系数来平衡生成视频的运动幅度与稳定性。实验结果表明，I2V-Adapter能够生成高质量视频。这一性能表现，结合其轻量性与适应性，代表了I2V领域的一项实质性进展，尤其适用于个性化与可控应用场景。",
+    "tldr_zh": "I2V-Adapter利用跨帧注意力将输入图像传播至加噪帧，无需修改预训练T2V模型即可保持图像身份，并以帧相似度先验平衡运动与稳定性。",
+    "why_zh": "适合关注视频生成中身份保持与模型兼容性的研究者；其轻量适配器设计与帧相似度先验机制可为个性化视频生成及可控生成任务提供可借鉴的工程方案。",
+    "abs_url": "https://doi.org/10.1145/3641519.3657407",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 101,
+    "citations_per_year": 41.4,
+    "recent_citations": 118,
+    "influential_citations": 4,
+    "counts_by_year": {
+      "2024": 14,
+      "2025": 69,
+      "2026": 49
+    },
+    "momentum": 4.93,
+    "importance_score": 4.32,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 3.86,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.67,
+      "velocity": 4.36
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.16776",
+    "arxiv_id": "2512.16776",
+    "doi": "10.48550/arXiv.2512.16776",
+    "title": "Kling-Omni Technical Report",
+    "authors": [
+      "Kling Team",
+      "Jialu Chen",
+      "Yuanzheng Ci",
+      "Xiangyu Du",
+      "Zipeng Feng",
+      "Kun Gai",
+      "Sainan Guo",
+      "Feng Han",
+      "Jingbin He",
+      "Kang He",
+      "Xiao Hu",
+      "Xiaohua Hu"
+    ],
+    "affiliations": [],
+    "published": "2025-12-18",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present Kling-Omni, a generalist generative framework designed to synthesize high-fidelity videos directly from multimodal visual language inputs. Adopting an end-to-end perspective, Kling-Omni bridges the functional separation among diverse video generation, editing, and intelligent reasoning tasks, integrating them into a holistic system. Unlike disjointed pipeline approaches, Kling-Omni supports a diverse range of user inputs, including text instructions, reference images, and video contexts, processing them into a unified multimodal representation to deliver cinematic-quality and highly-intelligent video content creation. To support these capabilities, we constructed a comprehensive data system that serves as the foundation for multimodal video creation. The framework is further empowered by efficient large-scale pre-training strategies and infrastructure optimizations for inference. Comprehensive evaluations reveal that Kling-Omni demonstrates exceptional capabilities in in-context generation, reasoning-based editing, and multimodal instruction following. Moving beyond a content creation tool, we believe Kling-Omni is a pivotal advancement toward multimodal world simulators capable of perceiving, reasoning, generating and interacting with the dynamic and complex worlds.",
+    "abstract_zh": "我们提出Kling-Omni，一个通用生成框架，旨在直接从多模态视觉语言输入合成高保真视频。Kling-Omni采用端到端视角，弥合了视频生成、编辑与智能推理等多样化任务之间的功能割裂，将其整合为一个整体系统。与割裂的流水线方法不同，Kling-Omni支持文本指令、参考图像和视频上下文等多种用户输入，将其处理为统一的多模态表示，以交付电影级画质且高度智能的视频内容创作。为支撑上述能力，我们构建了一套全面的数据体系，作为多模态视频创作的基础。该框架还借助高效的大规模预训练策略及面向推理的基础设施优化进一步增强。全面评估表明，Kling-Omni在上下文内生成、基于推理的编辑以及多模态指令遵循方面展现出卓越能力。我们坚信，Kling-Omni不仅是一个内容创作工具，更是迈向能够感知、推理、生成并与动态复杂世界交互的多模态世界模拟器的关键一步。",
+    "tldr_zh": "Kling-Omni提出端到端多模态视频生成框架，将视频生成、编辑与推理统一于单一系统，支持文本、图像、视频混合输入，实现电影级智能视频创作。",
+    "why_zh": "适合关注多模态视频生成与编辑的研究者，可借鉴其端到端统一架构、多模态数据体系构建及大规模预训练与推理优化策略，对理解视频生成向多模态世界模拟器演进具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2512.16776",
+    "pdf_url": "https://arxiv.org/pdf/2512.16776",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 169,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 172,
+    "citations_per_year": 170.3,
+    "recent_citations": 172,
+    "influential_citations": 16,
+    "counts_by_year": {
+      "2026": 172
+    },
+    "momentum": null,
+    "importance_score": 4.16,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 4.3,
+      "github_star": 0.0,
+      "huggingface_downloads": 3.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.63,
+      "velocity": 4.7
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2607.14088",
+    "arxiv_id": "2607.14088",
+    "doi": "10.48550/arXiv.2607.14088",
+    "title": "VideoRAE: Taming Video Foundation Models for Generative Modeling via Representation Autoencoders",
+    "authors": [
+      "Zhihao Xie",
+      "Junfeng Wu",
+      "Xinting Hu",
+      "Junchao Huang",
+      "Li Jiang"
+    ],
+    "affiliations": [
+      "Chinese University of Hong Kong, Shenzhen",
+      "Huazhong University of Science and Technology",
+      "University of Science and Technology of China"
+    ],
+    "published": "2026-07-15",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation models typically rely on 3D-VAEs trained for pixel-level reconstruction, whose latent spaces may underrepresent semantic structure. We introduce VideoRAE, a representation autoencoder that converts features from a frozen video foundation model into compact, reconstruction-capable latents for video generation. A lightweight 1D self-attention projector compresses multi-scale hierarchical features, producing continuous latents for Diffusion Transformers and discrete tokens for autoregressive models through multi-codebook high-dimensional quantization. During decoding, a local-global representation alignment objective transfers semantic structure from the frozen encoder and removes the need for KL regularization. Comprehensive experiments show that VideoRAE achieves strong reconstruction in both continuous and discrete regimes. On UCF-101, autoregressive and diffusion generators built on VideoRAE achieve class-conditional gFVD scores of 40 and 93, respectively, while converging approximately five times faster than autoencoder baselines. In controlled 2B-parameter text-to-video experiments, replacing LTX-VAE with VideoRAE accelerates convergence and consistently improves VBench performance. These results establish frozen video foundation representations as compact, versatile, and generation-friendly video latents. Code and models are available at https://zhxie0117.github.io/VideoRAE/.",
+    "abstract_zh": "视频生成模型通常依赖为像素级重建而训练的3D-VAE，其潜在空间可能未能充分表征语义结构。我们提出VideoRAE，一种表示自编码器，将冻结的视频基础模型特征转换为紧凑且具备重建能力的潜在表示，用于视频生成。一个轻量级1D自注意力投影器压缩多尺度层次化特征，为Diffusion Transformer生成连续潜在表示，并通过多码本高维量化为自回归模型生成离散token。在解码阶段，局部-全局表示对齐目标从冻结编码器中迁移语义结构，从而无需KL正则化。全面实验表明，VideoRAE在连续和离散两种模式下均实现了强重建性能。在UCF-101上，基于VideoRAE构建的自回归和扩散生成器分别达到40和93的类条件gFVD分数，且收敛速度约为自编码器基线的五倍。在受控的2B参数文本到视频实验中，用VideoRAE替换LTX-VAE可加速收敛并持续提升VBench性能。这些结果确立了冻结视频基础模型表示作为紧凑、通用且适合生成的视频潜在表示的地位。代码和模型可在 https://zhxie0117.github.io/VideoRAE/ 获取。",
+    "tldr_zh": "VideoRAE将冻结视频基础模型特征经轻量投影压缩为紧凑潜在表示，结合局部-全局对齐实现强重建，收敛速度提升约五倍。",
+    "why_zh": "适合关注视频生成潜在空间设计与基础模型复用的研究者；其多码本量化与局部-全局对齐策略可为连续/离散统一生成框架提供可借鉴的表示压缩方案。",
+    "abs_url": "https://arxiv.org/abs/2607.14088",
+    "pdf_url": "https://arxiv.org/pdf/2607.14088",
+    "github_repo": "zhxie0117/VideoRAE",
+    "github_stars": 111,
+    "hf_repo": null,
+    "hf_likes": 9,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=81bbXpQzvh",
+    "openreview_average": null,
+    "citation_count": 14,
+    "citations_per_year": 28.0,
+    "recent_citations": 14,
+    "influential_citations": 1,
+    "counts_by_year": {
+      "2026": 14
+    },
+    "momentum": null,
+    "importance_score": 3.74,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 2.26,
+      "github_star": 4.08,
+      "huggingface_downloads": 1.34,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.59,
+      "velocity": 2.47
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2606.07649",
+    "arxiv_id": "2606.07649",
+    "doi": "10.48550/arXiv.2606.07649",
+    "title": "ViMax: Agentic Video Generation",
+    "authors": [
+      "Lingxuan Huang",
+      "Sizhe He",
+      "Hengji Zhou",
+      "Liqiang Nie",
+      "Lianghao Xia",
+      "Chao Huang"
+    ],
+    "affiliations": [
+      "University of Hong Kong",
+      "South China University of Technology",
+      "Harbin Institute of Technology"
+    ],
+    "published": "2026-06-02",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Long-form video generation requires systematic narrative planning and visual consistency that current short-clip methods cannot provide. Existing methods generate isolated sequences without narrative structure and lack mechanisms for maintaining character and environmental consistency across scenes. We present ViMax, an agentic video generation framework that addresses video creation through coordinated multi-agent collaboration where specialized components negotiate narrative decisions, visual continuity, and production quality. Our framework employs a hierarchical narrative engine with retrieval-augmented generation for global story coherence and a dependency-aware visual consistency mechanism that tracks character and environmental states across temporal boundaries, while VLM-guided agents continuously monitor and refine both narrative coherence and visual fidelity. The framework enables coordinated agent collaboration to generate extended narrative content. This maintains both storytelling integrity and visual coherence across multi-scene timelines.",
+    "abstract_zh": "长视频生成需要系统性的叙事规划和视觉一致性，而当前的短视频片段方法无法提供这些能力。现有方法生成缺乏叙事结构的孤立序列，且缺少跨场景维持角色与环境一致性的机制。我们提出ViMax，一个智能体视频生成框架，通过协调的多智能体协作来解决视频创作问题，其中专门化的组件协商叙事决策、视觉连续性和制作质量。该框架采用分层叙事引擎，结合检索增强生成以实现全局故事连贯性，并引入依赖感知的视觉一致性机制来追踪跨时间边界的角色与环境状态，同时由VLM引导的智能体持续监控和优化叙事连贯性与视觉保真度。该框架通过协调的智能体协作生成扩展叙事内容，在多场景时间线上同时保持叙事完整性和视觉连贯性。",
+    "tldr_zh": "提出ViMax多智能体视频生成框架，通过分层叙事引擎、依赖感知视觉一致性机制与VLM引导智能体协作，实现长视频的全局叙事连贯与跨场景视觉一致性。",
+    "why_zh": "适合关注长视频生成、多智能体协作及叙事一致性建模的研究者；其分层叙事引擎与依赖感知状态追踪机制可为跨场景视觉连贯性设计提供可借鉴的工程思路。",
+    "abs_url": "https://arxiv.org/abs/2606.07649",
+    "pdf_url": "https://arxiv.org/pdf/2606.07649",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=M1dh1wkpqb",
+    "openreview_average": null,
+    "citation_count": 44,
+    "citations_per_year": 79.2,
+    "recent_citations": 44,
+    "influential_citations": 11,
+    "counts_by_year": {
+      "2026": 44
+    },
+    "momentum": null,
+    "importance_score": 3.4,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 3.17,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.73,
+      "velocity": 3.47
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.20504",
+    "arxiv_id": "2601.20504",
+    "doi": "10.48550/arXiv.2601.20504",
+    "title": "Latent Temporal Discrepancy as Motion Prior: A Loss-Weighting Strategy for Dynamic Fidelity in T2V",
+    "authors": [
+      "Meiqi Wu",
+      "Bingze Song",
+      "Ruimin Lin",
+      "Chen Zhu",
+      "Xiaokun Feng",
+      "Jiahong Wu",
+      "Xiangxiang Chu",
+      "Kaiqi Huang"
+    ],
+    "affiliations": [
+      "Institute of Automation",
+      "University of Chinese Academy of Sciences",
+      "Alibaba Group (China)",
+      "Southeast University"
+    ],
+    "published": "2026-01-28",
+    "venue": "ICASSP 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video generation models have achieved notable progress in static scenarios, yet their performance in motion video generation remains limited, with quality degrading under drastic dynamic changes. This is due to noise disrupting temporal coherence and increasing the difficulty of learning dynamic regions. {Unfortunately, existing diffusion models rely on static loss for all scenarios, constraining their ability to capture complex dynamics.} To address this issue, we introduce Latent Temporal Discrepancy (LTD) as a motion prior to guide loss weighting. LTD measures frame-to-frame variation in the latent space, assigning larger penalties to regions with higher discrepancy while maintaining regular optimization for stable regions. This motion-aware strategy stabilizes training and enables the model to better reconstruct high-frequency dynamics. Extensive experiments on the general benchmark VBench and the motion-focused VMBench show consistent gains, with our method outperforming strong baselines by 3.31% on VBench and 3.58% on VMBench, achieving significant improvements in motion quality.",
+    "abstract_zh": "视频生成模型在静态场景中已取得显著进展，但在运动视频生成方面的表现仍然有限，在剧烈动态变化下质量会下降。这是由于噪声破坏了时间一致性，并增加了学习动态区域的难度。遗憾的是，现有扩散模型在所有场景下均依赖静态损失，限制了其捕捉复杂动态的能力。为解决这一问题，我们提出潜在时间差异（Latent Temporal Discrepancy, LTD）作为运动先验来引导损失加权。LTD衡量潜在空间中帧间变化，对差异较大的区域赋予更大的惩罚，同时对稳定区域保持常规优化。这种运动感知策略稳定了训练过程，使模型能够更好地重建高频动态。在通用基准VBench和运动专项基准VMBench上的大量实验表明，该方法取得了一致的性能提升，在VBench上超越强基线3.31%，在VMBench上超越3.58%，在运动质量方面实现了显著改善。",
+    "tldr_zh": "提出潜在时间差异（LTD）作为运动先验引导损失加权，使文生视频模型更好地重建高频动态，VBench和VMBench分别提升3.31%和3.58%。",
+    "why_zh": "适合关注文生视频动态质量与扩散模型训练策略的研究者；其将潜在空间帧间差异转化为损失权重的思路，可为视频生成中的运动建模与训练稳定性提供可迁移的设计参考。",
+    "abs_url": "https://arxiv.org/abs/2601.20504",
+    "pdf_url": "https://arxiv.org/pdf/2601.20504",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=jF75nA5cCe",
+    "openreview_average": null,
+    "citation_count": 6,
+    "citations_per_year": 6.7,
+    "recent_citations": 6,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 6
+    },
+    "momentum": null,
+    "importance_score": 3.13,
+    "venue_score": 5.0,
+    "cis_components": {
+      "citation": 1.62,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 5.0,
+      "novelty": 9.64,
+      "velocity": 1.77
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2512.21252",
+    "arxiv_id": "2512.21252",
+    "doi": "10.48550/arXiv.2512.21252",
+    "title": "DreaMontage: Arbitrary Frame-Guided One-Shot Video Generation",
+    "authors": [
+      "Jiawei Liu",
+      "Junqiao Li",
+      "Jiangfan Deng",
+      "Gen Li",
+      "Siyu Zhou",
+      "Zetao Fang",
+      "Shanshan Lao",
+      "Zengde Deng",
+      "Jianing Zhu",
+      "Tingting Ma",
+      "Jiayi Li",
+      "Yunqiu Wang"
+    ],
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "published": "2025-12-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "The \"one-shot\" technique represents a distinct and sophisticated aesthetic in filmmaking. However, its practical realization is often hindered by prohibitive costs and complex real-world constraints. Although emerging video generation models offer a virtual alternative, existing approaches typically rely on naive clip concatenation, which frequently fails to maintain visual smoothness and temporal coherence. In this paper, we introduce DreaMontage, a comprehensive framework designed for arbitrary frame-guided generation, capable of synthesizing seamless, expressive, and long-duration one-shot videos from diverse user-provided inputs. To achieve this, we address the challenge through three primary dimensions. (i) We integrate a lightweight intermediate-conditioning mechanism into the DiT architecture. By employing an Adaptive Tuning strategy that effectively leverages base training data, we unlock robust arbitrary-frame control capabilities. (ii) To enhance visual fidelity and cinematic expressiveness, we curate a high-quality dataset and implement a Visual Expression SFT stage. In addressing critical issues such as subject motion rationality and transition smoothness, we apply a Tailored DPO scheme, which significantly improves the success rate and usability of the generated content. (iii) To facilitate the production of extended sequences, we design a Segment-wise Auto-Regressive (SAR) inference strategy that operates in a memory-efficient manner. Extensive experiments demonstrate that our approach achieves visually striking and seamlessly coherent one-shot effects while maintaining computational efficiency, empowering users to transform fragmented visual materials into vivid, cohesive one-shot cinematic experiences.",
+    "abstract_zh": "\"一镜到底\"（one-shot）技术代表了电影制作中一种独特而精致的美学风格。然而，其实际实现往往受到高昂成本和复杂现实约束的阻碍。尽管新兴的视频生成模型提供了虚拟替代方案，但现有方法通常依赖于简单的片段拼接，难以维持视觉流畅性和时序连贯性。本文提出 DreaMontage，一个面向任意帧引导生成的综合框架，能够从多样化的用户输入中合成无缝、富有表现力且时长较长的\"一镜到底\"视频。为此，我们从三个主要维度应对这一挑战。（i）我们在 DiT 架构中集成了一种轻量级中间条件机制，通过采用自适应调优（Adaptive Tuning）策略有效利用基础训练数据，解锁了鲁棒的任意帧控制能力。（ii）为提升视觉保真度和电影表现力，我们构建了一个高质量数据集并实施了视觉表达 SFT 阶段；针对主体运动合理性和转场平滑性等关键问题，我们应用了定制化 DPO 方案，显著提升了生成内容的成功率和可用性。（iii）为支持长序列的生成，我们设计了分段自回归（Segment-wise Auto-Regressive, SAR）推理策略，以内存高效的方式运行。大量实验表明，我们的方法在保持计算效率的同时，实现了视觉冲击力强且无缝连贯的\"一镜到底\"效果，使用户能够将碎片化的视觉素材转化为生动、连贯的\"一镜到底\"电影体验。",
+    "tldr_zh": "DreaMontage 通过 DiT 中间条件机制、定制化 DPO 对齐与分段自回归推理策略，实现任意帧引导的无缝长时\"一镜到底\"视频生成。",
+    "why_zh": "适合关注视频生成中时序连贯性与长序列合成的研究者；其中间条件注入、DPO 对齐及 SAR 推理策略对多帧条件控制与高效长视频生成具有直接借鉴价值。",
+    "abs_url": "https://arxiv.org/abs/2512.21252",
+    "pdf_url": "https://arxiv.org/pdf/2512.21252",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 35,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 7.0,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 2.99,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 0.0,
+      "huggingface_downloads": 2.09,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 1.9
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2601.09255",
+    "arxiv_id": "2601.09255",
+    "doi": "10.1109/ICME66108.2026.11791702",
+    "title": "PhyRPR: Training-Free Physics-Constrained Video Generation",
+    "authors": [
+      "Yibo Zhao",
+      "Hengjia Li",
+      "Xiaofei He",
+      "Boxi Wu"
+    ],
+    "affiliations": [
+      "Zhejiang University"
+    ],
+    "published": "2026-01-14",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Recent diffusion-based video generation models can synthesize visually plausible videos, yet they often struggle to satisfy physical constraints. A key reason is that most existing approaches remain single-stage: they entangle high-level physical understanding with low-level visual synthesis, making it hard to generate content that require explicit physical reasoning. To address this limitation, we propose a training-free three-stage pipeline,\\textit{PhyRPR}:\\textit{Phy\\uline{R}eason}--\\textit{Phy\\uline{P}lan}--\\textit{Phy\\uline{R}efine}, which decouples physical understanding from visual synthesis. Specifically, \\textit{PhyReason} uses a large multimodal model for physical state reasoning and an image generator for keyframe synthesis; \\textit{PhyPlan} deterministically synthesizes a controllable coarse motion scaffold; and \\textit{PhyRefine} injects this scaffold into diffusion sampling via a latent fusion strategy to refine appearance while preserving the planned dynamics. This staged design enables explicit physical control during generation. Extensive experiments under physics constraints show that our method consistently improves physical plausibility and motion controllability.",
+    "abstract_zh": "近期基于扩散模型的视频生成方法能够合成视觉上合理的视频，但往往难以满足物理约束。一个关键原因在于，现有方法大多仍为单阶段架构，将高层物理理解与低层视觉合成耦合在一起，使得生成需要显式物理推理的内容变得困难。为解决这一局限，我们提出了一种免训练的三阶段流水线 PhyRPR：PhyReason–PhyPlan–PhyRefine，将物理理解与视觉合成解耦。具体而言，PhyReason 利用大型多模态模型进行物理状态推理，并借助图像生成器合成关键帧；PhyPlan 确定性地合成可控的粗粒度运动骨架；PhyRefine 通过潜空间融合策略将该骨架注入扩散采样过程，在保留规划动态的同时精化外观。这种分阶段设计使得生成过程中可实现显式的物理控制。在物理约束下的大量实验表明，我们的方法在物理合理性和运动可控性方面均有一致性提升。",
+    "tldr_zh": "提出免训练三阶段流水线PhyRPR，将物理推理、运动规划与扩散精化解耦，实现物理约束下的可控视频生成。",
+    "why_zh": "适合关注视频生成物理一致性与运动可控性的研究者；其分阶段解耦思路及潜空间融合注入策略可为扩散模型的运动控制提供可借鉴的设计范式。",
+    "abs_url": "https://arxiv.org/abs/2601.09255",
+    "pdf_url": "https://arxiv.org/pdf/2601.09255",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 3,
+    "hf_downloads": 0,
+    "openreview_url": "https://openreview.net/forum?id=uuw9xIhTn2",
+    "openreview_average": null,
+    "citation_count": 8,
+    "citations_per_year": 8.5,
+    "recent_citations": 8,
+    "influential_citations": 2,
+    "counts_by_year": {
+      "2026": 8
+    },
+    "momentum": null,
+    "importance_score": 2.9,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.83,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.81,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.64,
+      "velocity": 2.0
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2605.02134",
+    "arxiv_id": "2605.02134",
+    "doi": "10.48550/arXiv.2605.02134",
+    "title": "Video Generation with Predictive Latents",
+    "authors": [
+      "Yian Zhao",
+      "Feng Wang",
+      "Qiushan Guo",
+      "Chang Liu",
+      "Xiangyang Ji",
+      "Jian Zhang",
+      "Jie Chen"
+    ],
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)",
+      "Tsinghua University"
+    ],
+    "published": "2026-05-04",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video Variational Autoencoder (VAE) enables latent video generative modeling by mapping the visual world into compact spatiotemporal latent spaces, improving training efficiency and stability. While existing video VAEs achieve commendable reconstruction quality, continued optimization of reconstruction does not necessarily translate into improved generative performance. How to enhance the diffusability of video latents remains a critical and unresolved challenge. In this work, inspired by principles of predictive world modeling, we investigate the potential of predictive learning to improve the video generative modeling. To this end, we introduce a simple and effective predictive reconstruction objective that unifies predictive learning with video reconstruction. Specifically, we randomly discard future frames and encode only partial past observations, while training the decoder to reconstruct the observed frames and predict future ones simultaneously. This design encourages the latent space to encode temporally predictive structures and build a more coherent understanding of video dynamics, thereby improving generation quality. Our model, termed Predictive Video VAE (PV-VAE), achieves superior performance on video generation, with 52% faster convergence and a 34.42 FVD improvement over the Wan2.2 VAE on UCF101. Furthermore, comprehensive analyses demonstrate that PV-VAE not only exhibits favorable scalability, with generative performance improving alongside VAE training, but also yields consistent gains in downstream video understanding, underscoring a latent space that effectively captures temporal coherence and motion priors.",
+    "abstract_zh": "视频变分自编码器（Video VAE）通过将视觉世界映射到紧凑的时空潜空间，实现了潜空间视频生成建模，从而提升训练效率与稳定性。尽管现有视频VAE已取得令人满意的重建质量，但持续优化重建并不必然带来生成性能的提升。如何增强视频潜空间的可扩散性（diffusability）仍是一个关键且未解决的挑战。受预测性世界建模原理的启发，本文探索了预测学习在改进视频生成建模方面的潜力。为此，我们提出了一种简洁而有效的预测性重建目标，将预测学习与视频重建统一起来。具体而言，我们随机丢弃未来帧，仅编码部分过去观测，同时训练解码器重建已观测帧并预测未来帧。这一设计促使潜空间编码时间预测结构，建立对视频动态更连贯的理解，从而提升生成质量。我们的模型称为预测性视频VAE（PV-VAE），在视频生成任务上取得了优越性能：在UCF101上相比Wan2.2 VAE收敛速度提升52%，FVD指标改善34.42。此外，全面分析表明，PV-VAE不仅展现出良好的可扩展性——生成性能随VAE训练同步提升——还在下游视频理解任务中取得了一致的增益，表明其潜空间有效捕获了时间连贯性与运动先验。",
+    "tldr_zh": "提出PV-VAE，以随机丢弃未来帧、联合重建与预测的目标使潜空间编码时间预测结构，在UCF101上FVD改善34.42、收敛提速52%。",
+    "why_zh": "适合关注视频生成潜空间设计与VAE-扩散模型协同优化的研究者；其将预测学习融入重建目标的设计思路简洁，可迁移至其他时空建模任务。",
+    "abs_url": "https://arxiv.org/abs/2605.02134",
+    "pdf_url": "https://arxiv.org/pdf/2605.02134",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 22,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 5,
+    "citations_per_year": 7.9,
+    "recent_citations": 5,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 5
+    },
+    "momentum": null,
+    "importance_score": 2.86,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 1.49,
+      "github_star": 0.0,
+      "huggingface_downloads": 1.83,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.61,
+      "velocity": 1.63
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  },
+  {
+    "id": "2504.14535",
+    "arxiv_id": "2504.14535",
+    "doi": "10.23919/MVA65244.2025.11175076",
+    "title": "FlowLoss: Dynamic Flow-Conditioned Loss Strategy for Video Diffusion Models",
+    "authors": [
+      "Kuanting Wu",
+      "Kei Ota",
+      "Asako Kanezaki"
+    ],
+    "affiliations": [
+      "Institute of Science Tokyo",
+      "Mitsubishi Electric (Japan)"
+    ],
+    "published": "2025-04-20",
+    "venue": "MVA 2025",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Video Diffusion Models (VDMs) can generate high-quality videos, but often struggle with producing temporally coherent motion. Optical flow supervision is a promising approach to address this, with prior works commonly employing warping-based strategies that avoid explicit flow matching. In this work, we explore an alternative formulation, FlowLoss, which directly compares flow fields extracted from generated and ground-truth videos. To account for the unreliability of flow estimation under high-noise conditions in diffusion, we propose a noise-aware weighting scheme that modulates the flow loss across denoising steps. Experiments on robotic video datasets suggest that FlowLoss improves motion stability and accelerates convergence in early training stages. Our findings offer practical insights for incorporating motion-based supervision into noise-conditioned generative models.",
+    "abstract_zh": "视频扩散模型（VDMs）能够生成高质量视频，但在产生时间连贯的运动方面往往存在困难。光流监督是解决这一问题的一种有前景的方法，已有工作通常采用基于形变（warping）的策略来避免显式的光流匹配。本文探索了一种替代方案——FlowLoss，它直接比较从生成视频和真实视频中提取的光流场。为应对扩散过程中高噪声条件下光流估计不可靠的问题，我们提出了一种噪声感知加权方案，在去噪步骤间对光流损失进行调制。在机器人视频数据集上的实验表明，FlowLoss 能够提升运动稳定性并加速早期训练阶段的收敛。我们的发现为在噪声条件生成模型中引入基于运动的监督提供了实践性见解。",
+    "tldr_zh": "提出FlowLoss，通过直接比较生成与真实视频的光流场并引入噪声感知加权，提升视频扩散模型的运动连贯性与早期收敛速度。",
+    "why_zh": "适合关注视频生成中运动一致性问题的研究者；其噪声感知加权设计对将运动监督融入扩散训练流程具有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2504.14535",
+    "pdf_url": "https://arxiv.org/pdf/2504.14535",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 1,
+    "citations_per_year": 0.6,
+    "recent_citations": 1,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 1
+    },
+    "momentum": null,
+    "importance_score": 2.5,
+    "venue_score": 3.0,
+    "cis_components": {
+      "citation": 0.58,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 3.0,
+      "novelty": 9.71,
+      "velocity": 0.63
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null
+  }
+]
