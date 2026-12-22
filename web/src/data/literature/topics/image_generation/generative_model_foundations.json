@@ -1881,5 +1881,58 @@
       "Generative Modeling Foundations"
     ],
     "note_href": null
+  },
+  {
+    "id": "u_05",
+    "arxiv_id": "",
+    "doi": null,
+    "title": "Mode Forcing: A Unifying and Predictive Theory of Generative Modeling",
+    "authors": [
+      "Alexi Gladstone",
+      "Yilun Du",
+      "Heng Ji"
+    ],
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Harvard University"
+    ],
+    "published": "2026-07-30",
+    "venue": "",
+    "categories": [],
+    "abstract": "Generative modeling has made tremendous progress in the last decade, going from barely generating digits to generating realistic text, video, and audio sequences, driven by a handful of different approaches. In this work, we introduce Mode Forcing, a theory that both unifies existing generative modeling approaches into a simple idea, and is predictive of what generative modeling approaches will work in the future. The core hypotheses behind Mode Forcing are threefold. First, there are two families of generative models, contrastive and reconstructive, and reconstructive models are the family that has scaled best. Second, naively using reconstruction losses for generative modeling results in blurring modes, as the reconstruction loss minimizer is the mean of the modes. Third, all modern scalable reconstructive models design the training objective such that the loss minimizer does not blur modes, primarily by breaking the generation process into nearly unimodal pieces. More formally, most existing scalable reconstructive generative models factor a multimodal target distribution into a chain of conditionals that are as close to unimodal as the factorization can make them during training, so as to avoid blurring modes; they differ only in the factorization axis and the per-conditional training parametrization. Mode Forcing thus explains why autoregressive and diffusion models scale, while models such as GANs and VAEs have struggled with scaling. Ultimately, we hope Mode Forcing serves as both a lens for understanding why today’s generative models work and a compass for designing tomorrow’s.",
+    "abstract_zh": "生成式建模在过去十年取得了巨大进展，从勉强生成数字发展到生成逼真的文本、视频和音频序列，这一进展由少数几种不同方法推动。在这项工作中，我们提出 Mode Forcing，一种理论，既将现有生成式建模方法统一到一个简单思想之下，又能预测未来哪些生成式建模方法会奏效。Mode Forcing 背后的核心假设有三点。第一，生成模型有两类：对比式（contrastive）和重建式（reconstructive），而重建式模型是扩展性最好的一类。第二，朴素地将重建损失用于生成式建模会导致模态模糊，因为重建损失的最小化器是各模态的均值。第三，所有现代可扩展的重建式模型都设计训练目标，使损失最小化器不会模糊模态，主要方式是将生成过程分解为近乎单峰的片段。更正式地说，大多数现有可扩展的重建式生成模型将多模态目标分布分解为一系列条件分布，这些条件分布在训练期间尽可能接近单峰，以避免模态模糊；它们仅在分解轴和每个条件的训练参数化方式上有所不同。因此，Mode Forcing 解释了为什么自回归模型和扩散模型能够扩展，而 GAN 和 VAE 等模型在扩展方面一直困难。最终，我们希望 Mode Forcing 既能作为理解当今生成模型为何有效的透镜，也能作为设计未来生成模型的指南针。",
+    "tldr_zh": "提出 Mode Forcing 理论，将生成模型统一为对比式与重建式，并解释重建式通过近单峰条件分解避免模态模糊，从而预测可扩展方法。",
+    "why_zh": "适合关注生成模型统一理论、可扩展性与训练目标设计的研究者阅读；可借鉴其用条件分解避免模态模糊的视角，理解自回归与扩散模型为何更易扩展，并据此评估新方法。",
+    "abs_url": "",
+    "pdf_url": "",
+    "github_repo": null,
+    "github_stars": 0,
+    "hf_repo": null,
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.05,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.68,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Preprint",
+      "Generative Modeling Foundations"
+    ],
+    "note_href": null
   }
 ]
