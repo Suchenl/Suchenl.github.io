@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T07:36:37.386Z",
+  "generatedAt": "2026-12-22T08:06:37.785Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-21T07:36:37.378Z",
+    "fetchedAt": "2026-12-22T08:06:37.757Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,25 +25,32 @@
     }
   },
   "metrics": {
-    "citations": 131,
+    "citations": 137,
     "hIndex": 6,
-    "i10Index": 4,
+    "i10Index": 5,
     "paperCount": 14,
     "breakdown": {
-      "scholar": 126,
+      "scholar": 128,
       "semanticscholar": 39,
-      "shared": 0,
-      "scholarOnly": 83,
-      "semanticscholarOnly": 1,
-      "complete": false
+      "shared": 30,
+      "scholarOnly": 98,
+      "semanticscholarOnly": 9,
+      "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 0
+    "citationDelta": 1
   },
   "papers": [
+    {
+      "id": "s:ab01015c810d7e019d8060aba937980fa9a74c59",
+      "title": "TAG-WM: tamper-aware generative image watermarking via diffusion inversion sensitivity",
+      "citations": 30,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A9yKSN-GCB0IC"
+    },
     {
       "id": "g:x63XNe0AAAAJ:2osOgNQ5qMEC",
       "title": "DAFFNet: A dual attention feature fusion network for classification of white blood cells",
@@ -61,21 +68,14 @@
     {
       "id": "g:x63XNe0AAAAJ:qjMakFHDy7sC",
       "title": "Accurate classification of glomerular diseases by hyperspectral imaging and transformer",
-      "citations": 26,
-      "delta": 0,
+      "citations": 27,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AqjMakFHDy7sC"
-    },
-    {
-      "id": "s:ab01015c810d7e019d8060aba937980fa9a74c59",
-      "title": "TAG-WM: tamper-aware generative image watermarking via diffusion inversion sensitivity",
-      "citations": 26,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A9yKSN-GCB0IC"
     },
     {
       "id": "s:9d9d209a6bdcd8d45411aa37fb4723e0ead0e24b",
       "title": "Lamic: Layout-aware multi-image composition via scalability of multimodal diffusion transformer",
-      "citations": 9,
+      "citations": 10,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3Ad1gkVwhDpl0C"
     },
@@ -145,8 +145,12 @@
   ],
   "trend": [
     {
-      "at": "2026-12-21T07:36:37.378Z",
-      "citations": 131
+      "at": "2026-12-21T08:16:39.839Z",
+      "citations": 136
+    },
+    {
+      "at": "2026-12-22T03:36:37.161Z",
+      "citations": 137
     }
   ]
 }
