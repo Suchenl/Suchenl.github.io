@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T08:06:37.785Z",
+  "generatedAt": "2026-12-23T08:36:35.356Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-22T08:06:37.757Z",
+    "fetchedAt": "2026-12-23T08:06:36.945Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -28,7 +28,7 @@
     "citations": 137,
     "hIndex": 6,
     "i10Index": 5,
-    "paperCount": 14,
+    "paperCount": 15,
     "breakdown": {
       "scholar": 128,
       "semanticscholar": 39,
@@ -106,6 +106,13 @@
       "citations": 1,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AzYLM7Y9cAGgC"
+    },
+    {
+      "id": "s:0edb93edf0d58ac03aabc916c9f14fbe7577741a",
+      "title": "Arbiter: Preventing Destructive Escalation in Visual Grounding via Preservation-First Selection",
+      "citations": 0,
+      "delta": null,
+      "url": "https://www.semanticscholar.org/paper/0edb93edf0d58ac03aabc916c9f14fbe7577741a"
     },
     {
       "id": "s:10015d0d678c315d3055aff0c0a7a2e12b19db13",
