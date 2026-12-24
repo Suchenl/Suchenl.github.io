@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T08:36:35.356Z",
+  "generatedAt": "2026-12-24T08:36:36.867Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-23T08:06:36.945Z",
+    "fetchedAt": "2026-12-24T08:36:36.857Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,37 +25,37 @@
     }
   },
   "metrics": {
-    "citations": 137,
+    "citations": 139,
     "hIndex": 6,
     "i10Index": 5,
     "paperCount": 15,
     "breakdown": {
-      "scholar": 128,
-      "semanticscholar": 39,
+      "scholar": 129,
+      "semanticscholar": 40,
       "shared": 30,
-      "scholarOnly": 98,
-      "semanticscholarOnly": 9,
+      "scholarOnly": 99,
+      "semanticscholarOnly": 10,
       "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 1
+    "citationDelta": 3
   },
   "papers": [
     {
       "id": "s:ab01015c810d7e019d8060aba937980fa9a74c59",
       "title": "TAG-WM: tamper-aware generative image watermarking via diffusion inversion sensitivity",
-      "citations": 30,
-      "delta": 0,
+      "citations": 31,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A9yKSN-GCB0IC"
     },
     {
       "id": "g:x63XNe0AAAAJ:2osOgNQ5qMEC",
       "title": "DAFFNet: A dual attention feature fusion network for classification of white blood cells",
-      "citations": 28,
-      "delta": 0,
+      "citations": 29,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A2osOgNQ5qMEC"
     },
     {
@@ -158,6 +158,14 @@
     {
       "at": "2026-12-22T03:36:37.161Z",
       "citations": 137
+    },
+    {
+      "at": "2026-12-23T15:06:37.121Z",
+      "citations": 138
+    },
+    {
+      "at": "2026-12-23T20:06:38.680Z",
+      "citations": 139
     }
   ]
 }
