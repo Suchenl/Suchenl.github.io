@@ -450,6 +450,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           if (p.github_stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${p.github_stars}</span>`);
           else if (p.github_repo) badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
           if (p.hf_downloads > 0) badges.push(`<span class="lit-badge lit-badge-hf">HF ↓ ${Number(p.hf_downloads).toLocaleString()}</span>`);
+          else if (p.hf_repo) badges.push(`<span class="lit-badge lit-badge-hf">HF</span>`);
           if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
           if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
 
@@ -458,6 +459,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           if (p.abs_url) links.push(`<a class="lit-act-link" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv ↗</a>`);
           if (p.pdf_url) links.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
           if (p.github_repo) links.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub ↗</a>`);
+          if (p.hf_repo) links.push(`<a class="lit-act-link" href="https://huggingface.co/${esc(p.hf_repo)}" target="_blank" rel="noopener">HF ↗</a>`);
           if (p.openreview_url) links.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
           links.push(`<button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button>`);
 
