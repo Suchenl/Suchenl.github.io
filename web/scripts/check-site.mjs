@@ -220,6 +220,8 @@ check(!legacyPaperKeys.some(key=>litPageSource.includes(key)) &&
       !litPageSource.includes('PDF ↗') &&
       literature.includes('id="lit-resource-menu"') &&
       literature.includes('lit-card-expand') &&
+      literature.includes('lit-card-tool') &&
+      literature.includes('Project Page') &&
       literature.includes('lit-resource-pill'),
   'literature page derives all links/metrics from explicit resources without legacy fallback or PDF duplicates');
 const knowledge=page('knowledge');

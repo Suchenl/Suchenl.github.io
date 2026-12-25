@@ -328,6 +328,19 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           .replace(/"/g, '&quot;');
       }
 
+      const RESOURCE_ICONS = {
+        arxiv: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3M6 8h4M6 10.5h4"/></svg>',
+        daily_paper: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11.5 6.5 8l2.2 2.2L13 5.5"/><path d="M9.5 5.5H13V9"/></svg>',
+        code: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.5 5-3 3 3 3M10.5 5l3 3-3 3M8.8 3.8 7.2 12.2"/></svg>',
+        model: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2.2 13 4.8v6.4L8 13.8 3 11.2V4.8z"/><path d="M3 4.8 8 7.4l5-2.6M8 7.4v6.4"/></svg>',
+        dataset: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="8" cy="4" rx="4.5" ry="1.8"/><path d="M3.5 4v4c0 1 2 1.8 4.5 1.8s4.5-.8 4.5-1.8V4M3.5 8v4c0 1 2 1.8 4.5 1.8s4.5-.8 4.5-1.8V8"/></svg>',
+        project: '<svg class="lit-resource-ico" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="5.3"/><path d="M2.9 8h10.2M8 2.7c1.7 1.6 2.5 3.4 2.5 5.3S9.7 11.7 8 13.3C6.3 11.7 5.5 9.9 5.5 8S6.3 4.3 8 2.7z"/></svg>',
+      };
+
+      function resourcePillClass(type) {
+        return type === 'daily_paper' ? 'daily' : type;
+      }
+
       function getResources(p) {
         const out = [];
         const seenUrls = new Set();
@@ -377,7 +390,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (t === 'model') return platform === 'Hugging Face' ? 'HF Model' : (platform ? `${platform} Model` : 'Model');
         if (t === 'dataset') return platform === 'Hugging Face' ? 'HF Dataset' : (platform ? `${platform} Dataset` : 'Dataset');
         if (t === 'code') return platform || 'Code';
-        if (t === 'project') return 'Project';
+        if (t === 'project') return 'Project Page';
         return platform || 'Link';
       }
 
@@ -405,7 +418,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         }
         if (type === 'model') return multi ? 'Model ▾' : 'Model';
         if (type === 'dataset') return multi ? 'Dataset ▾' : 'Dataset';
-        if (type === 'project') return multi ? 'Project ▾' : 'Project';
+        if (type === 'project') return multi ? 'Project Page ▾' : 'Project Page';
         return multi ? `${type} ▾` : type;
       }
 
@@ -419,17 +432,19 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         const groups = groupResources(p);
         const pills = [];
         if (p.abs_url) {
-          pills.push(`<a class="lit-resource-pill" href="${esc(p.abs_url)}" target="_blank" rel="noopener" title="arXiv">arXiv</a>`);
+          pills.push(`<a class="lit-resource-pill lit-resource-pill--arxiv" href="${esc(p.abs_url)}" target="_blank" rel="noopener" title="arXiv">${RESOURCE_ICONS.arxiv}arXiv</a>`);
         }
         for (const type of ['daily_paper', 'code', 'model', 'dataset', 'project']) {
           const items = groups.get(type) || [];
           if (!items.length) continue;
           const text = resourcePillText(type, items);
           const title = resourcePillTitle(type, items);
+          const cls = `lit-resource-pill lit-resource-pill--${resourcePillClass(type)}`;
+          const icon = RESOURCE_ICONS[type] || '';
           if (items.length === 1) {
-            pills.push(`<a class="lit-resource-pill" href="${esc(items[0].url)}" target="_blank" rel="noopener" title="${esc(title)}">${esc(text)}</a>`);
+            pills.push(`<a class="${cls}" href="${esc(items[0].url)}" target="_blank" rel="noopener" title="${esc(title)}">${icon}${esc(text)}</a>`);
           } else {
-            pills.push(`<button type="button" class="lit-resource-pill lit-resource-pill-menu" data-resource-menu-idx="${idx}" data-resource-menu-type="${esc(type)}" aria-haspopup="menu" aria-expanded="false" title="${esc(title)}">${esc(text)}</button>`);
+            pills.push(`<button type="button" class="${cls} lit-resource-pill-menu" data-resource-menu-idx="${idx}" data-resource-menu-type="${esc(type)}" aria-haspopup="menu" aria-expanded="false" title="${esc(title)}">${icon}${esc(text)}</button>`);
           }
         }
         return pills.join('');
@@ -614,15 +629,20 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const resourcePills = renderResourcePills(p, idx);
 
           return `<article class="lit-card">
-            <button type="button" class="lit-card-expand" data-open-idx="${idx}" aria-label="查看详情：${esc(p.title)}" title="查看详情">
-              <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M10.5 1.5 2.2 5.2 6.8 9.8Z" fill="currentColor"/></svg>
-            </button>
+            <div class="lit-card-tools">
+              <button type="button" class="lit-card-tool lit-copy-bib" data-copy-bib="${idx}" aria-label="复制 BibTeX：${esc(p.title)}" title="复制 BibTeX">
+                <svg class="ico-copy" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5.2" y="4.6" width="8" height="9" rx="1.5"/><path d="M10.8 4.6V3.9a1.4 1.4 0 0 0-1.4-1.4H4.3a1.4 1.4 0 0 0-1.4 1.4v6.3a1.4 1.4 0 0 0 1.4 1.4h.9"/></svg>
+                <svg class="ico-check" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.2 8.2 3.1 3.1 6.5-6.6"/></svg>
+              </button>
+              <button type="button" class="lit-card-tool lit-card-expand" data-open-idx="${idx}" aria-label="查看详情：${esc(p.title)}" title="查看详情">
+                <svg viewBox="0 0 12 12" width="13" height="13" aria-hidden="true" focusable="false"><path d="M10.8 1.2 3.6 2.8 9.2 8.4Z" fill="currentColor"/></svg>
+              </button>
+            </div>
             <div class="lit-card-meta">${badges.join('')}${resourcePills}</div>
             <h3 class="lit-card-title"><button type="button" data-open-idx="${idx}">${esc(p.title)}</button></h3>
             <p class="lit-card-authors">${esc(authors)}${affs ? ` · <span class="lit-card-aff">${esc(affs)}</span>` : ''}</p>
             ${whyText ? `<div class="lit-card-why">${esc(whyText)}</div>` : ''}
             ${absText ? `<p class="lit-card-abs">${esc(absText)}</p>` : ''}
-            <div class="lit-card-actions"><button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button></div>
           </article>`;
         }).join('');
       }
@@ -845,8 +865,14 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const p = currentItems[Number(bibBtn.getAttribute('data-copy-bib'))];
           if (p) {
             navigator.clipboard?.writeText(makeBibtex(p));
-            bibBtn.textContent = '已复制 ✓';
-            setTimeout(() => { bibBtn.textContent = '复制 BibTeX'; }, 1500);
+            bibBtn.classList.add('is-copied');
+            bibBtn.setAttribute('aria-label', '已复制 BibTeX');
+            bibBtn.title = '已复制 ✓';
+            setTimeout(() => {
+              bibBtn.classList.remove('is-copied');
+              bibBtn.setAttribute('aria-label', '复制 BibTeX');
+              bibBtn.title = '复制 BibTeX';
+            }, 1500);
           }
         }
       });
