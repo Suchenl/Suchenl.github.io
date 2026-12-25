@@ -604,18 +604,19 @@
 }
 
 .lit-resource-pill--code {
-  --pill-fg: #f0f6fc;
-  --pill-bg: #24292f;
-  --pill-border: #30363d;
-  --pill-hover-bg: #32383f;
+  --pill-fg: #24292f;
+  --pill-bg: #f6f8fa;
+  --pill-border: #d0d7de;
+  --pill-hover-bg: #eaeef2;
+  --pill-star: #bf8700;
 }
 
-.lit-resource-pill--code .lit-resource-pill-label {
-  color: #f0f6fc;
+.lit-resource-pill--code:hover {
+  border-color: #afb8c1;
 }
 
 .lit-resource-star {
-  color: #fbbf24;
+  color: var(--pill-star, #b45309);
   margin-left: 0.05rem;
 }
 
@@ -654,10 +655,14 @@
     --pill-hover-bg: rgba(243, 181, 74, 0.2);
   }
   .lit-resource-pill--code {
-    --pill-fg: #f0f6fc;
-    --pill-bg: #24292f;
-    --pill-border: #4b5563;
-    --pill-hover-bg: #32383f;
+    --pill-fg: #c9d1d9;
+    --pill-bg: rgba(110, 118, 129, 0.16);
+    --pill-border: rgba(110, 118, 129, 0.34);
+    --pill-hover-bg: rgba(110, 118, 129, 0.24);
+    --pill-star: #d4a72c;
+  }
+  .lit-resource-pill--code:hover {
+    border-color: rgba(201, 209, 217, 0.45);
   }
   .lit-resource-pill--model {
     --pill-fg: #7dd3fc;
