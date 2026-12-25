@@ -31,7 +31,6 @@ interface Paper {
   tldr_zh?: string;
   why_zh?: string;
   abs_url?: string;
-  pdf_url?: string;
   resources?: PaperResource[];
   openreview_url?: string | null;
   openreview_average?: number | null;
@@ -262,6 +261,8 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
     </section>
   </div>
 
+  <div class="lit-resource-menu" id="lit-resource-menu" role="menu" hidden></div>
+
   <!-- Slide-over Paper Detail Drawer -->
   <div class="lit-drawer-backdrop" id="lit-drawer-backdrop" hidden>
     <aside class="lit-drawer" role="dialog" aria-modal="true" aria-labelledby="lit-drawer-title">
@@ -313,6 +314,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       const elBannerUpdated = document.getElementById('lit-banner-updated');
       const elBannerHeat = document.getElementById('lit-banner-heat');
       const elAbsLangBtn = document.getElementById('lit-abs-lang-btn');
+      const elResourceMenu = document.getElementById('lit-resource-menu');
       const elBackdrop = document.getElementById('lit-drawer-backdrop');
       const elDrawerBody = document.getElementById('lit-drawer-body');
       const elDrawerClose = document.getElementById('lit-drawer-close');
@@ -331,7 +333,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         const seenUrls = new Set();
         const seenTypeIds = new Set();
         for (const r of (p.resources || [])) {
-          if (!r || !r.url) continue;
+          if (!r || !r.url || r.type === 'space') continue;
           const tid = r.id ? `${r.type || ''}:${r.id}` : '';
           if (seenUrls.has(r.url) || (tid && seenTypeIds.has(tid))) continue;
           seenUrls.add(r.url);
@@ -339,6 +341,16 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           out.push(r);
         }
         return out;
+      }
+
+      function groupResources(p) {
+        const groups = new Map();
+        for (const r of getResources(p)) {
+          if (!r.type) continue;
+          if (!groups.has(r.type)) groups.set(r.type, []);
+          groups.get(r.type).push(r);
+        }
+        return groups;
       }
 
       function maxCodeStars(p) {
@@ -364,21 +376,9 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (t === 'daily_paper') return platform ? `${platform} Daily Papers` : 'Daily Papers';
         if (t === 'model') return platform === 'Hugging Face' ? 'HF Model' : (platform ? `${platform} Model` : 'Model');
         if (t === 'dataset') return platform === 'Hugging Face' ? 'HF Dataset' : (platform ? `${platform} Dataset` : 'Dataset');
-        if (t === 'space') return platform === 'Hugging Face' ? 'HF Space' : (platform ? `${platform} Space` : 'Space');
         if (t === 'code') return platform || 'Code';
         if (t === 'project') return 'Project';
         return platform || 'Link';
-      }
-
-      function resourceCardLabel(r) {
-        const t = r.type || 'other';
-        if (t === 'daily_paper') return `Daily Papers${r.upvotes > 0 ? ' ↑' + Number(r.upvotes).toLocaleString() : ''} ↗`;
-        if (t === 'model') return 'Model ↗';
-        if (t === 'dataset') return 'Dataset ↗';
-        if (t === 'space') return 'Space ↗';
-        if (t === 'code') return `${r.platform || 'Code'} ↗`;
-        if (t === 'project') return 'Project ↗';
-        return `${r.label || r.platform || 'Link'} ↗`;
       }
 
       function resourceMeta(r) {
@@ -389,6 +389,56 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (r.likes != null) bits.push(`♥ ${Number(r.likes).toLocaleString()}`);
         if (r.rows != null) bits.push(`${Number(r.rows).toLocaleString()} rows`);
         return bits.join(' · ');
+      }
+
+      function resourcePillText(type, items) {
+        const multi = items.length > 1;
+        if (type === 'daily_paper') {
+          if (multi) return 'Daily Papers ▾';
+          const up = Number(items[0].upvotes || 0);
+          return `Daily Papers${up > 0 ? ' ↑ ' + up.toLocaleString() : ''}`;
+        }
+        if (type === 'code') {
+          if (multi) return 'Code ▾';
+          const stars = Number(items[0].stars || 0);
+          return `Code${stars > 0 ? ' ★ ' + stars.toLocaleString() : ''}`;
+        }
+        if (type === 'model') return multi ? 'Model ▾' : 'Model';
+        if (type === 'dataset') return multi ? 'Dataset ▾' : 'Dataset';
+        if (type === 'project') return multi ? 'Project ▾' : 'Project';
+        return multi ? `${type} ▾` : type;
+      }
+
+      function resourcePillTitle(type, items) {
+        if (items.length > 1) return `选择 ${type} 平台`;
+        const r = items[0];
+        return [resourceLabel(r), r.id, resourceMeta(r)].filter(Boolean).join(' · ');
+      }
+
+      function renderResourcePills(p, idx) {
+        const groups = groupResources(p);
+        const pills = [];
+        if (p.abs_url) {
+          pills.push(`<a class="lit-resource-pill" href="${esc(p.abs_url)}" target="_blank" rel="noopener" title="arXiv">arXiv</a>`);
+        }
+        for (const type of ['daily_paper', 'code', 'model', 'dataset', 'project']) {
+          const items = groups.get(type) || [];
+          if (!items.length) continue;
+          const text = resourcePillText(type, items);
+          const title = resourcePillTitle(type, items);
+          if (items.length === 1) {
+            pills.push(`<a class="lit-resource-pill" href="${esc(items[0].url)}" target="_blank" rel="noopener" title="${esc(title)}">${esc(text)}</a>`);
+          } else {
+            pills.push(`<button type="button" class="lit-resource-pill lit-resource-pill-menu" data-resource-menu-idx="${idx}" data-resource-menu-type="${esc(type)}" aria-haspopup="menu" aria-expanded="false" title="${esc(title)}">${esc(text)}</button>`);
+          }
+        }
+        return pills.join('');
+      }
+
+      function renderResourceMenuOption(r) {
+        const main = r.platform || r.label || 'Link';
+        const secondary = [r.id, resourceMeta(r)].filter(Boolean).join(' · ');
+        return `<a class="lit-resource-option" role="menuitem" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(main)}</span>${secondary ? `<small>${esc(secondary)}</small>` : ''}</a>`;
       }
 
       function makeBibtex(p) {
@@ -489,8 +539,45 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       }
 
       let currentItems = [];
+      let openResourceMenuBtn = null;
+
+      function closeResourceMenu() {
+        if (!elResourceMenu || elResourceMenu.hidden) return;
+        elResourceMenu.hidden = true;
+        elResourceMenu.innerHTML = '';
+        if (openResourceMenuBtn) openResourceMenuBtn.setAttribute('aria-expanded', 'false');
+        openResourceMenuBtn = null;
+      }
+
+      function toggleResourceMenu(btn, p, type) {
+        if (!elResourceMenu) return;
+        if (!elResourceMenu.hidden && openResourceMenuBtn === btn) {
+          closeResourceMenu();
+          return;
+        }
+        closeResourceMenu();
+        const items = getResources(p).filter((r) => r.type === type);
+        if (!items.length) return;
+        elResourceMenu.innerHTML = items.map(renderResourceMenuOption).join('');
+        elResourceMenu.style.left = '0px';
+        elResourceMenu.style.top = '0px';
+        elResourceMenu.hidden = false;
+        openResourceMenuBtn = btn;
+        btn.setAttribute('aria-expanded', 'true');
+        const rect = btn.getBoundingClientRect();
+        const menuRect = elResourceMenu.getBoundingClientRect();
+        const margin = 12;
+        const left = Math.max(margin, Math.min(rect.left, window.innerWidth - menuRect.width - margin));
+        let top = rect.bottom + 6;
+        if (top + menuRect.height > window.innerHeight - margin) {
+          top = Math.max(margin, rect.top - menuRect.height - 6);
+        }
+        elResourceMenu.style.left = `${left}px`;
+        elResourceMenu.style.top = `${top}px`;
+      }
 
       function renderList() {
+        closeResourceMenu();
         renderBanner();
         currentItems = getFiltered();
         const visible = currentItems.slice(0, state.limit);
@@ -514,11 +601,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             ? (p.abstract_zh || p.abstract || '')
             : (p.abstract || p.abstract_zh || '');
 
-          const resources = getResources(p);
-          const dailyRes = resources.find(r => r.type === 'daily_paper');
-          const codeRes = resources.find(r => r.type === 'code');
-          const modelRes = resources.find(r => r.type === 'model');
-          const datasetRes = resources.find(r => r.type === 'dataset');
           const badges = [];
           if (p.published) badges.push(`<span class="lit-badge lit-badge-date">${esc(p.published)}</span>`);
           if (p.venue) badges.push(`<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>`);
@@ -527,47 +609,20 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             const vel = p.citations_per_year > 0 ? ` · ${p.citations_per_year}/yr` : '';
             badges.push(`<span class="lit-badge lit-badge-cite">Cite ${p.citation_count}${vel}</span>`);
           }
-          if (dailyRes) {
-            const up = Number(dailyRes.upvotes || 0);
-            badges.push(`<span class="lit-badge lit-badge-hf">Daily${up > 0 ? ' ↑ ' + up.toLocaleString() : ''}</span>`);
-          }
-          if (codeRes) {
-            const stars = maxCodeStars(p);
-            if (stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${stars.toLocaleString()}</span>`);
-            else badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
-          }
-          if (modelRes) {
-            const dl = Number(modelRes.downloads || 0);
-            badges.push(`<span class="lit-badge lit-badge-hf">Model${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
-          }
-          if (datasetRes) {
-            const dl = Number(datasetRes.downloads || 0);
-            badges.push(`<span class="lit-badge lit-badge-hf">Dataset${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
-          }
           if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
           if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
-
-          const links = [];
-          const linked = new Set();
-          const addLink = (url, label) => {
-            if (!url || linked.has(url)) return;
-            linked.add(url);
-            links.push(`<a class="lit-act-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`);
-          };
-          links.push(`<button type="button" class="lit-act-btn lit-act-primary" data-open-idx="${idx}">详情与 BibTeX</button>`);
-          addLink(p.abs_url, 'arXiv ↗');
-          addLink(p.pdf_url, 'PDF ↗');
-          addLink(p.openreview_url, 'OpenReview ↗');
-          for (const r of resources) addLink(r.url, resourceCardLabel(r));
-          links.push(`<button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button>`);
+          const resourcePills = renderResourcePills(p, idx);
 
           return `<article class="lit-card">
-            <div class="lit-card-meta">${badges.join('')}</div>
+            <button type="button" class="lit-card-expand" data-open-idx="${idx}" aria-label="查看详情：${esc(p.title)}" title="查看详情">
+              <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M10.5 1.5 2.2 5.2 6.8 9.8Z" fill="currentColor"/></svg>
+            </button>
+            <div class="lit-card-meta">${badges.join('')}${resourcePills}</div>
             <h3 class="lit-card-title"><button type="button" data-open-idx="${idx}">${esc(p.title)}</button></h3>
             <p class="lit-card-authors">${esc(authors)}${affs ? ` · <span class="lit-card-aff">${esc(affs)}</span>` : ''}</p>
             ${whyText ? `<div class="lit-card-why">${esc(whyText)}</div>` : ''}
             ${absText ? `<p class="lit-card-abs">${esc(absText)}</p>` : ''}
-            <div class="lit-card-actions">${links.join('')}</div>
+            <div class="lit-card-actions"><button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button></div>
           </article>`;
         }).join('');
       }
@@ -611,7 +666,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       }
 
       function renderResources(p) {
-        const list = p.resources || [];
+        const list = getResources(p);
         if (!list.length) return '';
         const rows = list.map(r => {
           const cls = r.type === 'code' ? 'lit-badge-star' : (r.type === 'project' ? 'lit-badge-date' : 'lit-badge-hf');
@@ -619,10 +674,11 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const target = r.id ? `${esc(r.platform || '')} · ${esc(r.id)}` : esc(r.platform || r.url || '');
           return `<span class="lit-badge ${cls}">${esc(resourceLabel(r))}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener">${target} ↗</a>${meta ? ` <span class="lit-cis-note">${esc(meta)}</span>` : ''}`;
         }).join('<br/>');
-        return `<div class="lit-drawer-sec"><h3>资源与平台 <span class="lit-cis-note">论文讨论 / 模型 / 数据集 / 代码分别记录</span></h3><p>${rows}</p></div>`;
+        return `<div class="lit-drawer-sec"><h3>资源与平台 <span class="lit-cis-note">论文讨论 / 模型 / 数据集 / 代码 / 项目主页分别记录</span></h3><p>${rows}</p></div>`;
       }
 
       function openDrawer(p) {
+        closeResourceMenu();
         const bib = makeBibtex(p);
         elDrawerKicker.textContent = p.arxiv_id ? `ARXIV:${p.arxiv_id}` : (p.doi || 'PAPER DETAIL');
         const extLinks = [];
@@ -635,7 +691,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           extLinks.push(`<a class="${cls}" href="${esc(url)}"${target}>${esc(label)}</a>`);
         };
         addExt(p.abs_url, 'arXiv / 页面 ↗', true);
-        addExt(p.pdf_url, 'PDF ↗');
         addExt(p.openreview_url, 'OpenReview ↗');
         for (const r of getResources(p)) {
           const idPart = r.id ? ` (${r.id})` : '';
@@ -772,6 +827,13 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       });
 
       elList.addEventListener('click', (e) => {
+        const menuBtn = e.target.closest('[data-resource-menu-idx]');
+        if (menuBtn) {
+          const p = currentItems[Number(menuBtn.getAttribute('data-resource-menu-idx'))];
+          const type = menuBtn.getAttribute('data-resource-menu-type');
+          if (p && type) toggleResourceMenu(menuBtn, p, type);
+          return;
+        }
         const openBtn = e.target.closest('[data-open-idx]');
         if (openBtn) {
           const p = currentItems[Number(openBtn.getAttribute('data-open-idx'))];
@@ -794,8 +856,27 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (e.target === elBackdrop) closeDrawer();
       });
 
+      document.addEventListener('click', (e) => {
+        if (!elResourceMenu || elResourceMenu.hidden) return;
+        if (elResourceMenu.contains(e.target)) {
+          closeResourceMenu();
+          return;
+        }
+        if (openResourceMenuBtn && openResourceMenuBtn.contains(e.target)) return;
+        closeResourceMenu();
+      });
+
+      window.addEventListener('resize', closeResourceMenu);
+      window.addEventListener('scroll', closeResourceMenu, true);
+
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !elBackdrop.hidden) closeDrawer();
+        if (e.key === 'Escape') {
+          if (elResourceMenu && !elResourceMenu.hidden) {
+            closeResourceMenu();
+            return;
+          }
+          if (!elBackdrop.hidden) closeDrawer();
+        }
         if (e.key === '/' && document.activeElement !== elSearch && elBackdrop.hidden) {
           e.preventDefault();
           elSearch.focus();

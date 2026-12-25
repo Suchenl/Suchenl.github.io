@@ -1839,12 +1839,6 @@
         "rows": 256
       },
       {
-        "type": "space",
-        "platform": "Hugging Face",
-        "id": "Enderfga/PixRenderer",
-        "url": "https://huggingface.co/spaces/Enderfga/PixRenderer"
-      },
-      {
         "type": "code",
         "platform": "GitHub",
         "id": "Enderfga/PixRenderer",
