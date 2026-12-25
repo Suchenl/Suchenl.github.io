@@ -1,104 +1,28 @@
 ---
 import Base from '../../layouts/Base.astro';
-import literatureIndex from '../../data/literature/index.json';
+import {
+  literatureIndex,
+  literatureStats,
+  LIT_DETAIL_CHUNK_SIZE,
+} from '../../lib/literature-data';
 import '../../styles/literature.css';
 
-interface PaperResource {
-  type?: string;
-  platform?: string;
-  id?: string;
-  url?: string;
-  label?: string;
-  upvotes?: number;
-  stars?: number;
-  likes?: number;
-  downloads?: number;
-  rows?: number;
-}
-
-interface Paper {
-  id: string;
-  arxiv_id?: string;
-  doi?: string | null;
-  title: string;
-  authors?: string[];
-  affiliations?: string[];
-  published?: string;
-  venue?: string;
-  categories?: string[];
-  abstract?: string;
-  abstract_zh?: string;
-  tldr_zh?: string;
-  why_zh?: string;
-  abs_url?: string;
-  resources?: PaperResource[];
-  openreview_url?: string | null;
-  openreview_average?: number | null;
-  citation_count?: number;
-  citations_per_year?: number;
-  recent_citations?: number;
-  influential_citations?: number;
-  counts_by_year?: Record<string, number>;
-  momentum?: number | null;
-  importance_score?: number;
-  venue_score?: number;
-  cis_components?: Record<string, number>;
-  tags?: string[];
-  note_href?: string | null;
-}
-
-const topicModules = import.meta.glob('../../data/literature/topics/*/*.json', { eager: true });
-
-interface LoadedPaper extends Paper {
-  _domain: string;
-  _topic: string;
-  _topicZh: string;
-  _topicEn: string;
-}
-
-const allPapers: LoadedPaper[] = [];
-const dedupIds = new Set<string>();
-let withCodeCount = 0;
-let withVenueCount = 0;
-
-for (const dom of literatureIndex.domains) {
-  for (const topic of dom.topics) {
-    const key = `../../data/literature/topics/${dom.id}/${topic.id}.json`;
-    const mod = topicModules[key] as { default?: Paper[] } | undefined;
-    const list: Paper[] = Array.isArray(mod?.default) ? mod.default : [];
-    for (const p of list) {
-      allPapers.push({
-        ...p,
-        _domain: dom.id,
-        _topic: topic.id,
-        _topicZh: topic.title_zh,
-        _topicEn: topic.title_en,
-      });
-      const dk = (p.doi || p.arxiv_id || p.title || '').toLowerCase();
-      if (!dedupIds.has(dk)) {
-        dedupIds.add(dk);
-        if ((p.resources || []).some((r) => r.type === 'code')) withCodeCount++;
-        if (p.venue) withVenueCount++;
-      }
-    }
-  }
-}
-
-const totalTopics = literatureIndex.domains.reduce((acc, d) => acc + d.topics.length, 0);
-const totalUniquePapers = dedupIds.size;
-
-const payload = {
-  index: literatureIndex,
-  papers: allPapers,
-};
-const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
+const {
+  totalTopics,
+  totalUniquePapers,
+  withCodeCount,
+  withVenueCount,
+  chunkCount,
+  version: literatureDataVersion,
+} = literatureStats;
+const dataBase = `${(import.meta.env.BASE_URL || '/').replace(/\/$/, '')}/literature/data`;
 ---
 
 <Base
   title="文献库"
   description="跨领域公开论文雷达与文献索引：按研究主题浏览，支持按时间与热度排序、顶会/开源/OpenReview 筛选、中英摘要与一键复制 BibTeX。"
 >
-  <div class="lit-page" id="lit-page">
+  <div class="lit-page" id="lit-page" data-lit-data-base={dataBase} data-lit-version={literatureDataVersion} data-lit-chunk-count={chunkCount} data-lit-chunk-size={LIT_DETAIL_CHUNK_SIZE}>
     <header class="lit-hero">
       <div class="lit-eyebrow">
         <span class="lit-eyebrow-dot"></span>
@@ -274,21 +198,21 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
     </aside>
   </div>
 
-  <script id="lit-data-json" type="application/json" set:html={safePayloadJson}></script>
-
   <script is:inline>
     (function () {
-      const raw = document.getElementById('lit-data-json')?.textContent || '{}';
-      const data = JSON.parse(raw);
-      const indexData = data.index || { domains: [] };
-      const allPapers = Array.isArray(data.papers) ? data.papers : [];
-
-      const topicMap = new Map();
-      for (const d of indexData.domains || []) {
-        for (const t of d.topics || []) {
-          topicMap.set(`topic:${d.id}/${t.id}`, { ...t, domainZh: d.name_zh, domainEn: d.name_en });
-        }
-      }
+      const pageEl = document.getElementById('lit-page');
+      const DATA_BASE = pageEl?.dataset.litDataBase || '/literature/data';
+      const DATA_VERSION = pageEl?.dataset.litVersion || '';
+      const CHUNK_COUNT = Number(pageEl?.dataset.litChunkCount || 0);
+      const CHUNK_SIZE = Number(pageEl?.dataset.litChunkSize || 48);
+      let topicMap = new Map();
+      let allPapers = [];
+      let summaryLoaded = false;
+      let allDetailsLoaded = false;
+      let detailsWorkersPromise = null;
+      const loadedChunks = new Set();
+      const pendingChunks = new Map();
+      const DETAIL_KEYS = ['abstract', 'abstract_zh', 'counts_by_year', 'cis_components'];
 
       const PAGE_SIZE = 24;
       const state = {
@@ -326,6 +250,95 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;');
+      }
+
+      function dataUrl(name) {
+        return `${DATA_BASE}/${name}.json?v=${encodeURIComponent(DATA_VERSION)}`;
+      }
+
+      async function fetchDataJson(name) {
+        const res = await fetch(dataUrl(name), { cache: 'force-cache' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      }
+
+      function mergeDetailChunk(entries) {
+        for (const entry of entries || []) {
+          const p = allPapers[entry.i];
+          if (!p) continue;
+          for (const k of DETAIL_KEYS) {
+            if (Object.prototype.hasOwnProperty.call(entry, k) && entry[k] !== undefined) {
+              p[k] = entry[k];
+            }
+          }
+        }
+      }
+
+      function ensureChunk(idx) {
+        if (idx < 0 || idx >= CHUNK_COUNT) return Promise.resolve();
+        if (loadedChunks.has(idx)) return Promise.resolve();
+        if (pendingChunks.has(idx)) return pendingChunks.get(idx);
+        const pr = fetchDataJson(`details-${idx}`)
+          .then((entries) => {
+            mergeDetailChunk(entries);
+            loadedChunks.add(idx);
+          })
+          .finally(() => {
+            pendingChunks.delete(idx);
+          });
+        pendingChunks.set(idx, pr);
+        return pr;
+      }
+
+      function ensureAllDetails() {
+        if (allDetailsLoaded) return Promise.resolve();
+        if (detailsWorkersPromise) return detailsWorkersPromise;
+        const queue = [];
+        for (let i = 0; i < CHUNK_COUNT; i++) {
+          if (!loadedChunks.has(i)) queue.push(i);
+        }
+        if (!queue.length) {
+          allDetailsLoaded = true;
+          return Promise.resolve();
+        }
+        detailsWorkersPromise = (async () => {
+          const worker = async () => {
+            while (queue.length) {
+              const idx = queue.shift();
+              try {
+                await ensureChunk(idx);
+              } catch (err) {
+                // Keep the remaining chunks usable; a later search/open can retry.
+              }
+            }
+          };
+          const workers = [];
+          for (let w = 0; w < Math.min(3, queue.length); w++) workers.push(worker());
+          await Promise.all(workers);
+          allDetailsLoaded = loadedChunks.size >= CHUNK_COUNT;
+        })().finally(() => {
+          detailsWorkersPromise = null;
+        });
+        return detailsWorkersPromise;
+      }
+
+      function loadVisibleDetails() {
+        if (!summaryLoaded) return Promise.resolve(false);
+        const visible = getFiltered().slice(0, state.limit);
+        const need = Array.from(new Set(
+          visible.map((p) => Math.floor(Number(p._i || 0) / CHUNK_SIZE)),
+        )).filter((i) => i >= 0 && i < CHUNK_COUNT && !loadedChunks.has(i));
+        if (!need.length) return Promise.resolve(false);
+        return Promise.all(need.map((i) => ensureChunk(i).catch(() => null))).then(() => true);
+      }
+
+      function buildTopicMap(indexData) {
+        topicMap = new Map();
+        for (const d of indexData?.domains || []) {
+          for (const t of d.topics || []) {
+            topicMap.set(`topic:${d.id}/${t.id}`, { ...t, domainZh: d.name_zh, domainEn: d.name_en });
+          }
+        }
       }
 
       const RESOURCE_ICONS = {
@@ -477,6 +490,74 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         return lines.join('\n');
       }
 
+      const PRESENTATION_TAGS = {
+        Oral: { cls: 'lit-badge-oral', label: 'Oral' },
+        Spotlight: { cls: 'lit-badge-spotlight', label: 'Spotlight' },
+        'Best Paper': { cls: 'lit-badge-award', label: '🏆 Best Paper' },
+        'Best Student Paper': { cls: 'lit-badge-award', label: '🏆 Best Student Paper' },
+      };
+
+      function awardText(award) {
+        return String(award || '')
+          .replace(/Best Conference Paper Award/gi, 'Best Paper')
+          .replace(/Best Student Paper Award/gi, 'Best Student Paper')
+          .replace(/Best Paper Award/gi, 'Best Paper');
+      }
+
+      function renderRecognitionBadges(p) {
+        const out = [];
+        const seen = new Set();
+        for (const raw of (p.awards || [])) {
+          const label = awardText(raw);
+          if (!label || seen.has(`award:${label}`)) continue;
+          seen.add(`award:${label}`);
+          out.push(`<span class="lit-badge lit-badge-award" title="${esc(raw)}">🏆 ${esc(label)}</span>`);
+        }
+        for (const tag of (p.tags || [])) {
+          const meta = PRESENTATION_TAGS[tag];
+          if (!meta || seen.has(`tag:${tag}`) || seen.has(`award:${meta.label.replace('🏆 ', '')}`)) continue;
+          seen.add(`tag:${tag}`);
+          out.push(`<span class="lit-badge ${meta.cls}">${esc(meta.label)}</span>`);
+        }
+        return out.join('');
+      }
+
+      function renderComputeBadge(p) {
+        const c = p.compute;
+        if (!c || !c.badge) return '';
+        const muted = c.status === 'not_reported' ? ' lit-badge-compute-muted' : '';
+        const title = [c.badge, c.notes].filter(Boolean).join(' — ');
+        return `<span class="lit-badge lit-badge-compute${muted}" title="${esc(title)}">⚡ ${esc(c.badge)}</span>`;
+      }
+
+      function renderComputeSection(p) {
+        const c = p.compute;
+        if (!c) return '';
+        const statusLabel = c.status === 'reported' ? '已报告'
+          : c.status === 'partial' ? '部分披露'
+          : c.status === 'not_reported' ? '未报告训练算力'
+          : String(c.status || '');
+        const statusCls = c.status === 'reported' ? 'is-reported'
+          : c.status === 'partial' ? 'is-partial'
+          : 'is-missing';
+        const items = Array.isArray(c.items) ? c.items : [];
+        const rows = items.map((it) => {
+          const val = it.gpu_hours != null ? `${Number(it.gpu_hours).toLocaleString()}${it.derived ? '（推算）' : ''}` : '—';
+          const detail = [it.detail, it.derived && it.gpu_hours != null ? '由 GPU 数 × 时长换算' : ''].filter(Boolean).join(' · ');
+          return `<tr><td>${esc(it.stage || '')}</td><td class="lit-compute-val">${esc(val)}</td><td>${esc(detail || '—')}</td></tr>`;
+        }).join('');
+        const totalHtml = c.listed_total_gpu_hours != null
+          ? `<p class="lit-compute-total">${esc(c.listed_total_label || '已列项目合计')}：<strong>${Number(c.listed_total_gpu_hours).toLocaleString()}</strong>${c.hardware ? ` ${esc(c.hardware)} GPU-hours` : ' GPU-hours'}</p>`
+          : '';
+        return `<div class="lit-drawer-sec lit-compute-sec">
+          <h3>训练算力 <span class="lit-compute-status ${statusCls}">${esc(statusLabel)}</span>${c.hardware ? ` <span class="lit-cis-note">${esc(c.hardware)}</span>` : ''}</h3>
+          ${rows ? `<div class="lit-compute-table-wrap"><table class="lit-compute-table"><thead><tr><th>阶段 / 实验</th><th>GPU-hours</th><th>说明</th></tr></thead><tbody>${rows}</tbody></table></div>` : ''}
+          ${totalHtml}
+          ${c.notes ? `<p>${esc(c.notes)}</p>` : ''}
+          ${c.source ? `<p class="lit-compute-source"><a href="${esc(c.source)}" target="_blank" rel="noopener">来源：${esc(c.source)} ↗</a></p>` : ''}
+        </div>`;
+      }
+
       function getFiltered() {
         let items = allPapers;
         if (state.scope.startsWith('topic:')) {
@@ -592,11 +673,15 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       }
 
       function renderList() {
+        if (!summaryLoaded) return;
         closeResourceMenu();
         renderBanner();
         currentItems = getFiltered();
         const visible = currentItems.slice(0, state.limit);
-        elCountLabel.textContent = `${currentItems.length} 篇`;
+        const partialSearch = state.query.trim() && !allDetailsLoaded;
+        elCountLabel.textContent = partialSearch
+          ? `${currentItems.length}+ 篇 · 正在补全摘要索引…`
+          : `${currentItems.length} 篇`;
         elEmpty.hidden = currentItems.length > 0;
         const emptyMsg = document.getElementById('lit-empty-msg');
         if (emptyMsg) {
@@ -619,6 +704,10 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const badges = [];
           if (p.published) badges.push(`<span class="lit-badge lit-badge-date">${esc(p.published)}</span>`);
           if (p.venue) badges.push(`<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>`);
+          const recog = renderRecognitionBadges(p);
+          if (recog) badges.push(recog);
+          const computeBadge = renderComputeBadge(p);
+          if (computeBadge) badges.push(computeBadge);
           if (cis > 0) badges.push(`<span class="lit-badge ${cisClass}">CIS ${cis.toFixed(2)}</span>`);
           if (p.citation_count > 0) {
             const vel = p.citations_per_year > 0 ? ` · ${p.citations_per_year}/yr` : '';
@@ -697,8 +786,9 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         return `<div class="lit-drawer-sec"><h3>资源与平台 <span class="lit-cis-note">论文讨论 / 模型 / 数据集 / 代码 / 项目主页分别记录</span></h3><p>${rows}</p></div>`;
       }
 
-      function openDrawer(p) {
-        closeResourceMenu();
+      let activeDrawerPaper = null;
+
+      function renderDrawerContent(p) {
         const bib = makeBibtex(p);
         elDrawerKicker.textContent = p.arxiv_id ? `ARXIV:${p.arxiv_id}` : (p.doi || 'PAPER DETAIL');
         const extLinks = [];
@@ -717,12 +807,14 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           addExt(r.url, `${resourceLabel(r)}${idPart} ↗`);
         }
         addExt(p.note_href, '阅读站内精读笔记 →', true, false);
+        const recog = renderRecognitionBadges(p);
 
         elDrawerBody.innerHTML = `
           <h2 id="lit-drawer-title">${esc(p.title)}</h2>
           <div class="lit-card-meta">
             ${p.published ? `<span class="lit-badge lit-badge-date">${esc(p.published)}</span>` : ''}
             ${p.venue ? `<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>` : ''}
+            ${recog}
             <span class="lit-badge lit-badge-date">${esc(p._topicZh)}</span>
           </div>
           <div class="lit-drawer-grid">
@@ -737,6 +829,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           </div>
           <div class="lit-card-actions">${extLinks.join('')}</div>
           ${renderResources(p)}
+          ${renderComputeSection(p)}
           ${renderCisBreakdown(p)}
           ${renderYearCounts(p)}
           <div class="lit-drawer-sec">
@@ -752,8 +845,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             <pre class="lit-bib-pre"><code>${esc(bib)}</code></pre>
           </div>
         `;
-        elBackdrop.hidden = false;
-        document.body.style.overflow = 'hidden';
 
         document.getElementById('lit-drawer-copy-bib')?.addEventListener('click', (e) => {
           navigator.clipboard?.writeText(bib);
@@ -762,9 +853,26 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         });
       }
 
+      function openDrawer(p) {
+        closeResourceMenu();
+        activeDrawerPaper = p;
+        renderDrawerContent(p);
+        elBackdrop.hidden = false;
+        document.body.style.overflow = 'hidden';
+        const chunkIdx = Math.floor(Number(p._i || 0) / CHUNK_SIZE);
+        if (chunkIdx >= 0 && chunkIdx < CHUNK_COUNT && !loadedChunks.has(chunkIdx)) {
+          ensureChunk(chunkIdx)
+            .then(() => {
+              if (activeDrawerPaper === p && !elBackdrop.hidden) renderDrawerContent(p);
+            })
+            .catch(() => {});
+        }
+      }
+
       function closeDrawer() {
         elBackdrop.hidden = true;
         document.body.style.overflow = '';
+        activeDrawerPaper = null;
       }
 
       function syncUrl() {
@@ -778,24 +886,35 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         history.replaceState(null, '', u.toString());
       }
 
-      // Restore URL params
-      const initParams = new URLSearchParams(window.location.search);
-      if (initParams.get('scope') && (initParams.get('scope') === 'all' || topicMap.has(initParams.get('scope')))) {
-        state.scope = initParams.get('scope');
+      function restoreUrlParams() {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('scope') && (initParams.get('scope') === 'all' || topicMap.has(initParams.get('scope')))) {
+          state.scope = initParams.get('scope');
+        }
+        if (initParams.get('q')) {
+          state.query = initParams.get('q');
+          elSearch.value = state.query;
+        }
+        const sortOptions = ['date', 'cis', 'citations', 'recent', 'velocity', 'stars', 'hf', 'openreview'];
+        if (initParams.get('sort') && sortOptions.includes(initParams.get('sort'))) {
+          state.sort = initParams.get('sort');
+        }
+        elSort.value = state.sort;
       }
-      if (initParams.get('q')) {
-        state.query = initParams.get('q');
-        elSearch.value = state.query;
-      }
-      const sortOptions = ['date', 'cis', 'citations', 'recent', 'velocity', 'stars', 'hf', 'openreview'];
-      if (initParams.get('sort') && sortOptions.includes(initParams.get('sort'))) {
-        state.sort = initParams.get('sort');
-      }
-      elSort.value = state.sort;
 
       function updateActiveScopeBtn() {
         elTree.querySelectorAll('[data-lit-scope]').forEach((btn) => {
           btn.classList.toggle('is-active', btn.getAttribute('data-lit-scope') === state.scope);
+        });
+      }
+
+      function hydrateCurrentView() {
+        const targetScope = state.scope;
+        const targetQuery = state.query;
+        loadVisibleDetails().then((changed) => {
+          if (changed && state.scope === targetScope && state.query === targetQuery && !activeDrawerPaper) {
+            renderList();
+          }
         });
       }
 
@@ -807,6 +926,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         updateActiveScopeBtn();
         syncUrl();
         renderList();
+        hydrateCurrentView();
       });
 
       elSearch.addEventListener('input', () => {
@@ -814,12 +934,19 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         state.limit = PAGE_SIZE;
         syncUrl();
         renderList();
+        if (state.query.trim() && !allDetailsLoaded) {
+          const q = state.query;
+          ensureAllDetails().then(() => {
+            if (state.query === q && allDetailsLoaded) renderList();
+          });
+        }
       });
 
       elSort.addEventListener('change', () => {
         state.sort = elSort.value;
         syncUrl();
         renderList();
+        hydrateCurrentView();
       });
 
       document.querySelectorAll('[data-lit-filter]').forEach((btn) => {
@@ -829,6 +956,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           btn.classList.toggle('is-active', state.filters[k]);
           state.limit = PAGE_SIZE;
           renderList();
+          hydrateCurrentView();
         });
       });
 
@@ -844,6 +972,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       elMoreBtn.addEventListener('click', () => {
         state.limit += PAGE_SIZE;
         renderList();
+        hydrateCurrentView();
       });
 
       elList.addEventListener('click', (e) => {
@@ -909,8 +1038,45 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         }
       });
 
-      updateActiveScopeBtn();
-      renderList();
+      async function initLiterature() {
+        elList.innerHTML = '<div class="lit-loading"><span data-l="zh">正在加载文献索引…</span><span data-l="en">Loading literature index…</span></div>';
+        try {
+          const [summary, firstChunk] = await Promise.all([
+            fetchDataJson('summary'),
+            CHUNK_COUNT > 0 ? fetchDataJson('details-0').catch(() => null) : Promise.resolve(null),
+          ]);
+          buildTopicMap(summary.index || { domains: [] });
+          allPapers = Array.isArray(summary.papers) ? summary.papers : [];
+          allPapers.forEach((p, idx) => { if (p._i == null) p._i = idx; });
+          if (firstChunk) {
+            mergeDetailChunk(firstChunk);
+            loadedChunks.add(0);
+          }
+          if (CHUNK_COUNT === 0 || loadedChunks.size >= CHUNK_COUNT) allDetailsLoaded = true;
+          summaryLoaded = true;
+          restoreUrlParams();
+          updateActiveScopeBtn();
+          renderList();
+          hydrateCurrentView();
+
+          const startPrefetch = () => {
+            ensureAllDetails().then(() => {
+              if (allDetailsLoaded && !activeDrawerPaper) renderList();
+            });
+          };
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(startPrefetch, { timeout: 1200 });
+          } else {
+            setTimeout(startPrefetch, 60);
+          }
+        } catch (err) {
+          summaryLoaded = false;
+          elMoreWrap.hidden = true;
+          elList.innerHTML = '<div class="lit-loading lit-loading-error"><span data-l="zh">文献索引加载失败，请刷新重试。</span><span data-l="en">Failed to load the literature index. Please refresh to retry.</span></div>';
+        }
+      }
+
+      initLiterature();
     })();
   </script>
 </Base>

@@ -1757,6 +1757,124 @@
     ]
   },
   {
+    "id": "2611.23226",
+    "arxiv_id": "2611.23226",
+    "doi": "10.48550/arXiv.2611.23226",
+    "title": "FastFrames: Video Generation at Interactive Latency",
+    "authors": [
+      "Gene Chou",
+      "Guandao Yang",
+      "Fujun Luan",
+      "Lars Mescheder",
+      "Wei Dong",
+      "Stephan R. Richter",
+      "Vladlen Koltun"
+    ],
+    "affiliations": [
+      "Apple",
+      "Cornell University"
+    ],
+    "published": "2026-11-17",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models are orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over half of end-to-end inference latency. We challenge the assumption that these components are indispensable and replace them with lightweight alternatives. Our 1.3B variant runs at 36 ms per frame, or 28 responses per second (RPS), on a single B200 GPU while matching the generation quality of a state-of-the-art model that is nearly 8x slower. Our 14B variant runs at 45 ms per frame, or 22 RPS, on an 8x B200 GPU node and yields significantly better visual quality and realism. We show that FastFrames enables real-time interaction in applications such as camera-conditioned and physics-conditioned video generation.",
+    "abstract_zh": "自回归视频扩散模型根据新的观测与输入逐帧生成，有望支撑可交互的视觉体验，但现有模型的延迟比流畅交互慢数个数量级。本文提出 FastFrames，一族快速自回归视频扩散模型，在不牺牲生成质量的前提下达到交互级延迟。作者剖析了当前最优模型的推理流水线，发现通常被视为固定实现细节的 VAE 解码与 KV 缓存更新，实际上占据了端到端推理延迟的一半以上。本文挑战这些组件不可或缺的假设，用轻量模块替换它们：使用因果 ConvNeXt 像素解码器直接读取冻结少步 DiT 的 pre-head 特征生成像素，并用轻量 KV 精炼网络更新缓存。FastFrames-S（1.3B）在单张 B200 上每帧 36 ms（28 RPS），质量与慢近 8 倍的强基线相当；FastFrames-L（14B）在 8×B200 节点上每帧 45 ms（22 RPS），视觉质量与逼真度进一步提升。作者展示了相机条件与物理条件视频生成等实时交互应用。",
+    "tldr_zh": "FastFrames 以轻量像素解码器与 KV 精炼替换 VAE 解码和高开销 KV 更新，让 1.3B/14B 自回归视频扩散在 B200 上达到 36–45 ms/帧的交互级延迟。",
+    "why_zh": "适合关注实时交互式视频生成与自回归扩散推理优化的研究者；其对 VAE 解码与 KV cache 更新的耗时剖析，以及冻结骨干 + 轻量 readout 的替换思路，与原生变量 patch 分配关注推理效率的方向互补。",
+    "abs_url": "https://arxiv.org/abs/2611.23226",
+    "pdf_url": "https://arxiv.org/pdf/2611.23226",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.76,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 4.8,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null,
+    "compute": {
+      "status": "partial",
+      "badge": "≈5,376 B200·h",
+      "hardware": "B200",
+      "items": [
+        {
+          "stage": "Pixel decoder 训练",
+          "gpu_hours": 5376,
+          "derived": true,
+          "detail": "论文 Appendix C：在 32 张 B200 上训练约一周（按 32×168 h 推算；validation loss 与 PSNR/SSIM 持续缓慢提升，取最后一个 checkpoint）"
+        },
+        {
+          "stage": "对抗微调（adversarial fine-tune）",
+          "gpu_hours": null,
+          "derived": false,
+          "detail": "在 8 张 B200 上训练数小时；每卡 5,000 rollouts、每次 rollout 4 个优化步"
+        },
+        {
+          "stage": "FastFrames-L 基座转换/蒸馏与 KV refinement 训练",
+          "gpu_hours": null,
+          "derived": false,
+          "detail": "论文未报告对应训练算力"
+        }
+      ],
+      "listed_total_gpu_hours": 5376,
+      "listed_total_label": "Pixel decoder 主训练（由 32×B200×~168h 推算）",
+      "notes": "总计未完整披露：可推算的只有 pixel decoder 主训练约 5,376 B200 GPU-hours（≈224 B200-days）；8×B200 对抗微调仅给出“数小时”；FastFrames-L 基座转换/蒸馏与 KV refinement 网络训练算力未报告。",
+      "source": "https://arxiv.org/html/2611.23226"
+    },
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2611.23226",
+        "upvotes": 35
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "apple/FastFrames-S",
+        "url": "https://huggingface.co/apple/FastFrames-S",
+        "likes": 95,
+        "downloads": 0
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "apple/FastFrames-L",
+        "url": "https://huggingface.co/apple/FastFrames-L",
+        "likes": 447,
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "apple-aiml-research/ml-fastframes",
+        "url": "https://github.com/apple-aiml-research/ml-fastframes",
+        "stars": 252
+      },
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://apple-aiml-research.github.io/ml-fastframes/"
+      }
+    ]
+  },
+  {
     "id": "2612.41443",
     "arxiv_id": "2612.41443",
     "doi": "10.48550/arXiv.2612.41443",
@@ -1850,6 +1968,14 @@
         "platform": "Project Page",
         "url": "https://enderfga.cn/PixRenderer"
       }
-    ]
+    ],
+    "compute": {
+      "status": "not_reported",
+      "badge": "训练算力未报告",
+      "hardware": "",
+      "items": [],
+      "notes": "论文与项目页均未报告训练 GPU 数量或 GPU-hours，无法给出训练算力数字（需联系作者或等待后续 artifact）。可核对的推理资源为：5B Wan2.2-TI2V-5B 冻结骨干 + 26.7M 参数 readout 解码器；单 GPU 每 chunk 延迟 4.30→2.06 s、峰值显存 39→21 GiB，双工作站 GPU 达 25.65 FPS。",
+      "source": "https://arxiv.org/html/2612.41443"
+    }
   }
 ]

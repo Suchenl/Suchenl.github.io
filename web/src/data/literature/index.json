@@ -13,8 +13,8 @@
           "title_en": "Video Generation Foundation Models",
           "desc_zh": "文生/图生视频基座模型、视频扩散与流匹配骨干网络。",
           "desc_en": "Text/image-to-video foundation models, video diffusion and flow-matching backbones.",
-          "paper_count": 20,
-          "updated_at": "2026-12-22",
+          "paper_count": 21,
+          "updated_at": "2026-12-25",
           "heat": null
         },
         {
@@ -24,7 +24,7 @@
           "title_en": "Long & Streaming Video Generation",
           "desc_zh": "长时程、实时流式、自回归视频生成与视觉记忆机制。",
           "desc_en": "Long-horizon, real-time streaming and autoregressive video generation with visual memory.",
-          "paper_count": 26,
+          "paper_count": 27,
           "updated_at": "2026-12-25",
           "heat": null
         },

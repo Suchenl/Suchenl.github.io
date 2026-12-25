@@ -9,7 +9,7 @@ categories: ["机器人与具身智能/策略学习与控制"]
 summaryZh: "研究人形机器人全身动作追踪的高效策略学习：通过可微分物理状态动力学、短程想象、BPTT 和 Critic 优化策略，并分析训练效率与真实机器人迁移的证据边界。世界模型在这里是训练策略的方法，不是视觉或长期记忆研究。"
 status: untracked
 authors: ["Qiayuan Liao", "Yiyang Shao", "Junfeng Long", "Kevin Zakka", "Roberto Horowitz", "Pieter Abbeel", "Koushil Sreenath"]
-venue: "CoRL 2026 (Oral)"
+venue: "CoRL 2026 (Oral · Best Conference Paper Award)"
 tags: ["World Model", "Model-Based RL", "BPTT", "Humanoid", "Visual Imagination", "Policy Learning"]
 links:
   arxiv: "https://arxiv.org/abs/2610.28480"
@@ -26,7 +26,7 @@ catalogTitleZh: "SuperMimic：可微世界模型如何训练人形机器人控�
 
 # 论文深度解读：SuperMimic——通过世界模型想象，高效学习人形机器人策略
 
-*Qiayuan Liao et al. · UC Berkeley · CoRL 2026 Oral · 2026 年 10 月 20 日提交*
+*Qiayuan Liao et al. · UC Berkeley · CoRL 2026 Oral · Best Conference Paper Award · 2026 年 10 月 20 日提交*
 
 论文：[arXiv:2610.28480](https://arxiv.org/abs/2610.28480) ｜ [项目主页](https://supermimic.github.io/)
 
@@ -40,7 +40,7 @@ SuperMimic 不生成未来图像或视频，而是在机器人的物理状态空
 
 这比“世界模型预测未来，策略读取预测结果”更进一步。
 
-**CoRL 2026 Oral · Model-Based RL · Differentiable World Model**
+**CoRL 2026 Oral · Best Conference Paper Award · Model-Based RL · Differentiable World Model**
 
 | 核心数值 | 含义 |
 |---|---|
@@ -835,7 +835,7 @@ flowchart TD
 
 ## 资料、图片与版本说明
 
-- **核验日期**：2026-10-22。首次 arXiv 提交：2026-10-20；CoRL 2026 Oral 由原文和 Berkeley 研究团队公开资料确认。
+- **核验日期**：2026-10-22；获奖信息更新：2026-12-25。首次 arXiv 提交：2026-10-20；CoRL 2026 Oral 由原文和 Berkeley 研究团队公开资料确认；CoRL 2026 Best Conference Paper Award 由会议报道、作者团队与会议摘要页交叉确认。
 - **原始证据**：[arXiv HTML](https://arxiv.org/abs/2610.28480)；[19 页论文 PDF](https://arxiv.org/pdf/2610.28480)；[官方项目主页](https://supermimic.github.io/)；[UC Berkeley 发表信息](https://hybrid-robotics.berkeley.edu/publications/)。
 - **图像说明**：原论文 Figure 1、Figure 2、Figure 5(b) 通过论文图像服务链接嵌入，版权归属原作者；正文现有六张 SVG 为本文整理重绘，另存一份旧聊天三栏图备选稿，保存在网站仓库内。[研究图示索引](https://github.com/Suchenl/Suchenl.github.io/blob/main/knowledge/FIGURES.md)记录图源、用途和修改方式。动作示意优先采用可追溯的论文图像，真实机器人动作则链接至作者官方演示；不以无来源图片充当实验依据。
 - **事实与推论边界**：第一至第三节梳理论文作者报告；第四至第七节有关 VPP2、视觉世界模型、跨任务外推及实验设计的判断属于本文分析，并非 SuperMimic 作者的实证结论。第 4.4 节展示的 G0/G1/G3a/G3b/G3c 是作者本人 2026 年 9 月所做局部机制试验的历史结果，未作为独立同行验证，也不是与 SuperMimic 等预算的性能比较；其余论文图表数值来自各自注明的来源。私人实验仓库和内部运行环境不公开引用。

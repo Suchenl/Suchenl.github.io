@@ -1,5 +1,137 @@
 [
   {
+    "id": "2611.22287",
+    "arxiv_id": "2611.22287",
+    "doi": "10.48550/arXiv.2611.22287",
+    "title": "Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers",
+    "authors": [
+      "Hansheng Chen",
+      "Shengqu Cai",
+      "Jan Ackermann",
+      "Rayhan Zirvi",
+      "Gordon Wetzstein",
+      "Xinchen Yan",
+      "Leonidas Guibas"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Luma AI",
+      "California Institute of Technology"
+    ],
+    "published": "2026-11-17",
+    "venue": "ICLR 2027",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Latent diffusion models rely on a decoder to map denoised latents to pixels, adding complexity and inference cost. We introduce Decoding Without a Decoder (DWD), which lets a finetuned diffusion transformer produce final pixels directly through a linear head. Unlike previous methods, where the denoising output leads to final pixels, DWD separates the two roles: the original denoising head continues to drive sampling, then the new DWD head predicts the pixels at the final step. We extend pretrained latent models with DWD efficiently by finetuning only the last few transformer blocks, training the DWD head with pixel quality losses while anchoring the denoising head to the pretrained model to preserve the sample trajectory. Across latent image and video generators, DWD removes the decoder and reduces inference cost while maintaining or even improving pixel quality. On Wan video generation, it visibly reduces detail distortion and flickering, lowering warping error by 23%. Remarkably, the same separation also improves pixel diffusion models that do not even use a decoder: a final-step DWD head produces substantially better texture detail in text-to-image generation, and improves ImageNet FID from 1.55 to 1.43, a new state of the art among pixel flow models.",
+    "abstract_zh": "潜在扩散模型依赖解码器把去噪后的 latent 映射回像素，这增加了复杂度与推理开销。本文提出 Decoding Without a Decoder（DWD），让微调后的扩散 Transformer 通过一个线性头直接输出最终像素。与以往由去噪输出直接决定最终像素的方法不同，DWD 将两种角色解耦：原始去噪头继续驱动采样，新增的 DWD 头只在最后一步预测像素。DWD 只需微调 Transformer 最后几个 block，并用像素质量损失训练 DWD 头，同时把去噪头锚定到预训练模型以保持采样轨迹，从而高效扩展到预训练 latent 模型。在多种 latent 图像与视频生成器上，DWD 去除了解码器、降低了推理成本，同时保持甚至改善像素质量。在 Wan 视频生成上，它明显减少细节失真与闪烁，将 warping error 降低 23%；同一解耦思路还改善了本不需要解码器的像素扩散模型，最后一步 DWD 头显著提升文生图纹理细节，并把 ImageNet FID 从 1.55 改善到 1.43。",
+    "tldr_zh": "DWD 把扩散 Transformer 的去噪头与像素预测头解耦，只微调最后几个 block 并加线性 DWD 头在最后一步直接输出像素，去掉 VAE 解码器且保持或提升生成质量。",
+    "why_zh": "适合关注视频/图像生成输出端工程与推理加速的研究者；其“保留采样轨迹、仅在最后一步用线性头直出像素”的解耦方案，与 FastFrames/PixRenderer 的 VAE-free readout 路线直接相关，也可作为原生变量 patch 生成模型的输出端对照。",
+    "abs_url": "https://arxiv.org/abs/2611.22287",
+    "pdf_url": "https://arxiv.org/pdf/2611.22287",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.74,
+    "venue_score": 8.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 8.0,
+      "novelty": 9.6,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": null,
+    "compute": {
+      "status": "reported",
+      "badge": "6,370 H100·h",
+      "hardware": "H100",
+      "items": [
+        {
+          "stage": "SiT-XL/2-REPA",
+          "gpu_hours": 170,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "SiT-XL/2-REPA-E",
+          "gpu_hours": 200,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "JiT-H/16",
+          "gpu_hours": 8,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "AnisoFlow-H/16",
+          "gpu_hours": 8,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "FLUX.2 klein Base 9B",
+          "gpu_hours": 350,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "FLUX.2 klein 9B (4-step)",
+          "gpu_hours": 340,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "AnisoFlow-L/16-T2I",
+          "gpu_hours": 14,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "Wan2.1 T2V 14B",
+          "gpu_hours": 4300,
+          "derived": false,
+          "detail": ""
+        },
+        {
+          "stage": "Wan2.1 T2V 1.3B (4-step)",
+          "gpu_hours": 980,
+          "derived": false,
+          "detail": ""
+        }
+      ],
+      "listed_total_gpu_hours": 6370,
+      "listed_total_label": "Table 4 九项合计（派生）",
+      "notes": "论文 Table 4 明确说明 GPU-hours 为 H100 估算值（estimated for H100 GPUs）。九项为 DWD 微调实验各自估算，彼此独立、非单次总训练；合计 6,370 H100 GPU-hours 为九项相加的派生值。主表另给 FLUX.2 klein Base 9B（350）对比 AsymFlow（1,100）；最大单项为 Wan2.1 T2V 14B（4,300）；DWD 只微调最后几个 block / head，基座预训练算力不计入。",
+      "source": "https://arxiv.org/html/2611.22287"
+    },
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2611.22287",
+        "upvotes": 15
+      },
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://hanshengchen.com/dwd/"
+      }
+    ]
+  },
+  {
     "id": "2307.04725",
     "arxiv_id": "2307.04725",
     "doi": "10.48550/arXiv.2307.04725",

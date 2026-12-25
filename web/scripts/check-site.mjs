@@ -142,7 +142,10 @@ check(literature.includes('id="lit-search"') &&
       literature.includes('<option value="date" selected>') &&
       literature.includes("sort: 'date'") &&
       literature.includes('id="lit-tree"') &&
-      literature.includes('id="lit-data-json"') &&
+      literature.includes('data-lit-data-base') &&
+      literature.includes('data-lit-version') &&
+      literature.includes('data-lit-chunk-count') &&
+      !literature.includes('id="lit-data-json"') &&
       !literature.includes('Open-Robot-Agent'),
       'Literature portal renders LivingSurvey-style topic tree, search, date-first sort and public-only index');
 const legacyPaperKeys = ['github_repo','github_stars','hf_repo','hf_likes','hf_downloads'];
@@ -157,11 +160,47 @@ const legacyKeyHits = [];
 const badResourceHits = [];
 const duplicateResourceHits = [];
 const litResourceCounts = { daily_paper: 0, model: 0, dataset: 0, code: 0, project: 0 };
+const computeStatuses = new Set(['reported','partial','not_reported']);
+const computeIssues = [];
+const awardIssues = [];
+const computeEntries = [];
+const seenLitIds = new Set();
 let litPaperCount = 0;
 for (const file of litJsonFiles) {
   const papers = JSON.parse(readFileSync(file,'utf8'));
   for (const paper of papers) {
     litPaperCount++;
+    if (paper.arxiv_id) seenLitIds.add(paper.arxiv_id);
+    if (paper.awards != null && (!Array.isArray(paper.awards) ||
+        !paper.awards.every(a => typeof a === 'string' && a.trim()))) {
+      awardIssues.push(`${file}:${paper.id || paper.title}:awards`);
+    }
+    if (paper.compute != null) {
+      computeEntries.push(paper);
+      const c = paper.compute;
+      const label = `${file}:${paper.id || paper.title}`;
+      if (typeof c !== 'object' || Array.isArray(c)) computeIssues.push(`${label}:compute-not-object`);
+      else {
+        if (!computeStatuses.has(c.status)) computeIssues.push(`${label}:status=${c.status}`);
+        if (c.items != null && !Array.isArray(c.items)) computeIssues.push(`${label}:items-not-array`);
+        const items = Array.isArray(c.items) ? c.items : [];
+        let sum = 0, hasNum = false;
+        for (const it of items) {
+          if (!it || typeof it !== 'object' || typeof it.stage !== 'string') {
+            computeIssues.push(`${label}:bad-item`); continue;
+          }
+          if (it.gpu_hours != null) {
+            if (typeof it.gpu_hours !== 'number' || !Number.isFinite(it.gpu_hours) || it.gpu_hours < 0) {
+              computeIssues.push(`${label}:bad-gpu-hours`);
+            } else { sum += it.gpu_hours; hasNum = true; }
+          }
+        }
+        if (c.listed_total_gpu_hours != null &&
+            (!hasNum || Math.abs(Number(c.listed_total_gpu_hours) - sum) > 1e-6)) {
+          computeIssues.push(`${label}:total-mismatch(${c.listed_total_gpu_hours}!=${sum})`);
+        }
+      }
+    }
     for (const key of legacyPaperKeys) {
       if (Object.prototype.hasOwnProperty.call(paper,key)) legacyKeyHits.push(`${file}:${paper.id || paper.title}:${key}`);
     }
@@ -206,8 +245,21 @@ for (const file of litJsonFiles) {
 if (legacyKeyHits.length) console.error('legacy key hits:', legacyKeyHits.slice(0,5));
 if (badResourceHits.length) console.error('bad resource hits:', badResourceHits.slice(0,5));
 if (duplicateResourceHits.length) console.error('duplicate resource hits:', duplicateResourceHits.slice(0,5));
+if (computeIssues.length) console.error('compute issues:', computeIssues.slice(0,5));
+if (awardIssues.length) console.error('award issues:', awardIssues.slice(0,5));
 check(litPaperCount > 0 && legacyKeyHits.length === 0,
   'literature JSON entries have no legacy github/hf fields');
+check(awardIssues.length === 0 && seenLitIds.has('2610.28480') &&
+      (() => {
+        const superFile = readFileSync(join('src','data','literature','topics','robotics','world_action_models.json'),'utf8');
+        const superPaper = JSON.parse(superFile).find(p => p.arxiv_id === '2610.28480');
+        return Boolean(superPaper && Array.isArray(superPaper.awards) &&
+          superPaper.awards.some(a => /Best Conference Paper/i.test(a)));
+      })(),
+  'SuperMimic carries verified Best Paper award metadata');
+check(['2611.23226','2611.22287','2612.41443'].every(id => seenLitIds.has(id)) &&
+      computeEntries.length >= 3 && computeIssues.length === 0,
+  'FastFrames and DWD are indexed and compute metadata is validated/consistent');
 check(badResourceHits.length === 0 && duplicateResourceHits.length === 0 &&
       litResourceCounts.daily_paper > 0 && litResourceCounts.model > 0 && litResourceCounts.code > 0,
   'literature resources use explicit typed URLs without duplicates');
@@ -224,6 +276,32 @@ check(!legacyPaperKeys.some(key=>litPageSource.includes(key)) &&
       literature.includes('Project Page') &&
       literature.includes('lit-resource-pill'),
   'literature page derives all links/metrics from explicit resources without legacy fallback or PDF duplicates');
+check(litPageSource.includes('lit-badge-award') && litPageSource.includes('lit-badge-oral') &&
+      litPageSource.includes('lit-badge-compute') && litPageSource.includes('renderComputeSection'),
+  'literature renders award, oral/spotlight and compute metadata in cards and details');
+const litDataDir = join(root,'literature','data');
+const litSummaryFile = join(litDataDir,'summary.json');
+const litDetailFiles = existsSync(litDataDir)
+  ? readdirSync(litDataDir).filter(name => /^details-\d+\.json$/.test(name))
+  : [];
+let litSummaryOk = false;
+if (existsSync(litSummaryFile)) {
+  const summaryRaw = readFileSync(litSummaryFile,'utf8');
+  const summary = JSON.parse(summaryRaw);
+  const summaryPapers = Array.isArray(summary.papers) ? summary.papers : [];
+  const detailFirst = litDetailFiles.length
+    ? JSON.parse(readFileSync(join(litDataDir,'details-0.json'),'utf8'))
+    : [];
+  litSummaryOk = summaryPapers.length === litPaperCount &&
+    summaryPapers.every(p => !Object.prototype.hasOwnProperty.call(p,'abstract') &&
+      !Object.prototype.hasOwnProperty.call(p,'abstract_zh') &&
+      !Object.prototype.hasOwnProperty.call(p,'cis_components') &&
+      !Object.prototype.hasOwnProperty.call(p,'counts_by_year')) &&
+    Array.isArray(detailFirst) && detailFirst.some(e => typeof e.abstract === 'string') &&
+    Buffer.byteLength(summaryRaw) < 1200000;
+}
+check(litSummaryOk && litDetailFiles.length > 1,
+  'literature data is split into cacheable summary and lazy detail chunks');
 const knowledge=page('knowledge');
 check(knowledge.includes('id="kl-search"') &&
       knowledge.includes('id="kl-type"') &&
