@@ -1565,7 +1565,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.41443",
     "github_repo": "Enderfga/PixRenderer",
     "github_stars": 38,
-    "hf_repo": "Enderfga/PixRenderer",
+    "hf_repo": null,
     "hf_likes": 0,
     "hf_downloads": 0,
     "openreview_url": null,
@@ -1590,6 +1590,49 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2612.41443",
+        "upvotes": 23
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Enderfga/PixRenderer",
+        "url": "https://huggingface.co/Enderfga/PixRenderer",
+        "likes": 0,
+        "downloads": 0
+      },
+      {
+        "type": "dataset",
+        "platform": "Hugging Face",
+        "id": "Enderfga/PixRenderer-Data",
+        "url": "https://huggingface.co/datasets/Enderfga/PixRenderer-Data",
+        "likes": 0,
+        "downloads": 0,
+        "rows": 256
+      },
+      {
+        "type": "space",
+        "platform": "Hugging Face",
+        "id": "Enderfga/PixRenderer",
+        "url": "https://huggingface.co/spaces/Enderfga/PixRenderer"
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Enderfga/PixRenderer",
+        "url": "https://github.com/Enderfga/PixRenderer",
+        "stars": 38
+      },
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://enderfga.cn/PixRenderer"
+      }
+    ]
   }
 ]

@@ -3,6 +3,19 @@ import Base from '../../layouts/Base.astro';
 import literatureIndex from '../../data/literature/index.json';
 import '../../styles/literature.css';
 
+interface PaperResource {
+  type?: string;
+  platform?: string;
+  id?: string;
+  url?: string;
+  label?: string;
+  upvotes?: number;
+  stars?: number;
+  likes?: number;
+  downloads?: number;
+  rows?: number;
+}
+
 interface Paper {
   id: string;
   arxiv_id?: string;
@@ -24,6 +37,7 @@ interface Paper {
   hf_repo?: string | null;
   hf_likes?: number;
   hf_downloads?: number;
+  resources?: PaperResource[];
   openreview_url?: string | null;
   openreview_average?: number | null;
   citation_count?: number;
@@ -317,6 +331,63 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           .replace(/"/g, '&quot;');
       }
 
+      function getResources(p) {
+        const out = [];
+        const seen = new Set();
+        const add = (r) => {
+          if (!r || !r.url || seen.has(r.url)) return;
+          seen.add(r.url);
+          out.push(r);
+        };
+        for (const r of (p.resources || [])) add(r);
+        // Backward-compatible fallback for imported entries that only have legacy fields.
+        if (p.github_repo) add({
+          type: 'code', platform: 'GitHub', id: p.github_repo,
+          url: `https://github.com/${p.github_repo}`, stars: p.github_stars || 0,
+        });
+        if (p.hf_repo) add({
+          type: 'repo', platform: 'Hugging Face', id: p.hf_repo,
+          url: `https://huggingface.co/${p.hf_repo}`, likes: p.hf_likes || 0, downloads: p.hf_downloads || 0,
+        });
+        return out;
+      }
+
+      function resourceLabel(r) {
+        if (r.label) return r.label;
+        const t = r.type || 'other';
+        const platform = r.platform || '';
+        if (t === 'daily_paper') return platform ? `${platform} Daily Papers` : 'Daily Papers';
+        if (t === 'model') return platform === 'Hugging Face' ? 'HF Model' : (platform ? `${platform} Model` : 'Model');
+        if (t === 'dataset') return platform === 'Hugging Face' ? 'HF Dataset' : (platform ? `${platform} Dataset` : 'Dataset');
+        if (t === 'space') return platform === 'Hugging Face' ? 'HF Space' : (platform ? `${platform} Space` : 'Space');
+        if (t === 'code') return platform || 'Code';
+        if (t === 'project') return 'Project';
+        if (t === 'repo') return platform === 'Hugging Face' ? 'HF' : (platform || 'Repository');
+        return platform || 'Link';
+      }
+
+      function resourceCardLabel(r) {
+        const t = r.type || 'other';
+        if (t === 'daily_paper') return `Daily Papers${r.upvotes > 0 ? ' ↑' + Number(r.upvotes).toLocaleString() : ''} ↗`;
+        if (t === 'model') return 'Model ↗';
+        if (t === 'dataset') return 'Dataset ↗';
+        if (t === 'space') return 'Space ↗';
+        if (t === 'code') return `${r.platform || 'Code'} ↗`;
+        if (t === 'project') return 'Project ↗';
+        if (t === 'repo') return 'HF ↗';
+        return `${r.label || r.platform || 'Link'} ↗`;
+      }
+
+      function resourceMeta(r) {
+        const bits = [];
+        if (r.type === 'daily_paper' && r.upvotes != null) bits.push(`↑ ${Number(r.upvotes).toLocaleString()} upvotes`);
+        if (r.type === 'code' && r.stars != null) bits.push(`★ ${Number(r.stars).toLocaleString()}`);
+        if (r.downloads != null) bits.push(`↓ ${Number(r.downloads).toLocaleString()}`);
+        if (r.likes != null) bits.push(`♥ ${Number(r.likes).toLocaleString()}`);
+        if (r.rows != null) bits.push(`${Number(r.rows).toLocaleString()} rows`);
+        return bits.join(' · ');
+      }
+
       function makeBibtex(p) {
         const firstAuthor = (p.authors && p.authors[0]) ? p.authors[0].split(/\s+/).pop().toLowerCase().replace(/[^a-z0-9]/g, '') : 'paper';
         const year = (p.published || '').slice(0, 4) || '2026';
@@ -366,7 +437,8 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             const hay = [
               p.title, p.arxiv_id, p.doi, p.venue, p.abstract, p.abstract_zh, p.tldr_zh, p.why_zh,
               (p.authors || []).join(' '), (p.affiliations || []).join(' '),
-              (p.tags || []).join(' '), p._topicZh, p._topicEn,
+              (p.tags || []).join(' '), (p.resources || []).map(r => [r.type, r.platform, r.id, r.label].join(' ')).join(' '),
+              p._topicZh, p._topicEn,
             ].join(' ').toLowerCase();
             return terms.every((t) => hay.includes(t));
           });
@@ -439,6 +511,12 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             ? (p.abstract_zh || p.abstract || '')
             : (p.abstract || p.abstract_zh || '');
 
+          const resources = getResources(p);
+          const dailyRes = resources.find(r => r.type === 'daily_paper');
+          const codeRes = resources.find(r => r.type === 'code');
+          const modelRes = resources.find(r => r.type === 'model');
+          const datasetRes = resources.find(r => r.type === 'dataset');
+          const legacyRepo = resources.find(r => r.type === 'repo');
           const badges = [];
           if (p.published) badges.push(`<span class="lit-badge lit-badge-date">${esc(p.published)}</span>`);
           if (p.venue) badges.push(`<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>`);
@@ -447,20 +525,42 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             const vel = p.citations_per_year > 0 ? ` · ${p.citations_per_year}/yr` : '';
             badges.push(`<span class="lit-badge lit-badge-cite">Cite ${p.citation_count}${vel}</span>`);
           }
-          if (p.github_stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${p.github_stars}</span>`);
-          else if (p.github_repo) badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
-          if (p.hf_downloads > 0) badges.push(`<span class="lit-badge lit-badge-hf">HF ↓ ${Number(p.hf_downloads).toLocaleString()}</span>`);
-          else if (p.hf_repo) badges.push(`<span class="lit-badge lit-badge-hf">HF</span>`);
+          if (dailyRes) {
+            const up = Number(dailyRes.upvotes || 0);
+            badges.push(`<span class="lit-badge lit-badge-hf">Daily${up > 0 ? ' ↑ ' + up.toLocaleString() : ''}</span>`);
+          }
+          if (codeRes) {
+            const stars = Number(codeRes.stars ?? p.github_stars ?? 0);
+            if (stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${stars.toLocaleString()}</span>`);
+            else badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
+          }
+          if (modelRes) {
+            const dl = Number(modelRes.downloads || 0);
+            badges.push(`<span class="lit-badge lit-badge-hf">Model${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
+          }
+          if (datasetRes) {
+            const dl = Number(datasetRes.downloads || 0);
+            badges.push(`<span class="lit-badge lit-badge-hf">Dataset${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
+          }
+          if (legacyRepo) {
+            const dl = Number(legacyRepo.downloads || 0);
+            badges.push(`<span class="lit-badge lit-badge-hf">HF${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
+          }
           if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
           if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
 
           const links = [];
+          const linked = new Set();
+          const addLink = (url, label) => {
+            if (!url || linked.has(url)) return;
+            linked.add(url);
+            links.push(`<a class="lit-act-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`);
+          };
           links.push(`<button type="button" class="lit-act-btn lit-act-primary" data-open-idx="${idx}">详情与 BibTeX</button>`);
-          if (p.abs_url) links.push(`<a class="lit-act-link" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv ↗</a>`);
-          if (p.pdf_url) links.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
-          if (p.github_repo) links.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub ↗</a>`);
-          if (p.hf_repo) links.push(`<a class="lit-act-link" href="https://huggingface.co/${esc(p.hf_repo)}" target="_blank" rel="noopener">HF ↗</a>`);
-          if (p.openreview_url) links.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
+          addLink(p.abs_url, 'arXiv ↗');
+          addLink(p.pdf_url, 'PDF ↗');
+          addLink(p.openreview_url, 'OpenReview ↗');
+          for (const r of resources) addLink(r.url, resourceCardLabel(r));
           links.push(`<button type="button" class="lit-act-btn" data-copy-bib="${idx}">复制 BibTeX</button>`);
 
           return `<article class="lit-card">
@@ -512,16 +612,38 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         return `<div class="lit-drawer-sec"><h3>逐年引用</h3><div class="lit-bars">${rows}</div></div>`;
       }
 
+      function renderResources(p) {
+        const list = p.resources || [];
+        if (!list.length) return '';
+        const rows = list.map(r => {
+          const cls = r.type === 'code' ? 'lit-badge-star' : (r.type === 'project' ? 'lit-badge-date' : 'lit-badge-hf');
+          const meta = resourceMeta(r);
+          const target = r.id ? `${esc(r.platform || '')} · ${esc(r.id)}` : esc(r.platform || r.url || '');
+          return `<span class="lit-badge ${cls}">${esc(resourceLabel(r))}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener">${target} ↗</a>${meta ? ` <span class="lit-cis-note">${esc(meta)}</span>` : ''}`;
+        }).join('<br/>');
+        return `<div class="lit-drawer-sec"><h3>资源与平台 <span class="lit-cis-note">论文讨论 / 模型 / 数据集 / 代码分别记录</span></h3><p>${rows}</p></div>`;
+      }
+
       function openDrawer(p) {
         const bib = makeBibtex(p);
         elDrawerKicker.textContent = p.arxiv_id ? `ARXIV:${p.arxiv_id}` : (p.doi || 'PAPER DETAIL');
         const extLinks = [];
-        if (p.abs_url) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.abs_url)}" target="_blank" rel="noopener">arXiv / 页面 ↗</a>`);
-        if (p.pdf_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF ↗</a>`);
-        if (p.github_repo) extLinks.push(`<a class="lit-act-link" href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub (${esc(p.github_repo)}) ↗</a>`);
-        if (p.hf_repo) extLinks.push(`<a class="lit-act-link" href="https://huggingface.co/${esc(p.hf_repo)}" target="_blank" rel="noopener">Hugging Face (${esc(p.hf_repo)}) ↗</a>`);
-        if (p.openreview_url) extLinks.push(`<a class="lit-act-link" href="${esc(p.openreview_url)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
-        if (p.note_href) extLinks.push(`<a class="lit-act-link lit-act-primary" href="${esc(p.note_href)}">阅读站内精读笔记 →</a>`);
+        const extSeen = new Set();
+        const addExt = (url, label, primary = false, newTab = true) => {
+          if (!url || extSeen.has(url)) return;
+          extSeen.add(url);
+          const cls = primary ? 'lit-act-link lit-act-primary' : 'lit-act-link';
+          const target = newTab ? ' target="_blank" rel="noopener"' : '';
+          extLinks.push(`<a class="${cls}" href="${esc(url)}"${target}>${esc(label)}</a>`);
+        };
+        addExt(p.abs_url, 'arXiv / 页面 ↗', true);
+        addExt(p.pdf_url, 'PDF ↗');
+        addExt(p.openreview_url, 'OpenReview ↗');
+        for (const r of getResources(p)) {
+          const idPart = r.id ? ` (${r.id})` : '';
+          addExt(r.url, `${resourceLabel(r)}${idPart} ↗`);
+        }
+        addExt(p.note_href, '阅读站内精读笔记 →', true, false);
 
         elDrawerBody.innerHTML = `
           <h2 id="lit-drawer-title">${esc(p.title)}</h2>
@@ -541,6 +663,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             <div class="lit-metric-box"><small>OpenReview</small><strong>${p.openreview_average != null ? Number(p.openreview_average).toFixed(2) : '—'}</strong></div>
           </div>
           <div class="lit-card-actions">${extLinks.join('')}</div>
+          ${renderResources(p)}
           ${renderCisBreakdown(p)}
           ${renderYearCounts(p)}
           <div class="lit-drawer-sec">
