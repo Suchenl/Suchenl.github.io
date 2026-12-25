@@ -31,11 +31,6 @@
     "why_zh": "适合关注大模型高效微调与参数高效迁移的研究者；LoRA的低秩分解机制、与adapter的对比分析及秩亏缺实证研究对设计轻量适配方案有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2106.09685",
     "pdf_url": "https://arxiv.org/pdf/2106.09685",
-    "github_repo": "microsoft/LoRA",
-    "github_stars": 13981,
-    "hf_repo": "yyyzzzzyyy/MGM-DPO_VCIP",
-    "hf_likes": 69,
-    "hf_downloads": 99915,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 43915,
@@ -69,7 +64,29 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2106.09685",
+        "upvotes": 69
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "yyyzzzzyyy/MGM-DPO_VCIP",
+        "url": "https://huggingface.co/yyyzzzzyyy/MGM-DPO_VCIP",
+        "downloads": 99915
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "microsoft/LoRA",
+        "url": "https://github.com/microsoft/LoRA",
+        "stars": 13981
+      }
+    ]
   },
   {
     "id": "1503.02531",
@@ -97,11 +114,6 @@
     "why_zh": "知识蒸馏领域的奠基性工作，适合关注模型压缩、集成学习及工业部署的研究者阅读；其软标签蒸馏思路与专家模型并行训练机制对后续蒸馏方法设计有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/1503.02531",
     "pdf_url": "https://arxiv.org/pdf/1503.02531",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "distilbert/distilgpt2",
-    "hf_likes": 1,
-    "hf_downloads": 1334877,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 33054,
@@ -139,7 +151,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1503.02531",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "distilbert/distilgpt2",
+        "url": "https://huggingface.co/distilbert/distilgpt2",
+        "downloads": 1334877
+      }
+    ]
   },
   {
     "id": "1909.08053",
@@ -168,11 +195,6 @@
     "why_zh": "适合关注大规模模型分布式训练与工程实现的读者。其层内并行设计简洁、无需修改编译器或库，对理解张量并行与流水线并行的组合策略及大规模训练中的通信开销优化具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1909.08053",
     "pdf_url": "https://arxiv.org/pdf/1909.08053",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "bigscience/bloom-560m",
-    "hf_likes": 5,
-    "hf_downloads": 433199,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4312,
@@ -205,7 +227,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1909.08053",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "bigscience/bloom-560m",
+        "url": "https://huggingface.co/bigscience/bloom-560m",
+        "downloads": 433199
+      }
+    ]
   },
   {
     "id": "2506.06105",
@@ -233,11 +270,6 @@
     "why_zh": "适合关注参数高效微调与多任务模型压缩的研究者；其超网络即时生成 LoRA 的范式可借鉴于低算力即时适配场景，显著降低传统微调的时间与超参调优成本。",
     "abs_url": "https://arxiv.org/abs/2506.06105",
     "pdf_url": "https://arxiv.org/pdf/2506.06105",
-    "github_repo": "SakanaAI/text-to-lora",
-    "github_stars": 1351,
-    "hf_repo": "olzhasAl/adilet-legal-qa-kz",
-    "hf_likes": 5,
-    "hf_downloads": 55,
     "openreview_url": "https://openreview.net/forum?id=zWskCdu3QA",
     "openreview_average": null,
     "citation_count": 137,
@@ -263,7 +295,29 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.06105",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "olzhasAl/adilet-legal-qa-kz",
+        "url": "https://huggingface.co/olzhasAl/adilet-legal-qa-kz",
+        "downloads": 55
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "SakanaAI/text-to-lora",
+        "url": "https://github.com/SakanaAI/text-to-lora",
+        "stars": 1351
+      }
+    ]
   },
   {
     "id": "2502.11089",
@@ -302,11 +356,6 @@
     "why_zh": "适合关注长上下文建模效率与稀疏注意力设计的 NLP 及系统方向研究者；其算术强度均衡的算法-硬件协同设计思路及端到端可训练范式对高效 Transformer 架构设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2502.11089",
     "pdf_url": "https://arxiv.org/pdf/2502.11089",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "huaXiaKyrie/up",
-    "hf_likes": 168,
-    "hf_downloads": 2323,
     "openreview_url": "https://openreview.net/forum?id=hCGiywUfgW",
     "openreview_average": null,
     "citation_count": 829,
@@ -332,7 +381,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.11089",
+        "upvotes": 168
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "huaXiaKyrie/up",
+        "url": "https://huggingface.co/huaXiaKyrie/up",
+        "downloads": 2323
+      }
+    ]
   },
   {
     "id": "2609.19969",
@@ -365,11 +429,6 @@
     "why_zh": "适合关注大模型推理成本优化与 KV 缓存压缩的研究者；其 CED 架构的 prefill/decode 非对称激活设计及 CSA2+FP4 组合方案对长上下文部署有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2609.19969",
     "pdf_url": "https://arxiv.org/pdf/2609.19969",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
-    "hf_likes": 220,
-    "hf_downloads": 934142,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 506,
@@ -394,7 +453,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2609.19969",
+        "upvotes": 220
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "downloads": 934142
+      }
+    ]
   },
   {
     "id": "2309.14509",
@@ -426,11 +500,6 @@
     "why_zh": "适合关注大模型长序列训练系统优化的研究者。其all-to-all通信方案与恒定通信量的理论分析可为设计新型序列并行策略提供直接参考，实验数据亦具对比价值。",
     "abs_url": "https://arxiv.org/abs/2309.14509",
     "pdf_url": "https://arxiv.org/pdf/2309.14509",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Wan-AI/Wan2.1-VACE-14B",
-    "hf_likes": 22,
-    "hf_downloads": 129003,
     "openreview_url": "https://openreview.net/forum?id=jvR5TqkGlW",
     "openreview_average": null,
     "citation_count": 439,
@@ -457,7 +526,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2309.14509",
+        "upvotes": 22
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Wan-AI/Wan2.1-VACE-14B",
+        "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
+        "downloads": 129003
+      }
+    ]
   },
   {
     "id": "2406.12335",
@@ -484,11 +568,6 @@
     "why_zh": "适合关注LLM推理效率与KV缓存压缩的研究者；其发现value向量范数呈非均匀分布的观察角度及VATP的轻量设计，可直接借鉴于token剪枝策略的改进。",
     "abs_url": "https://arxiv.org/abs/2406.12335",
     "pdf_url": "https://arxiv.org/pdf/2406.12335",
-    "github_repo": "guozhiyu/vatp",
-    "github_stars": 14,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=HQxHdZomUp",
     "openreview_average": null,
     "citation_count": 100,
@@ -515,7 +594,22 @@
     "tags": [
       "Efficient Training & Compression"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.12335",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "guozhiyu/vatp",
+        "url": "https://github.com/guozhiyu/vatp",
+        "stars": 14
+      }
+    ]
   },
   {
     "id": "1904.10631",
@@ -544,11 +638,6 @@
     "why_zh": "适合关注训练内存优化与资源受限场景的研究者。论文对四种主流降内存技术进行了独立与组合的系统性量化对比，其内存-精度-计算量权衡分析可为实际训练配置提供直接参考。",
     "abs_url": "https://arxiv.org/abs/1904.10631",
     "pdf_url": "https://arxiv.org/pdf/1904.10631",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 122,

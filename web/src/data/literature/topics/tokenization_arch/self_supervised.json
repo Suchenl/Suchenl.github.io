@@ -26,11 +26,6 @@
     "why_zh": "适合关注自监督视觉表征学习的研究者。论文对对比学习中数据增强组合、投影头设计及批量规模等组件的消融分析具有直接参考价值，实验设置可作为后续工作的基线。",
     "abs_url": "https://arxiv.org/abs/2002.05709",
     "pdf_url": "https://arxiv.org/pdf/2002.05709",
-    "github_repo": "google-research/simclr",
-    "github_stars": 4502,
-    "hf_repo": "microsoft/BiomedVLP-CXR-BERT-specialized",
-    "hf_likes": 2,
-    "hf_downloads": 42154,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 17794,
@@ -64,7 +59,29 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2002.05709",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "microsoft/BiomedVLP-CXR-BERT-specialized",
+        "url": "https://huggingface.co/microsoft/BiomedVLP-CXR-BERT-specialized",
+        "downloads": 42154
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "google-research/simclr",
+        "url": "https://github.com/google-research/simclr",
+        "stars": 4502
+      }
+    ]
   },
   {
     "id": "2508.10104",
@@ -101,11 +118,6 @@
     "why_zh": "适合关注自监督视觉表征学习与基础模型扩展的研究者；Gram anchoring对密集特征退化的解决方案及多分辨率、多规模适配策略具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2508.10104",
     "pdf_url": "https://arxiv.org/pdf/2508.10104",
-    "github_repo": "facebookresearch/dinov3",
-    "github_stars": 11959,
-    "hf_repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
-    "hf_likes": 334,
-    "hf_downloads": 588893,
     "openreview_url": "https://openreview.net/forum?id=2NlGyqNjns",
     "openreview_average": null,
     "citation_count": 3863,
@@ -134,7 +146,29 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.10104",
+        "upvotes": 334
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+        "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m",
+        "downloads": 588893
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/dinov3",
+        "url": "https://github.com/facebookresearch/dinov3",
+        "stars": 11959
+      }
+    ]
   },
   {
     "id": "2203.12602",
@@ -164,11 +198,6 @@
     "why_zh": "适合关注自监督视频预训练与视频 Transformer 的研究者阅读；文章清晰展示高掩码比例、数据质量与域偏移等关键发现，并可借鉴其在小规模数据上的预训练与评测思路。",
     "abs_url": "https://arxiv.org/abs/2203.12602",
     "pdf_url": "https://arxiv.org/pdf/2203.12602",
-    "github_repo": "MCG-NJU/VideoMAE",
-    "github_stars": 1824,
-    "hf_repo": "MCG-NJU/videomae-base-finetuned-kinetics",
-    "hf_likes": 6,
-    "hf_downloads": 114597,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3056,
@@ -198,7 +227,29 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2203.12602",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MCG-NJU/videomae-base-finetuned-kinetics",
+        "url": "https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics",
+        "downloads": 114597
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MCG-NJU/VideoMAE",
+        "url": "https://github.com/MCG-NJU/VideoMAE",
+        "stars": 1824
+      }
+    ]
   },
   {
     "id": "2104.14294",
@@ -231,11 +282,6 @@
     "why_zh": "适合关注自监督表征学习与ViT架构的研究者；其关于动量编码器、多裁剪训练及小图像块对ViT影响的消融分析，以及自监督特征中语义分割信息涌现的发现，对设计视觉预训练策略具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2104.14294",
     "pdf_url": "https://arxiv.org/pdf/2104.14294",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "facebook/dino-vitb16",
-    "hf_likes": 4,
-    "hf_downloads": 779594,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 13500,
@@ -267,7 +313,22 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2104.14294",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/dino-vitb16",
+        "url": "https://huggingface.co/facebook/dino-vitb16",
+        "downloads": 779594
+      }
+    ]
   },
   {
     "id": "2111.06377",
@@ -296,11 +357,6 @@
     "why_zh": "适合关注视觉自监督预训练与大规模模型训练效率的研究者；其非对称架构设计与高掩码率策略对降低预训练计算开销、提升下游迁移性能具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2111.06377",
     "pdf_url": "https://arxiv.org/pdf/2111.06377",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "MCG-NJU/videomae-base-finetuned-kinetics",
-    "hf_likes": 6,
-    "hf_downloads": 114597,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 17587,
@@ -332,7 +388,22 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2111.06377",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MCG-NJU/videomae-base-finetuned-kinetics",
+        "url": "https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics",
+        "downloads": 114597
+      }
+    ]
   },
   {
     "id": "2303.16727",
@@ -367,11 +438,6 @@
     "why_zh": "适合关注视频自监督预训练与大规模模型扩展的研究者；双重掩码的编码器-解码器设计及渐进式训练策略对降低大模型预训练成本具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2303.16727",
     "pdf_url": "https://arxiv.org/pdf/2303.16727",
-    "github_repo": "OpenGVLab/VideoMAEv2",
-    "github_stars": 842,
-    "hf_repo": "OpenGVLab/VideoMAEv2-Base",
-    "hf_likes": 2,
-    "hf_downloads": 15324,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1246,
@@ -399,7 +465,29 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2303.16727",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "OpenGVLab/VideoMAEv2-Base",
+        "url": "https://huggingface.co/OpenGVLab/VideoMAEv2-Base",
+        "downloads": 15324
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenGVLab/VideoMAEv2",
+        "url": "https://github.com/OpenGVLab/VideoMAEv2",
+        "stars": 842
+      }
+    ]
   },
   {
     "id": "2304.07193",
@@ -437,11 +525,6 @@
     "why_zh": "适合关注视觉基础模型、自监督预训练及大规模训练工程的研究者；其数据自动筛选流程、训练稳定性技巧及模型蒸馏策略对构建通用视觉表征有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2304.07193",
     "pdf_url": "https://arxiv.org/pdf/2304.07193",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "facebook/dinov2-base",
-    "hf_likes": 13,
-    "hf_downloads": 4671882,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 16651,
@@ -472,7 +555,22 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2304.07193",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/dinov2-base",
+        "url": "https://huggingface.co/facebook/dinov2-base",
+        "downloads": 4671882
+      }
+    ]
   },
   {
     "id": "2506.09985",
@@ -511,11 +609,6 @@
     "why_zh": "适合关注自监督视频表征、世界模型与机器人规划的研究者阅读；可借鉴其大规模视频预训练、语言对齐及少量无标注机器人视频后训练实现零样本规划的路线。",
     "abs_url": "https://arxiv.org/abs/2506.09985",
     "pdf_url": "https://arxiv.org/pdf/2506.09985",
-    "github_repo": "facebookresearch/vjepa2",
-    "github_stars": 5049,
-    "hf_repo": "originlab/game-recordings-v5",
-    "hf_likes": 37,
-    "hf_downloads": 13453,
     "openreview_url": "https://openreview.net/forum?id=XUF1MscCf7",
     "openreview_average": null,
     "citation_count": 1900,
@@ -543,7 +636,29 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.09985",
+        "upvotes": 37
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "originlab/game-recordings-v5",
+        "url": "https://huggingface.co/originlab/game-recordings-v5",
+        "downloads": 13453
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/vjepa2",
+        "url": "https://github.com/facebookresearch/vjepa2",
+        "stars": 5049
+      }
+    ]
   },
   {
     "id": "1807.03748",
@@ -570,11 +685,6 @@
     "why_zh": "适合关注自监督表征学习与跨模态通用预训练的研究者；其概率对比损失与负采样设计对构建高效无监督目标函数具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1807.03748",
     "pdf_url": "https://arxiv.org/pdf/1807.03748",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "ytu-ce-cosmos/modernbert-tr-embed",
-    "hf_likes": 1,
-    "hf_downloads": 612,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 18732,
@@ -609,7 +719,22 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1807.03748",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ytu-ce-cosmos/modernbert-tr-embed",
+        "url": "https://huggingface.co/ytu-ce-cosmos/modernbert-tr-embed",
+        "downloads": 612
+      }
+    ]
   },
   {
     "id": "2111.07832",
@@ -642,11 +767,6 @@
     "why_zh": "适合关注自监督视觉预训练与分词器设计的读者；其在线分词器联合训练范式可简化多阶段流程，局部语义模式对鲁棒性与密集预测任务的启示值得借鉴。",
     "abs_url": "https://arxiv.org/abs/2111.07832",
     "pdf_url": "https://arxiv.org/pdf/2111.07832",
-    "github_repo": "bytedance/ibot",
-    "github_stars": 776,
-    "hf_repo": "birder-project/rdnet_t_ibot-bioscan5m",
-    "hf_likes": 0,
-    "hf_downloads": 225,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1581,
@@ -676,7 +796,23 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "birder-project/rdnet_t_ibot-bioscan5m",
+        "url": "https://huggingface.co/birder-project/rdnet_t_ibot-bioscan5m",
+        "downloads": 225
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bytedance/ibot",
+        "url": "https://github.com/bytedance/ibot",
+        "stars": 776
+      }
+    ]
   },
   {
     "id": "2308.10916",
@@ -702,11 +838,6 @@
     "why_zh": "适合关注生成模型表征能力与知识迁移的研究者。本文从去噪自编码器视角阐释DPMs的表征机制，其时间步选择与强化学习结合的设计思路可借鉴于其他生成模型的蒸馏与迁移场景。",
     "abs_url": "https://arxiv.org/abs/2308.10916",
     "pdf_url": "https://arxiv.org/pdf/2308.10916",
-    "github_repo": "Adamdad/Repfusion",
-    "github_stars": 60,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=eaZCYIBAUG",
     "openreview_average": null,
     "citation_count": 176,
@@ -734,7 +865,22 @@
     "tags": [
       "Self-Supervised Representation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2308.10916",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Adamdad/Repfusion",
+        "url": "https://github.com/Adamdad/Repfusion",
+        "stars": 60
+      }
+    ]
   },
   {
     "id": "1904.07846",
@@ -765,11 +911,6 @@
     "why_zh": "适合关注视频自监督学习与时间对应建模的研究者；TCC 与 Shuffle and Learn、TCN 等方法互补，其可微循环一致性设计可借鉴于跨模态对齐与少样本动作识别任务。",
     "abs_url": "https://arxiv.org/abs/1904.07846",
     "pdf_url": "https://arxiv.org/pdf/1904.07846",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 431,
@@ -828,11 +969,6 @@
     "why_zh": "适合关注弱监督视频表征学习、序列对齐及对比学习的读者；其将DTW转化为可微概率路径搜索并引入循环一致性损失的思路，对设计结构化监督信号具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2105.05217",
     "pdf_url": "https://arxiv.org/pdf/2105.05217",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 95,
@@ -894,11 +1030,6 @@
     "why_zh": "适合关注扩散模型表征迁移与视频理解的读者；可借鉴其同架构跨模态对比实验设计，以及按层、噪声水平、模型规模展开的消融分析思路。",
     "abs_url": "https://arxiv.org/abs/2502.07001",
     "pdf_url": "https://arxiv.org/pdf/2502.07001",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 22,

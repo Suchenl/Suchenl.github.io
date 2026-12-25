@@ -31,11 +31,6 @@
     "why_zh": "适合关注机器人操作仿真与 sim-to-real 迁移的研究者。其 3D 重建＋神经渲染＋物理仿真的 pipeline 设计及特权信息辅助数据采集策略，对构建高保真仿真数据生成流程具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2502.08645",
     "pdf_url": "https://arxiv.org/pdf/2502.08645",
-    "github_repo": "OpenRobotLab/Re3Sim",
-    "github_stars": 194,
-    "hf_repo": "RE3SIM/sim-resources",
-    "hf_likes": 0,
-    "hf_downloads": 417,
     "openreview_url": "https://openreview.net/forum?id=mylrtjcvwJ",
     "openreview_average": null,
     "citation_count": 116,
@@ -61,7 +56,23 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "RE3SIM/sim-resources",
+        "url": "https://huggingface.co/RE3SIM/sim-resources",
+        "downloads": 417
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenRobotLab/Re3Sim",
+        "url": "https://github.com/OpenRobotLab/Re3Sim",
+        "stars": 194
+      }
+    ]
   },
   {
     "id": "2502.08623",
@@ -95,11 +106,6 @@
     "why_zh": "适合关注模仿学习数据质量与机器人示教筛选的研究者；其将互信息估计与VAE嵌入结合以适配小样本场景的思路，可迁移至其他数据稀缺领域的样本评估任务。",
     "abs_url": "https://arxiv.org/abs/2502.08623",
     "pdf_url": "https://arxiv.org/pdf/2502.08623",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "rogation/leboard-training-runs",
-    "hf_likes": 0,
-    "hf_downloads": 163,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 88,
@@ -125,7 +131,16 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "rogation/leboard-training-runs",
+        "url": "https://huggingface.co/rogation/leboard-training-runs",
+        "downloads": 163
+      }
+    ]
   },
   {
     "id": "2607.24744",
@@ -164,11 +179,6 @@
     "why_zh": "适合具身智能与机器人学习研究者阅读；文章系统梳理五类数据源、数据配方与模型能力的关系，并提供统一 LeRobot 格式数据与质量标注，可为数据采集、混合和评测设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2607.24744",
     "pdf_url": "https://arxiv.org/pdf/2607.24744",
-    "github_repo": "worldbench/awesome-embodied-data-pyramid",
-    "github_stars": 219,
-    "hf_repo": null,
-    "hf_likes": 34,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 27,
@@ -193,7 +203,22 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.24744",
+        "upvotes": 34
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "worldbench/awesome-embodied-data-pyramid",
+        "url": "https://github.com/worldbench/awesome-embodied-data-pyramid",
+        "stars": 219
+      }
+    ]
   },
   {
     "id": "2602.10093",
@@ -231,11 +256,6 @@
     "why_zh": "适合从事触觉感知、操作策略学习及仿真数据生成的研究者；其统一平台设计与触觉中心编码器架构可为多传感器融合及sim-to-real迁移提供可复用的方法论参考。",
     "abs_url": "https://arxiv.org/abs/2602.10093",
     "pdf_url": "https://arxiv.org/pdf/2602.10093",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "n5zhong/univtac51-insert-hole",
-    "hf_likes": 0,
-    "hf_downloads": 206,
     "openreview_url": "https://openreview.net/forum?id=CtcahYuPBL",
     "openreview_average": null,
     "citation_count": 79,
@@ -260,7 +280,16 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "n5zhong/univtac51-insert-hole",
+        "url": "https://huggingface.co/n5zhong/univtac51-insert-hole",
+        "downloads": 206
+      }
+    ]
   },
   {
     "id": "2605.13083",
@@ -298,11 +327,6 @@
     "why_zh": "适合从事具身智能、触觉感知与手-物交互建模的研究者；其多视角触觉监督数据的构建方式及视觉到触觉的基线设计，可为触觉缺失场景下的可扩展训练提供参考。",
     "abs_url": "https://arxiv.org/abs/2605.13083",
     "pdf_url": "https://arxiv.org/pdf/2605.13083",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "zhenyuxie-zhzh/EgoTouch_hdf5",
-    "hf_likes": 0,
-    "hf_downloads": 35762,
     "openreview_url": "https://openreview.net/forum?id=j6YBToNK0X",
     "openreview_average": null,
     "citation_count": 32,
@@ -327,7 +351,16 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zhenyuxie-zhzh/EgoTouch_hdf5",
+        "url": "https://huggingface.co/zhenyuxie-zhzh/EgoTouch_hdf5",
+        "downloads": 35762
+      }
+    ]
   },
   {
     "id": "2607.06699",
@@ -362,11 +395,6 @@
     "why_zh": "适合关注 real-to-sim 场景构建、机器人策略评估及合成数据生成的研究者；其前景-背景分层解耦思路及 DROID-Sim 数据集可直接借鉴。",
     "abs_url": "https://arxiv.org/abs/2607.06699",
     "pdf_url": "https://arxiv.org/pdf/2607.06699",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "shutzang/DROID-Sim",
-    "hf_likes": 10,
-    "hf_downloads": 7107,
     "openreview_url": "https://openreview.net/forum?id=MWj9u2VZPx",
     "openreview_average": null,
     "citation_count": 17,
@@ -391,7 +419,22 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.06699",
+        "upvotes": 10
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "shutzang/DROID-Sim",
+        "url": "https://huggingface.co/shutzang/DROID-Sim",
+        "downloads": 7107
+      }
+    ]
   },
   {
     "id": "2606.04233",
@@ -422,11 +465,6 @@
     "why_zh": "适合从事机器人操作基准设计与评估的研究者及审稿人。可借鉴其诊断框架审视现有基准的效度，避免将单一设置下的分数误读为通用能力证据。",
     "abs_url": "https://arxiv.org/abs/2606.04233",
     "pdf_url": "https://arxiv.org/pdf/2606.04233",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=RdvH11pAfJ",
     "openreview_average": null,
     "citation_count": 37,
@@ -482,11 +520,6 @@
     "why_zh": "适合从事机器人灵巧操作数据采集与手-物交互估计的研究者；其从野外视频到机器人可执行动作的完整流程及效能指南对构建大规模操作数据集有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.19333",
     "pdf_url": "https://arxiv.org/pdf/2606.19333",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=sitHOFsi2x",
     "openreview_average": null,
     "citation_count": 62,
@@ -542,11 +575,6 @@
     "why_zh": "适合关注生成式机器人策略与跨域数据协同训练的研究者阅读；文章以理论分析和受控实验厘清两类作用机制，可为理解协同训练有效性、设计数据混合与训练策略提供可借鉴的分析框架。",
     "abs_url": "https://arxiv.org/abs/2604.13645",
     "pdf_url": "https://arxiv.org/pdf/2604.13645",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=OtKDK3ZtLJ",
     "openreview_average": null,
     "citation_count": 17,
@@ -601,11 +629,6 @@
     "why_zh": "适合关注视觉基础模型与机器人控制接口、可微渲染及高斯溅射应用的研究者；其运动学感知可微渲染框架可为跨模态机器人策略学习提供可借鉴的梯度传递方案。",
     "abs_url": "https://arxiv.org/abs/2410.13851",
     "pdf_url": "https://arxiv.org/pdf/2410.13851",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=lt0Yf8Wh5O",
     "openreview_average": null,
     "citation_count": 32,
@@ -667,11 +690,6 @@
     "why_zh": "适合关注机器人技能快速迁移与持续学习的研究者；其共享任务进度流形与自接地预测级联的设计思路，可为少样本、跨本体技能获取提供可借鉴的技术路径。",
     "abs_url": "https://arxiv.org/abs/2607.20033",
     "pdf_url": "https://arxiv.org/pdf/2607.20033",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Guangyan/HOST",
-    "hf_likes": 3,
-    "hf_downloads": 28,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 24,
@@ -696,7 +714,22 @@
     "tags": [
       "Robot Data & Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.20033",
+        "upvotes": 3
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Guangyan/HOST",
+        "url": "https://huggingface.co/Guangyan/HOST",
+        "downloads": 28
+      }
+    ]
   },
   {
     "id": "2606.01072",
@@ -729,11 +762,6 @@
     "why_zh": "适合关注机器人模仿学习中部分可观测与长时序推理问题的研究者；其将场景图作为显式记忆机制的设计思路，可为结构化状态表示与策略泛化提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2606.01072",
     "pdf_url": "https://arxiv.org/pdf/2606.01072",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=WjVTkXDc2T",
     "openreview_average": null,
     "citation_count": 3,
@@ -790,11 +818,6 @@
     "why_zh": "适合从事机器人操作、触觉传感及多模态融合研究的学者关注，可了解当前触觉-视觉融合操作的标准评测体系与传感器设计前沿方向。",
     "abs_url": "https://arxiv.org/abs/2411.12503",
     "pdf_url": "https://arxiv.org/pdf/2411.12503",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11,

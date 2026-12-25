@@ -33,11 +33,6 @@
     "why_zh": "适合具身智能、语言规划与视觉导航研究者阅读；其文本到视觉环境的对齐思路及模块化 BUTLER 设计，可为跨环境策略迁移和泛化研究提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2010.03768",
     "pdf_url": "https://arxiv.org/pdf/2010.03768",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "emrekuruu/alfworld-harbor",
-    "hf_likes": 0,
-    "hf_downloads": 6307,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1796,
@@ -67,7 +62,16 @@
     "tags": [
       "Embodied Reasoning & Planning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "emrekuruu/alfworld-harbor",
+        "url": "https://huggingface.co/emrekuruu/alfworld-harbor",
+        "downloads": 6307
+      }
+    ]
   },
   {
     "id": "2505.11409",
@@ -101,11 +105,6 @@
     "why_zh": "适合关注多模态推理、视觉导航与强化学习后训练的研究者阅读；其价值在于将图像序列作为规划媒介，并提供 VPRL/GRPO 的可借鉴框架，但结论限于文中三类视觉导航任务。",
     "abs_url": "https://arxiv.org/abs/2505.11409",
     "pdf_url": "https://arxiv.org/pdf/2505.11409",
-    "github_repo": "yix8/VisualPlanning",
-    "github_stars": 383,
-    "hf_repo": null,
-    "hf_likes": 59,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=wsnse46kRO",
     "openreview_average": null,
     "citation_count": 119,
@@ -132,7 +131,22 @@
       "Oral",
       "Embodied Reasoning & Planning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.11409",
+        "upvotes": 59
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "yix8/VisualPlanning",
+        "url": "https://github.com/yix8/VisualPlanning",
+        "stars": 383
+      }
+    ]
   },
   {
     "id": "2207.05608",
@@ -171,11 +185,6 @@
     "why_zh": "适合关注LLM机器人规划与具身推理的研究者阅读；文章系统比较成功检测、场景描述和人类交互等反馈来源，可借鉴其闭环语言反馈设计与多域实验评估。",
     "abs_url": "https://arxiv.org/abs/2207.05608",
     "pdf_url": "https://arxiv.org/pdf/2207.05608",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "GloriaaaM/LLM-Agent-Harness-Survey",
-    "hf_likes": 0,
-    "hf_downloads": 539,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2143,
@@ -205,7 +214,16 @@
     "tags": [
       "Embodied Reasoning & Planning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "GloriaaaM/LLM-Agent-Harness-Survey",
+        "url": "https://huggingface.co/GloriaaaM/LLM-Agent-Harness-Survey",
+        "downloads": 539
+      }
+    ]
   },
   {
     "id": "2310.10625",
@@ -245,11 +263,6 @@
     "why_zh": "适合关注机器人长时程规划与生成模型结合的研究者。其将VLM同时用作策略/价值函数、T2V模型用作动力学模型的树搜索框架，以及视频规划到真实动作的转化流程，对多模态规划与具身智能方向具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2310.10625",
     "pdf_url": "https://arxiv.org/pdf/2310.10625",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 10,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 187,
@@ -277,7 +290,15 @@
     "tags": [
       "Embodied Reasoning & Planning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2310.10625",
+        "upvotes": 10
+      }
+    ]
   },
   {
     "id": "2305.10171",
@@ -302,11 +323,6 @@
     "why_zh": "适合关注目标条件强化学习与离线策略学习的研究者；其将事后学习原则从动作预测扩展到子目标预测的思路，可为轨迹数据的高效利用提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2305.10171",
     "pdf_url": "https://arxiv.org/pdf/2305.10171",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4,
@@ -370,11 +386,6 @@
     "why_zh": "适合具身智能、机器人规划与视频扩散研究者阅读。其目标图像约束和首尾帧插值思路可借鉴，用于缓解前向预测的漂移与目标错位，并衔接下游控制。",
     "abs_url": "https://arxiv.org/abs/2512.22626",
     "pdf_url": "https://arxiv.org/pdf/2512.22626",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1,

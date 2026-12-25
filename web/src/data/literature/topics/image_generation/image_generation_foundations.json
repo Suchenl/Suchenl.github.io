@@ -26,11 +26,6 @@
     "why_zh": "适合关注生成模型效率与高分辨率合成的读者。论文清晰展示潜空间扩散如何平衡细节保留与计算复杂度，并说明交叉注意力条件控制的设计，可为图像生成、修复和超分辨率研究提供方法借鉴。",
     "abs_url": "https://arxiv.org/abs/2112.10752",
     "pdf_url": "https://arxiv.org/pdf/2112.10752",
-    "github_repo": "CompVis/latent-diffusion",
-    "github_stars": 14188,
-    "hf_repo": "stabilityai/stable-diffusion-xl-base-1.0",
-    "hf_likes": 17,
-    "hf_downloads": 4865657,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 40607,
@@ -63,7 +58,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2112.10752",
+        "upvotes": 17
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "stabilityai/stable-diffusion-xl-base-1.0",
+        "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+        "downloads": 4865657
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "CompVis/latent-diffusion",
+        "url": "https://github.com/CompVis/latent-diffusion",
+        "stars": 14188
+      }
+    ]
   },
   {
     "id": "2105.05233",
@@ -91,11 +108,6 @@
     "why_zh": "本文是扩散模型在图像生成质量上超越GAN的里程碑工作，分类器引导机制简洁且计算高效，适合关注生成模型质量与多样性权衡、或希望理解扩散模型条件生成原理的研究者阅读。",
     "abs_url": "https://arxiv.org/abs/2105.05233",
     "pdf_url": "https://arxiv.org/pdf/2105.05233",
-    "github_repo": "openai/guided-diffusion",
-    "github_stars": 7453,
-    "hf_repo": "lowlevelware/512x512_diffusion_unconditional_ImageNet",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 6998,
@@ -125,7 +137,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2105.05233",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lowlevelware/512x512_diffusion_unconditional_ImageNet",
+        "url": "https://huggingface.co/lowlevelware/512x512_diffusion_unconditional_ImageNet",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "openai/guided-diffusion",
+        "url": "https://github.com/openai/guided-diffusion",
+        "stars": 7453
+      }
+    ]
   },
   {
     "id": "2112.10741",
@@ -158,11 +192,6 @@
     "why_zh": "适合关注文本到图像生成与编辑的研究者。文中对CLIP引导与classifier-free guidance的系统对比及人类评估结果，对设计扩散模型引导策略具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2112.10741",
     "pdf_url": "https://arxiv.org/pdf/2112.10741",
-    "github_repo": "openai/glide-text2im",
-    "github_stars": 3682,
-    "hf_repo": "fusing/glide-base",
-    "hf_likes": 4,
-    "hf_downloads": 1,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5411,
@@ -193,7 +222,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2112.10741",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "fusing/glide-base",
+        "url": "https://huggingface.co/fusing/glide-base",
+        "downloads": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "openai/glide-text2im",
+        "url": "https://github.com/openai/glide-text2im",
+        "stars": 3682
+      }
+    ]
   },
   {
     "id": "2508.02324",
@@ -226,11 +277,6 @@
     "why_zh": "适合关注文生图模型中文本渲染与编辑一致性的研究者；其渐进式课程学习策略和双编码对齐方案对多模态生成模型的数据管线与训练设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2508.02324",
     "pdf_url": "https://arxiv.org/pdf/2508.02324",
-    "github_repo": "QwenLM/Qwen-Image",
-    "github_stars": 8556,
-    "hf_repo": "Qwen/Qwen-Image",
-    "hf_likes": 277,
-    "hf_downloads": 385489,
     "openreview_url": "https://openreview.net/forum?id=7AHShhv6X5",
     "openreview_average": null,
     "citation_count": 2190,
@@ -257,7 +303,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.02324",
+        "upvotes": 277
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Qwen/Qwen-Image",
+        "url": "https://huggingface.co/Qwen/Qwen-Image",
+        "downloads": 385489
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "QwenLM/Qwen-Image",
+        "url": "https://github.com/QwenLM/Qwen-Image",
+        "stars": 8556
+      }
+    ]
   },
   {
     "id": "2401.08740",
@@ -287,11 +355,6 @@
     "why_zh": "适合关注扩散与流匹配生成模型架构设计的读者，可借鉴其将时间离散化、目标函数、插值路径与采样策略解耦的模块化实验范式，以及扩散系数独立调优的思路。",
     "abs_url": "https://arxiv.org/abs/2401.08740",
     "pdf_url": "https://arxiv.org/pdf/2401.08740",
-    "github_repo": "willisma/SiT",
-    "github_stars": 1234,
-    "hf_repo": "cloneofsimo/imagenet.int8",
-    "hf_likes": 13,
-    "hf_downloads": 973,
     "openreview_url": "https://openreview.net/forum?id=kI3WgWl6N1",
     "openreview_average": null,
     "citation_count": 1136,
@@ -319,7 +382,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2401.08740",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "cloneofsimo/imagenet.int8",
+        "url": "https://huggingface.co/cloneofsimo/imagenet.int8",
+        "downloads": 973
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "willisma/SiT",
+        "url": "https://github.com/willisma/SiT",
+        "stars": 1234
+      }
+    ]
   },
   {
     "id": "2212.09748",
@@ -346,11 +431,6 @@
     "why_zh": "适合关注扩散模型架构设计与缩放规律的研究者；DiT 将 Transformer 引入潜在扩散框架的思路及 Gflops–FID 分析范式，可为后续模型规模实验提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2212.09748",
     "pdf_url": "https://arxiv.org/pdf/2212.09748",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "cloneofsimo/imagenet.int8",
-    "hf_likes": 17,
-    "hf_downloads": 973,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11267,
@@ -379,7 +459,22 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2212.09748",
+        "upvotes": 17
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "cloneofsimo/imagenet.int8",
+        "url": "https://huggingface.co/cloneofsimo/imagenet.int8",
+        "downloads": 973
+      }
+    ]
   },
   {
     "id": "2511.22699",
@@ -412,11 +507,6 @@
     "why_zh": "适合关注高效图像生成、扩散Transformer与模型压缩/蒸馏的研究者阅读；可借鉴其数据与训练流程优化、少步蒸馏和奖励后训练，以及6B模型在真实感与双语文本渲染上的评估思路。",
     "abs_url": "https://arxiv.org/abs/2511.22699",
     "pdf_url": "https://arxiv.org/pdf/2511.22699",
-    "github_repo": "Tongyi-MAI/Z-Image",
-    "github_stars": 12308,
-    "hf_repo": "unsloth/Z-Image-Turbo-GGUF",
-    "hf_likes": 245,
-    "hf_downloads": 1279446,
     "openreview_url": "https://openreview.net/forum?id=jUGD3e9U0a",
     "openreview_average": null,
     "citation_count": 465,
@@ -442,7 +532,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.22699",
+        "upvotes": 245
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "unsloth/Z-Image-Turbo-GGUF",
+        "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF",
+        "downloads": 1279446
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Tongyi-MAI/Z-Image",
+        "url": "https://github.com/Tongyi-MAI/Z-Image",
+        "stars": 12308
+      }
+    ]
   },
   {
     "id": "2401.11708",
@@ -474,11 +586,6 @@
     "why_zh": "适合关注文本到图像组合生成与区域级可控生成的研究者。其免训练、闭环编辑及与多种MLLM/扩散骨干兼容的设计思路，可为构建模块化生成流水线提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2401.11708",
     "pdf_url": "https://arxiv.org/pdf/2401.11708",
-    "github_repo": "YangLing0818/RPG-DiffusionMaster",
-    "github_stars": 1845,
-    "hf_repo": "BitStarWalkin/RPG_models",
-    "hf_likes": 30,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=DgLFkAPwuZ",
     "openreview_average": null,
     "citation_count": 329,
@@ -506,7 +613,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2401.11708",
+        "upvotes": 30
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BitStarWalkin/RPG_models",
+        "url": "https://huggingface.co/BitStarWalkin/RPG_models",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "YangLing0818/RPG-DiffusionMaster",
+        "url": "https://github.com/YangLing0818/RPG-DiffusionMaster",
+        "stars": 1845
+      }
+    ]
   },
   {
     "id": "2504.05741",
@@ -535,11 +664,6 @@
     "why_zh": "适合关注扩散模型架构设计与训练效率的研究者；其解耦编码-解码思路及统计动态规划共享策略可为生成模型的结构优化与推理加速提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2504.05741",
     "pdf_url": "https://arxiv.org/pdf/2504.05741",
-    "github_repo": "MCG-NJU/DDT",
-    "github_stars": 425,
-    "hf_repo": "MCG-NJU/DDT-XL-22en6de-R512",
-    "hf_likes": 78,
-    "hf_downloads": 120,
     "openreview_url": "https://openreview.net/forum?id=MTHHKMTKGo",
     "openreview_average": null,
     "citation_count": 182,
@@ -565,7 +689,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.05741",
+        "upvotes": 78
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MCG-NJU/DDT-XL-22en6de-R512",
+        "url": "https://huggingface.co/MCG-NJU/DDT-XL-22en6de-R512",
+        "downloads": 120
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MCG-NJU/DDT",
+        "url": "https://github.com/MCG-NJU/DDT",
+        "stars": 425
+      }
+    ]
   },
   {
     "id": "2406.02507",
@@ -599,11 +745,6 @@
     "why_zh": "适合关注扩散模型引导与质量-多样性权衡的研究者。方法简单且适用于条件与无条件生成，可借鉴其用弱化自身模型实现解耦控制的思路，并参考 ImageNet 上的 FID 结果。",
     "abs_url": "https://arxiv.org/abs/2406.02507",
     "pdf_url": "https://arxiv.org/pdf/2406.02507",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Logolabs/agate-preview-003",
-    "hf_likes": 16,
-    "hf_downloads": 132,
     "openreview_url": "https://openreview.net/forum?id=bg6fVPVs3s",
     "openreview_average": null,
     "citation_count": 426,
@@ -631,7 +772,22 @@
       "Oral",
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.02507",
+        "upvotes": 16
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Logolabs/agate-preview-003",
+        "url": "https://huggingface.co/Logolabs/agate-preview-003",
+        "downloads": 132
+      }
+    ]
   },
   {
     "id": "2505.00482",
@@ -662,11 +818,6 @@
     "why_zh": "适合关注多模态联合生成与深度估计的研究者。其以统一联合分布建模替代传统条件生成的思路，以及自适应调度权重和非均衡时间步采样两项轻量技术，可为多模态扩散模型设计提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2505.00482",
     "pdf_url": "https://arxiv.org/pdf/2505.00482",
-    "github_repo": "kaist-ami/JointDiT",
-    "github_stars": 36,
-    "hf_repo": "byungki-kwon/JointDiT",
-    "hf_likes": 2,
-    "hf_downloads": 146,
     "openreview_url": "https://openreview.net/forum?id=tJRjzHUSRW",
     "openreview_average": null,
     "citation_count": 23,
@@ -692,7 +843,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.00482",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "byungki-kwon/JointDiT",
+        "url": "https://huggingface.co/byungki-kwon/JointDiT",
+        "downloads": 146
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "kaist-ami/JointDiT",
+        "url": "https://github.com/kaist-ami/JointDiT",
+        "stars": 36
+      }
+    ]
   },
   {
     "id": "2512.24176",
@@ -723,11 +896,6 @@
     "why_zh": "适合关注扩散模型采样引导与训练效率的研究者；IG无需额外采样步骤或退化策略，可与CFG正交组合，对DiT类架构的改进具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2512.24176",
     "pdf_url": "https://arxiv.org/pdf/2512.24176",
-    "github_repo": "CVL-UESTC/Internal-Guidance",
-    "github_stars": 90,
-    "hf_repo": "CVLUESTC/Internal-Guidance",
-    "hf_likes": 8,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=HTLrnOiCeE",
     "openreview_average": null,
     "citation_count": 22,
@@ -752,7 +920,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.24176",
+        "upvotes": 8
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "CVLUESTC/Internal-Guidance",
+        "url": "https://huggingface.co/CVLUESTC/Internal-Guidance",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "CVL-UESTC/Internal-Guidance",
+        "url": "https://github.com/CVL-UESTC/Internal-Guidance",
+        "stars": 90
+      }
+    ]
   },
   {
     "id": "2509.20427",
@@ -785,11 +975,6 @@
     "why_zh": "适合关注多模态图像生成、扩散模型效率优化及推理加速的研究者；可借鉴其 VAE token 压缩、VLM 联合后训练及对抗蒸馏与推测解码的工程实践。",
     "abs_url": "https://arxiv.org/abs/2509.20427",
     "pdf_url": "https://arxiv.org/pdf/2509.20427",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 90,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=hcP0By9dBI",
     "openreview_average": null,
     "citation_count": 363,
@@ -816,7 +1001,15 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.20427",
+        "upvotes": 90
+      }
+    ]
   },
   {
     "id": "2604.09168",
@@ -845,11 +1038,6 @@
     "why_zh": "适合关注视觉生成模型参数效率与推理灵活性的研究者；其循环内自蒸馏机制和Any-Time推理设计可为轻量化生成模型的训练与部署提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2604.09168",
     "pdf_url": "https://arxiv.org/pdf/2604.09168",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 23,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=7DB1Xc8e7o",
     "openreview_average": null,
     "citation_count": 40,
@@ -874,7 +1062,15 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.09168",
+        "upvotes": 23
+      }
+    ]
   },
   {
     "id": "2506.20879",
@@ -909,11 +1105,6 @@
     "why_zh": "适合从事多人生成、身份保持生成及生成模型评估的研究者；其四维指标设计与区域隔离策略可直接借鉴，基准数据亦可用于模型对比实验。",
     "abs_url": "https://arxiv.org/abs/2506.20879",
     "pdf_url": "https://arxiv.org/pdf/2506.20879",
-    "github_repo": "Qualcomm-AI-research/MultiHuman-Testbench",
-    "github_stars": 13,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=3Wb4WuTUVc",
     "openreview_average": null,
     "citation_count": 13,
@@ -939,7 +1130,22 @@
       "Datasets & Benchmarks",
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.20879",
+        "upvotes": 2
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Qualcomm-AI-research/MultiHuman-Testbench",
+        "url": "https://github.com/Qualcomm-AI-research/MultiHuman-Testbench",
+        "stars": 13
+      }
+    ]
   },
   {
     "id": "2506.22899",
@@ -973,11 +1179,6 @@
     "why_zh": "适合关注神经细胞自动机可扩展性与高分辨率生成的研究者；其粗网格NCA与隐式解码器的解耦设计对需要任意分辨率输出的生成任务具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2506.22899",
     "pdf_url": "https://arxiv.org/pdf/2506.22899",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 16,
@@ -1036,11 +1237,6 @@
     "why_zh": "适合关注文生图模型训练效率与数据工程的研究者；其密集标注数据构建、多分辨率批次采样及RL后训练流程可为资源受限场景下的高效模型训练提供可借鉴方案。",
     "abs_url": "https://arxiv.org/abs/2605.21573",
     "pdf_url": "https://arxiv.org/pdf/2605.21573",
-    "github_repo": "microsoft/Lens",
-    "github_stars": 3,
-    "hf_repo": "vantagewithai/Lens-Turbo-GGUF-ComfyUI",
-    "hf_likes": 109,
-    "hf_downloads": 2403,
     "openreview_url": "https://openreview.net/forum?id=0gu3KpSpPm",
     "openreview_average": null,
     "citation_count": 14,
@@ -1066,7 +1262,29 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.21573",
+        "upvotes": 109
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "vantagewithai/Lens-Turbo-GGUF-ComfyUI",
+        "url": "https://huggingface.co/vantagewithai/Lens-Turbo-GGUF-ComfyUI",
+        "downloads": 2403
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "microsoft/Lens",
+        "url": "https://github.com/microsoft/Lens",
+        "stars": 3
+      }
+    ]
   },
   {
     "id": "2606.14700",
@@ -1096,11 +1314,6 @@
     "why_zh": "适合关注T2I生成中预训练模型复用与去噪架构设计的读者；其将MLLM从干净对齐扩展至噪声编码的思路，对降低生成模型训练成本有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2606.14700",
     "pdf_url": "https://arxiv.org/pdf/2606.14700",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 16,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=O3nA8awPs4",
     "openreview_average": null,
     "citation_count": 8,
@@ -1125,7 +1338,15 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.14700",
+        "upvotes": 16
+      }
+    ]
   },
   {
     "id": "2506.23543",
@@ -1156,11 +1377,6 @@
     "why_zh": "适合关注DiT推理效率与多尺度token化策略的研究者；其按噪声水平分配patch尺寸的设计及从预训练DiT低成本微调的方案具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2506.23543",
     "pdf_url": "https://arxiv.org/pdf/2506.23543",
-    "github_repo": "fudan-generative-vision/PPFlow",
-    "github_stars": 9,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=TSv5OEEpTY",
     "openreview_average": null,
     "citation_count": 5,
@@ -1185,6 +1401,15 @@
     "tags": [
       "Image Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "fudan-generative-vision/PPFlow",
+        "url": "https://github.com/fudan-generative-vision/PPFlow",
+        "stars": 9
+      }
+    ]
   }
 ]

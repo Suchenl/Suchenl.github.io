@@ -33,11 +33,6 @@
     "why_zh": "适合关注大规模视频/音频生成模型架构设计、训练配方与工程优化的研究者；文中关于 73K token 上下文、并行化策略及推理加速的实践细节对构建同类系统有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2410.13720",
     "pdf_url": "https://arxiv.org/pdf/2410.13720",
-    "github_repo": "facebookresearch/moviegenbench",
-    "github_stars": 445,
-    "hf_repo": "kandinskylab/KVAE-Audio",
-    "hf_likes": 98,
-    "hf_downloads": 294,
     "openreview_url": "https://openreview.net/forum?id=VJBO1xFcBW",
     "openreview_average": null,
     "citation_count": 912,
@@ -64,7 +59,29 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.13720",
+        "upvotes": 98
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "kandinskylab/KVAE-Audio",
+        "url": "https://huggingface.co/kandinskylab/KVAE-Audio",
+        "downloads": 294
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/moviegenbench",
+        "url": "https://github.com/facebookresearch/moviegenbench",
+        "stars": 445
+      }
+    ]
   },
   {
     "id": "2503.07314",
@@ -90,11 +107,6 @@
     "why_zh": "适合关注长视频生成、多智能体协作及自动化影视制作流程的研究者；其层次化CoT规划与角色分工机制可为多智能体任务分解及视频生成管线设计提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2503.07314",
     "pdf_url": "https://arxiv.org/pdf/2503.07314",
-    "github_repo": "showlab/MovieAgent",
-    "github_stars": 388,
-    "hf_repo": null,
-    "hf_likes": 44,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=SY78p0rIYt",
     "openreview_average": null,
     "citation_count": 162,
@@ -120,7 +132,22 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.07314",
+        "upvotes": 44
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "showlab/MovieAgent",
+        "url": "https://github.com/showlab/MovieAgent",
+        "stars": 388
+      }
+    ]
   },
   {
     "id": "2512.14699",
@@ -151,11 +178,6 @@
     "why_zh": "适合关注流式视频生成与长上下文一致性问题的研究者；其动态记忆检索与稀疏注意力激活机制可借鉴于其他需要自适应记忆管理的生成任务。",
     "abs_url": "https://arxiv.org/abs/2512.14699",
     "pdf_url": "https://arxiv.org/pdf/2512.14699",
-    "github_repo": "KlingTeam/MemFlow",
-    "github_stars": 228,
-    "hf_repo": "KlingTeam/MemFlow",
-    "hf_likes": 29,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=p3ykzmiqf9",
     "openreview_average": null,
     "citation_count": 74,
@@ -180,7 +202,29 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.14699",
+        "upvotes": 29
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/MemFlow",
+        "url": "https://huggingface.co/KlingTeam/MemFlow",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "KlingTeam/MemFlow",
+        "url": "https://github.com/KlingTeam/MemFlow",
+        "stars": 228
+      }
+    ]
   },
   {
     "id": "2508.08244",
@@ -213,11 +257,6 @@
     "why_zh": "适合关注多镜头视频生成与剪辑连续性的研究者阅读；其分层提示、无新增参数的架构设计及 CutBench 评测，可为镜头间叙事与剪辑模式建模提供参考。",
     "abs_url": "https://arxiv.org/abs/2508.08244",
     "pdf_url": "https://arxiv.org/pdf/2508.08244",
-    "github_repo": "Vchitect/Cut2Next",
-    "github_stars": 34,
-    "hf_repo": null,
-    "hf_likes": 13,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 12,
@@ -243,7 +282,22 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.08244",
+        "upvotes": 13
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Vchitect/Cut2Next",
+        "url": "https://github.com/Vchitect/Cut2Next",
+        "stars": 34
+      }
+    ]
   },
   {
     "id": "2506.18899",
@@ -278,11 +332,6 @@
     "why_zh": "适合关注AI视频生成与电影制作交叉领域的研究者；其RAG检索镜头语言设计与模拟观众反馈的后期节奏控制机制，可为生成式内容创作中的专业视听编排提供可借鉴的工程范式。",
     "abs_url": "https://arxiv.org/abs/2506.18899",
     "pdf_url": "https://arxiv.org/pdf/2506.18899",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 6,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ovSDneawKY",
     "openreview_average": null,
     "citation_count": 51,
@@ -308,7 +357,15 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.18899",
+        "upvotes": 6
+      }
+    ]
   },
   {
     "id": "2508.09983",
@@ -339,11 +396,6 @@
     "why_zh": "适合关注图像生成一致性与视觉叙事的研究者；其免训练设计、互注意力混合机制及新提出的 Scene Diversity 指标可为多面板分镜生成与空间多样性评估提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2508.09983",
     "pdf_url": "https://arxiv.org/pdf/2508.09983",
-    "github_repo": "daviddinkevich/Story2Board",
-    "github_stars": 357,
-    "hf_repo": null,
-    "hf_likes": 70,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 22,
@@ -369,7 +421,22 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.09983",
+        "upvotes": 70
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "daviddinkevich/Story2Board",
+        "url": "https://github.com/daviddinkevich/Story2Board",
+        "stars": 357
+      }
+    ]
   },
   {
     "id": "2605.18733",
@@ -403,11 +470,6 @@
     "why_zh": "适合关注自回归视频生成中身份一致性与长程记忆问题的研究者；其免训练设计、显式实体追踪机制及NarraStream-Bench评测协议均可直接借鉴或复现。",
     "abs_url": "https://arxiv.org/abs/2605.18733",
     "pdf_url": "https://arxiv.org/pdf/2605.18733",
-    "github_repo": "Eddie0521/IAMFlow",
-    "github_stars": 33,
-    "hf_repo": "Eddie0521/IAMFlow",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=W66Ni14uAk",
     "openreview_average": null,
     "citation_count": 15,
@@ -432,7 +494,23 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Eddie0521/IAMFlow",
+        "url": "https://huggingface.co/Eddie0521/IAMFlow",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Eddie0521/IAMFlow",
+        "url": "https://github.com/Eddie0521/IAMFlow",
+        "stars": 33
+      }
+    ]
   },
   {
     "id": "2606.21661",
@@ -468,11 +546,6 @@
     "why_zh": "适合关注多镜头视频生成、跨镜头一致性建模及音视频联合生成的研究者；其固定槽位记忆设计与边界门控机制可为长序列生成中的记忆压缩与转场控制提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2606.21661",
     "pdf_url": "https://arxiv.org/pdf/2606.21661",
-    "github_repo": "JIA-Lab-research/UnityShots",
-    "github_stars": 95,
-    "hf_repo": "KlingTeam/UnityShotsBench",
-    "hf_likes": 21,
-    "hf_downloads": 2629,
     "openreview_url": "https://openreview.net/forum?id=FRi0qtvNZG",
     "openreview_average": null,
     "citation_count": 12,
@@ -497,7 +570,29 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.21661",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/UnityShotsBench",
+        "url": "https://huggingface.co/KlingTeam/UnityShotsBench",
+        "downloads": 2629
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "JIA-Lab-research/UnityShots",
+        "url": "https://github.com/JIA-Lab-research/UnityShots",
+        "stars": 95
+      }
+    ]
   },
   {
     "id": "2502.07802",
@@ -534,11 +629,6 @@
     "why_zh": "适合关注视频生成中多主体身份保持与组合控制的研究者；其锚定提示机制为多参考图像的条件注入提供了简洁思路，可借鉴于多概念图像或视频生成任务。",
     "abs_url": "https://arxiv.org/abs/2502.07802",
     "pdf_url": "https://arxiv.org/pdf/2502.07802",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2TEK4WqkB4",
     "openreview_average": null,
     "citation_count": 38,
@@ -600,11 +690,6 @@
     "why_zh": "适合关注长视频生成与多场景叙事一致性的研究者；其关键帧规划与交错训练策略可为多模态扩散模型处理长上下文视频数据提供可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2507.18634",
     "pdf_url": "https://arxiv.org/pdf/2507.18634",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 37,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 78,
@@ -630,7 +715,15 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2507.18634",
+        "upvotes": 37
+      }
+    ]
   },
   {
     "id": "2604.11102",
@@ -658,11 +751,6 @@
     "why_zh": "适合关注多模态长视频理解、剧本生成及RLHF训练策略的研究者；其时间分段奖励设计与层次化评估框架对长序列多模态任务具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2604.11102",
     "pdf_url": "https://arxiv.org/pdf/2604.11102",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 12,
@@ -687,7 +775,15 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.11102",
+        "upvotes": 7
+      }
+    ]
   },
   {
     "id": "2602.21818",
@@ -720,11 +816,6 @@
     "why_zh": "适合关注多模态视频生成、音视频联合建模及视频编辑统一框架的研究者；其通道拼接统一修复任务、低分辨率全序列加高分辨率关键帧的效率策略具有工程参考价值。",
     "abs_url": "https://arxiv.org/abs/2602.21818",
     "pdf_url": "https://arxiv.org/pdf/2602.21818",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 57,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 22,
@@ -750,7 +841,15 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.21818",
+        "upvotes": 57
+      }
+    ]
   },
   {
     "id": "2605.27891",
@@ -782,11 +881,6 @@
     "why_zh": "适合关注视频生成中叙事控制与多镜头合成的研究者；其关键帧条件化策略、两阶段生成-超分架构及电影数据管线设计具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2605.27891",
     "pdf_url": "https://arxiv.org/pdf/2605.27891",
-    "github_repo": "Orange-3DV-Team/SmartDirector",
-    "github_stars": 25,
-    "hf_repo": null,
-    "hf_likes": 4,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=MAT1IN80DQ",
     "openreview_average": null,
     "citation_count": 2,
@@ -811,7 +905,22 @@
     "tags": [
       "Audio-Visual & Cinematic Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.27891",
+        "upvotes": 4
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Orange-3DV-Team/SmartDirector",
+        "url": "https://github.com/Orange-3DV-Team/SmartDirector",
+        "stars": 25
+      }
+    ]
   },
   {
     "id": "2604.11244",
@@ -833,11 +942,6 @@
     "why_zh": "适合关注视频描述结构化表示、多模态视频理解及多镜头视频生成的研究者；其流分解与关系锚定的设计思路可为解耦多模态信息、提升生成可控性提供可借鉴的接口范式。",
     "abs_url": "https://arxiv.org/abs/2604.11244",
     "pdf_url": "https://arxiv.org/pdf/2604.11244",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11,
@@ -892,11 +996,6 @@
     "why_zh": "适合关注多镜头视频生成与电影级视觉合成的研究者；其 LLM 规划加文生图微调的两阶段范式及 CineVerse 数据集可为多角色一致性生成提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2504.19894",
     "pdf_url": "https://arxiv.org/pdf/2504.19894",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=o6yLMeuejF",
     "openreview_average": null,
     "citation_count": 9,

@@ -33,11 +33,6 @@
     "why_zh": "适合关注扩散模型动画生成与个性化 T2I 应用的研究者；其即插即用运动模块设计与 MotionLoRA 轻量微调策略对降低动画生成门槛有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2307.04725",
     "pdf_url": "https://arxiv.org/pdf/2307.04725",
-    "github_repo": "guoyww/AnimateDiff",
-    "github_stars": 12347,
-    "hf_repo": "ByteDance/LatentSync-1.5",
-    "hf_likes": 65,
-    "hf_downloads": 361797,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1958,
@@ -65,7 +60,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2307.04725",
+        "upvotes": 65
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ByteDance/LatentSync-1.5",
+        "url": "https://huggingface.co/ByteDance/LatentSync-1.5",
+        "downloads": 361797
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "guoyww/AnimateDiff",
+        "url": "https://github.com/guoyww/AnimateDiff",
+        "stars": 12347
+      }
+    ]
   },
   {
     "id": "2503.20314",
@@ -98,11 +115,6 @@
     "why_zh": "适合关注视频生成基础模型架构、扩散 Transformer 训练策略及开源视频生成生态的研究者；其 VAE 设计、数据整理流程与自动化评估方法具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2503.20314",
     "pdf_url": "https://arxiv.org/pdf/2503.20314",
-    "github_repo": "Wan-Video/Wan2.1",
-    "github_stars": 17776,
-    "hf_repo": "Wan-AI/Wan2.2-Animate-14B",
-    "hf_likes": 75,
-    "hf_downloads": 126727,
     "openreview_url": "https://openreview.net/forum?id=adLgNoYFaX",
     "openreview_average": null,
     "citation_count": 4658,
@@ -129,7 +141,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.20314",
+        "upvotes": 75
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Wan-AI/Wan2.2-Animate-14B",
+        "url": "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B",
+        "downloads": 126727
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Wan-Video/Wan2.1",
+        "url": "https://github.com/Wan-Video/Wan2.1",
+        "stars": 17776
+      }
+    ]
   },
   {
     "id": "2412.03603",
@@ -162,11 +196,6 @@
     "why_zh": "适合关注视频生成模型架构设计与大规模训练工程的研究者。其数据整理策略、渐进式缩放训练流程及高效推理基础设施的设计细节，对构建同类开源模型具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2412.03603",
     "pdf_url": "https://arxiv.org/pdf/2412.03603",
-    "github_repo": "Tencent/HunyuanVideo",
-    "github_stars": 12959,
-    "hf_repo": "tencent/HunyuanVideo",
-    "hf_likes": 15,
-    "hf_downloads": 10809,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2373,
@@ -193,7 +222,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.03603",
+        "upvotes": 15
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tencent/HunyuanVideo",
+        "url": "https://huggingface.co/tencent/HunyuanVideo",
+        "downloads": 10809
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Tencent/HunyuanVideo",
+        "url": "https://github.com/Tencent/HunyuanVideo",
+        "stars": 12959
+      }
+    ]
   },
   {
     "id": "2405.01434",
@@ -222,11 +273,6 @@
     "why_zh": "适合关注扩散模型架构改进与视觉叙事生成的研究者；其零样本增强策略和语义空间运动建模思路可为多帧一致性生成提供可借鉴的设计范式。",
     "abs_url": "https://arxiv.org/abs/2405.01434",
     "pdf_url": "https://arxiv.org/pdf/2405.01434",
-    "github_repo": "HVision-NKU/StoryDiffusion",
-    "github_stars": 6532,
-    "hf_repo": "remyxai/story-diffusion-flux-modular",
-    "hf_likes": 52,
-    "hf_downloads": 21,
     "openreview_url": "https://openreview.net/forum?id=VFqzxhINFU",
     "openreview_average": null,
     "citation_count": 378,
@@ -254,7 +300,29 @@
       "Spotlight",
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2405.01434",
+        "upvotes": 52
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "remyxai/story-diffusion-flux-modular",
+        "url": "https://huggingface.co/remyxai/story-diffusion-flux-modular",
+        "downloads": 21
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "HVision-NKU/StoryDiffusion",
+        "url": "https://github.com/HVision-NKU/StoryDiffusion",
+        "stars": 6532
+      }
+    ]
   },
   {
     "id": "2410.05954",
@@ -291,11 +359,6 @@
     "why_zh": "适合关注视频生成效率与架构设计的读者。其将级联多分辨率训练统一为端到端流匹配的思路，对降低视频扩散模型训练成本、设计多尺度生成框架具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2410.05954",
     "pdf_url": "https://arxiv.org/pdf/2410.05954",
-    "github_repo": "jy0205/Pyramid-Flow",
-    "github_stars": 3217,
-    "hf_repo": "rain1011/pyramid-flow-sd3",
-    "hf_likes": 41,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=66NzcRQuOq",
     "openreview_average": null,
     "citation_count": 486,
@@ -322,7 +385,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.05954",
+        "upvotes": 41
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "rain1011/pyramid-flow-sd3",
+        "url": "https://huggingface.co/rain1011/pyramid-flow-sd3",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "jy0205/Pyramid-Flow",
+        "url": "https://github.com/jy0205/Pyramid-Flow",
+        "stars": 3217
+      }
+    ]
   },
   {
     "id": "2505.13389",
@@ -355,11 +440,6 @@
     "why_zh": "适合关注视频生成模型效率与可扩展性的研究者；其两阶段稀疏注意力设计及端到端可微kernel实现可为扩散模型加速提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2505.13389",
     "pdf_url": "https://arxiv.org/pdf/2505.13389",
-    "github_repo": "hao-ai-lab/FastVideo",
-    "github_stars": 4899,
-    "hf_repo": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
-    "hf_likes": 39,
-    "hf_downloads": 116022,
     "openreview_url": "https://openreview.net/forum?id=VrYCLQ5inI",
     "openreview_average": null,
     "citation_count": 101,
@@ -385,7 +465,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.13389",
+        "upvotes": 39
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+        "url": "https://huggingface.co/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+        "downloads": 116022
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hao-ai-lab/FastVideo",
+        "url": "https://github.com/hao-ai-lab/FastVideo",
+        "stars": 4899
+      }
+    ]
   },
   {
     "id": "2503.09642",
@@ -419,11 +521,6 @@
     "why_zh": "适合关注视频生成模型训练效率与成本控制的研究者和工程师，可借鉴其在数据筛选、模型架构、训练策略及系统优化方面的具体实践与消融分析。",
     "abs_url": "https://arxiv.org/abs/2503.09642",
     "pdf_url": "https://arxiv.org/pdf/2503.09642",
-    "github_repo": "hpcaitech/Open-Sora",
-    "github_stars": 30004,
-    "hf_repo": "hpcai-tech/Open-Sora-v2",
-    "hf_likes": 20,
-    "hf_downloads": 8298,
     "openreview_url": "https://openreview.net/forum?id=tsKk1H1DvG",
     "openreview_average": null,
     "citation_count": 249,
@@ -449,7 +546,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.09642",
+        "upvotes": 20
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "hpcai-tech/Open-Sora-v2",
+        "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2",
+        "downloads": 8298
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hpcaitech/Open-Sora",
+        "url": "https://github.com/hpcaitech/Open-Sora",
+        "stars": 30004
+      }
+    ]
   },
   {
     "id": "2511.18870",
@@ -482,11 +601,6 @@
     "why_zh": "适合关注高效视频生成架构与开源模型部署的研究者；其 SSTA 注意力、字形感知编码及渐进式训练策略对资源受限场景下的视频生成系统设计具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2511.18870",
     "pdf_url": "https://arxiv.org/pdf/2511.18870",
-    "github_repo": "Tencent-Hunyuan/HunyuanVideo-1.5",
-    "github_stars": 4642,
-    "hf_repo": "tencent/HunyuanVideo-1.5",
-    "hf_likes": 29,
-    "hf_downloads": 2067,
     "openreview_url": "https://openreview.net/forum?id=t9rlqAgJtt",
     "openreview_average": null,
     "citation_count": 333,
@@ -512,7 +626,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.18870",
+        "upvotes": 29
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tencent/HunyuanVideo-1.5",
+        "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+        "downloads": 2067
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Tencent-Hunyuan/HunyuanVideo-1.5",
+        "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+        "stars": 4642
+      }
+    ]
   },
   {
     "id": "2510.22200",
@@ -544,11 +680,6 @@
     "why_zh": "适合关注视频生成与世界模型的研究者。其统一多任务架构、块稀疏注意力加速方案及多奖励RLHF训练策略对长视频生成效率优化有直接参考价值，且代码与权重开源便于复现与二次开发。",
     "abs_url": "https://arxiv.org/abs/2510.22200",
     "pdf_url": "https://arxiv.org/pdf/2510.22200",
-    "github_repo": "meituan-longcat/LongCat-Video",
-    "github_stars": 9979,
-    "hf_repo": "meituan-longcat/LongCat-Video",
-    "hf_likes": 44,
-    "hf_downloads": 8835,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 158,
@@ -574,7 +705,29 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.22200",
+        "upvotes": 44
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "meituan-longcat/LongCat-Video",
+        "url": "https://huggingface.co/meituan-longcat/LongCat-Video",
+        "downloads": 8835
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "meituan-longcat/LongCat-Video",
+        "url": "https://github.com/meituan-longcat/LongCat-Video",
+        "stars": 9979
+      }
+    ]
   },
   {
     "id": "2402.17177",
@@ -612,11 +765,6 @@
     "why_zh": "适合关注生成式视频与世界模型的研究者阅读；可系统了解Sora的技术脉络、应用场景、安全偏见等部署挑战及未来方向，为相关研究提供框架性参考。",
     "abs_url": "https://arxiv.org/abs/2402.17177",
     "pdf_url": "https://arxiv.org/pdf/2402.17177",
-    "github_repo": "lichao-sun/SoraReview",
-    "github_stars": 501,
-    "hf_repo": null,
-    "hf_likes": 87,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=iquwLuJePV",
     "openreview_average": null,
     "citation_count": 947,
@@ -644,7 +792,22 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2402.17177",
+        "upvotes": 87
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "lichao-sun/SoraReview",
+        "url": "https://github.com/lichao-sun/SoraReview",
+        "stars": 501
+      }
+    ]
   },
   {
     "id": "2502.02492",
@@ -676,11 +839,6 @@
     "why_zh": "适合关注视频生成中运动建模与物理一致性的研究者；其训练目标扩展与Inner-Guidance推理机制设计简洁、即插即用，可为改进现有视频生成模型的运动质量提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2502.02492",
     "pdf_url": "https://arxiv.org/pdf/2502.02492",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 66,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=yMJcHWcb2Z",
     "openreview_average": null,
     "citation_count": 156,
@@ -707,7 +865,15 @@
       "Oral",
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.02492",
+        "upvotes": 66
+      }
+    ]
   },
   {
     "id": "10.1145_3641519.3657407",
@@ -743,11 +909,6 @@
     "why_zh": "适合关注视频生成中身份保持与模型兼容性的研究者；其轻量适配器设计与帧相似度先验机制可为个性化视频生成及可控生成任务提供可借鉴的工程方案。",
     "abs_url": "https://doi.org/10.1145/3641519.3657407",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 101,
@@ -807,11 +968,6 @@
     "why_zh": "适合关注多模态视频生成与编辑的研究者，可借鉴其端到端统一架构、多模态数据体系构建及大规模预训练与推理优化策略，对理解视频生成向多模态世界模拟器演进具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2512.16776",
     "pdf_url": "https://arxiv.org/pdf/2512.16776",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 169,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 172,
@@ -836,7 +992,15 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.16776",
+        "upvotes": 169
+      }
+    ]
   },
   {
     "id": "2607.14088",
@@ -866,11 +1030,6 @@
     "why_zh": "适合关注视频生成潜在空间设计与基础模型复用的研究者；其多码本量化与局部-全局对齐策略可为连续/离散统一生成框架提供可借鉴的表示压缩方案。",
     "abs_url": "https://arxiv.org/abs/2607.14088",
     "pdf_url": "https://arxiv.org/pdf/2607.14088",
-    "github_repo": "zhxie0117/VideoRAE",
-    "github_stars": 111,
-    "hf_repo": null,
-    "hf_likes": 9,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=81bbXpQzvh",
     "openreview_average": null,
     "citation_count": 14,
@@ -895,7 +1054,22 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.14088",
+        "upvotes": 9
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zhxie0117/VideoRAE",
+        "url": "https://github.com/zhxie0117/VideoRAE",
+        "stars": 111
+      }
+    ]
   },
   {
     "id": "2606.07649",
@@ -927,11 +1101,6 @@
     "why_zh": "适合关注长视频生成、多智能体协作及叙事一致性建模的研究者；其分层叙事引擎与依赖感知状态追踪机制可为跨场景视觉连贯性设计提供可借鉴的工程思路。",
     "abs_url": "https://arxiv.org/abs/2606.07649",
     "pdf_url": "https://arxiv.org/pdf/2606.07649",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=M1dh1wkpqb",
     "openreview_average": null,
     "citation_count": 44,
@@ -990,11 +1159,6 @@
     "why_zh": "适合关注文生视频动态质量与扩散模型训练策略的研究者；其将潜在空间帧间差异转化为损失权重的思路，可为视频生成中的运动建模与训练稳定性提供可迁移的设计参考。",
     "abs_url": "https://arxiv.org/abs/2601.20504",
     "pdf_url": "https://arxiv.org/pdf/2601.20504",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jF75nA5cCe",
     "openreview_average": null,
     "citation_count": 6,
@@ -1054,11 +1218,6 @@
     "why_zh": "适合关注视频生成中时序连贯性与长序列合成的研究者；其中间条件注入、DPO 对齐及 SAR 推理策略对多帧条件控制与高效长视频生成具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2512.21252",
     "pdf_url": "https://arxiv.org/pdf/2512.21252",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 35,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 7,
@@ -1083,7 +1242,15 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.21252",
+        "upvotes": 35
+      }
+    ]
   },
   {
     "id": "2601.09255",
@@ -1110,11 +1277,6 @@
     "why_zh": "适合关注视频生成物理一致性与运动可控性的研究者；其分阶段解耦思路及潜空间融合注入策略可为扩散模型的运动控制提供可借鉴的设计范式。",
     "abs_url": "https://arxiv.org/abs/2601.09255",
     "pdf_url": "https://arxiv.org/pdf/2601.09255",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 3,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=uuw9xIhTn2",
     "openreview_average": null,
     "citation_count": 8,
@@ -1139,7 +1301,15 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.09255",
+        "upvotes": 3
+      }
+    ]
   },
   {
     "id": "2605.02134",
@@ -1171,11 +1341,6 @@
     "why_zh": "适合关注视频生成潜空间设计与VAE-扩散模型协同优化的研究者；其将预测学习融入重建目标的设计思路简洁，可迁移至其他时空建模任务。",
     "abs_url": "https://arxiv.org/abs/2605.02134",
     "pdf_url": "https://arxiv.org/pdf/2605.02134",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 22,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5,
@@ -1200,7 +1365,15 @@
     "tags": [
       "Video Generation Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.02134",
+        "upvotes": 22
+      }
+    ]
   },
   {
     "id": "2504.14535",
@@ -1227,11 +1400,6 @@
     "why_zh": "适合关注视频生成中运动一致性问题的研究者；其噪声感知加权设计对将运动监督融入扩散训练流程具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2504.14535",
     "pdf_url": "https://arxiv.org/pdf/2504.14535",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1,

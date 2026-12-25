@@ -30,11 +30,6 @@
     "why_zh": "适合从事机器人操作策略学习与扩散模型应用的研究者；其在多模态动作分布建模、高维动作空间处理及训练稳定性方面的设计思路，对视觉运动策略的生成式建模具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2303.04137",
     "pdf_url": "https://arxiv.org/pdf/2303.04137",
-    "github_repo": "real-stanford/diffusion_policy",
-    "github_stars": 4787,
-    "hf_repo": "lerobot/pusht",
-    "hf_likes": 6,
-    "hf_downloads": 34755,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3232,
@@ -62,7 +57,29 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2303.04137",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lerobot/pusht",
+        "url": "https://huggingface.co/lerobot/pusht",
+        "downloads": 34755
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "real-stanford/diffusion_policy",
+        "url": "https://github.com/real-stanford/diffusion_policy",
+        "stars": 4787
+      }
+    ]
   },
   {
     "id": "2304.13705",
@@ -91,11 +108,6 @@
     "why_zh": "适合关注低成本机器人模仿学习与双臂精细操作的研究者；ACT的动作分块与生成建模思路对缓解策略误差累积及非平稳演示问题具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2304.13705",
     "pdf_url": "https://arxiv.org/pdf/2304.13705",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "lerobot/aloha_sim_transfer_cube_human",
-    "hf_likes": 11,
-    "hf_downloads": 22784,
     "openreview_url": "https://openreview.net/forum?id=e8Eu1lqLaf",
     "openreview_average": null,
     "citation_count": 3792,
@@ -124,7 +136,22 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2304.13705",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lerobot/aloha_sim_transfer_cube_human",
+        "url": "https://huggingface.co/lerobot/aloha_sim_transfer_cube_human",
+        "downloads": 22784
+      }
+    ]
   },
   {
     "id": "1011.0686",
@@ -152,11 +179,6 @@
     "why_zh": "适合关注模仿学习、序列预测及在线学习理论的研究者。其将序列决策问题归约为无遗憾在线学习的框架设计简洁，对理解分布偏移下的策略学习有重要参考价值。",
     "abs_url": "https://arxiv.org/abs/1011.0686",
     "pdf_url": "https://arxiv.org/pdf/1011.0686",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "neuralcrystal/chess-positions",
-    "hf_likes": 0,
-    "hf_downloads": 158,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5180,
@@ -195,7 +217,16 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "neuralcrystal/chess-positions",
+        "url": "https://huggingface.co/neuralcrystal/chess-positions",
+        "downloads": 158
+      }
+    ]
   },
   {
     "id": "1906.05838",
@@ -226,11 +257,6 @@
     "why_zh": "适合关注目标条件强化学习与模仿学习结合的研究者；可借鉴其将示教融入HER的框架设计，以及处理无动作标签示教（如kinesthetic、第三人称视角）的实用方案。",
     "abs_url": "https://arxiv.org/abs/1906.05838",
     "pdf_url": "https://arxiv.org/pdf/1906.05838",
-    "github_repo": "dingyiming0427/goalgail",
-    "github_stars": 76,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 287,
@@ -262,7 +288,22 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1906.05838",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dingyiming0427/goalgail",
+        "url": "https://github.com/dingyiming0427/goalgail",
+        "stars": 76
+      }
+    ]
   },
   {
     "id": "2306.17237",
@@ -288,11 +329,6 @@
     "why_zh": "适合关注模仿学习中分布偏移与动作表征设计的机器人学习研究者；其混合动作抽象与动作重标注机制可为长时程操作任务提供可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2306.17237",
     "pdf_url": "https://arxiv.org/pdf/2306.17237",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "lerobot/stanford_hydra_dataset",
-    "hf_likes": 0,
-    "hf_downloads": 1709,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 119,
@@ -320,7 +356,16 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lerobot/stanford_hydra_dataset",
+        "url": "https://huggingface.co/lerobot/stanford_hydra_dataset",
+        "downloads": 1709
+      }
+    ]
   },
   {
     "id": "2510.12392",
@@ -349,11 +394,6 @@
     "why_zh": "适合关注扩散策略在机器人控制中开环执行局限性的研究者；其自引导机制与自适应分块策略为平衡动作一致性与实时响应提供了可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2510.12392",
     "pdf_url": "https://arxiv.org/pdf/2510.12392",
-    "github_repo": "junhyukso/SGAC",
-    "github_stars": 25,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=GctsZXLCpl",
     "openreview_average": null,
     "citation_count": 18,
@@ -378,7 +418,16 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "junhyukso/SGAC",
+        "url": "https://github.com/junhyukso/SGAC",
+        "stars": 25
+      }
+    ]
   },
   {
     "id": "2307.14326",
@@ -407,11 +456,6 @@
     "why_zh": "适合关注模仿学习中误差累积问题的研究者；AWE作为即插即用的预处理模块可与任意BC算法组合，其线性近似分解思路对轨迹压缩与分段策略设计有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2307.14326",
     "pdf_url": "https://arxiv.org/pdf/2307.14326",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 123,
@@ -476,11 +520,6 @@
     "why_zh": "适合关注机器人操作过程监督、视频多模态模型与强化学习的研究者阅读；其结构化时序输入和结果强化学习设计，可为长时程进度估计与零样本失败检测提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2603.15600",
     "pdf_url": "https://arxiv.org/pdf/2603.15600",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "LeonOverload/primo-video-media",
-    "hf_likes": 7,
-    "hf_downloads": 2209,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 9,
@@ -505,7 +544,22 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.15600",
+        "upvotes": 7
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "LeonOverload/primo-video-media",
+        "url": "https://huggingface.co/LeonOverload/primo-video-media",
+        "downloads": 2209
+      }
+    ]
   },
   {
     "id": "2606.00537",
@@ -535,11 +589,6 @@
     "why_zh": "适合关注机器人操作策略部署中执行步长选择问题的研究者；PACE的免训练、基于运动学相位的在线选择机制可直接借鉴，实验覆盖多基准与真实机器人，参考价值较高。",
     "abs_url": "https://arxiv.org/abs/2606.00537",
     "pdf_url": "https://arxiv.org/pdf/2606.00537",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 29,
@@ -593,11 +642,6 @@
     "why_zh": "适合关注多模态机器人操作策略泛化问题的研究者；其时间可控实验设计思路与GAP梯度调整机制可为视觉-本体感觉融合中的模态失衡问题提供可借鉴的解决路径。",
     "abs_url": "https://arxiv.org/abs/2602.12032",
     "pdf_url": "https://arxiv.org/pdf/2602.12032",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2RIqqNqALN",
     "openreview_average": null,
     "citation_count": 26,
@@ -656,11 +700,6 @@
     "why_zh": "适合从事机器人模仿学习或策略架构设计的研究者。论文以大规模实证数据替代经验性设计选择，为动作空间参数化提供了可操作的权衡依据，对策略输出层设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2602.23408",
     "pdf_url": "https://arxiv.org/pdf/2602.23408",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=8OoW6Nd7ZX",
     "openreview_average": null,
     "citation_count": 21,
@@ -685,7 +724,15 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.23408",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2605.22493",
@@ -719,11 +766,6 @@
     "why_zh": "适合关注生成式策略建模与多模态行为克隆的研究者。文中对后验-先验正则化强度、Lipschitz约束与模式覆盖之间权衡的分析，可为设计多模态策略时选择参数化方式与正则化策略提供理论参考。",
     "abs_url": "https://arxiv.org/abs/2605.22493",
     "pdf_url": "https://arxiv.org/pdf/2605.22493",
-    "github_repo": "Lorenzo-Mazza/VersatIL",
-    "github_stars": 21,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=rH2Cz9se1a",
     "openreview_average": null,
     "citation_count": 5,
@@ -748,7 +790,22 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.22493",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Lorenzo-Mazza/VersatIL",
+        "url": "https://github.com/Lorenzo-Mazza/VersatIL",
+        "stars": 21
+      }
+    ]
   },
   {
     "id": "2608.02547",
@@ -778,11 +835,6 @@
     "why_zh": "适合从事模仿学习、机器人控制及策略表征研究的读者。论文系统否定了既有假说并给出新机制解释，其随机延迟集成思路可迁移至其他序列决策任务，对设计高效策略架构有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2608.02547",
     "pdf_url": "https://arxiv.org/pdf/2608.02547",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "learner1119/VINE2_real_200_dee",
-    "hf_likes": 0,
-    "hf_downloads": 91,
     "openreview_url": "https://openreview.net/forum?id=u56Z5KqtkI",
     "openreview_average": null,
     "citation_count": 24,
@@ -807,7 +859,16 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "learner1119/VINE2_real_200_dee",
+        "url": "https://huggingface.co/learner1119/VINE2_real_200_dee",
+        "downloads": 91
+      }
+    ]
   },
   {
     "id": "2606.22907",
@@ -838,11 +899,6 @@
     "why_zh": "适合从事机器人模仿学习数据预处理的研究者。ISR将信息论与黎曼几何引入轨迹重采样，其速度-加速度信息强度场设计可借鉴于其他时序数据标准化场景，实验设置也提供了实用的对比基线。",
     "abs_url": "https://arxiv.org/abs/2606.22907",
     "pdf_url": "https://arxiv.org/pdf/2606.22907",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Kavin60606/isr-aloha-transfer-cube-experiment",
-    "hf_likes": 0,
-    "hf_downloads": 2085,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 6,
@@ -867,7 +923,16 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Kavin60606/isr-aloha-transfer-cube-experiment",
+        "url": "https://huggingface.co/Kavin60606/isr-aloha-transfer-cube-experiment",
+        "downloads": 2085
+      }
+    ]
   },
   {
     "id": "2509.18644",
@@ -906,11 +971,6 @@
     "why_zh": "适合关注机器人模仿学习中视觉与状态输入耦合问题的研究者；其去除本体感知状态的设计思路及双广角腕部相机方案，对提升策略空间泛化与跨形态部署具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2509.18644",
     "pdf_url": "https://arxiv.org/pdf/2509.18644",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 50,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ASnuRHcE0G",
     "openreview_average": null,
     "citation_count": 29,
@@ -935,7 +995,15 @@
     "tags": [
       "Manipulation & Imitation Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.18644",
+        "upvotes": 50
+      }
+    ]
   },
   {
     "id": "2507.09061",
@@ -967,11 +1035,6 @@
     "why_zh": "适合关注模仿学习误差累积理论与连续控制策略学习的读者；其控制论视角为设计更紧的IL误差界提供了新工具，可借鉴于机器人策略部署中的稳定性分析。",
     "abs_url": "https://arxiv.org/abs/2507.09061",
     "pdf_url": "https://arxiv.org/pdf/2507.09061",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 33,
@@ -1024,11 +1087,6 @@
     "why_zh": "适合关注模仿学习、离线数据清洗与扩散模型应用的研究者阅读。其过滤与恢复两阶段设计清晰，消融和跨任务实验可借鉴，尤其适用于专家演示含噪的机器人学习场景。",
     "abs_url": "https://arxiv.org/abs/2510.14467",
     "pdf_url": "https://arxiv.org/pdf/2510.14467",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 6,
@@ -1082,11 +1140,6 @@
     "why_zh": "适合关注全身机械臂操作、模仿学习及扩散策略的研究者。其将关节空间映射为三维点表示以对齐点云观测的思路，对解决动作空间与任务空间不对齐问题具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2512.17568",
     "pdf_url": "https://arxiv.org/pdf/2512.17568",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 7,
@@ -1140,11 +1193,6 @@
     "why_zh": "适合关注离线到在线强化学习及VLA模型的研究者。其将分块长度选择建模为价值比较问题、以单次前向传播完成多候选评估的设计思路，对自适应策略架构设计有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2605.10044",
     "pdf_url": "https://arxiv.org/pdf/2605.10044",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=96JvRJtabx",
     "openreview_average": null,
     "citation_count": 8,
@@ -1199,11 +1247,6 @@
     "why_zh": "适合关注机器人操作策略学习与动作表征设计的研究者；其将动作语义与环境视觉变化显式耦合的思路，可为长时程操作任务中的表征学习提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2607.11427",
     "pdf_url": "https://arxiv.org/pdf/2607.11427",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=FJeRIKhMpU",
     "openreview_average": null,
     "citation_count": 1,
@@ -1253,11 +1296,6 @@
     "why_zh": "适合关注具身智能数据瓶颈与跨具身迁移的研究者；其图结构中间表示与闭环物理验证机制可为机器人数据合成管线设计提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2607.26903",
     "pdf_url": "https://arxiv.org/pdf/2607.26903",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1,

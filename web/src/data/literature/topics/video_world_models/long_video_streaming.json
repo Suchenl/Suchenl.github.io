@@ -28,11 +28,6 @@
     "why_zh": "适合关注自回归视频生成、扩散模型训练策略及实时推理优化的研究者；其训练时自回归展开与滚动 KV 缓存的设计思路，对缓解序列生成中的曝光偏差及流式推理工程化具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2506.08009",
     "pdf_url": "https://arxiv.org/pdf/2506.08009",
-    "github_repo": "guandeh17/Self-Forcing",
-    "github_stars": 3580,
-    "hf_repo": "gdhe17/Self-Forcing",
-    "hf_likes": 32,
-    "hf_downloads": 33751,
     "openreview_url": "https://openreview.net/forum?id=mSiN7i0BYH",
     "openreview_average": null,
     "citation_count": 1055,
@@ -60,7 +55,29 @@
       "Spotlight",
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.08009",
+        "upvotes": 32
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "gdhe17/Self-Forcing",
+        "url": "https://huggingface.co/gdhe17/Self-Forcing",
+        "downloads": 33751
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "guandeh17/Self-Forcing",
+        "url": "https://github.com/guandeh17/Self-Forcing",
+        "stars": 3580
+      }
+    ]
   },
   {
     "id": "2504.12626",
@@ -89,11 +106,6 @@
     "why_zh": "适合关注视频扩散模型长序列生成与误差累积问题的研究者；其逐帧重要性打包机制和抗漂移策略可直接借鉴于流式或双向视频生成任务。",
     "abs_url": "https://arxiv.org/abs/2504.12626",
     "pdf_url": "https://arxiv.org/pdf/2504.12626",
-    "github_repo": "lllyasviel/FramePack",
-    "github_stars": 17523,
-    "hf_repo": "agreeupon/wrkspace-backup-ttl",
-    "hf_likes": 53,
-    "hf_downloads": 952,
     "openreview_url": "https://openreview.net/forum?id=J8JCF64aEn",
     "openreview_average": null,
     "citation_count": 348,
@@ -120,7 +132,29 @@
       "Spotlight",
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.12626",
+        "upvotes": 53
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "agreeupon/wrkspace-backup-ttl",
+        "url": "https://huggingface.co/agreeupon/wrkspace-backup-ttl",
+        "downloads": 952
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "lllyasviel/FramePack",
+        "url": "https://github.com/lllyasviel/FramePack",
+        "stars": 17523
+      }
+    ]
   },
   {
     "id": "2403.14773",
@@ -156,11 +190,6 @@
     "why_zh": "适合关注长视频生成、自回归扩散模型及视频时序一致性的研究者；其短期/长期记忆设计与随机混合策略可为视频拼接与增强任务提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2403.14773",
     "pdf_url": "https://arxiv.org/pdf/2403.14773",
-    "github_repo": "Picsart-AI-Research/StreamingT2V",
-    "github_stars": 1626,
-    "hf_repo": "benjamin-paine/vidxtend",
-    "hf_likes": 9,
-    "hf_downloads": 160,
     "openreview_url": "https://openreview.net/forum?id=9V3japyaW4",
     "openreview_average": null,
     "citation_count": 385,
@@ -188,7 +217,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2403.14773",
+        "upvotes": 9
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "benjamin-paine/vidxtend",
+        "url": "https://huggingface.co/benjamin-paine/vidxtend",
+        "downloads": 160
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Picsart-AI-Research/StreamingT2V",
+        "url": "https://github.com/Picsart-AI-Research/StreamingT2V",
+        "stars": 1626
+      }
+    ]
   },
   {
     "id": "2407.01392",
@@ -220,11 +271,6 @@
     "why_zh": "适合关注序列生成、视频建模及决策规划的读者；其逐 token 独立噪声与因果架构的设计思路可迁移至其他需要长程外推或可控采样的生成任务。",
     "abs_url": "https://arxiv.org/abs/2407.01392",
     "pdf_url": "https://arxiv.org/pdf/2407.01392",
-    "github_repo": "leffff/diffusion-forcing",
-    "github_stars": 9,
-    "hf_repo": "Skywork/SkyReels-V2-T2V-14B-720P",
-    "hf_likes": 41,
-    "hf_downloads": 5138,
     "openreview_url": "https://openreview.net/forum?id=yDo1ynArjj",
     "openreview_average": null,
     "citation_count": 1111,
@@ -251,7 +297,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2407.01392",
+        "upvotes": 41
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Skywork/SkyReels-V2-T2V-14B-720P",
+        "url": "https://huggingface.co/Skywork/SkyReels-V2-T2V-14B-720P",
+        "downloads": 5138
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "leffff/diffusion-forcing",
+        "url": "https://github.com/leffff/diffusion-forcing",
+        "stars": 9
+      }
+    ]
   },
   {
     "id": "2510.09212",
@@ -279,11 +347,6 @@
     "why_zh": "适合关注长视频生成中误差累积与自回归漂移问题的研究者；其闭环误差回收机制和一步双向积分近似策略可迁移至其他自回归生成任务。",
     "abs_url": "https://arxiv.org/abs/2510.09212",
     "pdf_url": "https://arxiv.org/pdf/2510.09212",
-    "github_repo": "vita-epfl/Stable-Video-Infinity",
-    "github_stars": 2639,
-    "hf_repo": "epfl-vita/svi-benchmark",
-    "hf_likes": 22,
-    "hf_downloads": 389,
     "openreview_url": "https://openreview.net/forum?id=X96Ei9n34a",
     "openreview_average": null,
     "citation_count": 106,
@@ -310,7 +373,29 @@
       "Oral",
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.09212",
+        "upvotes": 22
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "epfl-vita/svi-benchmark",
+        "url": "https://huggingface.co/epfl-vita/svi-benchmark",
+        "downloads": 389
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "vita-epfl/Stable-Video-Infinity",
+        "url": "https://github.com/vita-epfl/Stable-Video-Infinity",
+        "stars": 2639
+      }
+    ]
   },
   {
     "id": "2603.04379",
@@ -341,11 +426,6 @@
     "why_zh": "适合关注视频生成效率与长时序一致性的研究者；其训练时显式模拟漂移的策略及上下文压缩方案可迁移至其他自回归生成任务，对资源受限场景下的模型部署亦有参考价值。",
     "abs_url": "https://arxiv.org/abs/2603.04379",
     "pdf_url": "https://arxiv.org/pdf/2603.04379",
-    "github_repo": "PKU-YuanGroup/Helios",
-    "github_stars": 2317,
-    "hf_repo": "BestWishYsh/Helios-Distilled",
-    "hf_likes": 140,
-    "hf_downloads": 2220,
     "openreview_url": "https://openreview.net/forum?id=a9qgbpfxiM",
     "openreview_average": null,
     "citation_count": 113,
@@ -370,7 +450,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.04379",
+        "upvotes": 140
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BestWishYsh/Helios-Distilled",
+        "url": "https://huggingface.co/BestWishYsh/Helios-Distilled",
+        "downloads": 2220
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PKU-YuanGroup/Helios",
+        "url": "https://github.com/PKU-YuanGroup/Helios",
+        "stars": 2317
+      }
+    ]
   },
   {
     "id": "2509.25161",
@@ -399,11 +501,6 @@
     "why_zh": "适合关注流式视频生成、世界模型及神经游戏引擎的研究者。其联合去噪放松因果约束的思路与attention sink锚定全局一致性的设计，对缓解自回归生成中的误差累积具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2509.25161",
     "pdf_url": "https://arxiv.org/pdf/2509.25161",
-    "github_repo": "TencentARC/RollingForcing",
-    "github_stars": 469,
-    "hf_repo": "TencentARC/RollingForcing",
-    "hf_likes": 26,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=IAyzXjbfwo",
     "openreview_average": null,
     "citation_count": 365,
@@ -429,7 +526,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.25161",
+        "upvotes": 26
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "TencentARC/RollingForcing",
+        "url": "https://huggingface.co/TencentARC/RollingForcing",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "TencentARC/RollingForcing",
+        "url": "https://github.com/TencentARC/RollingForcing",
+        "stars": 469
+      }
+    ]
   },
   {
     "id": "2506.03141",
@@ -463,11 +582,6 @@
     "why_zh": "适合关注交互式视频生成与长时序一致性建模的研究者；其帧级上下文存储与 FOV 检索机制设计简洁，可为视频记忆模块的轻量化设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2506.03141",
     "pdf_url": "https://arxiv.org/pdf/2506.03141",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "KlingTeam/Context-as-Memory-Dataset",
-    "hf_likes": 0,
-    "hf_downloads": 864,
     "openreview_url": "https://openreview.net/forum?id=Flq05dHoAM",
     "openreview_average": null,
     "citation_count": 291,
@@ -493,7 +607,16 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/Context-as-Memory-Dataset",
+        "url": "https://huggingface.co/KlingTeam/Context-as-Memory-Dataset",
+        "downloads": 864
+      }
+    ]
   },
   {
     "id": "2508.21058",
@@ -533,11 +656,6 @@
     "why_zh": "适合关注长视频生成、稀疏注意力机制及扩散Transformer扩展性的研究者；其将长上下文建模为检索任务的思路及因果路由设计可迁移至其他长序列生成场景。",
     "abs_url": "https://arxiv.org/abs/2508.21058",
     "pdf_url": "https://arxiv.org/pdf/2508.21058",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 35,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=y6XJZlEC2x",
     "openreview_average": null,
     "citation_count": 143,
@@ -563,7 +681,15 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.21058",
+        "upvotes": 35
+      }
+    ]
   },
   {
     "id": "2601.16914",
@@ -598,11 +724,6 @@
     "why_zh": "适合长视频生成、自回归模型与位置编码研究者阅读；可借鉴其对sink-collapse的机理分析及轻量免训练修复思路，并关注超长流式生成的评测边界。",
     "abs_url": "https://arxiv.org/abs/2601.16914",
     "pdf_url": "https://arxiv.org/pdf/2601.16914",
-    "github_repo": "justincui03/LoL",
-    "github_stars": 12,
-    "hf_repo": null,
-    "hf_likes": 19,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=PpAwYBvgpv",
     "openreview_average": null,
     "citation_count": 47,
@@ -627,7 +748,22 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.16914",
+        "upvotes": 19
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "justincui03/LoL",
+        "url": "https://github.com/justincui03/LoL",
+        "stars": 12
+      }
+    ]
   },
   {
     "id": "2606.02553",
@@ -656,11 +792,6 @@
     "why_zh": "适合关注自回归视频生成、长视频质量退化及检索增强机制的研究者；其将生成历史视为可检索记忆的范式及窗口时间差分损失设计，可为长序列生成中的上下文管理提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2606.02553",
     "pdf_url": "https://arxiv.org/pdf/2606.02553",
-    "github_repo": "qixinhu11/LongLive-RAG",
-    "github_stars": 115,
-    "hf_repo": "blockqrel/LongLive-RAG",
-    "hf_likes": 18,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=7DrkJNzqyF",
     "openreview_average": null,
     "citation_count": 32,
@@ -685,7 +816,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.02553",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "blockqrel/LongLive-RAG",
+        "url": "https://huggingface.co/blockqrel/LongLive-RAG",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "qixinhu11/LongLive-RAG",
+        "url": "https://github.com/qixinhu11/LongLive-RAG",
+        "stars": 115
+      }
+    ]
   },
   {
     "id": "2605.23458",
@@ -714,11 +867,6 @@
     "why_zh": "适合关注视频生成加速与蒸馏方法的研究者。论文清晰剖析了单步蒸馏中曲率集中导致的几何瓶颈，并给出GAN辅助损失与逐帧自回归的实用解法，对设计高效生成管线有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2605.23458",
     "pdf_url": "https://arxiv.org/pdf/2605.23458",
-    "github_repo": "Aurora-edu/One-Forcing",
-    "github_stars": 94,
-    "hf_repo": "JiaqiFeng/OneForcing",
-    "hf_likes": 4,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=37O3twXHM5",
     "openreview_average": null,
     "citation_count": 27,
@@ -743,7 +891,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.23458",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "JiaqiFeng/OneForcing",
+        "url": "https://huggingface.co/JiaqiFeng/OneForcing",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Aurora-edu/One-Forcing",
+        "url": "https://github.com/Aurora-edu/One-Forcing",
+        "stars": 94
+      }
+    ]
   },
   {
     "id": "2605.30519",
@@ -771,11 +941,6 @@
     "why_zh": "适合关注长视频生成中KV缓存效率与检索精度的研究者；其局部偏差消除与并集爆炸缓解策略可迁移至其他自回归序列生成任务。",
     "abs_url": "https://arxiv.org/abs/2605.30519",
     "pdf_url": "https://arxiv.org/pdf/2605.30519",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=lJpXhbi9az",
     "openreview_average": null,
     "citation_count": 16,
@@ -835,11 +1000,6 @@
     "why_zh": "适合关注自回归视频生成中历史编码效率与一致性权衡的研究者；两阶段预训练-微调范式及随机帧查询目标的设计思路可迁移至其他长序列条件建模任务。",
     "abs_url": "https://arxiv.org/abs/2512.23851",
     "pdf_url": "https://arxiv.org/pdf/2512.23851",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 25,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 49,
@@ -864,7 +1024,15 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.23851",
+        "upvotes": 25
+      }
+    ]
   },
   {
     "id": "2605.04461",
@@ -894,11 +1062,6 @@
     "why_zh": "适合关注视频生成推理阶段优化与流式生成架构的研究者；其分块级TTS设计思路及KV-cache上下文路由机制可为长视频时序一致性建模提供可借鉴的工程范式。",
     "abs_url": "https://arxiv.org/abs/2605.04461",
     "pdf_url": "https://arxiv.org/pdf/2605.04461",
-    "github_repo": "FrameX-AI/Stream-T1",
-    "github_stars": 42,
-    "hf_repo": null,
-    "hf_likes": 105,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 9,
@@ -923,7 +1086,22 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.04461",
+        "upvotes": 105
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FrameX-AI/Stream-T1",
+        "url": "https://github.com/FrameX-AI/Stream-T1",
+        "stars": 42
+      }
+    ]
   },
   {
     "id": "2512.04519",
@@ -955,11 +1133,6 @@
     "why_zh": "适合关注自回归视频生成、状态空间模型及长时序建模的研究者；其全局-局部混合记忆设计与线性复杂度方案可为流式视频生成和交互式控制提供可借鉴的架构思路。",
     "abs_url": "https://arxiv.org/abs/2512.04519",
     "pdf_url": "https://arxiv.org/pdf/2512.04519",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=OnzDWxidGU",
     "openreview_average": null,
     "citation_count": 55,
@@ -985,7 +1158,15 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.04519",
+        "upvotes": 7
+      }
+    ]
   },
   {
     "id": "2606.09056",
@@ -1017,11 +1198,6 @@
     "why_zh": "适合关注视频生成中时序一致性与计算效率平衡的研究者；其多尺度token压缩与粗到细滚动策略可为长视频生成中的上下文管理提供可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2606.09056",
     "pdf_url": "https://arxiv.org/pdf/2606.09056",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "charatan/millivid",
-    "hf_likes": 8,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=86Z2vQcbuD",
     "openreview_average": null,
     "citation_count": 9,
@@ -1046,7 +1222,22 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.09056",
+        "upvotes": 8
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "charatan/millivid",
+        "url": "https://huggingface.co/charatan/millivid",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2606.14667",
@@ -1078,11 +1269,6 @@
     "why_zh": "适合关注长视频生成、主体一致性与记忆机制的研究者阅读。其将记忆保真度转化为可重建性监督，并给出双查询记忆与数据管线设计，可借鉴于跨镜头身份保持问题。",
     "abs_url": "https://arxiv.org/abs/2606.14667",
     "pdf_url": "https://arxiv.org/pdf/2606.14667",
-    "github_repo": "ernie-research/Memento",
-    "github_stars": 30,
-    "hf_repo": "ernie-research/Memento",
-    "hf_likes": 18,
-    "hf_downloads": 22,
     "openreview_url": "https://openreview.net/forum?id=rW0pCo2qvE",
     "openreview_average": null,
     "citation_count": 11,
@@ -1107,7 +1293,29 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.14667",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ernie-research/Memento",
+        "url": "https://huggingface.co/ernie-research/Memento",
+        "downloads": 22
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ernie-research/Memento",
+        "url": "https://github.com/ernie-research/Memento",
+        "stars": 30
+      }
+    ]
   },
   {
     "id": "2601.03655",
@@ -1142,11 +1350,6 @@
     "why_zh": "适合关注长视频生成、多镜头叙事一致性及记忆增强生成架构的研究者；其动态记忆库的检索-更新范式及54例多镜头一致性基准可为相关实验设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2601.03655",
     "pdf_url": "https://arxiv.org/pdf/2601.03655",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ahs6vAz71V",
     "openreview_average": null,
     "citation_count": 41,
@@ -1171,7 +1374,15 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.03655",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2607.14898",
@@ -1197,11 +1408,6 @@
     "why_zh": "适合关注实时视频生成与高效解码架构的研究者；其纯Transformer替代3D卷积的设计思路、滚动KV缓存的流式推理机制及架构感知优化策略，对长视频流式生成系统有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2607.14898",
     "pdf_url": "https://arxiv.org/pdf/2607.14898",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=F2iAjltPZV",
     "openreview_average": null,
     "citation_count": 8,
@@ -1254,11 +1460,6 @@
     "why_zh": "适合关注自回归视频生成、长程时序建模及训练-推理对齐的研究者；MemoryPack的线性复杂度设计与Direct Forcing的单步近似思路对高效长视频生成有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2510.01784",
     "pdf_url": "https://arxiv.org/pdf/2510.01784",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 45,
@@ -1314,11 +1515,6 @@
     "why_zh": "适合关注第一人称视频生成、长序列记忆建模及具身智能世界模型的研究者；其稀疏KV Cache与Memory Regulation Loss的设计思路可迁移至其他长上下文生成任务。",
     "abs_url": "https://arxiv.org/abs/2512.04515",
     "pdf_url": "https://arxiv.org/pdf/2512.04515",
-    "github_repo": "AIGeeksGroup/EgoLCD",
-    "github_stars": 9,
-    "hf_repo": null,
-    "hf_likes": 6,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=RGjnLbBUwC",
     "openreview_average": null,
     "citation_count": 13,
@@ -1343,7 +1539,22 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.04515",
+        "upvotes": 6
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "AIGeeksGroup/EgoLCD",
+        "url": "https://github.com/AIGeeksGroup/EgoLCD",
+        "stars": 9
+      }
+    ]
   },
   {
     "id": "2605.03849",
@@ -1373,11 +1584,6 @@
     "why_zh": "适合关注流式视频生成加速与蒸馏优化的研究者；其将奖励信号同时用于rollout级可靠性筛选和像素级梯度显著性分解的思路，可迁移至其他蒸馏场景。",
     "abs_url": "https://arxiv.org/abs/2605.03849",
     "pdf_url": "https://arxiv.org/pdf/2605.03849",
-    "github_repo": "FrameX-AI/Stream-R1",
-    "github_stars": 58,
-    "hf_repo": null,
-    "hf_likes": 127,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3,
@@ -1402,7 +1608,22 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.03849",
+        "upvotes": 127
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FrameX-AI/Stream-R1",
+        "url": "https://github.com/FrameX-AI/Stream-R1",
+        "stars": 58
+      }
+    ]
   },
   {
     "id": "2606.25041",
@@ -1438,11 +1659,6 @@
     "why_zh": "适合关注多模态实时交互、流式生成架构及端到端语音-视频对话系统的研究者；其块因果注意力与低延迟多模态 token 调度设计可为构建亚秒级全双工交互系统提供架构参考。",
     "abs_url": "https://arxiv.org/abs/2606.25041",
     "pdf_url": "https://arxiv.org/pdf/2606.25041",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 122,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 15,
@@ -1467,7 +1683,15 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.25041",
+        "upvotes": 122
+      }
+    ]
   },
   {
     "id": "2603.23413",
@@ -1497,11 +1721,6 @@
     "why_zh": "适合关注视频生成中场景一致性与相机控制的研究者；其利用FF-NVS中间特征替代显式三维重建的思路，可为遮挡场景下的记忆检索提供新参考。",
     "abs_url": "https://arxiv.org/abs/2603.23413",
     "pdf_url": "https://arxiv.org/pdf/2603.23413",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Riga27527/I3DM",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=44rRdWM2uK",
     "openreview_average": null,
     "citation_count": 7,
@@ -1526,7 +1745,16 @@
     "tags": [
       "Long & Streaming Video Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Riga27527/I3DM",
+        "url": "https://huggingface.co/Riga27527/I3DM",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2612.41443",
@@ -1563,11 +1791,6 @@
     "why_zh": "适合关注视频生成推理效率、流式渲染与可控结构条件的研究者；其推理期 VAE-bypass、颜色不变结构编码、四步蒸馏后保持连续遵循强度，以及冻结骨干上的 hidden-state 时空融合 readout 值得参考。",
     "abs_url": "https://arxiv.org/abs/2612.41443",
     "pdf_url": "https://arxiv.org/pdf/2612.41443",
-    "github_repo": "Enderfga/PixRenderer",
-    "github_stars": 38,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,

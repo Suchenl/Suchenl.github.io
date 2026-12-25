@@ -27,11 +27,6 @@
     "why_zh": "适合关注可控图像生成与扩散模型适配的研究者阅读；其冻结主干、零初始化连接和跨条件实验，为低成本引入空间控制提供了可借鉴范式。",
     "abs_url": "https://arxiv.org/abs/2302.05543",
     "pdf_url": "https://arxiv.org/pdf/2302.05543",
-    "github_repo": "lllyasviel/ControlNet",
-    "github_stars": 34204,
-    "hf_repo": "xinsir/controlnet-openpose-sdxl-1.0",
-    "hf_likes": 61,
-    "hf_downloads": 241758,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11620,
@@ -62,7 +57,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2302.05543",
+        "upvotes": 61
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "xinsir/controlnet-openpose-sdxl-1.0",
+        "url": "https://huggingface.co/xinsir/controlnet-openpose-sdxl-1.0",
+        "downloads": 241758
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "lllyasviel/ControlNet",
+        "url": "https://github.com/lllyasviel/ControlNet",
+        "stars": 34204
+      }
+    ]
   },
   {
     "id": "2506.15742",
@@ -95,11 +112,6 @@
     "why_zh": "适合关注统一图像生成与编辑架构、多轮迭代编辑鲁棒性及流匹配方法的研究者；其序列拼接设计思路与 KontextBench 评测框架可直接借鉴。",
     "abs_url": "https://arxiv.org/abs/2506.15742",
     "pdf_url": "https://arxiv.org/pdf/2506.15742",
-    "github_repo": "black-forest-labs/flux",
-    "github_stars": 26112,
-    "hf_repo": "black-forest-labs/FLUX.1-Kontext-dev",
-    "hf_likes": 10,
-    "hf_downloads": 105548,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1873,
@@ -127,7 +139,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.15742",
+        "upvotes": 10
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "black-forest-labs/FLUX.1-Kontext-dev",
+        "url": "https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev",
+        "downloads": 105548
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "black-forest-labs/flux",
+        "url": "https://github.com/black-forest-labs/flux",
+        "stars": 26112
+      }
+    ]
   },
   {
     "id": "2308.06721",
@@ -154,11 +188,6 @@
     "why_zh": "适合关注文本到图像扩散模型、图像提示与参数高效适配的研究者阅读。其解耦交叉注意力设计简洁，展示了冻结基座下以少量参数获得图像提示能力并兼容文本和可控工具的路径，可借鉴其适配器设计与泛化思路。",
     "abs_url": "https://arxiv.org/abs/2308.06721",
     "pdf_url": "https://arxiv.org/pdf/2308.06721",
-    "github_repo": "tencent-ailab/ip-adapter",
-    "github_stars": 6739,
-    "hf_repo": "h94/IP-Adapter-FaceID",
-    "hf_likes": 37,
-    "hf_downloads": 280234,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2618,
@@ -186,7 +215,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2308.06721",
+        "upvotes": 37
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "h94/IP-Adapter-FaceID",
+        "url": "https://huggingface.co/h94/IP-Adapter-FaceID",
+        "downloads": 280234
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "tencent-ailab/ip-adapter",
+        "url": "https://github.com/tencent-ailab/ip-adapter",
+        "stars": 6739
+      }
+    ]
   },
   {
     "id": "2211.09794",
@@ -215,11 +266,6 @@
     "why_zh": "适合关注扩散模型图像编辑与反演方法的研究者；其枢轴噪声锚定策略和仅修改无条件嵌入的思路，为免微调的文本驱动编辑提供了可借鉴的技术路径。",
     "abs_url": "https://arxiv.org/abs/2211.09794",
     "pdf_url": "https://arxiv.org/pdf/2211.09794",
-    "github_repo": "thepowerfuldeez/null-text-inversion",
-    "github_stars": 89,
-    "hf_repo": "diffusers/community-pipelines-mirror",
-    "hf_likes": 0,
-    "hf_downloads": 37558,
     "openreview_url": "https://openreview.net/forum?id=QPl53WVhO9",
     "openreview_average": null,
     "citation_count": 1879,
@@ -248,7 +294,23 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "diffusers/community-pipelines-mirror",
+        "url": "https://huggingface.co/diffusers/community-pipelines-mirror",
+        "downloads": 37558
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "thepowerfuldeez/null-text-inversion",
+        "url": "https://github.com/thepowerfuldeez/null-text-inversion",
+        "stars": 89
+      }
+    ]
   },
   {
     "id": "2411.15098",
@@ -278,11 +340,6 @@
     "why_zh": "适合关注DiT架构扩展与图像条件控制的研究者；其极简参数设计与统一token交互策略可为轻量化控制模块提供直接参考，Subjects200K数据集亦可用于主体一致性生成研究。",
     "abs_url": "https://arxiv.org/abs/2411.15098",
     "pdf_url": "https://arxiv.org/pdf/2411.15098",
-    "github_repo": "Yuanshi9815/OminiControl",
-    "github_stars": 1964,
-    "hf_repo": "neta-art/Neta-Lumina",
-    "hf_likes": 60,
-    "hf_downloads": 17787,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 503,
@@ -309,7 +366,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.15098",
+        "upvotes": 60
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "neta-art/Neta-Lumina",
+        "url": "https://huggingface.co/neta-art/Neta-Lumina",
+        "downloads": 17787
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Yuanshi9815/OminiControl",
+        "url": "https://github.com/Yuanshi9815/OminiControl",
+        "stars": 1964
+      }
+    ]
   },
   {
     "id": "2208.01626",
@@ -342,11 +421,6 @@
     "why_zh": "适合关注文本驱动图像编辑与扩散模型可解释性的研究者；其通过操控 cross-attention 实现无掩码编辑的思路，对理解注意力机制与生成控制有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2208.01626",
     "pdf_url": "https://arxiv.org/pdf/2208.01626",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "diffusers/community-pipelines-mirror",
-    "hf_likes": 3,
-    "hf_downloads": 37558,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3513,
@@ -375,7 +449,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2208.01626",
+        "upvotes": 3
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "diffusers/community-pipelines-mirror",
+        "url": "https://huggingface.co/diffusers/community-pipelines-mirror",
+        "downloads": 37558
+      }
+    ]
   },
   {
     "id": "2211.09800",
@@ -405,11 +494,6 @@
     "why_zh": "适合关注指令驱动图像编辑及扩散模型应用的研究者；其利用两个预训练模型联合构造编辑训练数据的思路，对构建类似监督数据集具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2211.09800",
     "pdf_url": "https://arxiv.org/pdf/2211.09800",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "timbrooks/instructpix2pix-clip-filtered",
-    "hf_likes": 4,
-    "hf_downloads": 5836,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4444,
@@ -437,7 +521,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2211.09800",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "timbrooks/instructpix2pix-clip-filtered",
+        "url": "https://huggingface.co/timbrooks/instructpix2pix-clip-filtered",
+        "downloads": 5836
+      }
+    ]
   },
   {
     "id": "2211.12446",
@@ -465,11 +564,6 @@
     "why_zh": "适合关注扩散模型反演稳定性与免训练图像编辑的研究者。其耦合噪声向量交替反演的机制为精确可逆映射提供了简洁思路，可借鉴于其他需要无损反演的生成模型任务。",
     "abs_url": "https://arxiv.org/abs/2211.12446",
     "pdf_url": "https://arxiv.org/pdf/2211.12446",
-    "github_repo": "salesforce/EDICT",
-    "github_stars": 325,
-    "hf_repo": "diffusers/community-pipelines-mirror",
-    "hf_likes": 0,
-    "hf_downloads": 37558,
     "openreview_url": "https://openreview.net/forum?id=Gsu66xDogQ",
     "openreview_average": null,
     "citation_count": 388,
@@ -497,7 +591,23 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "diffusers/community-pipelines-mirror",
+        "url": "https://huggingface.co/diffusers/community-pipelines-mirror",
+        "downloads": 37558
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "salesforce/EDICT",
+        "url": "https://github.com/salesforce/EDICT",
+        "stars": 325
+      }
+    ]
   },
   {
     "id": "2304.08465",
@@ -527,11 +637,6 @@
     "why_zh": "适合关注扩散模型注意力机制改进及图像编辑一致性的研究者；其互自注意力与掩码引导的设计思路可迁移至其他需要跨图像特征对齐的生成任务。",
     "abs_url": "https://arxiv.org/abs/2304.08465",
     "pdf_url": "https://arxiv.org/pdf/2304.08465",
-    "github_repo": "tencentarc/masactrl",
-    "github_stars": 839,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=lyULJv796H",
     "openreview_average": null,
     "citation_count": 1132,
@@ -559,7 +664,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2304.08465",
+        "upvotes": 2
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "tencentarc/masactrl",
+        "url": "https://github.com/tencentarc/masactrl",
+        "stars": 839
+      }
+    ]
   },
   {
     "id": "2503.07027",
@@ -590,11 +710,6 @@
     "why_zh": "适合关注扩散Transformer条件控制的研究者。其即插即用的LoRA条件注入与零样本多条件泛化设计，可为需要多条件组合生成或模型兼容性的工作提供实用参考。",
     "abs_url": "https://arxiv.org/abs/2503.07027",
     "pdf_url": "https://arxiv.org/pdf/2503.07027",
-    "github_repo": "Xiaojiu-z/EasyControl",
-    "github_stars": 1742,
-    "hf_repo": "Xiaojiu-Z/EasyControl",
-    "hf_likes": 29,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 176,
@@ -620,7 +735,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.07027",
+        "upvotes": 29
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Xiaojiu-Z/EasyControl",
+        "url": "https://huggingface.co/Xiaojiu-Z/EasyControl",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Xiaojiu-z/EasyControl",
+        "url": "https://github.com/Xiaojiu-z/EasyControl",
+        "stars": 1742
+      }
+    ]
   },
   {
     "id": "2210.04885",
@@ -655,11 +792,6 @@
     "why_zh": "适合关注扩散模型可解释性与视觉-语言交互的研究者；DAAM的归因框架及句法-像素空间分析范式可为文本条件生成模型的解释与改进提供方法论参考。",
     "abs_url": "https://arxiv.org/abs/2210.04885",
     "pdf_url": "https://arxiv.org/pdf/2210.04885",
-    "github_repo": "castorini/daam",
-    "github_stars": 803,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 410,
@@ -688,7 +820,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2210.04885",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "castorini/daam",
+        "url": "https://github.com/castorini/daam",
+        "stars": 803
+      }
+    ]
   },
   {
     "id": "2510.06679",
@@ -726,11 +873,6 @@
     "why_zh": "适合关注多模态图像编辑与生成、指令跟随及数据合成流程的研究者；其索引编码偏移方案与VLM联合训练策略对多图输入建模有参考价值，新任务基准亦可用于评估。",
     "abs_url": "https://arxiv.org/abs/2510.06679",
     "pdf_url": "https://arxiv.org/pdf/2510.06679",
-    "github_repo": "dvlab-research/DreamOmni2",
-    "github_stars": 1972,
-    "hf_repo": "rafacost/DreamOmni2-7.6B-GGUF",
-    "hf_likes": 25,
-    "hf_downloads": 3570,
     "openreview_url": "https://openreview.net/forum?id=WGdAtm50q8",
     "openreview_average": null,
     "citation_count": 65,
@@ -756,7 +898,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": "/research/papers/2025/dreamomni2/"
+    "note_href": "/research/papers/2025/dreamomni2/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.06679",
+        "upvotes": 25
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "rafacost/DreamOmni2-7.6B-GGUF",
+        "url": "https://huggingface.co/rafacost/DreamOmni2-7.6B-GGUF",
+        "downloads": 3570
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dvlab-research/DreamOmni2",
+        "url": "https://github.com/dvlab-research/DreamOmni2",
+        "stars": 1972
+      }
+    ]
   },
   {
     "id": "2410.23775",
@@ -791,11 +955,6 @@
     "why_zh": "适合关注扩散 Transformer 上下文生成与高效适配的研究者阅读；其核心价值在于用极简数据与 LoRA 流程激活现有 DiT 能力，可借鉴其任务特定微调与任务无关架构的设计思路。",
     "abs_url": "https://arxiv.org/abs/2410.23775",
     "pdf_url": "https://arxiv.org/pdf/2410.23775",
-    "github_repo": "ali-vilab/In-Context-LoRA",
-    "github_stars": 2073,
-    "hf_repo": "ali-vilab/In-Context-LoRA",
-    "hf_likes": 11,
-    "hf_downloads": 2524,
     "openreview_url": "https://openreview.net/forum?id=oMh923GJTz",
     "openreview_average": null,
     "citation_count": 241,
@@ -822,7 +981,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.23775",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ali-vilab/In-Context-LoRA",
+        "url": "https://huggingface.co/ali-vilab/In-Context-LoRA",
+        "downloads": 2524
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ali-vilab/In-Context-LoRA",
+        "url": "https://github.com/ali-vilab/In-Context-LoRA",
+        "stars": 2073
+      }
+    ]
   },
   {
     "id": "2408.06070",
@@ -851,11 +1032,6 @@
     "why_zh": "适合关注扩散模型可控生成效率的研究者。其极简架构设计与Cross Normalization训练策略可借鉴于降低条件控制模块的计算开销，尤其对视频生成场景下的轻量化部署有参考价值。",
     "abs_url": "https://arxiv.org/abs/2408.06070",
     "pdf_url": "https://arxiv.org/pdf/2408.06070",
-    "github_repo": "dvlab-research/controlnext",
-    "github_stars": 1644,
-    "hf_repo": "Eugeoter/controlnext-sdxl-vidit-depth",
-    "hf_likes": 55,
-    "hf_downloads": 238,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 245,
@@ -882,7 +1058,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2408.06070",
+        "upvotes": 55
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Eugeoter/controlnext-sdxl-vidit-depth",
+        "url": "https://huggingface.co/Eugeoter/controlnext-sdxl-vidit-depth",
+        "downloads": 238
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dvlab-research/controlnext",
+        "url": "https://github.com/dvlab-research/controlnext",
+        "stars": 1644
+      }
+    ]
   },
   {
     "id": "2404.13686",
@@ -913,11 +1111,6 @@
     "why_zh": "适合关注扩散模型加速与蒸馏的研究者；其轨迹分段策略与统一LoRA多步推理设计可为步数压缩与生成质量之间的权衡提供可借鉴的新思路。",
     "abs_url": "https://arxiv.org/abs/2404.13686",
     "pdf_url": "https://arxiv.org/pdf/2404.13686",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "ByteDance/Hyper-SD",
-    "hf_likes": 29,
-    "hf_downloads": 99632,
     "openreview_url": "https://openreview.net/forum?id=O5XbOoi0x3",
     "openreview_average": null,
     "citation_count": 204,
@@ -944,7 +1137,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2404.13686",
+        "upvotes": 29
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ByteDance/Hyper-SD",
+        "url": "https://huggingface.co/ByteDance/Hyper-SD",
+        "downloads": 99632
+      }
+    ]
   },
   {
     "id": "2411.15466",
@@ -971,11 +1179,6 @@
     "why_zh": "适合关注零样本主体驱动生成与图像修复交叉方向的研究者；其双联画布局设计与面板间注意力增强机制，可为无需微调的个性化图像生成提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2411.15466",
     "pdf_url": "https://arxiv.org/pdf/2411.15466",
-    "github_repo": "chaehunshin/DiptychPrompting",
-    "github_stars": 63,
-    "hf_repo": null,
-    "hf_likes": 38,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=V9d4Lba5yd",
     "openreview_average": null,
     "citation_count": 68,
@@ -1001,7 +1204,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.15466",
+        "upvotes": 38
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "chaehunshin/DiptychPrompting",
+        "url": "https://github.com/chaehunshin/DiptychPrompting",
+        "stars": 63
+      }
+    ]
   },
   {
     "id": "2411.06558",
@@ -1035,11 +1253,6 @@
     "why_zh": "适合关注组合生成与空间布局控制的研究者。其硬绑定/软细化解耦范式及免调优的区域重绘机制，可为多区域提示遵循与局部编辑任务提供可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2411.06558",
     "pdf_url": "https://arxiv.org/pdf/2411.06558",
-    "github_repo": "NJU-PCALab/RAG-Diffusion",
-    "github_stars": 626,
-    "hf_repo": null,
-    "hf_likes": 32,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ycHuUAxB5b",
     "openreview_average": null,
     "citation_count": 47,
@@ -1066,7 +1279,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.06558",
+        "upvotes": 32
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "NJU-PCALab/RAG-Diffusion",
+        "url": "https://github.com/NJU-PCALab/RAG-Diffusion",
+        "stars": 626
+      }
+    ]
   },
   {
     "id": "2411.02395",
@@ -1100,11 +1328,6 @@
     "why_zh": "适合关注DiT架构可控生成与区域提示的研究者，可借鉴其免训练注意力操控思路，将UNet时代的区域提示范式迁移至DiT模型。",
     "abs_url": "https://arxiv.org/abs/2411.02395",
     "pdf_url": "https://arxiv.org/pdf/2411.02395",
-    "github_repo": "antonioo-c/Regional-Prompting-FLUX",
-    "github_stars": 699,
-    "hf_repo": null,
-    "hf_likes": 25,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=EkWgKAGTWc",
     "openreview_average": null,
     "citation_count": 43,
@@ -1130,7 +1353,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.02395",
+        "upvotes": 25
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "antonioo-c/Regional-Prompting-FLUX",
+        "url": "https://github.com/antonioo-c/Regional-Prompting-FLUX",
+        "stars": 699
+      }
+    ]
   },
   {
     "id": "2510.08485",
@@ -1159,11 +1397,6 @@
     "why_zh": "适合关注MLLM与扩散模型协同机制及统一视觉编辑的研究者；其关于图像训练涌现视频编辑能力的分析及模态特定特征设计具有方法论参考价值。",
     "abs_url": "https://arxiv.org/abs/2510.08485",
     "pdf_url": "https://arxiv.org/pdf/2510.08485",
-    "github_repo": "MC-E/InstructX",
-    "github_stars": 86,
-    "hf_repo": "Simons212/VIE-Bench",
-    "hf_likes": 18,
-    "hf_downloads": 179,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 46,
@@ -1189,7 +1422,29 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.08485",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Simons212/VIE-Bench",
+        "url": "https://huggingface.co/Simons212/VIE-Bench",
+        "downloads": 179
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MC-E/InstructX",
+        "url": "https://github.com/MC-E/InstructX",
+        "stars": 86
+      }
+    ]
   },
   {
     "id": "2404.11824",
@@ -1220,11 +1475,6 @@
     "why_zh": "适合关注T2I生成中图文布局与背景适配的研究者；其免训练、即插即用的注意力引导重定位思路及VTCM评估指标可为相关设计生成任务提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2404.11824",
     "pdf_url": "https://arxiv.org/pdf/2404.11824",
-    "github_repo": "tianyilt/TextCenGen_Background_Adapt",
-    "github_stars": 37,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=nGjw3UxRf2",
     "openreview_average": null,
     "citation_count": 13,
@@ -1250,7 +1500,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2404.11824",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "tianyilt/TextCenGen_Background_Adapt",
+        "url": "https://github.com/tianyilt/TextCenGen_Background_Adapt",
+        "stars": 37
+      }
+    ]
   },
   {
     "id": "2501.02487",
@@ -1278,11 +1543,6 @@
     "why_zh": "适合关注指令驱动图像编辑及文生图模型高效微调的研究者；其两阶段训练策略与LCU扩展设计可为基于基础扩散模型的下游任务适配提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2501.02487",
     "pdf_url": "https://arxiv.org/pdf/2501.02487",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "ali-vilab/ACE_Plus",
-    "hf_likes": 0,
-    "hf_downloads": 296,
     "openreview_url": "https://openreview.net/forum?id=uZigE8gnIm",
     "openreview_average": null,
     "citation_count": 129,
@@ -1308,7 +1568,16 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ali-vilab/ACE_Plus",
+        "url": "https://huggingface.co/ali-vilab/ACE_Plus",
+        "downloads": 296
+      }
+    ]
   },
   {
     "id": "2412.17098",
@@ -1341,11 +1610,6 @@
     "why_zh": "适合关注统一多模态生成框架及图像编辑数据构建的研究者；其贴纸式合成数据管线与联合训练策略对编辑数据稀缺问题具有实际参考价值。",
     "abs_url": "https://arxiv.org/abs/2412.17098",
     "pdf_url": "https://arxiv.org/pdf/2412.17098",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=puR9iFZn2i",
     "openreview_average": null,
     "citation_count": 45,
@@ -1372,7 +1636,15 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.17098",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "2603.07236",
@@ -1399,11 +1671,6 @@
     "why_zh": "适合关注基础模型持续学习、即时个性化及参数高效适配的研究者。其将适配压力从共享权重转移至功能性记忆生成器的思路，可为设计不依赖测试时优化的动态推理架构提供新范式。",
     "abs_url": "https://arxiv.org/abs/2603.07236",
     "pdf_url": "https://arxiv.org/pdf/2603.07236",
-    "github_repo": "Tencent-Hunyuan/HY-WU",
-    "github_stars": 1194,
-    "hf_repo": null,
-    "hf_likes": 3,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 14,
@@ -1428,7 +1695,22 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.07236",
+        "upvotes": 3
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Tencent-Hunyuan/HY-WU",
+        "url": "https://github.com/Tencent-Hunyuan/HY-WU",
+        "stars": 1194
+      }
+    ]
   },
   {
     "id": "2512.22525",
@@ -1465,11 +1747,6 @@
     "why_zh": "适合关注统一生成编辑模型及交互式图像创作的研究者；其联合输入与多色区域编码思路可为复杂多模态编辑提供设计参考，配套基准亦便于方法对比。",
     "abs_url": "https://arxiv.org/abs/2512.22525",
     "pdf_url": "https://arxiv.org/pdf/2512.22525",
-    "github_repo": "dvlab-research/DreamOmni3",
-    "github_stars": 41,
-    "hf_repo": null,
-    "hf_likes": 15,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5,
@@ -1494,6 +1771,21 @@
     "tags": [
       "Image Editing & Controllable Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.22525",
+        "upvotes": 15
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dvlab-research/DreamOmni3",
+        "url": "https://github.com/dvlab-research/DreamOmni3",
+        "stars": 41
+      }
+    ]
   }
 ]

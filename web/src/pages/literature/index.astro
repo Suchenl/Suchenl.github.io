@@ -32,11 +32,6 @@ interface Paper {
   why_zh?: string;
   abs_url?: string;
   pdf_url?: string;
-  github_repo?: string | null;
-  github_stars?: number;
-  hf_repo?: string | null;
-  hf_likes?: number;
-  hf_downloads?: number;
   resources?: PaperResource[];
   openreview_url?: string | null;
   openreview_average?: number | null;
@@ -83,7 +78,7 @@ for (const dom of literatureIndex.domains) {
       const dk = (p.doi || p.arxiv_id || p.title || '').toLowerCase();
       if (!dedupIds.has(dk)) {
         dedupIds.add(dk);
-        if (p.github_repo) withCodeCount++;
+        if ((p.resources || []).some((r) => r.type === 'code')) withCodeCount++;
         if (p.venue) withVenueCount++;
       }
     }
@@ -223,8 +218,8 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
                 <option value="citations">引用数</option>
                 <option value="recent">近两年引用</option>
                 <option value="velocity">引用速度 (/yr)</option>
-                <option value="stars">GitHub Stars</option>
-                <option value="hf">HF 下载量</option>
+                <option value="stars">代码 Stars</option>
+                <option value="hf">HF 下载量 (模型+数据集)</option>
                 <option value="openreview">OpenReview 评分</option>
               </select>
             </label>
@@ -333,23 +328,33 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
 
       function getResources(p) {
         const out = [];
-        const seen = new Set();
-        const add = (r) => {
-          if (!r || !r.url || seen.has(r.url)) return;
-          seen.add(r.url);
+        const seenUrls = new Set();
+        const seenTypeIds = new Set();
+        for (const r of (p.resources || [])) {
+          if (!r || !r.url) continue;
+          const tid = r.id ? `${r.type || ''}:${r.id}` : '';
+          if (seenUrls.has(r.url) || (tid && seenTypeIds.has(tid))) continue;
+          seenUrls.add(r.url);
+          if (tid) seenTypeIds.add(tid);
           out.push(r);
-        };
-        for (const r of (p.resources || [])) add(r);
-        // Backward-compatible fallback for imported entries that only have legacy fields.
-        if (p.github_repo) add({
-          type: 'code', platform: 'GitHub', id: p.github_repo,
-          url: `https://github.com/${p.github_repo}`, stars: p.github_stars || 0,
-        });
-        if (p.hf_repo) add({
-          type: 'repo', platform: 'Hugging Face', id: p.hf_repo,
-          url: `https://huggingface.co/${p.hf_repo}`, likes: p.hf_likes || 0, downloads: p.hf_downloads || 0,
-        });
+        }
         return out;
+      }
+
+      function maxCodeStars(p) {
+        const stars = getResources(p).filter((r) => r.type === 'code').map((r) => Number(r.stars || 0));
+        return stars.length ? Math.max(...stars) : 0;
+      }
+
+      function totalHfDownloads(p) {
+        return getResources(p)
+          .filter((r) => r.type === 'model' || r.type === 'dataset')
+          .reduce((sum, r) => sum + Number(r.downloads || 0), 0);
+      }
+
+      function dailyPaperUpvotes(p) {
+        const res = getResources(p).find((r) => r.type === 'daily_paper');
+        return res ? Number(res.upvotes || 0) : 0;
       }
 
       function resourceLabel(r) {
@@ -362,7 +367,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (t === 'space') return platform === 'Hugging Face' ? 'HF Space' : (platform ? `${platform} Space` : 'Space');
         if (t === 'code') return platform || 'Code';
         if (t === 'project') return 'Project';
-        if (t === 'repo') return platform === 'Hugging Face' ? 'HF' : (platform || 'Repository');
         return platform || 'Link';
       }
 
@@ -374,7 +378,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         if (t === 'space') return 'Space ↗';
         if (t === 'code') return `${r.platform || 'Code'} ↗`;
         if (t === 'project') return 'Project ↗';
-        if (t === 'repo') return 'HF ↗';
         return `${r.label || r.platform || 'Link'} ↗`;
       }
 
@@ -426,7 +429,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         }
 
         if (state.filters.venue) items = items.filter((p) => Boolean(p.venue));
-        if (state.filters.code) items = items.filter((p) => Boolean(p.github_repo));
+        if (state.filters.code) items = items.filter((p) => getResources(p).some((r) => r.type === 'code'));
         if (state.filters.openreview) items = items.filter((p) => Boolean(p.openreview_url || p.openreview_average != null));
         if (state.filters.note) items = items.filter((p) => Boolean(p.note_href));
 
@@ -450,8 +453,8 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           if (state.sort === 'citations') return (b.citation_count || 0) - (a.citation_count || 0);
           if (state.sort === 'recent') return (b.recent_citations || 0) - (a.recent_citations || 0);
           if (state.sort === 'velocity') return (b.citations_per_year || 0) - (a.citations_per_year || 0);
-          if (state.sort === 'stars') return (b.github_stars || 0) - (a.github_stars || 0);
-          if (state.sort === 'hf') return (b.hf_downloads || 0) - (a.hf_downloads || 0);
+          if (state.sort === 'stars') return maxCodeStars(b) - maxCodeStars(a);
+          if (state.sort === 'hf') return totalHfDownloads(b) - totalHfDownloads(a);
           if (state.sort === 'openreview') return (b.openreview_average ?? -1) - (a.openreview_average ?? -1);
           return (b.importance_score || 0) - (a.importance_score || 0) || (b.published || '').localeCompare(a.published || '');
         });
@@ -516,7 +519,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           const codeRes = resources.find(r => r.type === 'code');
           const modelRes = resources.find(r => r.type === 'model');
           const datasetRes = resources.find(r => r.type === 'dataset');
-          const legacyRepo = resources.find(r => r.type === 'repo');
           const badges = [];
           if (p.published) badges.push(`<span class="lit-badge lit-badge-date">${esc(p.published)}</span>`);
           if (p.venue) badges.push(`<span class="lit-badge lit-badge-venue">${esc(p.venue)}</span>`);
@@ -530,7 +532,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             badges.push(`<span class="lit-badge lit-badge-hf">Daily${up > 0 ? ' ↑ ' + up.toLocaleString() : ''}</span>`);
           }
           if (codeRes) {
-            const stars = Number(codeRes.stars ?? p.github_stars ?? 0);
+            const stars = maxCodeStars(p);
             if (stars > 0) badges.push(`<span class="lit-badge lit-badge-star">★ ${stars.toLocaleString()}</span>`);
             else badges.push(`<span class="lit-badge lit-badge-star">Code</span>`);
           }
@@ -541,10 +543,6 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
           if (datasetRes) {
             const dl = Number(datasetRes.downloads || 0);
             badges.push(`<span class="lit-badge lit-badge-hf">Dataset${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
-          }
-          if (legacyRepo) {
-            const dl = Number(legacyRepo.downloads || 0);
-            badges.push(`<span class="lit-badge lit-badge-hf">HF${dl > 0 ? ' ↓ ' + dl.toLocaleString() : ''}</span>`);
           }
           if (p.openreview_average != null) badges.push(`<span class="lit-badge lit-badge-or">OR ${Number(p.openreview_average).toFixed(2)}</span>`);
           if (p.note_href) badges.push(`<a class="lit-badge lit-badge-note" href="${esc(p.note_href)}">精读笔记 →</a>`);
@@ -657,9 +655,9 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             <div class="lit-metric-box"><small>引用 (年均)</small><strong>${p.citation_count || 0}${p.citations_per_year ? ` (${p.citations_per_year}/y)` : ''}</strong></div>
             <div class="lit-metric-box"><small>近两年引用</small><strong>${p.recent_citations || 0}${p.influential_citations > 0 ? ` · 高影响 ${p.influential_citations}` : ''}</strong></div>
             <div class="lit-metric-box"><small>引用动量</small><strong>${p.momentum != null ? Number(p.momentum).toFixed(2) + '×' : '—'}</strong></div>
-            <div class="lit-metric-box"><small>GitHub Stars</small><strong>${p.github_stars > 0 ? '★ ' + p.github_stars : '—'}</strong></div>
-            <div class="lit-metric-box"><small>HF 下载</small><strong>${p.hf_downloads > 0 ? Number(p.hf_downloads).toLocaleString() : '—'}</strong></div>
-            <div class="lit-metric-box"><small>HF Likes</small><strong>${p.hf_likes > 0 ? Number(p.hf_likes).toLocaleString() : '—'}</strong></div>
+            <div class="lit-metric-box"><small>代码 Stars</small><strong>${maxCodeStars(p) > 0 ? '★ ' + maxCodeStars(p).toLocaleString() : '—'}</strong></div>
+            <div class="lit-metric-box"><small>HF 下载 (模型/数据集)</small><strong>${totalHfDownloads(p) > 0 ? totalHfDownloads(p).toLocaleString() : '—'}</strong></div>
+            <div class="lit-metric-box"><small>Daily Papers ↑</small><strong>${dailyPaperUpvotes(p) > 0 ? dailyPaperUpvotes(p).toLocaleString() : '—'}</strong></div>
             <div class="lit-metric-box"><small>OpenReview</small><strong>${p.openreview_average != null ? Number(p.openreview_average).toFixed(2) : '—'}</strong></div>
           </div>
           <div class="lit-card-actions">${extLinks.join('')}</div>

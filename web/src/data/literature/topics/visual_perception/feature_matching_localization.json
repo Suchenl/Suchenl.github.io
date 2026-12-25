@@ -27,11 +27,6 @@
     "why_zh": "适合从事视觉匹配、SLAM或视觉定位的研究者阅读。其以Transformer全局感受野替代代价体的设计思路，对低纹理场景匹配及端到端特征匹配架构设计具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2104.00680",
     "pdf_url": "https://arxiv.org/pdf/2104.00680",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3018,
@@ -97,11 +92,6 @@
     "why_zh": "适合关注机器人定位与视觉位置识别的研究者阅读。论文展示无需VPR专用训练和微调的通用方案，并分析特征语义域，可为跨环境部署与特征聚合设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2308.00688",
     "pdf_url": "https://arxiv.org/pdf/2308.00688",
-    "github_repo": "AnyLoc/AnyLoc",
-    "github_stars": 663,
-    "hf_repo": null,
-    "hf_likes": 3,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=LaSykZykpj",
     "openreview_average": null,
     "citation_count": 445,
@@ -129,7 +119,22 @@
     "tags": [
       "Feature Matching & Visual Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2308.00688",
+        "upvotes": 3
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "AnyLoc/AnyLoc",
+        "url": "https://github.com/AnyLoc/AnyLoc",
+        "stars": 663
+      }
+    ]
   },
   {
     "id": "2308.10832",
@@ -156,11 +161,6 @@
     "why_zh": "本文对视觉地点识别中的视角鲁棒性问题给出了简洁有效的聚类策略，适合从事VPR、图像检索或视觉定位的研究者阅读，其无额外监督的多视角数据组织方式及轻量化训练方案具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2308.10832",
     "pdf_url": "https://arxiv.org/pdf/2308.10832",
-    "github_repo": "gmberton/EigenPlaces",
-    "github_stars": 170,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=nyfNsUh6pR",
     "openreview_average": null,
     "citation_count": 306,
@@ -188,7 +188,16 @@
     "tags": [
       "Feature Matching & Visual Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "gmberton/EigenPlaces",
+        "url": "https://github.com/gmberton/EigenPlaces",
+        "stars": 170
+      }
+    ]
   },
   {
     "id": "1511.07247",
@@ -220,11 +229,6 @@
     "why_zh": "适合视觉位置识别、图像检索与CNN表示学习研究者阅读；可借鉴其将VLAD思想做成可反向传播层、用弱监督排序损失从时序街景图像训练，以及基准对比设计。",
     "abs_url": "https://arxiv.org/abs/1511.07247",
     "pdf_url": "https://arxiv.org/pdf/1511.07247",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "qualcomm/NetVLAD",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=aYyvRpZX3H",
     "openreview_average": null,
     "citation_count": 3457,
@@ -259,7 +263,16 @@
     "tags": [
       "Feature Matching & Visual Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "qualcomm/NetVLAD",
+        "url": "https://huggingface.co/qualcomm/NetVLAD",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2109.13912",
@@ -289,11 +302,6 @@
     "why_zh": "适合从事稠密匹配、光流估计或自监督视觉学习的研究者；其概率建模与置信度估计框架可直接迁移至位姿估计、三维重建等下游任务，混合模型参数化思路对不确定性建模有参考价值。",
     "abs_url": "https://arxiv.org/abs/2109.13912",
     "pdf_url": "https://arxiv.org/pdf/2109.13912",
-    "github_repo": "PruneTruong/DenseMatching",
-    "github_stars": 756,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 159,
@@ -321,7 +329,16 @@
     "tags": [
       "Feature Matching & Visual Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PruneTruong/DenseMatching",
+        "url": "https://github.com/PruneTruong/DenseMatching",
+        "stars": 756
+      }
+    ]
   },
   {
     "id": "2604.04931",
@@ -356,11 +373,6 @@
     "why_zh": "适合从事三维视觉、特征匹配或视觉定位的研究者。论文展示了数据规模与训练策略对局部匹配模型的关键影响，HardMatch为评估高难度匹配提供了新标准，其数据混合与训练配方设计具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2604.04931",
     "pdf_url": "https://arxiv.org/pdf/2604.04931",
-    "github_repo": "davnords/LoMa",
-    "github_stars": 528,
-    "hf_repo": "Realcat/hardmatch",
-    "hf_likes": 4,
-    "hf_downloads": 639,
     "openreview_url": "https://openreview.net/forum?id=psUWbmOI12",
     "openreview_average": null,
     "citation_count": 35,
@@ -385,7 +397,29 @@
     "tags": [
       "Feature Matching & Visual Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.04931",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Realcat/hardmatch",
+        "url": "https://huggingface.co/Realcat/hardmatch",
+        "downloads": 639
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "davnords/LoMa",
+        "url": "https://github.com/davnords/LoMa",
+        "stars": 528
+      }
+    ]
   },
   {
     "id": "2208.14201",
@@ -418,11 +452,6 @@
     "why_zh": "适合从事图像匹配、光流估计及视觉对应关系研究的研究者。其自适应注意力跨度设计为平衡全局感受野与局部精度提供了可借鉴思路，免检测器范式也值得对比分析。",
     "abs_url": "https://arxiv.org/abs/2208.14201",
     "pdf_url": "https://arxiv.org/pdf/2208.14201",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 469,

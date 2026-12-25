@@ -35,11 +35,6 @@
     "why_zh": "适合视频生成与多模态评估研究者阅读；其分层维度设计、定制提示及人类偏好对齐验证，可为构建更贴近人类感知的评测体系提供参考，并帮助定位模型短板。",
     "abs_url": "https://arxiv.org/abs/2311.17982",
     "pdf_url": "https://arxiv.org/pdf/2311.17982",
-    "github_repo": "Vchitect/VBench",
-    "github_stars": 1883,
-    "hf_repo": "Vchitect/VBench_sampled_video",
-    "hf_likes": 9,
-    "hf_downloads": 3684,
     "openreview_url": "https://openreview.net/forum?id=kFCQpe3UyB",
     "openreview_average": null,
     "citation_count": 2947,
@@ -68,7 +63,29 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2311.17982",
+        "upvotes": 9
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Vchitect/VBench_sampled_video",
+        "url": "https://huggingface.co/Vchitect/VBench_sampled_video",
+        "downloads": 3684
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Vchitect/VBench",
+        "url": "https://github.com/Vchitect/VBench",
+        "stars": 1883
+      }
+    ]
   },
   {
     "id": "2310.11440",
@@ -104,11 +121,6 @@
     "why_zh": "适合关注视频生成模型评估的研究者。其多维度指标体系与人类偏好对齐方法可为设计新基准或改进现有评估流程提供参考。",
     "abs_url": "https://arxiv.org/abs/2310.11440",
     "pdf_url": "https://arxiv.org/pdf/2310.11440",
-    "github_repo": "EvalCrafter/EvalCrafter",
-    "github_stars": 197,
-    "hf_repo": "RaphaelLiu/EvalCrafter_T2V_Dataset",
-    "hf_likes": 16,
-    "hf_downloads": 938,
     "openreview_url": "https://openreview.net/forum?id=PTOubazzGg",
     "openreview_average": null,
     "citation_count": 595,
@@ -136,7 +148,29 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2310.11440",
+        "upvotes": 16
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "RaphaelLiu/EvalCrafter_T2V_Dataset",
+        "url": "https://huggingface.co/RaphaelLiu/EvalCrafter_T2V_Dataset",
+        "downloads": 938
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "EvalCrafter/EvalCrafter",
+        "url": "https://github.com/EvalCrafter/EvalCrafter",
+        "stars": 197
+      }
+    ]
   },
   {
     "id": "2509.12201",
@@ -174,11 +208,6 @@
     "why_zh": "适合从事4D重建、视频生成及世界模型研究的读者；可借鉴其多域数据构建策略与基准设计思路，评估现有方法在复杂动态场景中的不足。",
     "abs_url": "https://arxiv.org/abs/2509.12201",
     "pdf_url": "https://arxiv.org/pdf/2509.12201",
-    "github_repo": "yangzhou24/OmniWorld",
-    "github_stars": 506,
-    "hf_repo": "originlab/game-recordings-v4",
-    "hf_likes": 107,
-    "hf_downloads": 64420,
     "openreview_url": "https://openreview.net/forum?id=1y1YFKb9pp",
     "openreview_average": null,
     "citation_count": 127,
@@ -204,7 +233,29 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.12201",
+        "upvotes": 107
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "originlab/game-recordings-v4",
+        "url": "https://huggingface.co/originlab/game-recordings-v4",
+        "downloads": 64420
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "yangzhou24/OmniWorld",
+        "url": "https://github.com/yangzhou24/OmniWorld",
+        "stars": 506
+      }
+    ]
   },
   {
     "id": "2007.10937",
@@ -233,11 +284,6 @@
     "why_zh": "适合从事长视频理解、多模态学习及电影分析的研究者；其多粒度标注体系与多基准设计可为叙事视频建模、角色跟踪及风格识别等任务提供数据支撑与评测参照。",
     "abs_url": "https://arxiv.org/abs/2007.10937",
     "pdf_url": "https://arxiv.org/pdf/2007.10937",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "g2zr004/MovieCharacterNaming",
-    "hf_likes": 0,
-    "hf_downloads": 772,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 397,
@@ -268,7 +314,16 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "g2zr004/MovieCharacterNaming",
+        "url": "https://huggingface.co/g2zr004/MovieCharacterNaming",
+        "downloads": 772
+      }
+    ]
   },
   {
     "id": "2411.15262",
@@ -301,11 +356,6 @@
     "why_zh": "适合关注长视频生成、多角色一致性及视频评估的研究者；其层级化标注结构与跨场景一致性指标可为长视频生成模型的评测与数据构建提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2411.15262",
     "pdf_url": "https://arxiv.org/pdf/2411.15262",
-    "github_repo": "showlab/MovieBecnh",
-    "github_stars": 106,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Plf3vZv6Oq",
     "openreview_average": null,
     "citation_count": 63,
@@ -331,7 +381,16 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "showlab/MovieBecnh",
+        "url": "https://github.com/showlab/MovieBecnh",
+        "stars": 106
+      }
+    ]
   },
   {
     "id": "2411.04709",
@@ -357,11 +416,6 @@
     "why_zh": "适合从事图像到视频生成、用户提示分析或生成模型安全研究的学者；可借鉴其数据构建流程及与VidProM、DiffusionDB的对比方法，用于设计领域专用提示数据集。",
     "abs_url": "https://arxiv.org/abs/2411.04709",
     "pdf_url": "https://arxiv.org/pdf/2411.04709",
-    "github_repo": "WangWenhao0716/TIP-I2V",
-    "github_stars": 42,
-    "hf_repo": "WenhaoWang/TIP-I2V",
-    "hf_likes": 21,
-    "hf_downloads": 10432,
     "openreview_url": "https://openreview.net/forum?id=Ztj2PtpydL",
     "openreview_average": null,
     "citation_count": 15,
@@ -387,7 +441,29 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.04709",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "WenhaoWang/TIP-I2V",
+        "url": "https://huggingface.co/WenhaoWang/TIP-I2V",
+        "downloads": 10432
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "WangWenhao0716/TIP-I2V",
+        "url": "https://github.com/WangWenhao0716/TIP-I2V",
+        "stars": 42
+      }
+    ]
   },
   {
     "id": "2506.18851",
@@ -421,11 +497,6 @@
     "why_zh": "适合关注主体一致性视频生成与数据构建的研究者阅读；其跨上下文检索与身份验证流程可借鉴，用于缓解复制粘贴问题并评估提示对齐与视觉质量。",
     "abs_url": "https://arxiv.org/abs/2506.18851",
     "pdf_url": "https://arxiv.org/pdf/2506.18851",
-    "github_repo": "Phantom-video/Phantom-Data",
-    "github_stars": 123,
-    "hf_repo": null,
-    "hf_likes": 28,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=IjqKXnzUXx",
     "openreview_average": null,
     "citation_count": 28,
@@ -451,7 +522,22 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": "/research/papers/2025/phantom-data/"
+    "note_href": "/research/papers/2025/phantom-data/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.18851",
+        "upvotes": 28
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Phantom-video/Phantom-Data",
+        "url": "https://github.com/Phantom-video/Phantom-Data",
+        "stars": 123
+      }
+    ]
   },
   {
     "id": "2606.08091",
@@ -486,11 +572,6 @@
     "why_zh": "适合关注智能体工作流编排与长视频生成的研究者；其技能进化机制与agent-as-judge评估范式可迁移至其他多模态智能体任务，基准设计亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.08091",
     "pdf_url": "https://arxiv.org/pdf/2606.08091",
-    "github_repo": "JianhuiWei7/VideoWeaver",
-    "github_stars": 52,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=xgvtY7U2Rn",
     "openreview_average": null,
     "citation_count": 26,
@@ -515,6 +596,15 @@
     "tags": [
       "Video Datasets & Benchmarks"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "JianhuiWei7/VideoWeaver",
+        "url": "https://github.com/JianhuiWei7/VideoWeaver",
+        "stars": 52
+      }
+    ]
   }
 ]

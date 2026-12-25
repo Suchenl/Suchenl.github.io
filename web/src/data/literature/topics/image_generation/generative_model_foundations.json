@@ -24,11 +24,6 @@
     "why_zh": "适合关注无配对图像翻译、对抗训练与循环一致性约束的研究者；其损失设计思路可迁移至其他域间转换任务。",
     "abs_url": "https://arxiv.org/abs/1703.10593",
     "pdf_url": "https://arxiv.org/pdf/1703.10593",
-    "github_repo": "junyanz/pytorch-CycleGAN-and-pix2pix",
-    "github_stars": 25293,
-    "hf_repo": "huggan/horse2zebra",
-    "hf_likes": 2,
-    "hf_downloads": 809,
     "openreview_url": "https://openreview.net/forum?id=sQ0dGcx58m",
     "openreview_average": null,
     "citation_count": 29605,
@@ -65,7 +60,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1703.10593",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "huggan/horse2zebra",
+        "url": "https://huggingface.co/huggan/horse2zebra",
+        "downloads": 809
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "junyanz/pytorch-CycleGAN-and-pix2pix",
+        "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+        "stars": 25293
+      }
+    ]
   },
   {
     "id": "1801.03924",
@@ -95,11 +112,6 @@
     "why_zh": "适合关注图像质量评估、感知损失和视觉表示的研究者阅读。论文通过新数据集系统比较深度特征与PSNR/SSIM，并揭示其跨架构与监督方式的普适性，可为指标设计和损失函数选择提供实证依据。",
     "abs_url": "https://arxiv.org/abs/1801.03924",
     "pdf_url": "https://arxiv.org/pdf/1801.03924",
-    "github_repo": "richzhang/PerceptualSimilarity",
-    "github_stars": 4313,
-    "hf_repo": "nvidia/Cosmos3-Nano-Sim-Bimanual",
-    "hf_likes": 2,
-    "hf_downloads": 1673,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 26818,
@@ -134,7 +146,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1801.03924",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nvidia/Cosmos3-Nano-Sim-Bimanual",
+        "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Sim-Bimanual",
+        "downloads": 1673
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "richzhang/PerceptualSimilarity",
+        "url": "https://github.com/richzhang/PerceptualSimilarity",
+        "stars": 4313
+      }
+    ]
   },
   {
     "id": "2011.13456",
@@ -165,11 +199,6 @@
     "why_zh": "本文统一了score-based与diffusion建模的理论框架，适合关注生成模型采样理论、逆问题求解及高分辨率图像生成的研究者，其预测-校正与神经ODE视角具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2011.13456",
     "pdf_url": "https://arxiv.org/pdf/2011.13456",
-    "github_repo": "g4vrel/sde_ddpm",
-    "github_stars": 8,
-    "hf_repo": "google/ncsnpp-ffhq-256",
-    "hf_likes": 2,
-    "hf_downloads": 641,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8739,
@@ -200,7 +229,29 @@
       "Oral",
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2011.13456",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/ncsnpp-ffhq-256",
+        "url": "https://huggingface.co/google/ncsnpp-ffhq-256",
+        "downloads": 641
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "g4vrel/sde_ddpm",
+        "url": "https://github.com/g4vrel/sde_ddpm",
+        "stars": 8
+      }
+    ]
   },
   {
     "id": "1312.6114",
@@ -226,11 +277,6 @@
     "why_zh": "本文是变分自编码器（VAE）的奠基性工作，适合从事生成模型、变分推断及概率图模型研究的读者；其重参数化技巧与识别模型的设计思路对后续大量生成与推断工作具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/1312.6114",
     "pdf_url": "https://arxiv.org/pdf/1312.6114",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "OrangeX4/SeaSlidesBench-Rich",
-    "hf_likes": 3,
-    "hf_downloads": 95,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 49864,
@@ -268,7 +314,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1312.6114",
+        "upvotes": 3
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "OrangeX4/SeaSlidesBench-Rich",
+        "url": "https://huggingface.co/OrangeX4/SeaSlidesBench-Rich",
+        "downloads": 95
+      }
+    ]
   },
   {
     "id": "1406.2661",
@@ -303,11 +364,6 @@
     "why_zh": "作为生成模型领域的奠基性工作，适合关注对抗训练范式、博弈论建模及无马尔可夫链采样方法的读者；其唯一解的理论分析与端到端训练思路对后续条件生成、图像合成等方向具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/1406.2661",
     "pdf_url": "https://arxiv.org/pdf/1406.2661",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "google/electra-large-discriminator",
-    "hf_likes": 5,
-    "hf_downloads": 284225,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10316,
@@ -345,7 +401,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1406.2661",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/electra-large-discriminator",
+        "url": "https://huggingface.co/google/electra-large-discriminator",
+        "downloads": 284225
+      }
+    ]
   },
   {
     "id": "2010.02502",
@@ -372,11 +443,6 @@
     "why_zh": "适合关注扩散模型采样效率的研究者。其非马尔可夫逆过程的设计思路可迁移至其他迭代生成模型，计算-质量权衡机制对实际部署有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2010.02502",
     "pdf_url": "https://arxiv.org/pdf/2010.02502",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "keras-io/denoising-diffusion-implicit-models",
-    "hf_likes": 4,
-    "hf_downloads": 170,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 16077,
@@ -408,7 +474,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2010.02502",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "keras-io/denoising-diffusion-implicit-models",
+        "url": "https://huggingface.co/keras-io/denoising-diffusion-implicit-models",
+        "downloads": 170
+      }
+    ]
   },
   {
     "id": "2210.02747",
@@ -438,11 +519,6 @@
     "why_zh": "适合关注生成模型训练范式与ODE求解器应用的读者；FM框架将扩散路径统一为特例并引入OT路径，为设计更高效的概率路径提供了通用思路。",
     "abs_url": "https://arxiv.org/abs/2210.02747",
     "pdf_url": "https://arxiv.org/pdf/2210.02747",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "DavidLXu/Push-Any-Letter",
-    "hf_likes": 4,
-    "hf_downloads": 492,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10584,
@@ -471,7 +547,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2210.02747",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "DavidLXu/Push-Any-Letter",
+        "url": "https://huggingface.co/DavidLXu/Push-Any-Letter",
+        "downloads": 492
+      }
+    ]
   },
   {
     "id": "2505.13447",
@@ -501,11 +592,6 @@
     "why_zh": "适合关注一步扩散/流生成建模的研究者阅读；其无需预训练、蒸馏或课程学习的训练思路，以及平均速度恒等式的推导，可为简化生成模型训练和缩小一步与多步模型差距提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2505.13447",
     "pdf_url": "https://arxiv.org/pdf/2505.13447",
-    "github_repo": "Gsunshine/meanflow",
-    "github_stars": 633,
-    "hf_repo": "Peterande/FACM",
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=uWj4s7rMnR",
     "openreview_average": null,
     "citation_count": 934,
@@ -532,7 +618,29 @@
       "Oral",
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.13447",
+        "upvotes": 7
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Peterande/FACM",
+        "url": "https://huggingface.co/Peterande/FACM",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Gsunshine/meanflow",
+        "url": "https://github.com/Gsunshine/meanflow",
+        "stars": 633
+      }
+    ]
   },
   {
     "id": "2511.13720",
@@ -557,11 +665,6 @@
     "why_zh": "适合关注扩散模型、流形假设与 Transformer 生成建模的研究者阅读；其价值在于重新审视预测干净数据与噪声的差异，并展示极简像素 Transformer 的可行性。",
     "abs_url": "https://arxiv.org/abs/2511.13720",
     "pdf_url": "https://arxiv.org/pdf/2511.13720",
-    "github_repo": "LTH14/JiT",
-    "github_stars": 2595,
-    "hf_repo": "lopho/Nanosaur-250M",
-    "hf_likes": 73,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=r9W1jGRBNd",
     "openreview_average": null,
     "citation_count": 568,
@@ -587,7 +690,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.13720",
+        "upvotes": 73
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lopho/Nanosaur-250M",
+        "url": "https://huggingface.co/lopho/Nanosaur-250M",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LTH14/JiT",
+        "url": "https://github.com/LTH14/JiT",
+        "stars": 2595
+      }
+    ]
   },
   {
     "id": "2209.00796",
@@ -624,11 +749,6 @@
     "why_zh": "适合刚进入扩散模型领域或需快速建立全局认知的研究者，其三分法分类框架和跨学科应用梳理可作为文献检索与选题定位的参考索引。",
     "abs_url": "https://arxiv.org/abs/2209.00796",
     "pdf_url": "https://arxiv.org/pdf/2209.00796",
-    "github_repo": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
-    "github_stars": 3369,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=zQVM02ZzPN",
     "openreview_average": null,
     "citation_count": 3539,
@@ -657,7 +777,16 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
+        "url": "https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
+        "stars": 3369
+      }
+    ]
   },
   {
     "id": "1704.00028",
@@ -688,11 +817,6 @@
     "why_zh": "适合关注 GAN 训练稳定性与判别器正则化的研究者；梯度惩罚机制简洁通用，可直接借鉴于自定义 GAN 架构的 Lipschitz 约束设计。",
     "abs_url": "https://arxiv.org/abs/1704.00028",
     "pdf_url": "https://arxiv.org/pdf/1704.00028",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "keras-io/WGAN-GP",
-    "hf_likes": 0,
-    "hf_downloads": 52,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 12967,
@@ -728,7 +852,16 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "keras-io/WGAN-GP",
+        "url": "https://huggingface.co/keras-io/WGAN-GP",
+        "downloads": 52
+      }
+    ]
   },
   {
     "id": "2208.09392",
@@ -761,11 +894,6 @@
     "why_zh": "适合关注扩散模型理论与生成建模的研究者阅读；它挑战了噪声是扩散模型必要条件的既有认识，并展示了训练与测试更新规则可推广至确定性退化，为设计广义扩散模型提供思路。",
     "abs_url": "https://arxiv.org/abs/2208.09392",
     "pdf_url": "https://arxiv.org/pdf/2208.09392",
-    "github_repo": "arpitbansal297/Cold-Diffusion-Models",
-    "github_stars": 1135,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=XH3ArccntI",
     "openreview_average": null,
     "citation_count": 563,
@@ -794,7 +922,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2208.09392",
+        "upvotes": 2
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "arpitbansal297/Cold-Diffusion-Models",
+        "url": "https://github.com/arpitbansal297/Cold-Diffusion-Models",
+        "stars": 1135
+      }
+    ]
   },
   {
     "id": "1511.06434",
@@ -821,11 +964,6 @@
     "why_zh": "本文为GAN与CNN结合的奠基性工作，适合关注无监督表征学习、生成模型架构设计或图像特征迁移的研究者阅读，可借鉴其架构约束设计与层次化表示分析方法。",
     "abs_url": "https://arxiv.org/abs/1511.06434",
     "pdf_url": "https://arxiv.org/pdf/1511.06434",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "opetrova/face-frontalization",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 18274,
@@ -861,7 +999,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1511.06434",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "opetrova/face-frontalization",
+        "url": "https://huggingface.co/opetrova/face-frontalization",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2301.11699",
@@ -890,11 +1043,6 @@
     "why_zh": "适合关注扩散模型与图像复原交叉方向的研究者；其均值回归SDE的闭式解设计与最大似然训练目标为构建无需任务先验的复原框架提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2301.11699",
     "pdf_url": "https://arxiv.org/pdf/2301.11699",
-    "github_repo": "Algolzw/image-restoration-sde",
-    "github_stars": 725,
-    "hf_repo": "weblzw/daclip-uir-ViT-B-32-irsde",
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=IOVYTyoqVz",
     "openreview_average": null,
     "citation_count": 443,
@@ -922,7 +1070,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2301.11699",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "weblzw/daclip-uir-ViT-B-32-irsde",
+        "url": "https://huggingface.co/weblzw/daclip-uir-ViT-B-32-irsde",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Algolzw/image-restoration-sde",
+        "url": "https://github.com/Algolzw/image-restoration-sde",
+        "stars": 725
+      }
+    ]
   },
   {
     "id": "10.1145_1390156.1390294",
@@ -947,11 +1117,6 @@
     "why_zh": "适合关注无监督表示学习与深度网络初始化的研究者阅读；可借鉴其以输入损坏提升表示鲁棒性的思路，以及流形、信息论和生成模型视角下的动机与基准实验。",
     "abs_url": "https://doi.org/10.1145/1390156.1390294",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 9647,
@@ -1019,11 +1184,6 @@
     "why_zh": "适合关注扩散模型加速与生成模型架构设计的研究者；其蒸馏与独立训练双路径及零样本编辑能力对少步生成方法有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2303.01469",
     "pdf_url": "https://arxiv.org/pdf/2303.01469",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "h1t/TCD-SDXL-LoRA",
-    "hf_likes": 9,
-    "hf_downloads": 1365,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1306,
@@ -1052,7 +1212,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2303.01469",
+        "upvotes": 9
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "h1t/TCD-SDXL-LoRA",
+        "url": "https://huggingface.co/h1t/TCD-SDXL-LoRA",
+        "downloads": 1365
+      }
+    ]
   },
   {
     "id": "2512.02012",
@@ -1085,11 +1260,6 @@
     "why_zh": "适合关注一步或少步生成建模与无蒸馏加速的研究者阅读；其目标重参数化和显式条件引导设计有助于理解并改进MeanFlow类方法的训练稳定性与测试时灵活性。",
     "abs_url": "https://arxiv.org/abs/2512.02012",
     "pdf_url": "https://arxiv.org/pdf/2512.02012",
-    "github_repo": "Lyy-iiis/imeanflow",
-    "github_stars": 374,
-    "hf_repo": "BiliSakura/iMF-diffusers",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=aVC3VMPUmR",
     "openreview_average": null,
     "citation_count": 196,
@@ -1115,7 +1285,23 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BiliSakura/iMF-diffusers",
+        "url": "https://huggingface.co/BiliSakura/iMF-diffusers",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Lyy-iiis/imeanflow",
+        "url": "https://github.com/Lyy-iiis/imeanflow",
+        "stars": 374
+      }
+    ]
   },
   {
     "id": "u_45",
@@ -1135,11 +1321,6 @@
     "why_zh": "Score Matching是估计非归一化模型的经典方法，避免了MCMC采样与归一化常数计算。适合从事概率建模、能量模型或扩散模型研究的读者，可借鉴其将非参数梯度估计转化为可计算目标函数的思路。",
     "abs_url": "https://jmlr.org/papers/v6/hyvarinen05a.html",
     "pdf_url": "https://jmlr.org/papers/v6/hyvarinen05a/hyvarinen05a.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2633,
@@ -1208,11 +1389,6 @@
     "why_zh": "适合关注变分推断、深度概率建模及生成模型的研究者。随机反向传播的推导细节与识别模型的设计思路，是理解VAE框架及其后续扩展的基础性参考。",
     "abs_url": "https://arxiv.org/abs/1401.4082",
     "pdf_url": "https://arxiv.org/pdf/1401.4082",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5170,
@@ -1279,11 +1455,6 @@
     "why_zh": "适合关注潜在空间几何结构建模的研究者；若数据具有方向性或归一化特征（如文本嵌入、球面信号），可借鉴以 vMF 分布替代高斯先验的思路来改善 VAE 的表征质量。",
     "abs_url": "https://arxiv.org/abs/1804.00891",
     "pdf_url": "https://arxiv.org/pdf/1804.00891",
-    "github_repo": "nicola-decao/s-vae-tf",
-    "github_stars": 241,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 571,
@@ -1317,7 +1488,16 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "nicola-decao/s-vae-tf",
+        "url": "https://github.com/nicola-decao/s-vae-tf",
+        "stars": 241
+      }
+    ]
   },
   {
     "id": "2412.15213",
@@ -1346,11 +1526,6 @@
     "why_zh": "适合关注跨模态生成与流匹配的研究者阅读；其核心价值在于重新审视源分布约束，展示无需噪声和条件机制的直接模态映射思路，并可借鉴其变分编码器与无分类器引导设计。",
     "abs_url": "https://arxiv.org/abs/2412.15213",
     "pdf_url": "https://arxiv.org/pdf/2412.15213",
-    "github_repo": "qihao067/CrossFlow",
-    "github_stars": 349,
-    "hf_repo": "QHL067/CrossFlow",
-    "hf_likes": 27,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=QUQioCMFMf",
     "openreview_average": null,
     "citation_count": 62,
@@ -1376,7 +1551,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.15213",
+        "upvotes": 27
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "QHL067/CrossFlow",
+        "url": "https://huggingface.co/QHL067/CrossFlow",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "qihao067/CrossFlow",
+        "url": "https://github.com/qihao067/CrossFlow",
+        "stars": 349
+      }
+    ]
   },
   {
     "id": "1701.07875",
@@ -1404,11 +1601,6 @@
     "why_zh": "适合关注GAN训练稳定性与分布距离度量的研究者。将Wasserstein距离引入对抗训练的思路及其理论分析，对理解生成模型优化与调试具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1701.07875",
     "pdf_url": "https://arxiv.org/pdf/1701.07875",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "keras-io/WGAN-GP",
-    "hf_likes": 1,
-    "hf_downloads": 52,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 7238,
@@ -1445,7 +1637,22 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1701.07875",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "keras-io/WGAN-GP",
+        "url": "https://huggingface.co/keras-io/WGAN-GP",
+        "downloads": 52
+      }
+    ]
   },
   {
     "id": "u_38",
@@ -1468,11 +1675,6 @@
     "why_zh": "适合从事未归一化模型（如能量模型、MRF）参数估计的研究者阅读；可借鉴其将归一化常数视为普通参数的思路，以及NCE与score matching、contrastive divergence的效率对比分析。",
     "abs_url": "https://proceedings.mlr.press/v9/gutmann10a.html",
     "pdf_url": "https://proceedings.mlr.press/v9/gutmann10a/gutmann10a.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3143,
@@ -1540,11 +1742,6 @@
     "why_zh": "适合关注扩散模型泛化机制与训练动态的研究者；其双时间尺度框架和随机特征模型的理论分析可为理解过参数化模型为何不过拟合提供新视角。",
     "abs_url": "https://arxiv.org/abs/2505.17638",
     "pdf_url": "https://arxiv.org/pdf/2505.17638",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=BSZqpqgqM0",
     "openreview_average": null,
     "citation_count": 58,
@@ -1571,7 +1768,15 @@
       "Oral",
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.17638",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "2502.13129",
@@ -1598,11 +1803,6 @@
     "why_zh": "适合关注扩散模型基础理论与简化设计的读者；本文的理论分析与噪声无条件建模思路可为降低生成模型复杂度、重新审视训练目标提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2502.13129",
     "pdf_url": "https://arxiv.org/pdf/2502.13129",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=pTSWi6RTtJ",
     "openreview_average": null,
     "citation_count": 67,
@@ -1629,7 +1829,15 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.13129",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2607.27372",
@@ -1659,11 +1867,6 @@
     "why_zh": "适合关注生成模型预训练、缩放规律与端到端建模的研究者阅读；其将探索作为参数和数据之外的第三条预训练轴，并给出跨图像、视频和语言的效率与性能证据，可借鉴其训练循环分解与候选匹配思路。",
     "abs_url": "https://arxiv.org/abs/2607.27372",
     "pdf_url": "https://arxiv.org/pdf/2607.27372",
-    "github_repo": "alexiglad/XM",
-    "github_stars": 260,
-    "hf_repo": "F16/krea2-turbo-sda",
-    "hf_likes": 18,
-    "hf_downloads": 4569,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 12,
@@ -1688,7 +1891,29 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.27372",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "F16/krea2-turbo-sda",
+        "url": "https://huggingface.co/F16/krea2-turbo-sda",
+        "downloads": 4569
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "alexiglad/XM",
+        "url": "https://github.com/alexiglad/XM",
+        "stars": 260
+      }
+    ]
   },
   {
     "id": "1306.1091",
@@ -1717,11 +1942,6 @@
     "why_zh": "适合关注深度生成模型训练方法的研究者；其将马尔可夫链转移学习与监督逼近统一，并给出依赖网络与伪似然的理论论证，对设计免预训练生成架构有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1306.1091",
     "pdf_url": "https://arxiv.org/pdf/1306.1091",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 327,
@@ -1789,11 +2009,6 @@
     "why_zh": "适合关注归一化流、生成模型与高效采样的研究者阅读；其核心思路是放宽精确可逆约束，以学习反向映射换取架构与损失设计灵活性，并展示采样效率收益。",
     "abs_url": "https://arxiv.org/abs/2512.10953",
     "pdf_url": "https://arxiv.org/pdf/2512.10953",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 9,
@@ -1818,7 +2033,15 @@
     "tags": [
       "Generative Modeling Foundations"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.10953",
+        "upvotes": 7
+      }
+    ]
   },
   {
     "id": "2103.01678",
@@ -1846,11 +2069,6 @@
     "why_zh": "适合关注 GAN 训练机制与损失函数设计的读者；本文从数学层面解构了 WGAN 的理论假设，有助于理解其实际工作原理并反思生成模型中距离度量的选择。",
     "abs_url": "https://arxiv.org/abs/2103.01678",
     "pdf_url": "https://arxiv.org/pdf/2103.01678",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 71,

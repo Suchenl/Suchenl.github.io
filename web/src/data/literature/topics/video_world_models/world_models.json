@@ -28,11 +28,6 @@
     "why_zh": "适合关注世界模型、视频生成与具身导航交叉方向的研究者；其将扩散模型用于轨迹模拟与规划、动态约束注入及零样本环境想象的设计思路具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2412.03572",
     "pdf_url": "https://arxiv.org/pdf/2412.03572",
-    "github_repo": "facebookresearch/nwm",
-    "github_stars": 712,
-    "hf_repo": "facebook/nwm",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 543,
@@ -59,7 +54,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.03572",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/nwm",
+        "url": "https://huggingface.co/facebook/nwm",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/nwm",
+        "url": "https://github.com/facebookresearch/nwm",
+        "stars": 712
+      }
+    ]
   },
   {
     "id": "2504.12369",
@@ -91,11 +108,6 @@
     "why_zh": "适合关注世界模型、视频生成及3D空间一致性问题的研究者；其记忆注意力机制与状态编码设计可为长时序场景重建和交互式世界模拟提供可借鉴的架构思路。",
     "abs_url": "https://arxiv.org/abs/2504.12369",
     "pdf_url": "https://arxiv.org/pdf/2504.12369",
-    "github_repo": "xizaoqu/WorldMem",
-    "github_stars": 406,
-    "hf_repo": "BonanDing/DeMemWM",
-    "hf_likes": 35,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=c6CAVKlKmU",
     "openreview_average": null,
     "citation_count": 327,
@@ -121,7 +133,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.12369",
+        "upvotes": 35
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BonanDing/DeMemWM",
+        "url": "https://huggingface.co/BonanDing/DeMemWM",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "xizaoqu/WorldMem",
+        "url": "https://github.com/xizaoqu/WorldMem",
+        "stars": 406
+      }
+    ]
   },
   {
     "id": "2602.02393",
@@ -158,11 +192,6 @@
     "why_zh": "适合关注交互式世界模型、长程记忆建模及真实视频训练的研究者；其无位姿记忆压缩与不确定性感知动作标注的设计思路，对处理噪声位姿和稀疏回访场景具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2602.02393",
     "pdf_url": "https://arxiv.org/pdf/2602.02393",
-    "github_repo": "MeiGen-AI/Infinite-World",
-    "github_stars": 204,
-    "hf_repo": "MeiGen-AI/Infinite-World",
-    "hf_likes": 19,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=27m3BuajLs",
     "openreview_average": null,
     "citation_count": 68,
@@ -187,7 +216,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.02393",
+        "upvotes": 19
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MeiGen-AI/Infinite-World",
+        "url": "https://huggingface.co/MeiGen-AI/Infinite-World",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MeiGen-AI/Infinite-World",
+        "url": "https://github.com/MeiGen-AI/Infinite-World",
+        "stars": 204
+      }
+    ]
   },
   {
     "id": "2509.21657",
@@ -216,11 +267,6 @@
     "why_zh": "适合关注视频生成与3D感知融合、世界模型构建的研究者；其跨分支监督设计和免微调的几何潜变量表征对下游3D任务有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2509.21657",
     "pdf_url": "https://arxiv.org/pdf/2509.21657",
-    "github_repo": "Fantasy-AMAP/fantasy-world",
-    "github_stars": 452,
-    "hf_repo": "acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
-    "hf_likes": 5,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=3q9vHEqsNx",
     "openreview_average": null,
     "citation_count": 57,
@@ -246,7 +292,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.21657",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
+        "url": "https://huggingface.co/acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Fantasy-AMAP/fantasy-world",
+        "url": "https://github.com/Fantasy-AMAP/fantasy-world",
+        "stars": 452
+      }
+    ]
   },
   {
     "id": "2511.19861",
@@ -280,11 +348,6 @@
     "why_zh": "适合关注具身智能数据合成与 VLA 训练的研究者；其视频-三维联合生成范式、FP8 稀疏注意力训练方案及零真实交互的泛化验证，对构建可扩展具身数据管线具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2511.19861",
     "pdf_url": "https://arxiv.org/pdf/2511.19861",
-    "github_repo": "open-gigaai/giga-world-0",
-    "github_stars": 1621,
-    "hf_repo": "open-gigaai/Giga-World-1-Toydata",
-    "hf_likes": 30,
-    "hf_downloads": 323,
     "openreview_url": "https://openreview.net/forum?id=G7e3XH7B6N",
     "openreview_average": null,
     "citation_count": 93,
@@ -310,7 +373,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.19861",
+        "upvotes": 30
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "open-gigaai/Giga-World-1-Toydata",
+        "url": "https://huggingface.co/open-gigaai/Giga-World-1-Toydata",
+        "downloads": 323
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "open-gigaai/giga-world-0",
+        "url": "https://github.com/open-gigaai/giga-world-0",
+        "stars": 1621
+      }
+    ]
   },
   {
     "id": "2603.25716",
@@ -339,11 +424,6 @@
     "why_zh": "适合关注视频生成、世界模型及长时序一致性建模的研究者；其解耦相机与主体轨迹的数据构建思路及token级记忆检索机制对动态场景建模有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.25716",
     "pdf_url": "https://arxiv.org/pdf/2603.25716",
-    "github_repo": "H-EmbodVis/HyDRA",
-    "github_stars": 290,
-    "hf_repo": "KlingTeam/HM-World",
-    "hf_likes": 65,
-    "hf_downloads": 1304,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 48,
@@ -368,7 +448,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.25716",
+        "upvotes": 65
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/HM-World",
+        "url": "https://huggingface.co/KlingTeam/HM-World",
+        "downloads": 1304
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "H-EmbodVis/HyDRA",
+        "url": "https://github.com/H-EmbodVis/HyDRA",
+        "stars": 290
+      }
+    ]
   },
   {
     "id": "2606.09803",
@@ -408,11 +510,6 @@
     "why_zh": "适合研究视频世界模型记忆机制的学者；其受控实验设计可借鉴用于解耦架构、训练与评估因素，三分支评估协议对设计记忆基准有参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.09803",
     "pdf_url": "https://arxiv.org/pdf/2606.09803",
-    "github_repo": "Echo-Team-Joy-Future-Academy-JD/Echo-Memory",
-    "github_stars": 244,
-    "hf_repo": "Echo-Team/Echo-Memory-Data",
-    "hf_likes": 33,
-    "hf_downloads": 203,
     "openreview_url": "https://openreview.net/forum?id=ZPw0Es5rg3",
     "openreview_average": null,
     "citation_count": 18,
@@ -437,7 +534,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": "/research/papers/2026/echo-memory/"
+    "note_href": "/research/papers/2026/echo-memory/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.09803",
+        "upvotes": 33
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Echo-Team/Echo-Memory-Data",
+        "url": "https://huggingface.co/Echo-Team/Echo-Memory-Data",
+        "downloads": 203
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Echo-Team-Joy-Future-Academy-JD/Echo-Memory",
+        "url": "https://github.com/Echo-Team-Joy-Future-Academy-JD/Echo-Memory",
+        "stars": 244
+      }
+    ]
   },
   {
     "id": "2604.08995",
@@ -470,11 +589,6 @@
     "why_zh": "适合关注交互式世界模型、实时视频生成及扩散模型蒸馏加速的研究者；其数据引擎设计、残差自纠正训练范式与多段 DMD 蒸馏策略对构建工业级可部署生成系统具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2604.08995",
     "pdf_url": "https://arxiv.org/pdf/2604.08995",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 50,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 183,
@@ -500,7 +614,15 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.08995",
+        "upvotes": 50
+      }
+    ]
   },
   {
     "id": "2511.09057",
@@ -536,11 +658,6 @@
     "why_zh": "适合关注世界模型、具身智能与模拟推理的研究者阅读；其GLP架构对状态表示、信息流和训练目标的讨论，可为长时程一致性与动作驱动预测提供设计参考。",
     "abs_url": "https://arxiv.org/abs/2511.09057",
     "pdf_url": "https://arxiv.org/pdf/2511.09057",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 82,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 74,
@@ -566,7 +683,15 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.09057",
+        "upvotes": 82
+      }
+    ]
   },
   {
     "id": "2508.15720",
@@ -602,11 +727,6 @@
     "why_zh": "适合关注长视频生成中时间一致性与漂移问题的研究者；其深度线索抗漂移观察、记忆库设计及分段噪声调度策略对扩散与整流流模型均有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2508.15720",
     "pdf_url": "https://arxiv.org/pdf/2508.15720",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=qI64pCXNXn",
     "openreview_average": null,
     "citation_count": 23,
@@ -665,11 +785,6 @@
     "why_zh": "适合关注实时音视频生成、世界模型及AI社交平台的研究者；其自重采样、ROPD及智能体流式推理框架对长时程低延迟生成有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2606.17800",
     "pdf_url": "https://arxiv.org/pdf/2606.17800",
-    "github_repo": "catnip-ai-tech/MaineCoon",
-    "github_stars": 120,
-    "hf_repo": "catnip-ai-tech/MaineCoon",
-    "hf_likes": 11,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=aF7D2OBXxZ",
     "openreview_average": null,
     "citation_count": 11,
@@ -694,7 +809,29 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.17800",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "catnip-ai-tech/MaineCoon",
+        "url": "https://huggingface.co/catnip-ai-tech/MaineCoon",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "catnip-ai-tech/MaineCoon",
+        "url": "https://github.com/catnip-ai-tech/MaineCoon",
+        "stars": 120
+      }
+    ]
   },
   {
     "id": "u_79",
@@ -716,11 +853,6 @@
     "why_zh": "适合关注交互式世界生成、视频扩散模型实时化及长时序一致性建模的研究者；其记忆重构与蒸馏策略对缓解自回归生成中的误差累积问题具有直接参考价值。",
     "abs_url": "https://3d.hunyuan.tencent.com/sceneTo3D",
     "pdf_url": "",
-    "github_repo": "Tencent-Hunyuan/HY-WorldPlay",
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,
@@ -743,6 +875,15 @@
     "tags": [
       "World Models & Interactive Simulation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Tencent-Hunyuan/HY-WorldPlay",
+        "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+        "stars": 0
+      }
+    ]
   }
 ]

@@ -28,11 +28,6 @@
     "why_zh": "适合关注图像取证与深度伪造检测的研究者。论文从频率域切入，揭示了GAN上采样操作的结构性缺陷，为设计更鲁棒的检测器提供了可借鉴的分析框架。",
     "abs_url": "https://arxiv.org/abs/2003.08685",
     "pdf_url": "https://arxiv.org/pdf/2003.08685",
-    "github_repo": "RUB-SysSec/GANDCTAnalysis",
-    "github_stars": 202,
-    "hf_repo": "SadraCoding/SDXL-Deepfake-Detector",
-    "hf_likes": 0,
-    "hf_downloads": 179,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1477,
@@ -63,7 +58,23 @@
     "tags": [
       "Deepfake Detection & Forensics"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "SadraCoding/SDXL-Deepfake-Detector",
+        "url": "https://huggingface.co/SadraCoding/SDXL-Deepfake-Detector",
+        "downloads": 179
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "RUB-SysSec/GANDCTAnalysis",
+        "url": "https://github.com/RUB-SysSec/GANDCTAnalysis",
+        "stars": 202
+      }
+    ]
   },
   {
     "id": "2403.07240",
@@ -95,11 +106,6 @@
     "why_zh": "适合关注深度伪造检测跨模型泛化能力的研究者；其频域卷积模块设计简洁、参数高效，可为跨生成模型迁移检测提供可借鉴的频域特征解耦思路。",
     "abs_url": "https://arxiv.org/abs/2403.07240",
     "pdf_url": "https://arxiv.org/pdf/2403.07240",
-    "github_repo": "chuangchuangtan/FreqNet-DeepfakeDetection",
-    "github_stars": 158,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 608,
@@ -126,7 +132,16 @@
     "tags": [
       "Deepfake Detection & Forensics"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "chuangchuangtan/FreqNet-DeepfakeDetection",
+        "url": "https://github.com/chuangchuangtan/FreqNet-DeepfakeDetection",
+        "stars": 158
+      }
+    ]
   },
   {
     "id": "2412.03283",
@@ -156,11 +171,6 @@
     "why_zh": "适合关注扩散模型内容溯源与水印安全的研究者。本文揭示了语义水印在黑盒设定下的根本脆弱性，其跨模型潜在空间操控与反转再生成的攻击思路，对设计更鲁棒的生成水印方案具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2412.03283",
     "pdf_url": "https://arxiv.org/pdf/2412.03283",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=zacru301cX",
     "openreview_average": null,
     "citation_count": 99,
@@ -217,11 +227,6 @@
     "why_zh": "适合关注AI生成图像检测与归因的研究者阅读。其语义解耦与再生成思路为少样本场景提供可借鉴的特征提取方案，并给出检测与归因实验验证。",
     "abs_url": "https://doi.org/10.1145/3664647.3680776",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=D969j33VyX",
     "openreview_average": null,
     "citation_count": 26,
@@ -274,11 +279,6 @@
     "why_zh": "适合关注弱监督图像篡改定位的研究者，其将边缘感知与SAM精化相结合的思路，可为减少像素级标注依赖提供可借鉴的技术路径。",
     "abs_url": "https://doi.org/10.1109/lsp.2025.3592110",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jClgf0PXKC",
     "openreview_average": null,
     "citation_count": 4,

@@ -30,11 +30,6 @@
     "why_zh": "适合关注AIGC内容溯源与视频完整性验证的研究者；其将水印嵌入与去噪过程耦合、利用DDIM Inversion提取的设计思路，可为免训练水印方案提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2501.14195",
     "pdf_url": "https://arxiv.org/pdf/2501.14195",
-    "github_repo": "hurunyi/VideoShield",
-    "github_stars": 59,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=uzz3qAYy0D",
     "openreview_average": null,
     "citation_count": 51,
@@ -60,7 +55,16 @@
     "tags": [
       "Video Watermarking & Tamper Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hurunyi/VideoShield",
+        "url": "https://github.com/hurunyi/VideoShield",
+        "stars": 59
+      }
+    ]
   },
   {
     "id": "10.1109_tip.2023.3251737",
@@ -87,11 +91,6 @@
     "why_zh": "适合关注视频内容保护与鲁棒水印的研究者；其多尺度时空分布设计思路可借鉴于其他多媒体嵌入任务，端到端训练范式也便于与现有视频处理管线集成。",
     "abs_url": "https://doi.org/10.1109/tip.2023.3251737",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 124,
@@ -149,11 +148,6 @@
     "why_zh": "适合从事视频内容保护、数字版权管理及对抗网络设计的研究者。其将注意力机制引入水印嵌入、以双对抗网络分别约束质量与鲁棒性的思路，可为多目标优化的不可见水印系统设计提供参考。",
     "abs_url": "https://arxiv.org/abs/1909.01285",
     "pdf_url": "https://arxiv.org/pdf/1909.01285",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=OdVo0C24T4",
     "openreview_average": null,
     "citation_count": 339,
@@ -184,7 +178,15 @@
     "tags": [
       "Video Watermarking & Tamper Localization"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1909.01285",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "10.1145_3581783.3612270",
@@ -212,11 +214,6 @@
     "why_zh": "适合关注视频水印鲁棒性与可微分压缩建模的研究者。其DiffH264可微模拟器设计思路可迁移至其他视频编解码鲁棒性训练场景，TAsBlock的时域对齐特征提取亦有参考价值。",
     "abs_url": "https://doi.org/10.1145/3581783.3612270",
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3581783.3612270",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 55,
@@ -271,11 +268,6 @@
     "why_zh": "适合关注多媒体取证、视频篡改检测及跨模态水印的研究者；其时序对齐融合模块与退化提示学习的设计思路，对提升水印鲁棒性具有参考价值。",
     "abs_url": "https://doi.org/10.1145/3664647.3680904",
     "pdf_url": "https://arxiv.org/pdf/2404.16824",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 42,
@@ -322,11 +314,6 @@
     "why_zh": "适合从事视频版权保护与多媒体安全方向的研究者，可快速掌握水印技术的域分类体系及三维视频水印的研究现状与待解决问题。",
     "abs_url": "https://doi.org/10.1109/tcsvt.2017.2712162",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 285,
@@ -386,11 +373,6 @@
     "why_zh": "适合从事3D视频版权保护、DIBR渲染及小波域水印研究的读者。其将水印嵌入中心视图色度通道再经DIBR传播至左右视图的思路，以及DT CWT平移不变性对抗渲染失真的机制，对多视图水印系统设计有直接借鉴价值。",
     "abs_url": "https://doi.org/10.1109/tmm.2016.2589208",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 82,

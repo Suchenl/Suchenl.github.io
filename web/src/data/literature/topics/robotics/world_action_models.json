@@ -25,11 +25,6 @@
     "why_zh": "适合关注具身控制、世界模型与VLA的研究者阅读；论文通过受控变体区分训练期视频建模与测试期未来想象的作用，并给出延迟与基准结果，可为WAM推理效率优化和训练目标设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2603.16666",
     "pdf_url": "https://arxiv.org/pdf/2603.16666",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "yuanty/robotwin2.0-fastwam",
-    "hf_likes": 2,
-    "hf_downloads": 3681,
     "openreview_url": "https://openreview.net/forum?id=mBYJRAFq7D",
     "openreview_average": null,
     "citation_count": 868,
@@ -56,7 +51,22 @@
       "Spotlight",
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.16666",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "yuanty/robotwin2.0-fastwam",
+        "url": "https://huggingface.co/yuanty/robotwin2.0-fastwam",
+        "downloads": 3681
+      }
+    ]
   },
   {
     "id": "2512.13030",
@@ -95,11 +105,6 @@
     "why_zh": "适合关注具身智能、世界模型与机器人基础模型的研究者。论文展示以统一架构整合理解、生成与控制，并用光流潜在动作和三阶段训练实现大规模动作预训练，可借鉴其多专家调度与统一建模设计。",
     "abs_url": "https://arxiv.org/abs/2512.13030",
     "pdf_url": "https://arxiv.org/pdf/2512.13030",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "motus-robotics/Motus_robotwin2",
-    "hf_likes": 0,
-    "hf_downloads": 131,
     "openreview_url": "https://openreview.net/forum?id=V7PhlFnurA",
     "openreview_average": null,
     "citation_count": 565,
@@ -124,7 +129,16 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": "/research/papers/2025/motus/"
+    "note_href": "/research/papers/2025/motus/",
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "motus-robotics/Motus_robotwin2",
+        "url": "https://huggingface.co/motus-robotics/Motus_robotwin2",
+        "downloads": 131
+      }
+    ]
   },
   {
     "id": "2603.17240",
@@ -160,11 +174,6 @@
     "why_zh": "适合关注机器人策略中视觉-动作联合建模推理效率的研究者；其因果token隔离与可选视频生成机制对降低WAM部署开销具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.17240",
     "pdf_url": "https://arxiv.org/pdf/2603.17240",
-    "github_repo": "open-gigaai/giga-world-policy",
-    "github_stars": 1426,
-    "hf_repo": null,
-    "hf_likes": 28,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=o9TpdfGEgZ",
     "openreview_average": null,
     "citation_count": 273,
@@ -190,7 +199,22 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.17240",
+        "upvotes": 28
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "open-gigaai/giga-world-policy",
+        "url": "https://github.com/open-gigaai/giga-world-policy",
+        "stars": 1426
+      }
+    ]
   },
   {
     "id": "2503.00200",
@@ -218,11 +242,6 @@
     "why_zh": "适合关注机器人策略学习与视频生成统一建模的研究者；其联合潜在表示与解耦解码的设计思路，以及掩码输入训练实现多任务统一的方法，对多模态机器人模型架构设计有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2503.00200",
     "pdf_url": "https://arxiv.org/pdf/2503.00200",
-    "github_repo": "ShuangLI59/unified_video_action",
-    "github_stars": 420,
-    "hf_repo": null,
-    "hf_likes": 14,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 270,
@@ -248,7 +267,22 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.00200",
+        "upvotes": 14
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ShuangLI59/unified_video_action",
+        "url": "https://github.com/ShuangLI59/unified_video_action",
+        "stars": 420
+      }
+    ]
   },
   {
     "id": "2608.26103",
@@ -285,11 +319,6 @@
     "why_zh": "适合关注机器人操作泛化与视频条件策略的研究者；其将LLM的ICL范式迁移至操作任务、以人类视频替代语言作为任务规格的思路，以及IFP抑制捷径的训练设计，对视频-动作建模方向有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2608.26103",
     "pdf_url": "https://arxiv.org/pdf/2608.26103",
-    "github_repo": "robbyant-research/Zero-WAM",
-    "github_stars": 460,
-    "hf_repo": "xieshanrui/HumanGen-RoboTwin-43Train-7Test",
-    "hf_likes": 23,
-    "hf_downloads": 880,
     "openreview_url": "https://openreview.net/forum?id=QmqnmbGnSn",
     "openreview_average": null,
     "citation_count": 60,
@@ -314,7 +343,29 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2608.26103",
+        "upvotes": 23
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "xieshanrui/HumanGen-RoboTwin-43Train-7Test",
+        "url": "https://huggingface.co/xieshanrui/HumanGen-RoboTwin-43Train-7Test",
+        "downloads": 880
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "robbyant-research/Zero-WAM",
+        "url": "https://github.com/robbyant-research/Zero-WAM",
+        "stars": 460
+      }
+    ]
   },
   {
     "id": "2604.26694",
@@ -352,11 +403,6 @@
     "why_zh": "适合关注统一世界模型与机器人操作的研究者；其异步去噪调度与轻量深度分支设计可为兼顾生成质量与推理效率的扩散模型部署提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2604.26694",
     "pdf_url": "https://arxiv.org/pdf/2604.26694",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "sharinka0715/X-WAM-RoboTwin",
-    "hf_likes": 5,
-    "hf_downloads": 11491,
     "openreview_url": "https://openreview.net/forum?id=hFEngp5WHJ",
     "openreview_average": null,
     "citation_count": 173,
@@ -381,7 +427,22 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.26694",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "sharinka0715/X-WAM-RoboTwin",
+        "url": "https://huggingface.co/sharinka0715/X-WAM-RoboTwin",
+        "downloads": 11491
+      }
+    ]
   },
   {
     "id": "2610.28480",
@@ -411,11 +472,6 @@
     "why_zh": "适合关注人形机器人全身控制与运动跟踪扩展性的研究者；可借鉴其将可微世界模型与策略联合训练、以解析梯度替代无模型 RL 的范式，以及用少量算力验证扩展定律的实验设计。",
     "abs_url": "https://arxiv.org/abs/2610.28480",
     "pdf_url": "https://arxiv.org/pdf/2610.28480",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "pantelismanouselis/g1-supermimic-lafan1",
-    "hf_likes": 7,
-    "hf_downloads": 112,
     "openreview_url": "https://openreview.net/forum?id=psNqjklVOK",
     "openreview_average": null,
     "citation_count": 111,
@@ -441,7 +497,22 @@
       "Oral",
       "World-Action Models & Video Policies"
     ],
-    "note_href": "/research/papers/2026/supermimic/"
+    "note_href": "/research/papers/2026/supermimic/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.28480",
+        "upvotes": 7
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "pantelismanouselis/g1-supermimic-lafan1",
+        "url": "https://huggingface.co/pantelismanouselis/g1-supermimic-lafan1",
+        "downloads": 112
+      }
+    ]
   },
   {
     "id": "2508.13104",
@@ -476,11 +547,6 @@
     "why_zh": "适合关注动作驱动视频生成、机器人操作与跨域动态迁移的研究者阅读；其将动作渲染为视觉骨架并轻量微调的思路，可为平衡动作精度与通用性提供可借鉴方案。",
     "abs_url": "https://arxiv.org/abs/2508.13104",
     "pdf_url": "https://arxiv.org/pdf/2508.13104",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 11,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 33,
@@ -505,7 +571,15 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.13104",
+        "upvotes": 11
+      }
+    ]
   },
   {
     "id": "2607.26789",
@@ -542,11 +616,6 @@
     "why_zh": "适合关注VLA策略鲁棒性与执行时纠错的研究者；其保形校准阈值、延迟感知前缀化及密钥帧库设计可为分块执行中的在线验证与修复机制提供可借鉴的工程范式。",
     "abs_url": "https://arxiv.org/abs/2607.26789",
     "pdf_url": "https://arxiv.org/pdf/2607.26789",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=j7FNFtNviu",
     "openreview_average": null,
     "citation_count": 27,
@@ -608,11 +677,6 @@
     "why_zh": "适合关注机器人操作与视频生成模型结合的研究者；其自蒸馏将多步生成先验压缩为单步推理的思路，对加速扩散模型推理具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.16195",
     "pdf_url": "https://arxiv.org/pdf/2603.16195",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=cPK0u6Jw4d",
     "openreview_average": null,
     "citation_count": 29,
@@ -664,11 +728,6 @@
     "why_zh": "适合关注机器人策略评估、视频世界模型及跨具身泛化的研究者；其2D骨架渲染条件表示与标准化数据管线设计可借鉴于多形态机器人仿真场景。",
     "abs_url": "https://arxiv.org/abs/2606.04463",
     "pdf_url": "https://arxiv.org/pdf/2606.04463",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "zywu2115/OSCAR_robot",
-    "hf_likes": 0,
-    "hf_downloads": 4743,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 33,
@@ -693,7 +752,16 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zywu2115/OSCAR_robot",
+        "url": "https://huggingface.co/zywu2115/OSCAR_robot",
+        "downloads": 4743
+      }
+    ]
   },
   {
     "id": "2607.13960",
@@ -728,11 +796,6 @@
     "why_zh": "适合关注世界模型与机器人策略学习的研究者，可借鉴其训练-推理解耦设计、Mixture-of-Transformers专家分离架构及AutoResearch自动化调参流程。",
     "abs_url": "https://arxiv.org/abs/2607.13960",
     "pdf_url": "https://arxiv.org/pdf/2607.13960",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "open-gigaai/Giga-World-Policy-0.5",
-    "hf_likes": 24,
-    "hf_downloads": 10931,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 25,
@@ -757,7 +820,22 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.13960",
+        "upvotes": 24
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "open-gigaai/Giga-World-Policy-0.5",
+        "url": "https://huggingface.co/open-gigaai/Giga-World-Policy-0.5",
+        "downloads": 10931
+      }
+    ]
   },
   {
     "id": "2511.01177",
@@ -792,11 +870,6 @@
     "why_zh": "适合关注跨具身学习、灵巧操作与世界模型的研究者；其粒子表示与图网络建模思路可为异构机器人统一控制提供可借鉴范式。",
     "abs_url": "https://arxiv.org/abs/2511.01177",
     "pdf_url": "https://arxiv.org/pdf/2511.01177",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=pCPd7OZFKS",
     "openreview_average": null,
     "citation_count": 26,
@@ -856,11 +929,6 @@
     "why_zh": "适合关注扩散模型步数蒸馏、机器人实时控制及多模态联合生成的研究者；其模态感知参数化设计思路可迁移至其他具有异构噪声调度的多流生成任务。",
     "abs_url": "https://arxiv.org/abs/2606.05254",
     "pdf_url": "https://arxiv.org/pdf/2606.05254",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=uFh1lX7xJk",
     "openreview_average": null,
     "citation_count": 54,
@@ -885,7 +953,22 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.05254",
+        "upvotes": 7
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
+        "url": "https://huggingface.co/NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2605.06222",
@@ -916,11 +999,6 @@
     "why_zh": "适合关注世界动作模型、机器人规划与自适应执行的研究者阅读；其未来—现实验证思路和轻量验证器设计可借鉴，用于判断何时继续执行或重新规划，并关注成功率、调用次数与完成时间的权衡。",
     "abs_url": "https://arxiv.org/abs/2605.06222",
     "pdf_url": "https://arxiv.org/pdf/2605.06222",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 41,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 35,
@@ -945,7 +1023,15 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.06222",
+        "upvotes": 41
+      }
+    ]
   },
   {
     "id": "2606.23085",
@@ -978,11 +1064,6 @@
     "why_zh": "适合关注机器人长时程任务监控与故障检测的研究者；其仅依赖任务级标签的训练范式及FCP阈值校准策略，可为缺乏密集标注场景下的异常检测提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2606.23085",
     "pdf_url": "https://arxiv.org/pdf/2606.23085",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 12,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=JR4E8zagiD",
     "openreview_average": null,
     "citation_count": 29,
@@ -1007,7 +1088,15 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.23085",
+        "upvotes": 12
+      }
+    ]
   },
   {
     "id": "2608.13049",
@@ -1041,11 +1130,6 @@
     "why_zh": "适合关注机器人学习数据增强、视频世界模型及跨具身迁移的研究者；其五维度评估框架与源锚定标注设计可为操作用视频生成评测提供方法论参考。",
     "abs_url": "https://arxiv.org/abs/2608.13049",
     "pdf_url": "https://arxiv.org/pdf/2608.13049",
-    "github_repo": "Rongdingyi/H2R-Bench",
-    "github_stars": 5,
-    "hf_repo": "dingyi11/H2R-Bench",
-    "hf_likes": 12,
-    "hf_downloads": 252,
     "openreview_url": "https://openreview.net/forum?id=mX15V32QIm",
     "openreview_average": null,
     "citation_count": 9,
@@ -1070,7 +1154,29 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2608.13049",
+        "upvotes": 12
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "dingyi11/H2R-Bench",
+        "url": "https://huggingface.co/dingyi11/H2R-Bench",
+        "downloads": 252
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Rongdingyi/H2R-Bench",
+        "url": "https://github.com/Rongdingyi/H2R-Bench",
+        "stars": 5
+      }
+    ]
   },
   {
     "id": "2608.24885",
@@ -1109,11 +1215,6 @@
     "why_zh": "适合关注世界模型可靠性与机器人策略学习的读者；其诊断框架WorldEcho可迁移至其他生成模型的动作一致性评估，WorldSync的动作锚定思路对视频生成与具身智能均有参考价值。",
     "abs_url": "https://arxiv.org/abs/2608.24885",
     "pdf_url": "https://arxiv.org/pdf/2608.24885",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "CSCSXX/WorldSync",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=7J91hd103b",
     "openreview_average": null,
     "citation_count": 38,
@@ -1138,7 +1239,16 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "CSCSXX/WorldSync",
+        "url": "https://huggingface.co/CSCSXX/WorldSync",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2607.22535",
@@ -1166,11 +1276,6 @@
     "why_zh": "适合关注机器人视频世界模型与具身迁移的研究者；其将机器人几何与运动学外置为渲染接口的思路，可借鉴于需要跨平台泛化的操作视频生成任务。",
     "abs_url": "https://arxiv.org/abs/2607.22535",
     "pdf_url": "https://arxiv.org/pdf/2607.22535",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "byungjun-kim/RoFacto-Wan2.1-14B",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2nityiXWGJ",
     "openreview_average": null,
     "citation_count": 21,
@@ -1195,7 +1300,16 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "byungjun-kim/RoFacto-Wan2.1-14B",
+        "url": "https://huggingface.co/byungjun-kim/RoFacto-Wan2.1-14B",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2607.05468",
@@ -1227,11 +1341,6 @@
     "why_zh": "适合关注机器人操作、视频-动作联合建模与高效推理的研究者阅读。论文展示如何用训练期4D几何监督和蒸馏增强视频-动作表征，同时保持部署图轻量，可借鉴其辅助专家设计与推理期移除策略。",
     "abs_url": "https://arxiv.org/abs/2607.05468",
     "pdf_url": "https://arxiv.org/pdf/2607.05468",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 31,
@@ -1283,11 +1392,6 @@
     "why_zh": "适合关注世界模型中未来预测分支作用机制及操作策略推理效率的研究者；其将未来信息重新定义为可蒸馏残差的视角，对设计零成本推理增强方案有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2604.25859",
     "pdf_url": "https://arxiv.org/pdf/2604.25859",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "AmberJar/PFD",
-    "hf_likes": 0,
-    "hf_downloads": 10,
     "openreview_url": "https://openreview.net/forum?id=uPQxEtobnT",
     "openreview_average": null,
     "citation_count": 13,
@@ -1312,7 +1416,16 @@
     "tags": [
       "World-Action Models & Video Policies"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "AmberJar/PFD",
+        "url": "https://huggingface.co/AmberJar/PFD",
+        "downloads": 10
+      }
+    ]
   },
   {
     "id": "2509.23958",
@@ -1339,11 +1452,6 @@
     "why_zh": "适合关注视频世界模型后训练、强化学习与可验证奖励设计的研究者阅读。其亮点在于用逆动力学模型将视频生成质量转化为动作可验证信号，规避偏好标注和规则验证器难题，可借鉴其奖励构造与GRPO优化思路。",
     "abs_url": "https://arxiv.org/abs/2509.23958",
     "pdf_url": "https://arxiv.org/pdf/2509.23958",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=n5dkjiplv4",
     "openreview_average": null,
     "citation_count": 20,
@@ -1407,11 +1515,6 @@
     "why_zh": "适合从事机器人操作、世界模型或具身智能研究的学者快速建立领域全景；其操作性定义、功能分类体系及评估协议梳理对设计新系统或选择基准具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.00113",
     "pdf_url": "https://arxiv.org/pdf/2606.00113",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=zjYzO9RHH2",
     "openreview_average": null,
     "citation_count": 20,
@@ -1467,11 +1570,6 @@
     "why_zh": "适合关注机器人世界模型、动作可控性及OOD泛化的研究者；其视觉动作表征与运动学-动力学解耦设计可为交互式世界模型的架构设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2608.06332",
     "pdf_url": "https://arxiv.org/pdf/2608.06332",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 13,
@@ -1527,11 +1625,6 @@
     "why_zh": "适合关注世界模型、强化学习与机器人操作的研究者阅读；其分层联合优化思路及仅优化actor难以提升长时程任务的发现，可为在线训练与策略改进提供参考。",
     "abs_url": "https://arxiv.org/abs/2606.17906",
     "pdf_url": "https://arxiv.org/pdf/2606.17906",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=e6JmC92IVp",
     "openreview_average": null,
     "citation_count": 12,
@@ -1594,11 +1687,6 @@
     "why_zh": "适合关注扩散模型后训练优化及机器人视觉动态建模的研究者；其将去噪过程转化为策略优化、以非对抗性可验证奖励替代对抗训练的设计思路具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.19370",
     "pdf_url": "https://arxiv.org/pdf/2603.19370",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=09vMDiZEan",
     "openreview_average": null,
     "citation_count": 11,
@@ -1658,11 +1746,6 @@
     "why_zh": "适合关注移动操作、VLA策略与轨迹引导的研究者阅读。论文针对基座—机械臂协同预测不精确和开环执行偏差，给出可借鉴的轨迹引导与测试时搜索—预测—评分设计，并报告仿真与真实任务结果。",
     "abs_url": "https://arxiv.org/abs/2608.01381",
     "pdf_url": "https://arxiv.org/pdf/2608.01381",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8,
@@ -1726,11 +1809,6 @@
     "why_zh": "适合研究机器人世界模型、跨具身泛化与少样本适应的读者。论文通过受控测试定位视觉相似性主导、动作落地不足和灾难性遗忘等瓶颈，可为架构解耦与评测设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2608.05799",
     "pdf_url": "https://arxiv.org/pdf/2608.05799",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 7,

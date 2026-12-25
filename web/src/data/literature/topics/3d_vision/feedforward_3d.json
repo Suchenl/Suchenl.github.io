@@ -27,11 +27,6 @@
     "why_zh": "适合从事多视图 3D 重建、相机位姿估计或点跟踪的研究者。其统一前馈架构替代了传统分任务流水线与几何优化后处理，可作为通用 3D 特征骨干加以借鉴。",
     "abs_url": "https://arxiv.org/abs/2503.11651",
     "pdf_url": "https://arxiv.org/pdf/2503.11651",
-    "github_repo": "facebookresearch/vggt",
-    "github_stars": 14813,
-    "hf_repo": "facebook/VGGT-1B",
-    "hf_likes": 39,
-    "hf_downloads": 778452,
     "openreview_url": "https://openreview.net/forum?id=ygXBXaeWjF",
     "openreview_average": null,
     "citation_count": 3392,
@@ -58,7 +53,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.11651",
+        "upvotes": 39
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/VGGT-1B",
+        "url": "https://huggingface.co/facebook/VGGT-1B",
+        "downloads": 778452
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/vggt",
+        "url": "https://github.com/facebookresearch/vggt",
+        "stars": 14813
+      }
+    ]
   },
   {
     "id": "2401.10891",
@@ -89,11 +106,6 @@
     "why_zh": "适合关注单目深度估计、基础模型数据策略及零样本泛化的研究者；其数据引擎设计与辅助监督思路可迁移至其他视觉基础模型的数据扩展工作。",
     "abs_url": "https://arxiv.org/abs/2401.10891",
     "pdf_url": "https://arxiv.org/pdf/2401.10891",
-    "github_repo": "LiheYoung/Depth-Anything",
-    "github_stars": 8276,
-    "hf_repo": "depth-anything/Depth-Anything-V2-Small-hf",
-    "hf_likes": 62,
-    "hf_downloads": 1445015,
     "openreview_url": "https://openreview.net/forum?id=UAq6cctLDE",
     "openreview_average": null,
     "citation_count": 3139,
@@ -121,7 +133,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2401.10891",
+        "upvotes": 62
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "depth-anything/Depth-Anything-V2-Small-hf",
+        "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+        "downloads": 1445015
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LiheYoung/Depth-Anything",
+        "url": "https://github.com/LiheYoung/Depth-Anything",
+        "stars": 8276
+      }
+    ]
   },
   {
     "id": "2511.10647",
@@ -152,11 +186,6 @@
     "why_zh": "适合从事单目/多视图三维重建与视觉几何研究的读者；其极简架构设计与教师-学生训练范式为降低多任务学习复杂度提供了可借鉴思路，新基准亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2511.10647",
     "pdf_url": "https://arxiv.org/pdf/2511.10647",
-    "github_repo": "ByteDance-Seed/depth-anything-3",
-    "github_stars": 6843,
-    "hf_repo": "depth-anything/DA3-BASE",
-    "hf_likes": 104,
-    "hf_downloads": 82373,
     "openreview_url": "https://openreview.net/forum?id=yirunib8l8",
     "openreview_average": null,
     "citation_count": 1459,
@@ -183,7 +212,29 @@
       "Oral",
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.10647",
+        "upvotes": 104
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "depth-anything/DA3-BASE",
+        "url": "https://huggingface.co/depth-anything/DA3-BASE",
+        "downloads": 82373
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ByteDance-Seed/depth-anything-3",
+        "url": "https://github.com/ByteDance-Seed/depth-anything-3",
+        "stars": 6843
+      }
+    ]
   },
   {
     "id": "2103.13413",
@@ -209,11 +260,6 @@
     "why_zh": "适合关注Transformer在稠密预测中应用的研究者；其多分辨率token组装与卷积解码器设计对视觉骨干网络架构设计具有参考价值，实验设置与开源代码亦便于复现。",
     "abs_url": "https://arxiv.org/abs/2103.13413",
     "pdf_url": "https://arxiv.org/pdf/2103.13413",
-    "github_repo": "intel-isl/DPT",
-    "github_stars": 2324,
-    "hf_repo": "Intel/dpt-hybrid-midas",
-    "hf_likes": 1,
-    "hf_downloads": 75602,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4421,
@@ -243,7 +289,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2103.13413",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Intel/dpt-hybrid-midas",
+        "url": "https://huggingface.co/Intel/dpt-hybrid-midas",
+        "downloads": 75602
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "intel-isl/DPT",
+        "url": "https://github.com/intel-isl/DPT",
+        "stars": 2324
+      }
+    ]
   },
   {
     "id": "2312.14132",
@@ -271,11 +339,6 @@
     "why_zh": "适合从事三维重建、深度估计或相机位姿估计的研究者。其将MVS问题转化为点图回归、以Transformer统一多任务的设计思路，对简化三维视觉pipeline具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2312.14132",
     "pdf_url": "https://arxiv.org/pdf/2312.14132",
-    "github_repo": "naver/dust3r",
-    "github_stars": 7436,
-    "hf_repo": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
-    "hf_likes": 2,
-    "hf_downloads": 9920,
     "openreview_url": "https://openreview.net/forum?id=ByOa0E1oPw",
     "openreview_average": null,
     "citation_count": 2822,
@@ -303,7 +366,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.14132",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+        "url": "https://huggingface.co/naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+        "downloads": 9920
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "naver/dust3r",
+        "url": "https://github.com/naver/dust3r",
+        "stars": 7436
+      }
+    ]
   },
   {
     "id": "2311.04400",
@@ -340,11 +425,6 @@
     "why_zh": "适合关注单图3D重建、NeRF及大规模视觉模型的研究者；其端到端训练范式与合成加真实数据混合策略对设计可扩展3D生成管线有参考价值。",
     "abs_url": "https://arxiv.org/abs/2311.04400",
     "pdf_url": "https://arxiv.org/pdf/2311.04400",
-    "github_repo": "3dtopia/openlrm",
-    "github_stars": 1263,
-    "hf_repo": "stabilityai/TripoSR",
-    "hf_likes": 47,
-    "hf_downloads": 633919,
     "openreview_url": "https://openreview.net/forum?id=sllU8vvsFF",
     "openreview_average": null,
     "citation_count": 1155,
@@ -373,7 +453,29 @@
       "Oral",
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2311.04400",
+        "upvotes": 47
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "stabilityai/TripoSR",
+        "url": "https://huggingface.co/stabilityai/TripoSR",
+        "downloads": 633919
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "3dtopia/openlrm",
+        "url": "https://github.com/3dtopia/openlrm",
+        "stars": 1263
+      }
+    ]
   },
   {
     "id": "2512.14692",
@@ -410,11 +512,6 @@
     "why_zh": "适合关注3D生成表示学习与拓扑建模的研究者；O-Voxel对非流形及开放表面的处理思路、稀疏压缩VAE的压缩设计，可为3D生成架构选型提供参考。",
     "abs_url": "https://arxiv.org/abs/2512.14692",
     "pdf_url": "https://arxiv.org/pdf/2512.14692",
-    "github_repo": "microsoft/TRELLIS.2",
-    "github_stars": 13888,
-    "hf_repo": "microsoft/TRELLIS.2-4B",
-    "hf_likes": 11,
-    "hf_downloads": 2652955,
     "openreview_url": "https://openreview.net/forum?id=lIgcFvx2Bs",
     "openreview_average": null,
     "citation_count": 380,
@@ -440,7 +537,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.14692",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "microsoft/TRELLIS.2-4B",
+        "url": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+        "downloads": 2652955
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "microsoft/TRELLIS.2",
+        "url": "https://github.com/microsoft/TRELLIS.2",
+        "stars": 13888
+      }
+    ]
   },
   {
     "id": "2507.13347",
@@ -476,11 +595,6 @@
     "why_zh": "适合从事三维重建、相机位姿估计及深度估计的研究者阅读；其置换等变设计为消除参考视角依赖提供了简洁范式，可借鉴于多视角几何任务中去除归纳偏置的思路。",
     "abs_url": "https://arxiv.org/abs/2507.13347",
     "pdf_url": "https://arxiv.org/pdf/2507.13347",
-    "github_repo": "yyfz/Pi3",
-    "github_stars": 2314,
-    "hf_repo": "yyfz233/Pi3",
-    "hf_likes": 61,
-    "hf_downloads": 276062,
     "openreview_url": "https://openreview.net/forum?id=DTQIjngDta",
     "openreview_average": null,
     "citation_count": 823,
@@ -506,7 +620,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2507.13347",
+        "upvotes": 61
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "yyfz233/Pi3",
+        "url": "https://huggingface.co/yyfz233/Pi3",
+        "downloads": 276062
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "yyfz/Pi3",
+        "url": "https://github.com/yyfz/Pi3",
+        "stars": 2314
+      }
+    ]
   },
   {
     "id": "2312.16256",
@@ -545,11 +681,6 @@
     "why_zh": "适合从事NeRF、新视角合成及三维表示学习的研究者，可借鉴其场景多样性设计（反射、透明度、光照）与大规模基准评测方法，为构建三维视觉基础模型提供数据与评测参考。",
     "abs_url": "https://arxiv.org/abs/2312.16256",
     "pdf_url": "https://arxiv.org/pdf/2312.16256",
-    "github_repo": "DL3DV-10K/Dataset",
-    "github_stars": 704,
-    "hf_repo": "originlab/game-recordings-free-camera-v2",
-    "hf_likes": 18,
-    "hf_downloads": 10859,
     "openreview_url": "https://openreview.net/forum?id=xYcrJ0Wkas",
     "openreview_average": null,
     "citation_count": 886,
@@ -576,7 +707,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.16256",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "originlab/game-recordings-free-camera-v2",
+        "url": "https://huggingface.co/originlab/game-recordings-free-camera-v2",
+        "downloads": 10859
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "DL3DV-10K/Dataset",
+        "url": "https://github.com/DL3DV-10K/Dataset",
+        "stars": 704
+      }
+    ]
   },
   {
     "id": "2410.03825",
@@ -609,11 +762,6 @@
     "why_zh": "适合关注动态场景几何、视频深度与相机位姿估计的研究者阅读；其将静态 DUST3R 表示迁移到动态场景的微调思路，以及下游优化设计，具有方法借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2410.03825",
     "pdf_url": "https://arxiv.org/pdf/2410.03825",
-    "github_repo": "Junyi42/monst3r",
-    "github_stars": 1397,
-    "hf_repo": "Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
-    "hf_likes": 20,
-    "hf_downloads": 469,
     "openreview_url": "https://openreview.net/forum?id=lJpqxFgWCM",
     "openreview_average": null,
     "citation_count": 623,
@@ -641,7 +789,29 @@
       "Spotlight",
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.03825",
+        "upvotes": 20
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
+        "url": "https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
+        "downloads": 469
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Junyi42/monst3r",
+        "url": "https://github.com/Junyi42/monst3r",
+        "stars": 1397
+      }
+    ]
   },
   {
     "id": "2501.12387",
@@ -670,11 +840,6 @@
     "why_zh": "适合从事在线3D重建、多视角几何及视频理解的研究者。其有状态循环架构与虚拟视角探测机制为处理不定长、动静混合的图像流提供了简洁且可扩展的设计参考。",
     "abs_url": "https://arxiv.org/abs/2501.12387",
     "pdf_url": "https://arxiv.org/pdf/2501.12387",
-    "github_repo": "CUT3R/CUT3R",
-    "github_stars": 1534,
-    "hf_repo": "StarAtNyte1/metafood-cvpr2026-pipeline",
-    "hf_likes": 4,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=XGahg3DVqv",
     "openreview_average": null,
     "citation_count": 885,
@@ -700,7 +865,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.12387",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "StarAtNyte1/metafood-cvpr2026-pipeline",
+        "url": "https://huggingface.co/StarAtNyte1/metafood-cvpr2026-pipeline",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "CUT3R/CUT3R",
+        "url": "https://github.com/CUT3R/CUT3R",
+        "stars": 1534
+      }
+    ]
   },
   {
     "id": "10.1109_34.121791",
@@ -723,11 +910,6 @@
     "why_zh": "适合三维配准、点云与几何建模研究者阅读。文章清晰说明ICP的表示无关性、六自由度处理与收敛特性，并给出点集、曲线和曲面实验，可为理解经典配准框架和初始配准策略提供参考。",
     "abs_url": "https://doi.org/10.1109/34.121791",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 21085,
@@ -796,11 +978,6 @@
     "why_zh": "适合关注3D重建长度泛化与高效推理的研究者；其将记忆更新视为在线学习并推导闭式学习率的思路，可迁移至其他序列建模任务。",
     "abs_url": "https://arxiv.org/abs/2509.26645",
     "pdf_url": "https://arxiv.org/pdf/2509.26645",
-    "github_repo": "Inception3D/TTT3R",
-    "github_stars": 745,
-    "hf_repo": null,
-    "hf_likes": 15,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 224,
@@ -826,7 +1003,22 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.26645",
+        "upvotes": 15
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Inception3D/TTT3R",
+        "url": "https://github.com/Inception3D/TTT3R",
+        "stars": 745
+      }
+    ]
   },
   {
     "id": "1901.05103",
@@ -856,11 +1048,6 @@
     "why_zh": "适合关注三维形状表示与补全的研究者；其连续SDF与隐式零水平集的设计思路，以及模型压缩策略，对隐式神经表示和三维重建方向有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1901.05103",
     "pdf_url": "https://arxiv.org/pdf/1901.05103",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5634,
@@ -922,11 +1109,6 @@
     "why_zh": "适合从事三维重建、隐式表示或神经渲染的研究者阅读；其将几何编码为函数决策边界的思路可迁移至体素化、点云补全等任务，对突破显式表示的分辨率瓶颈有参考价值。",
     "abs_url": "https://arxiv.org/abs/1812.03828",
     "pdf_url": "https://arxiv.org/pdf/1812.03828",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4107,
@@ -991,11 +1173,6 @@
     "why_zh": "适合关注3D场景理解与多模态自监督表征学习的读者；其跨模态联合嵌入与模态内蒸馏的极简组合思路，以及向CLIP语言空间的线性投影设计，可为开放世界空间感知研究提供可借鉴范式。",
     "abs_url": "https://arxiv.org/abs/2510.23607",
     "pdf_url": "https://arxiv.org/pdf/2510.23607",
-    "github_repo": "Pointcept/Concerto",
-    "github_stars": 546,
-    "hf_repo": "torch-pointcloud/concerto-large.pretrain.pointcept",
-    "hf_likes": 132,
-    "hf_downloads": 145,
     "openreview_url": "https://openreview.net/forum?id=fV46JjrrOm",
     "openreview_average": null,
     "citation_count": 82,
@@ -1021,7 +1198,29 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.23607",
+        "upvotes": 132
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "torch-pointcloud/concerto-large.pretrain.pointcept",
+        "url": "https://huggingface.co/torch-pointcloud/concerto-large.pretrain.pointcept",
+        "downloads": 145
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Pointcept/Concerto",
+        "url": "https://github.com/Pointcept/Concerto",
+        "stars": 546
+      }
+    ]
   },
   {
     "id": "2503.24391",
@@ -1052,11 +1251,6 @@
     "why_zh": "适合关注4D重建与免训练推理的研究者。其核心思路——利用预训练3D模型注意力层中隐含的运动先验进行推理时适配——为降低4D方法训练成本提供了新视角，可借鉴于其他3D到4D迁移场景。",
     "abs_url": "https://arxiv.org/abs/2503.24391",
     "pdf_url": "https://arxiv.org/pdf/2503.24391",
-    "github_repo": "Inception3D/Easi3R",
-    "github_stars": 543,
-    "hf_repo": null,
-    "hf_likes": 6,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jHDBPZcMiW",
     "openreview_average": null,
     "citation_count": 136,
@@ -1082,7 +1276,22 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.24391",
+        "upvotes": 6
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Inception3D/Easi3R",
+        "url": "https://github.com/Inception3D/Easi3R",
+        "stars": 543
+      }
+    ]
   },
   {
     "id": "10.1145_258734.258849",
@@ -1105,11 +1314,6 @@
     "why_zh": "该算法是网格简化领域的经典方法，quadric error metric 思想被后续大量工作沿用。适合从事几何处理、LOD 生成或实时渲染的研究者阅读，可借鉴其误差度量建模与拓扑连接策略。",
     "abs_url": "https://doi.org/10.1145/258734.258849",
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258734.258849",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4253,
@@ -1178,11 +1382,6 @@
     "why_zh": "适合关注三维场景生成与重建融合的研究者。其将重建模型token与扩散模型潜变量对齐的设计思路，可为多模态生成与几何一致性建模提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2601.04090",
     "pdf_url": "https://arxiv.org/pdf/2601.04090",
-    "github_repo": "JaceyHuang/Gen3R",
-    "github_stars": 399,
-    "hf_repo": "JaceyH919/Gen3R",
-    "hf_likes": 2,
-    "hf_downloads": 54,
     "openreview_url": "https://openreview.net/forum?id=NftukHkAyu",
     "openreview_average": null,
     "citation_count": 65,
@@ -1207,6 +1406,28 @@
     "tags": [
       "Feed-Forward 3D & Geometry"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.04090",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "JaceyH919/Gen3R",
+        "url": "https://huggingface.co/JaceyH919/Gen3R",
+        "downloads": 54
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "JaceyHuang/Gen3R",
+        "url": "https://github.com/JaceyHuang/Gen3R",
+        "stars": 399
+      }
+    ]
   }
 ]

@@ -25,11 +25,6 @@
     "why_zh": "适合关注迁移学习、预训练策略及特征提取的研究者。本文以大规模对照实验揭示了ImageNet准确率与迁移性能之间的细微差异，对选择预训练模型和正则化方案具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1805.08974",
     "pdf_url": "https://arxiv.org/pdf/1805.08974",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2133,
@@ -98,11 +93,6 @@
     "why_zh": "适合关注分布外泛化、域适应或模型鲁棒性的研究者；可借鉴其将不同领域数据集统一纳入同一分析框架的方法论，以及按偏移类型分组对比实验的设计思路。",
     "abs_url": "https://arxiv.org/abs/2106.03721",
     "pdf_url": "https://arxiv.org/pdf/2106.03721",
-    "github_repo": "ynysjtu/ood_bench",
-    "github_stars": 49,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 223,
@@ -133,7 +123,22 @@
       "Oral",
       "OOD Generalization & Domain Adaptation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2106.03721",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ynysjtu/ood_bench",
+        "url": "https://github.com/ynysjtu/ood_bench",
+        "stars": 49
+      }
+    ]
   },
   {
     "id": "1907.02893",
@@ -160,11 +165,6 @@
     "why_zh": "适合关注因果推断与分布外泛化的研究者；其将不变性与因果结构关联的理论框架及IRM优化目标设计，可为跨域鲁棒学习提供方法论参考。",
     "abs_url": "https://arxiv.org/abs/1907.02893",
     "pdf_url": "https://arxiv.org/pdf/1907.02893",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "webzuweb/epoche-shortcut-experiment",
-    "hf_likes": 0,
-    "hf_downloads": 48,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3800,
@@ -197,7 +197,16 @@
     "tags": [
       "OOD Generalization & Domain Adaptation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "webzuweb/epoche-shortcut-experiment",
+        "url": "https://huggingface.co/webzuweb/epoche-shortcut-experiment",
+        "downloads": 48
+      }
+    ]
   },
   {
     "id": "1802.03601",
@@ -222,11 +231,6 @@
     "why_zh": "适合从事域自适应或迁移学习研究的学者，可快速了解深度域自适应方法的全景分类、代表性方法对比及在语义分割、目标检测等任务中的应用现状。",
     "abs_url": "https://arxiv.org/abs/1802.03601",
     "pdf_url": "https://arxiv.org/pdf/1802.03601",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2866,
@@ -292,11 +296,6 @@
     "why_zh": "适合关注域泛化与表示解耦交叉方向的研究者；其将OOD泛化建模为约束优化并给出松弛与理论分析的思路，可为设计新型泛化算法提供方法论参考。",
     "abs_url": "https://arxiv.org/abs/2111.13839",
     "pdf_url": "https://arxiv.org/pdf/2111.13839",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 201,
@@ -357,11 +356,6 @@
     "why_zh": "适合关注模型鲁棒性与分布偏移问题的研究者；可作为OOD泛化方法分类、基准数据集及理论框架的快速索引，也可借鉴其问题形式化定义与未来方向讨论。",
     "abs_url": "https://arxiv.org/abs/2108.13624",
     "pdf_url": "https://arxiv.org/pdf/2108.13624",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 959,
@@ -423,11 +417,6 @@
     "why_zh": "适合关注领域泛化与知识蒸馏交叉方向的研究者；其两阶段蒸馏框架及误差去除模块为兼顾域不变性与域特定信息提供了可借鉴的设计思路。",
     "abs_url": "https://doi.org/10.1109/tmm.2023.3263549",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=QXxFsPL6lg",
     "openreview_average": null,
     "citation_count": 66,

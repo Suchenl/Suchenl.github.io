@@ -28,11 +28,6 @@
     "why_zh": "适合关注图像版权保护与水印鲁棒性的研究者；W-Bench提供了系统评估框架，VINE中频率分析与扩散模型适配的思路可迁移至其他对抗训练场景。",
     "abs_url": "https://arxiv.org/abs/2410.18775",
     "pdf_url": "https://arxiv.org/pdf/2410.18775",
-    "github_repo": "Shilin-LU/VINE",
-    "github_stars": 391,
-    "hf_repo": "Shilin-LU/W-Bench",
-    "hf_likes": 9,
-    "hf_downloads": 7253,
     "openreview_url": "https://openreview.net/forum?id=16O8GCm8Wn",
     "openreview_average": null,
     "citation_count": 197,
@@ -58,7 +53,29 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.18775",
+        "upvotes": 9
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Shilin-LU/W-Bench",
+        "url": "https://huggingface.co/Shilin-LU/W-Bench",
+        "downloads": 7253
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Shilin-LU/VINE",
+        "url": "https://github.com/Shilin-LU/VINE",
+        "stars": 391
+      }
+    ]
   },
   {
     "id": "2411.07231",
@@ -90,11 +107,6 @@
     "why_zh": "适合关注图像水印鲁棒性与局部水印嵌入的研究者。其联合训练与后训练策略、对拼接和修复攻击的鲁棒性评估，以及小面积多消息提取的实验设计，可为相关方法设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2411.07231",
     "pdf_url": "https://arxiv.org/pdf/2411.07231",
-    "github_repo": "facebookresearch/watermark-anything",
-    "github_stars": 1134,
-    "hf_repo": "facebook/watermark-anything",
-    "hf_likes": 21,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=IkZVDzdC8M",
     "openreview_average": null,
     "citation_count": 133,
@@ -121,7 +133,29 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.07231",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/watermark-anything",
+        "url": "https://huggingface.co/facebook/watermark-anything",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/watermark-anything",
+        "url": "https://github.com/facebookresearch/watermark-anything",
+        "stars": 1134
+      }
+    ]
   },
   {
     "id": "1807.09937",
@@ -149,11 +183,6 @@
     "why_zh": "适合关注信息隐藏、对抗鲁棒性及可微近似训练的研究者；其联合训练范式与JPEG可微近似策略对设计抗干扰编码方案具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1807.09937",
     "pdf_url": "https://arxiv.org/pdf/1807.09937",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1800,
@@ -213,11 +242,6 @@
     "why_zh": "适合关注扩散模型水印鲁棒性机理与多密钥识别的研究者；其分布偏移分析与多通道异构设计思路可为水印方案改进提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2404.14055",
     "pdf_url": "https://arxiv.org/pdf/2404.14055",
-    "github_repo": "showlab/RingID",
-    "github_stars": 43,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Ybz2ru1cdo",
     "openreview_average": null,
     "citation_count": 183,
@@ -244,7 +268,16 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "showlab/RingID",
+        "url": "https://github.com/showlab/RingID",
+        "stars": 43
+      }
+    ]
   },
   {
     "id": "1904.05343",
@@ -270,11 +303,6 @@
     "why_zh": "适合关注图像隐写、打印-拍摄鲁棒性及物理-数字信息桥接的研究者；其端到端学习编码/解码框架及对抗真实失真的训练策略具有方法论参考价值。",
     "abs_url": "https://arxiv.org/abs/1904.05343",
     "pdf_url": "https://arxiv.org/pdf/1904.05343",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 957,
@@ -336,11 +364,6 @@
     "why_zh": "适合关注生成内容溯源、版权保护与扩散模型水印的研究者阅读；其将水印嵌入初始噪声并在傅里叶空间构造的思路，以及反转扩散检测和即插即用、FID损失可忽略的评估，可为稳健不可见水印设计提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2305.20030",
     "pdf_url": "https://arxiv.org/pdf/2305.20030",
-    "github_repo": "YuxinWenRick/tree-ring-watermark",
-    "github_stars": 369,
-    "hf_repo": null,
-    "hf_likes": 9,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 327,
@@ -368,7 +391,22 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2305.20030",
+        "upvotes": 9
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "YuxinWenRick/tree-ring-watermark",
+        "url": "https://github.com/YuxinWenRick/tree-ring-watermark",
+        "stars": 369
+      }
+    ]
   },
   {
     "id": "2404.04956",
@@ -399,11 +437,6 @@
     "why_zh": "适合关注扩散模型安全与版权保护的研究者。其将水印编码为高斯潜在表示的思路及无损性理论证明，可为设计免训练、即插即用的生成模型水印方案提供参考。",
     "abs_url": "https://arxiv.org/abs/2404.04956",
     "pdf_url": "https://arxiv.org/pdf/2404.04956",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=U7et9xBcrp",
     "openreview_average": null,
     "citation_count": 408,
@@ -459,11 +492,6 @@
     "why_zh": "适合关注图像取证、水印嵌入与AIGC安全的研究者。其将篡改定位与版权保护解耦为统一隐写问题的建模思路，以及不依赖特定篡改类型的训练范式，对设计通用主动取证方案具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2312.08883",
     "pdf_url": "https://arxiv.org/pdf/2312.08883",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 292,
@@ -519,11 +547,6 @@
     "why_zh": "适合关注数字水印鲁棒性与生成式AI安全的研究者；其空谱联合损失设计与任意分辨率适配策略对多尺度水印任务有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2311.18297",
     "pdf_url": "https://arxiv.org/pdf/2311.18297",
-    "github_repo": "adobe/trustmark",
-    "github_stars": 209,
-    "hf_repo": "jean-is/trustmark-onnx",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 108,
@@ -550,7 +573,23 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "jean-is/trustmark-onnx",
+        "url": "https://huggingface.co/jean-is/trustmark-onnx",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "adobe/trustmark",
+        "url": "https://github.com/adobe/trustmark",
+        "stars": 209
+      }
+    ]
   },
   {
     "id": "2412.01615",
@@ -581,11 +620,6 @@
     "why_zh": "适合关注图像水印、篡改取证及AIGC内容安全的研究者。其混合取证框架中灵活水印选择与退化感知提取的设计思路，可为多场景鲁棒水印系统设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2412.01615",
     "pdf_url": "https://arxiv.org/pdf/2412.01615",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=OHfWbONr9X",
     "openreview_average": null,
     "citation_count": 123,
@@ -642,11 +676,6 @@
     "why_zh": "适合关注AIGC版权保护与图像篡改检测的研究者。其将扩散反演敏感性引入水印定位的思路，以及双标记联合采样设计，可为生成式水印与被动取证方向的方案设计提供可借鉴的技术路径。",
     "abs_url": "https://arxiv.org/abs/2506.23484",
     "pdf_url": "https://arxiv.org/pdf/2506.23484",
-    "github_repo": "Suchenl/TAG-WM",
-    "github_stars": 22,
-    "hf_repo": "Suchenl/TAG-WM",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=kx5HntnsMJ",
     "openreview_average": null,
     "citation_count": 23,
@@ -672,7 +701,23 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Suchenl/TAG-WM",
+        "url": "https://huggingface.co/Suchenl/TAG-WM",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Suchenl/TAG-WM",
+        "url": "https://github.com/Suchenl/TAG-WM",
+        "stars": 22
+      }
+    ]
   },
   {
     "id": "10.1109_83.951542",
@@ -695,11 +740,6 @@
     "why_zh": "适合从事数字水印、图像认证与版权保护研究的读者；其鲁棒与脆弱水印互补嵌入及盲提取机制可为多用途水印系统设计提供参考。",
     "abs_url": "https://doi.org/10.1109/83.951542",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 376,
@@ -767,11 +807,6 @@
     "why_zh": "适合关注图像版权保护与鲁棒水印的研究者。其将多源合成过程建模为噪声层、以最小外接矩形实现多水印重同步的思路，可为多素材溯源场景提供可借鉴的技术路径。",
     "abs_url": "https://doi.org/10.1609/aaai.v38i6.28344",
     "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28344/28675",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 56,
@@ -827,11 +862,6 @@
     "why_zh": "适合关注AI生成内容溯源与版权保护的研究者；可借鉴传统水印向LLM水印迁移的技术思路，以及多模态水印的设计方向。",
     "abs_url": "https://arxiv.org/abs/2409.00089",
     "pdf_url": "https://arxiv.org/pdf/2409.00089",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 73,
@@ -885,11 +915,6 @@
     "why_zh": "适合关注屏幕内容防泄露与鲁棒水印同步机制的研究者。其对称水印设计与两阶段训练策略为部分遮挡或裁剪场景下的水印恢复提供了可借鉴思路。",
     "abs_url": "https://doi.org/10.1609/aaai.v39i18.34128",
     "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34128/36283",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 22,
@@ -943,11 +968,6 @@
     "why_zh": "适合关注图像水印鲁棒性与扩散模型安全的研究者；其频域噪声层建模与潜空间提取策略可为应对生成式模型擦除攻击提供可迁移的设计思路。",
     "abs_url": "https://doi.org/10.1145/3664647.3681220",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ktMvfLYFas",
     "openreview_average": null,
     "citation_count": 12,
@@ -1004,11 +1024,6 @@
     "why_zh": "适合关注扩散模型知识产权保护的研究者；其LoRA嵌入策略与动态损失调度设计可为大规模模型的高效水印方案提供工程参考。",
     "abs_url": "https://arxiv.org/abs/2410.20202",
     "pdf_url": "https://arxiv.org/pdf/2410.20202",
-    "github_repo": "MrDongdongLin/EW-LoRA",
-    "github_stars": 3,
-    "hf_repo": "Donnyll/EW-LoRA",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 18,
@@ -1035,7 +1050,23 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Donnyll/EW-LoRA",
+        "url": "https://huggingface.co/Donnyll/EW-LoRA",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MrDongdongLin/EW-LoRA",
+        "url": "https://github.com/MrDongdongLin/EW-LoRA",
+        "stars": 3
+      }
+    ]
   },
   {
     "id": "2509.17773",
@@ -1062,11 +1093,6 @@
     "why_zh": "适合关注生成式视频安全与跨模态水印的研究者；其视频模拟噪声层训练策略和光流对齐推理设计可为跨模态信号持久性建模提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2509.17773",
     "pdf_url": "https://arxiv.org/pdf/2509.17773",
-    "github_repo": "MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation",
-    "github_stars": 20,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=XvrRMkFfLO",
     "openreview_average": null,
     "citation_count": 2,
@@ -1091,7 +1117,16 @@
     "tags": [
       "Image & Generative Watermarking"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation",
+        "url": "https://github.com/MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation",
+        "stars": 20
+      }
+    ]
   },
   {
     "id": "2503.11945",
@@ -1123,11 +1158,6 @@
     "why_zh": "适合关注AI生成内容溯源与版权保护的研究者。其将水印控制前移至文本编码阶段、以极小参数量实现物体级水印的思路，可为扩散模型水印的轻量化与鲁棒性设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2503.11945",
     "pdf_url": "https://arxiv.org/pdf/2503.11945",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=zHlZoVe620",
     "openreview_average": null,
     "citation_count": 5,

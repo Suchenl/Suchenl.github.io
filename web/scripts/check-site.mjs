@@ -145,6 +145,71 @@ check(literature.includes('id="lit-search"') &&
       literature.includes('id="lit-data-json"') &&
       !literature.includes('Open-Robot-Agent'),
       'Literature portal renders LivingSurvey-style topic tree, search, date-first sort and public-only index');
+const legacyPaperKeys = ['github_repo','github_stars','hf_repo','hf_likes','hf_downloads'];
+const explicitResourceTypes = new Set(['daily_paper','model','dataset','space','code','project']);
+const litTopicsDir = join('src','data','literature','topics');
+const litJsonFiles = readdirSync(litTopicsDir,{withFileTypes:true})
+  .filter(entry=>entry.isDirectory())
+  .flatMap(entry=>readdirSync(join(litTopicsDir,entry.name))
+    .filter(name=>name.endsWith('.json'))
+    .map(name=>join(litTopicsDir,entry.name,name)));
+const legacyKeyHits = [];
+const badResourceHits = [];
+const duplicateResourceHits = [];
+const litResourceCounts = { daily_paper: 0, model: 0, dataset: 0, space: 0, code: 0, project: 0 };
+let litPaperCount = 0;
+for (const file of litJsonFiles) {
+  const papers = JSON.parse(readFileSync(file,'utf8'));
+  for (const paper of papers) {
+    litPaperCount++;
+    for (const key of legacyPaperKeys) {
+      if (Object.prototype.hasOwnProperty.call(paper,key)) legacyKeyHits.push(`${file}:${paper.id || paper.title}:${key}`);
+    }
+    if (paper.resources != null && !Array.isArray(paper.resources)) {
+      badResourceHits.push(`${file}:${paper.id || paper.title}:resources-not-array`);
+      continue;
+    }
+    const seen = new Set();
+    for (const resource of (paper.resources || [])) {
+      const url = resource?.url;
+      const type = resource?.type;
+      if (!resource || typeof resource !== 'object' ||
+          !explicitResourceTypes.has(type) ||
+          typeof url !== 'string' || !url.startsWith('https://')) {
+        badResourceHits.push(`${file}:${paper.id || paper.title}:${JSON.stringify(resource)}`);
+        continue;
+      }
+      litResourceCounts[type]++;
+      if (type === 'daily_paper' && !/^https:\/\/huggingface\.co\/papers\/\d+\.\d+$/.test(url)) {
+        badResourceHits.push(`${file}:${paper.id || paper.title}:${url}`);
+      }
+      if (type === 'model' && (typeof resource.id !== 'string' || !resource.id || url !== `https://huggingface.co/${resource.id}`)) {
+        badResourceHits.push(`${file}:${paper.id || paper.title}:${url}`);
+      }
+      if (type === 'code' && (typeof resource.id !== 'string' || !resource.id || url !== `https://github.com/${resource.id}`)) {
+        badResourceHits.push(`${file}:${paper.id || paper.title}:${url}`);
+      }
+      const dedupKey = `${type}:${resource.id || url}`;
+      if (seen.has(dedupKey) || seen.has(url)) duplicateResourceHits.push(`${file}:${paper.id || paper.title}:${dedupKey}`);
+      seen.add(dedupKey);
+      seen.add(url);
+    }
+  }
+}
+if (legacyKeyHits.length) console.error('legacy key hits:', legacyKeyHits.slice(0,5));
+if (badResourceHits.length) console.error('bad resource hits:', badResourceHits.slice(0,5));
+if (duplicateResourceHits.length) console.error('duplicate resource hits:', duplicateResourceHits.slice(0,5));
+check(litPaperCount > 0 && legacyKeyHits.length === 0,
+  'literature JSON entries have no legacy github/hf fields');
+check(badResourceHits.length === 0 && duplicateResourceHits.length === 0 &&
+      litResourceCounts.daily_paper > 0 && litResourceCounts.model > 0 && litResourceCounts.code > 0,
+  'literature resources use explicit typed URLs without duplicates');
+const litPageSource = readFileSync('src/pages/literature/index.astro','utf8');
+check(!legacyPaperKeys.some(key=>litPageSource.includes(key)) &&
+      !legacyPaperKeys.some(key=>literature.includes(key)) &&
+      !litPageSource.includes('Backward-compatible fallback') &&
+      !litPageSource.includes("type === 'repo'"),
+  'literature page derives all links/metrics from explicit resources without legacy fallback');
 const knowledge=page('knowledge');
 check(knowledge.includes('id="kl-search"') &&
       knowledge.includes('id="kl-type"') &&

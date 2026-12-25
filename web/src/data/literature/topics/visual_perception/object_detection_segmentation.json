@@ -27,11 +27,6 @@
     "why_zh": "适合关注目标检测范式变革的研究者。DETR以极简设计替代传统流水线中的手工组件，其集合预测与二分图匹配思路可迁移至分割、跟踪等任务，是理解Transformer在视觉中应用的经典起点。",
     "abs_url": "https://arxiv.org/abs/2005.12872",
     "pdf_url": "https://arxiv.org/pdf/2005.12872",
-    "github_repo": "facebookresearch/detr",
-    "github_stars": 15352,
-    "hf_repo": "TahaDouaji/detr-doc-table-detection",
-    "hf_likes": 8,
-    "hf_downloads": 253327,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 27456,
@@ -67,7 +62,29 @@
     "tags": [
       "Object Detection & Segmentation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2005.12872",
+        "upvotes": 8
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "TahaDouaji/detr-doc-table-detection",
+        "url": "https://huggingface.co/TahaDouaji/detr-doc-table-detection",
+        "downloads": 253327
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/detr",
+        "url": "https://github.com/facebookresearch/detr",
+        "stars": 15352
+      }
+    ]
   },
   {
     "id": "2010.04159",
@@ -98,11 +115,6 @@
     "why_zh": "适合关注端到端目标检测及 Transformer 注意力机制改进的研究者。其可变形注意力设计思路简洁有效，对理解稀疏采样注意力在视觉任务中的应用及 DETR 系列后续工作有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2010.04159",
     "pdf_url": "https://arxiv.org/pdf/2010.04159",
-    "github_repo": "fundamentalvision/Deformable-DETR",
-    "github_stars": 4031,
-    "hf_repo": "SenseTime/deformable-detr",
-    "hf_likes": 2,
-    "hf_downloads": 14356,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10240,
@@ -134,7 +146,29 @@
       "Oral",
       "Object Detection & Segmentation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2010.04159",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "SenseTime/deformable-detr",
+        "url": "https://huggingface.co/SenseTime/deformable-detr",
+        "downloads": 14356
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "fundamentalvision/Deformable-DETR",
+        "url": "https://github.com/fundamentalvision/Deformable-DETR",
+        "stars": 4031
+      }
+    ]
   },
   {
     "id": "2403.12042",
@@ -164,11 +198,6 @@
     "why_zh": "适合关注视频理解、扩散模型表示复用与指代视频目标分割的研究者阅读；其固定生成式T2V模型、文本条件与噪声预测设计，可为语义对齐和时间一致性建模提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2403.12042",
     "pdf_url": "https://arxiv.org/pdf/2403.12042",
-    "github_repo": "buxiangzhiren/VD-IT",
-    "github_stars": 48,
-    "hf_repo": "buxiangzhiren/VD-IT",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=dgUGhxpePI",
     "openreview_average": null,
     "citation_count": 53,
@@ -194,6 +223,22 @@
     "tags": [
       "Object Detection & Segmentation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "buxiangzhiren/VD-IT",
+        "url": "https://huggingface.co/buxiangzhiren/VD-IT",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "buxiangzhiren/VD-IT",
+        "url": "https://github.com/buxiangzhiren/VD-IT",
+        "stars": 48
+      }
+    ]
   }
 ]

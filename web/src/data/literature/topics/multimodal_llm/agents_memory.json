@@ -30,11 +30,6 @@
     "why_zh": "适合关注LLM推理与决策协同的研究者。其推理-行动交替范式及与外部API交互的设计，对构建可解释、低幻觉的智能体系统具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2210.03629",
     "pdf_url": "https://arxiv.org/pdf/2210.03629",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Qwen/Qwen-7B-Chat",
-    "hf_likes": 38,
-    "hf_downloads": 42132,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 17363,
@@ -64,7 +59,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2210.03629",
+        "upvotes": 38
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Qwen/Qwen-7B-Chat",
+        "url": "https://huggingface.co/Qwen/Qwen-7B-Chat",
+        "downloads": 42132
+      }
+    ]
   },
   {
     "id": "2302.04761",
@@ -96,11 +106,6 @@
     "why_zh": "适合关注工具增强语言模型与自监督学习的研究者阅读；可借鉴其 API 调用决策、参数生成及结果融合的训练思路，并了解零样本性能与核心语言建模能力的权衡。",
     "abs_url": "https://arxiv.org/abs/2302.04761",
     "pdf_url": "https://arxiv.org/pdf/2302.04761",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "GloriaaaM/LLM-Agent-Harness-Survey",
-    "hf_likes": 12,
-    "hf_downloads": 539,
     "openreview_url": "https://openreview.net/forum?id=Yacmpz84TH",
     "openreview_average": null,
     "citation_count": 9643,
@@ -131,7 +136,22 @@
       "Oral",
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2302.04761",
+        "upvotes": 12
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "GloriaaaM/LLM-Agent-Harness-Survey",
+        "url": "https://huggingface.co/GloriaaaM/LLM-Agent-Harness-Survey",
+        "downloads": 539
+      }
+    ]
   },
   {
     "id": "2504.13958",
@@ -167,11 +187,6 @@
     "why_zh": "适合关注LLM工具调用与RL后训练的读者。其对奖励策略在类型、粒度、时间动态上的系统分析，对设计细粒度过程奖励有直接参考价值，GRPO训练流程亦可复现。",
     "abs_url": "https://arxiv.org/abs/2504.13958",
     "pdf_url": "https://arxiv.org/pdf/2504.13958",
-    "github_repo": "qiancheng0/ToolRL",
-    "github_stars": 537,
-    "hf_repo": "RamAnanth1/toolrl-rlla4k",
-    "hf_likes": 48,
-    "hf_downloads": 94,
     "openreview_url": "https://openreview.net/forum?id=eOLdGbXT6t",
     "openreview_average": null,
     "citation_count": 525,
@@ -197,7 +212,29 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.13958",
+        "upvotes": 48
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "RamAnanth1/toolrl-rlla4k",
+        "url": "https://huggingface.co/RamAnanth1/toolrl-rlla4k",
+        "downloads": 94
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "qiancheng0/ToolRL",
+        "url": "https://github.com/qiancheng0/ToolRL",
+        "stars": 537
+      }
+    ]
   },
   {
     "id": "2507.03724",
@@ -235,11 +272,6 @@
     "why_zh": "适合关注LLM记忆架构、持续学习与个性化建模的研究者；其将内存视为系统资源并统一多类型记忆调度的设计思路，可为构建有状态AI系统提供架构参考。",
     "abs_url": "https://arxiv.org/abs/2507.03724",
     "pdf_url": "https://arxiv.org/pdf/2507.03724",
-    "github_repo": "MemTensor/MemOS",
-    "github_stars": 12680,
-    "hf_repo": "kagvi13/HMP",
-    "hf_likes": 168,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=rNHNpJ4orZ",
     "openreview_average": null,
     "citation_count": 309,
@@ -265,7 +297,29 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2507.03724",
+        "upvotes": 168
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "kagvi13/HMP",
+        "url": "https://huggingface.co/kagvi13/HMP",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MemTensor/MemOS",
+        "url": "https://github.com/MemTensor/MemOS",
+        "stars": 12680
+      }
+    ]
   },
   {
     "id": "2512.18746",
@@ -300,11 +354,6 @@
     "why_zh": "适合关注 LLM 智能体记忆机制与自演化架构设计的研究者；EvolveLab 将十二种记忆系统统一为模块化设计空间，可作为实验基座与对比基准直接复用。",
     "abs_url": "https://arxiv.org/abs/2512.18746",
     "pdf_url": "https://arxiv.org/pdf/2512.18746",
-    "github_repo": "bingreeky/MemEvolve",
-    "github_stars": 302,
-    "hf_repo": null,
-    "hf_likes": 31,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=qpkG0eKx4v",
     "openreview_average": null,
     "citation_count": 154,
@@ -330,7 +379,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.18746",
+        "upvotes": 31
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bingreeky/MemEvolve",
+        "url": "https://github.com/bingreeky/MemEvolve",
+        "stars": 302
+      }
+    ]
   },
   {
     "id": "2509.25911",
@@ -361,11 +425,6 @@
     "why_zh": "适合关注LLM智能体长期记忆管理与强化学习结合的研究者；其以问答准确率为奖励直接优化记忆构建的训练范式及多组件记忆架构设计具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2509.25911",
     "pdf_url": "https://arxiv.org/pdf/2509.25911",
-    "github_repo": "wangyu-ustc/Mem-alpha",
-    "github_stars": 229,
-    "hf_repo": null,
-    "hf_likes": 15,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=nrEgSiZ3vW",
     "openreview_average": null,
     "citation_count": 186,
@@ -391,7 +450,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.25911",
+        "upvotes": 15
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "wangyu-ustc/Mem-alpha",
+        "url": "https://github.com/wangyu-ustc/Mem-alpha",
+        "stars": 229
+      }
+    ]
   },
   {
     "id": "2512.23675",
@@ -429,11 +503,6 @@
     "why_zh": "适合关注长上下文效率与架构扩展性的研究者；其将上下文压缩为权重更新的思路及元学习初始化策略，可为高效长序列建模提供新视角。",
     "abs_url": "https://arxiv.org/abs/2512.23675",
     "pdf_url": "https://arxiv.org/pdf/2512.23675",
-    "github_repo": "test-time-training/e2e",
-    "github_stars": 722,
-    "hf_repo": null,
-    "hf_likes": 24,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=b1IBlEzRDq",
     "openreview_average": null,
     "citation_count": 113,
@@ -458,7 +527,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.23675",
+        "upvotes": 24
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "test-time-training/e2e",
+        "url": "https://github.com/test-time-training/e2e",
+        "stars": 722
+      }
+    ]
   },
   {
     "id": "2602.15902",
@@ -487,11 +571,6 @@
     "why_zh": "适合关注长上下文推理、上下文蒸馏与参数高效适配的研究者阅读；其元学习生成 LoRA 的思路可借鉴于降低重复上下文开销，并展示了超长上下文与真实 QA 上的效果。",
     "abs_url": "https://arxiv.org/abs/2602.15902",
     "pdf_url": "https://arxiv.org/pdf/2602.15902",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "olzhasAl/adilet-legal-qa-kz",
-    "hf_likes": 5,
-    "hf_downloads": 55,
     "openreview_url": "https://openreview.net/forum?id=iW1oBBO72S",
     "openreview_average": null,
     "citation_count": 103,
@@ -516,7 +595,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.15902",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "olzhasAl/adilet-legal-qa-kz",
+        "url": "https://huggingface.co/olzhasAl/adilet-legal-qa-kz",
+        "downloads": 55
+      }
+    ]
   },
   {
     "id": "2508.12790",
@@ -554,11 +648,6 @@
     "why_zh": "适合关注RLVR、开放式任务奖励建模与LLM风格控制的读者；可借鉴其评分细则构建、数据选择与训练框架，并了解开源模型在开放式基准上的收益与局限。",
     "abs_url": "https://arxiv.org/abs/2508.12790",
     "pdf_url": "https://arxiv.org/pdf/2508.12790",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "inclusionAI/Rubicon-Preview",
-    "hf_likes": 15,
-    "hf_downloads": 2192,
     "openreview_url": "https://openreview.net/forum?id=rqzljqvr1L",
     "openreview_average": null,
     "citation_count": 170,
@@ -584,7 +673,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.12790",
+        "upvotes": 15
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "inclusionAI/Rubicon-Preview",
+        "url": "https://huggingface.co/inclusionAI/Rubicon-Preview",
+        "downloads": 2192
+      }
+    ]
   },
   {
     "id": "2603.23516",
@@ -621,11 +725,6 @@
     "why_zh": "适合关注长上下文建模、记忆架构设计与高效推理的研究者；其稀疏注意力、KV缓存压缩与Memory Parallel策略可为突破百万token上下文瓶颈提供可借鉴的算法与工程思路。",
     "abs_url": "https://arxiv.org/abs/2603.23516",
     "pdf_url": "https://arxiv.org/pdf/2603.23516",
-    "github_repo": "EverMind-AI/MSA",
-    "github_stars": 3515,
-    "hf_repo": "EverMind-AI/MSA-4B",
-    "hf_likes": 53,
-    "hf_downloads": 169,
     "openreview_url": "https://openreview.net/forum?id=pfRc4xNq1u",
     "openreview_average": null,
     "citation_count": 11,
@@ -650,7 +749,29 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.23516",
+        "upvotes": 53
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "EverMind-AI/MSA-4B",
+        "url": "https://huggingface.co/EverMind-AI/MSA-4B",
+        "downloads": 169
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "EverMind-AI/MSA",
+        "url": "https://github.com/EverMind-AI/MSA",
+        "stars": 3515
+      }
+    ]
   },
   {
     "id": "2602.03315",
@@ -682,11 +803,6 @@
     "why_zh": "适合关注智能体记忆架构与检索策略的研究者；其将 RAG 和 KG 统一为特例的理论视角及超越语义相似性的检索机制具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2602.03315",
     "pdf_url": "https://arxiv.org/pdf/2602.03315",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=zSrvkj0ers",
     "openreview_average": null,
     "citation_count": 25,
@@ -711,7 +827,15 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.03315",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "2606.09079",
@@ -749,11 +873,6 @@
     "why_zh": "适合关注长上下文推理、KV缓存压缩与检索式索引训练的研究者阅读；可借鉴其前瞻稀疏注意力、无骨干解耦训练及PD分离服务评测思路。",
     "abs_url": "https://arxiv.org/abs/2606.09079",
     "pdf_url": "https://arxiv.org/pdf/2606.09079",
-    "github_repo": "libertywing/FlashMemory-Deepseek-V4",
-    "github_stars": 112,
-    "hf_repo": "libertywing/FlashMemory-Deepseek-V4",
-    "hf_likes": 67,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8,
@@ -778,7 +897,29 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.09079",
+        "upvotes": 67
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "libertywing/FlashMemory-Deepseek-V4",
+        "url": "https://huggingface.co/libertywing/FlashMemory-Deepseek-V4",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "libertywing/FlashMemory-Deepseek-V4",
+        "url": "https://github.com/libertywing/FlashMemory-Deepseek-V4",
+        "stars": 112
+      }
+    ]
   },
   {
     "id": "2606.26300",
@@ -812,11 +953,6 @@
     "why_zh": "适合关注编码智能体奖励设计与RLVR的研究者；可借鉴其三维验证质量框架及四种奖励构造的对比实验设计，理解奖励黑客成因与缓解策略。",
     "abs_url": "https://arxiv.org/abs/2606.26300",
     "pdf_url": "https://arxiv.org/pdf/2606.26300",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 53,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=6sLgJDh75y",
     "openreview_average": null,
     "citation_count": 38,
@@ -841,7 +977,15 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.26300",
+        "upvotes": 53
+      }
+    ]
   },
   {
     "id": "2609.22978",
@@ -876,11 +1020,6 @@
     "why_zh": "适合关注大规模 RL 训练基础设施、沙箱调度与资源超配的研究者；其多后端统一抽象、与训练框架协同的生命周期管理及高密度内存优化方案具有工程参考价值。",
     "abs_url": "https://arxiv.org/abs/2609.22978",
     "pdf_url": "https://arxiv.org/pdf/2609.22978",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "stratabox/terminal-bench-erofs",
-    "hf_likes": 5,
-    "hf_downloads": 577,
     "openreview_url": "https://openreview.net/forum?id=YTBXt09Uva",
     "openreview_average": null,
     "citation_count": 24,
@@ -905,7 +1044,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2609.22978",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "stratabox/terminal-bench-erofs",
+        "url": "https://huggingface.co/stratabox/terminal-bench-erofs",
+        "downloads": 577
+      }
+    ]
   },
   {
     "id": "2610.12369",
@@ -934,11 +1088,6 @@
     "why_zh": "适合关注具身智能、机器人策略与代码生成交叉方向的研究者；其显式状态建模与闭环自我改进机制可为VLA数据引擎及跨任务能力积累提供新思路。",
     "abs_url": "https://arxiv.org/abs/2610.12369",
     "pdf_url": "https://arxiv.org/pdf/2610.12369",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 24,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 37,
@@ -963,7 +1112,15 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.12369",
+        "upvotes": 24
+      }
+    ]
   },
   {
     "id": "2605.15184",
@@ -991,11 +1148,6 @@
     "why_zh": "适合关注智能体搜索架构与检索策略交互的研究者；实验设计（多框架对比、干扰文本递增）及工具输出呈现方式的讨论对构建实用RAG智能体有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2605.15184",
     "pdf_url": "https://arxiv.org/pdf/2605.15184",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 45,
@@ -1056,11 +1208,6 @@
     "why_zh": "适合关注AI记忆机制与认知架构的研究者；可借鉴其人类-AI记忆映射思路及SALM框架设计，为构建长期记忆驱动的AI系统提供理论参考。",
     "abs_url": "https://arxiv.org/abs/2411.00489",
     "pdf_url": "https://arxiv.org/pdf/2411.00489",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=XCeaJEOzq7",
     "openreview_average": null,
     "citation_count": 32,
@@ -1087,7 +1234,15 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.00489",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "2601.23254",
@@ -1120,11 +1275,6 @@
     "why_zh": "适合关注代码补全检索策略的研究者。本文以实证方式揭示简单词法检索的潜力与局限，其无索引设计对降低RAG系统工程复杂度有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2601.23254",
     "pdf_url": "https://arxiv.org/pdf/2601.23254",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10,
@@ -1179,11 +1329,6 @@
     "why_zh": "适合关注长程智能体强化学习中奖励稀疏与信用分配问题的研究者；其闭式重分配机制无需额外训练模块，可直接借鉴于 GRPO 框架下的多步决策优化。",
     "abs_url": "https://arxiv.org/abs/2609.04094",
     "pdf_url": "https://arxiv.org/pdf/2609.04094",
-    "github_repo": "IBM/draco",
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 21,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8,
@@ -1208,7 +1353,22 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2609.04094",
+        "upvotes": 21
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "IBM/draco",
+        "url": "https://github.com/IBM/draco",
+        "stars": 0
+      }
+    ]
   },
   {
     "id": "2610.15840",
@@ -1236,11 +1396,6 @@
     "why_zh": "适合关注LLM智能体RL中信用分配与稀疏奖励问题的研究者；LVRL免训练critic的设计可借鉴于其他需步级价值估计的场景，4B至32B多规模实验设置亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2610.15840",
     "pdf_url": "https://arxiv.org/pdf/2610.15840",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=U28Rqi5ouc",
     "openreview_average": null,
     "citation_count": 3,
@@ -1297,11 +1452,6 @@
     "why_zh": "适合关注LLM智能体推理效率与自适应决策的研究者；LoGiC的似然信号设计可迁移至其他需动态控制计算开销的序列决策场景。",
     "abs_url": "https://arxiv.org/abs/2610.12061",
     "pdf_url": "https://arxiv.org/pdf/2610.12061",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=hupwdXzUgM",
     "openreview_average": null,
     "citation_count": 2,
@@ -1360,11 +1510,6 @@
     "why_zh": "适合研究长程智能体强化学习与稀疏奖励信用分配的研究者阅读；其自生成信用、组内重缩放和优势重加权的组合提供了可借鉴的端到端方案，并给出跨模型规模的分析。",
     "abs_url": "https://arxiv.org/abs/2610.28388",
     "pdf_url": "https://arxiv.org/pdf/2610.28388",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 8,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,
@@ -1387,6 +1532,14 @@
     "tags": [
       "Agents, Tools & Long-Context Memory"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.28388",
+        "upvotes": 8
+      }
+    ]
   }
 ]

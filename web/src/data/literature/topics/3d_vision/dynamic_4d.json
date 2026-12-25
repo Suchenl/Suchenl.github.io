@@ -25,11 +25,6 @@
     "why_zh": "适合从事动态场景重建与实时渲染的研究者阅读；其将3D高斯泼溅扩展至时空域并以神经特征替代球谐函数的思路，对兼顾渲染质量与存储效率的管线设计具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2312.16812",
     "pdf_url": "https://arxiv.org/pdf/2312.16812",
-    "github_repo": "oppo-us-research/SpacetimeGaussians",
-    "github_stars": 847,
-    "hf_repo": null,
-    "hf_likes": 10,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=AAPvG3i60M",
     "openreview_average": null,
     "citation_count": 654,
@@ -56,7 +51,22 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.16812",
+        "upvotes": 10
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "oppo-us-research/SpacetimeGaussians",
+        "url": "https://github.com/oppo-us-research/SpacetimeGaussians",
+        "stars": 847
+      }
+    ]
   },
   {
     "id": "2312.14937",
@@ -88,11 +98,6 @@
     "why_zh": "适合关注动态场景新视角合成、高斯表示与可编辑重建的研究者阅读；其稀疏控制点分解、变形 MLP 和 ARAP 约束为兼顾渲染速度、运动一致性与外观保持的编辑提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2312.14937",
     "pdf_url": "https://arxiv.org/pdf/2312.14937",
-    "github_repo": "yihua7/SC-GS",
-    "github_stars": 662,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=IQyB8c8Yu3",
     "openreview_average": null,
     "citation_count": 605,
@@ -120,7 +125,22 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.14937",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "yihua7/SC-GS",
+        "url": "https://github.com/yihua7/SC-GS",
+        "stars": 662
+      }
+    ]
   },
   {
     "id": "2310.08528",
@@ -154,11 +174,6 @@
     "why_zh": "适合关注动态场景重建与实时渲染的研究者。其分解式神经体素编码与高斯形变预测的设计思路，可为4D场景表示与高效渲染提供可借鉴的技术路线。",
     "abs_url": "https://arxiv.org/abs/2310.08528",
     "pdf_url": "https://arxiv.org/pdf/2310.08528",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=dbyp28gUMo",
     "openreview_average": null,
     "citation_count": 2260,
@@ -187,7 +202,15 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2310.08528",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2309.13101",
@@ -217,11 +240,6 @@
     "why_zh": "适合关注动态场景重建与实时渲染的研究者；其退火平滑训练机制和可微高斯光栅化器设计对处理真实世界不精确位姿问题具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2309.13101",
     "pdf_url": "https://arxiv.org/pdf/2309.13101",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Sl2hkqH4OC",
     "openreview_average": null,
     "citation_count": 1356,
@@ -249,7 +267,15 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2309.13101",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2507.10065",
@@ -282,11 +308,6 @@
     "why_zh": "适合从事动态场景重建、4D高斯表示及单目视频理解的研究者阅读；其将视图合成与几何重建统一建模的思路，以及低监督大规模训练范式，可为多任务联合学习提供设计参考。",
     "abs_url": "https://arxiv.org/abs/2507.10065",
     "pdf_url": "https://arxiv.org/pdf/2507.10065",
-    "github_repo": "chenguolin/MoVieS",
-    "github_stars": 492,
-    "hf_repo": "chenguolin/MoVieS",
-    "hf_likes": 24,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=B1Zn2v2oXX",
     "openreview_average": null,
     "citation_count": 42,
@@ -312,7 +333,29 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2507.10065",
+        "upvotes": 24
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "chenguolin/MoVieS",
+        "url": "https://huggingface.co/chenguolin/MoVieS",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "chenguolin/MoVieS",
+        "url": "https://github.com/chenguolin/MoVieS",
+        "stars": 492
+      }
+    ]
   },
   {
     "id": "2511.19971",
@@ -341,11 +384,6 @@
     "why_zh": "适合关注4D重建与3D基础模型免训练扩展的研究者；其利用注意力层隐式动态线索、以gram相似度聚合时序信息的思路，可为无需微调的时序几何任务提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2511.19971",
     "pdf_url": "https://arxiv.org/pdf/2511.19971",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=lG0MLyS9f7",
     "openreview_average": null,
     "citation_count": 54,
@@ -371,7 +409,15 @@
       "Findings",
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.19971",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2512.03004",
@@ -409,11 +455,6 @@
     "why_zh": "适合关注前馈式3D/4D重建、高斯泼溅及自动驾驶场景建模的研究者；其将位姿建模为输出的范式及动态头、寿命头设计可为无标定多视角重建提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2512.03004",
     "pdf_url": "https://arxiv.org/pdf/2512.03004",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jStVJKx41y",
     "openreview_average": null,
     "citation_count": 64,
@@ -471,11 +512,6 @@
     "why_zh": "适合关注动态场景重建与高斯泼溅方法的研究者；其自由时空基元设计与运动函数机制可为处理复杂运动场景提供可借鉴的新思路。",
     "abs_url": "https://arxiv.org/abs/2506.05348",
     "pdf_url": "https://arxiv.org/pdf/2506.05348",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 6,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=6smIMSnOB7",
     "openreview_average": null,
     "citation_count": 8,
@@ -501,7 +537,15 @@
     "tags": [
       "Dynamic 4D Scene Modeling"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.05348",
+        "upvotes": 6
+      }
+    ]
   },
   {
     "id": "2412.19584",
@@ -528,11 +572,6 @@
     "why_zh": "适合关注视频场景分解、动态物体剔除和静态背景重建的研究者阅读；其结合运动掩码与动态感知高斯泼溅优化的思路，以及在复杂运动、动态物体占比较大场景下无需相机位姿输入的鲁棒性，可供相关方法借鉴。",
     "abs_url": "https://arxiv.org/abs/2412.19584",
     "pdf_url": "https://arxiv.org/pdf/2412.19584",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 47,

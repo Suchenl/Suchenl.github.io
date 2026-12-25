@@ -26,11 +26,6 @@
     "why_zh": "适合关注视频生成与编辑统一建模的研究者；其VCU接口设计与Context Adapter的时空维度注入机制，可为多任务视频扩散模型的架构设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2503.07598",
     "pdf_url": "https://arxiv.org/pdf/2503.07598",
-    "github_repo": "ali-vilab/VACE",
-    "github_stars": 4105,
-    "hf_repo": "Wan-AI/Wan2.1-VACE-14B",
-    "hf_likes": 58,
-    "hf_downloads": 129003,
     "openreview_url": "https://openreview.net/forum?id=YvldEQNmTn",
     "openreview_average": null,
     "citation_count": 803,
@@ -57,7 +52,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": "/research/papers/2025/vace/"
+    "note_href": "/research/papers/2025/vace/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.07598",
+        "upvotes": 58
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Wan-AI/Wan2.1-VACE-14B",
+        "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
+        "downloads": 129003
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ali-vilab/VACE",
+        "url": "https://github.com/ali-vilab/VACE",
+        "stars": 4105
+      }
+    ]
   },
   {
     "id": "2502.11079",
@@ -90,11 +107,6 @@
     "why_zh": "适合关注视频生成中主体一致性、跨模态对齐及多主体场景的研究者；其联合文本-图像注入设计与三元组训练策略对解决内容泄漏和主体混淆问题具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2502.11079",
     "pdf_url": "https://arxiv.org/pdf/2502.11079",
-    "github_repo": "Phantom-video/Phantom",
-    "github_stars": 1539,
-    "hf_repo": "vantagewithai/BindWeave-GGUF",
-    "hf_likes": 55,
-    "hf_downloads": 4617,
     "openreview_url": "https://openreview.net/forum?id=zRPIHNVbgH",
     "openreview_average": null,
     "citation_count": 202,
@@ -120,7 +132,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.11079",
+        "upvotes": 55
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "vantagewithai/BindWeave-GGUF",
+        "url": "https://huggingface.co/vantagewithai/BindWeave-GGUF",
+        "downloads": 4617
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Phantom-video/Phantom",
+        "url": "https://github.com/Phantom-video/Phantom",
+        "stars": 1539
+      }
+    ]
   },
   {
     "id": "2406.05338",
@@ -155,11 +189,6 @@
     "why_zh": "适合关注视频生成中运动控制与免训练方法的研究者；其以稀疏时间注意力权重表征运动、单次去噪直接提取的机制，可为运动迁移与可控生成任务提供轻量级设计参考。",
     "abs_url": "https://arxiv.org/abs/2406.05338",
     "pdf_url": "https://arxiv.org/pdf/2406.05338",
-    "github_repo": "bujiazi/motionclone",
-    "github_stars": 772,
-    "hf_repo": null,
-    "hf_likes": 40,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=aY3L65HgHJ",
     "openreview_average": null,
     "citation_count": 153,
@@ -186,7 +215,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.05338",
+        "upvotes": 40
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bujiazi/motionclone",
+        "url": "https://github.com/bujiazi/motionclone",
+        "stars": 772
+      }
+    ]
   },
   {
     "id": "2506.03140",
@@ -221,11 +265,6 @@
     "why_zh": "适合关注视频生成中相机运动控制的研究者。其免参数、免微调的参考视频控制范式及统一I2V/V2V框架设计，可为交互式视频生成系统提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2506.03140",
     "pdf_url": "https://arxiv.org/pdf/2506.03140",
-    "github_repo": "KlingAIResearch/CamCloneMaster",
-    "github_stars": 164,
-    "hf_repo": "KlingTeam/CameraClone-Dataset",
-    "hf_likes": 4,
-    "hf_downloads": 797,
     "openreview_url": "https://openreview.net/forum?id=aCdrFqnN4w",
     "openreview_average": null,
     "citation_count": 65,
@@ -251,7 +290,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.03140",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/CameraClone-Dataset",
+        "url": "https://huggingface.co/KlingTeam/CameraClone-Dataset",
+        "downloads": 797
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "KlingAIResearch/CamCloneMaster",
+        "url": "https://github.com/KlingAIResearch/CamCloneMaster",
+        "stars": 164
+      }
+    ]
   },
   {
     "id": "2510.20888",
@@ -283,11 +344,6 @@
     "why_zh": "适合关注可控视频生成与扩散模型架构设计的研究者；其上下文内生成范式、MoT即插即用设计及时间偏置位置编码思路，对设计通用条件控制方案具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2510.20888",
     "pdf_url": "https://arxiv.org/pdf/2510.20888",
-    "github_repo": "bytedance/Video-As-Prompt",
-    "github_stars": 466,
-    "hf_repo": "BianYx/VAP-Data",
-    "hf_likes": 49,
-    "hf_downloads": 3107,
     "openreview_url": "https://openreview.net/forum?id=8FihPljvWf",
     "openreview_average": null,
     "citation_count": 32,
@@ -312,7 +368,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.20888",
+        "upvotes": 49
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BianYx/VAP-Data",
+        "url": "https://huggingface.co/BianYx/VAP-Data",
+        "downloads": 3107
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bytedance/Video-As-Prompt",
+        "url": "https://github.com/bytedance/Video-As-Prompt",
+        "stars": 466
+      }
+    ]
   },
   {
     "id": "2401.15977",
@@ -349,11 +427,6 @@
     "why_zh": "适合关注视频生成一致性与运动可控性的研究者；其两阶段分解思路及运动增强时序注意力模块可为视频扩散模型中的时序建模与轨迹控制提供可借鉴的设计范式。",
     "abs_url": "https://arxiv.org/abs/2401.15977",
     "pdf_url": "https://arxiv.org/pdf/2401.15977",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 39,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=O579klEwgZ",
     "openreview_average": null,
     "citation_count": 305,
@@ -380,7 +453,15 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2401.15977",
+        "upvotes": 39
+      }
+    ]
   },
   {
     "id": "2602.08277",
@@ -413,11 +494,6 @@
     "why_zh": "适合关注可控视频生成、实例插入与视频编辑的研究者阅读；其稀疏关键帧控制、分布偏移缓解设计和PISCO-Bench评测设置具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2602.08277",
     "pdf_url": "https://arxiv.org/pdf/2602.08277",
-    "github_repo": "taco-group/PISCO",
-    "github_stars": 63,
-    "hf_repo": "xiangbog/PISCO-Dataset",
-    "hf_likes": 13,
-    "hf_downloads": 480,
     "openreview_url": "https://openreview.net/forum?id=6JxPJz9oJ3",
     "openreview_average": null,
     "citation_count": 18,
@@ -442,7 +518,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.08277",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "xiangbog/PISCO-Dataset",
+        "url": "https://huggingface.co/xiangbog/PISCO-Dataset",
+        "downloads": 480
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "taco-group/PISCO",
+        "url": "https://github.com/taco-group/PISCO",
+        "stars": 63
+      }
+    ]
   },
   {
     "id": "2511.15700",
@@ -476,11 +574,6 @@
     "why_zh": "适合关注视频生成与内容定制的研究者阅读。文章从首帧作用的新视角出发，给出低样本、免改架构的定制思路，可借鉴其问题洞察与实验设定。",
     "abs_url": "https://arxiv.org/abs/2511.15700",
     "pdf_url": "https://arxiv.org/pdf/2511.15700",
-    "github_repo": "zli12321/FFGO-Video-Customization",
-    "github_stars": 200,
-    "hf_repo": null,
-    "hf_likes": 44,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=sHb11Aja5F",
     "openreview_average": null,
     "citation_count": 13,
@@ -505,7 +598,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.15700",
+        "upvotes": 44
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zli12321/FFGO-Video-Customization",
+        "url": "https://github.com/zli12321/FFGO-Video-Customization",
+        "stars": 200
+      }
+    ]
   },
   {
     "id": "2509.17627",
@@ -539,11 +647,6 @@
     "why_zh": "适合关注视频编辑与扩散模型的研究者。其免掩码范式、InsertPipe数据管线及偏好优化策略对视频生成中的主体一致性与场景融合问题具有借鉴意义，InsertBench亦可作为评测基准。",
     "abs_url": "https://arxiv.org/abs/2509.17627",
     "pdf_url": "https://arxiv.org/pdf/2509.17627",
-    "github_repo": "Phantom-video/OmniInsert",
-    "github_stars": 163,
-    "hf_repo": null,
-    "hf_likes": 66,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=nT5pbnUltu",
     "openreview_average": null,
     "citation_count": 14,
@@ -570,7 +673,22 @@
       "Findings",
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.17627",
+        "upvotes": 66
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Phantom-video/OmniInsert",
+        "url": "https://github.com/Phantom-video/OmniInsert",
+        "stars": 163
+      }
+    ]
   },
   {
     "id": "2412.05263",
@@ -603,11 +721,6 @@
     "why_zh": "适合关注视频生成时序可控性与多事件编排的研究者；ReRoPE时间位置编码设计及时间锚定微调策略可为扩散模型的条件控制提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2412.05263",
     "pdf_url": "https://arxiv.org/pdf/2412.05263",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 10,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=9FMqwBb4vL",
     "openreview_average": null,
     "citation_count": 71,
@@ -633,7 +746,15 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.05263",
+        "upvotes": 10
+      }
+    ]
   },
   {
     "id": "2404.15789",
@@ -662,11 +783,6 @@
     "why_zh": "适合关注可控视频生成与相机运动控制的研究者。其免训练范式避免了大规模参数训练，单样本/少样本解耦策略及泊松方程求解思路可为视频运动解耦任务提供可借鉴的技术路径。",
     "abs_url": "https://arxiv.org/abs/2404.15789",
     "pdf_url": "https://arxiv.org/pdf/2404.15789",
-    "github_repo": "sjtuplayer/MotionMaster",
-    "github_stars": 103,
-    "hf_repo": null,
-    "hf_likes": 12,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=vy1im1qxYk",
     "openreview_average": null,
     "citation_count": 70,
@@ -693,7 +809,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2404.15789",
+        "upvotes": 12
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "sjtuplayer/MotionMaster",
+        "url": "https://github.com/sjtuplayer/MotionMaster",
+        "stars": 103
+      }
+    ]
   },
   {
     "id": "2601.01425",
@@ -726,11 +857,6 @@
     "why_zh": "适合关注视频生成、人脸替换及Diffusion Transformer条件注入的研究者。其双向四元组数据构造、合成到真实课程学习及身份一致性强化学习策略，对多模态条件融合与长时序身份保持任务具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2601.01425",
     "pdf_url": "https://arxiv.org/pdf/2601.01425",
-    "github_repo": "bytedance/DreamID-V",
-    "github_stars": 709,
-    "hf_repo": "XuGuo699/DreamID-V",
-    "hf_likes": 53,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=GO0WmaxzFy",
     "openreview_average": null,
     "citation_count": 16,
@@ -756,7 +882,29 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.01425",
+        "upvotes": 53
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "XuGuo699/DreamID-V",
+        "url": "https://huggingface.co/XuGuo699/DreamID-V",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bytedance/DreamID-V",
+        "url": "https://github.com/bytedance/DreamID-V",
+        "stars": 709
+      }
+    ]
   },
   {
     "id": "2602.08068",
@@ -785,11 +933,6 @@
     "why_zh": "适合关注视频生成中相机控制与预训练模型适配的研究者。其利用RoPE低频冗余注入相机信息的思路，对理解位置编码频谱特性及设计轻量可控生成方案有参考价值。",
     "abs_url": "https://arxiv.org/abs/2602.08068",
     "pdf_url": "https://arxiv.org/pdf/2602.08068",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Lg8yWxgaIA",
     "openreview_average": null,
     "citation_count": 32,
@@ -845,11 +988,6 @@
     "why_zh": "适合关注视频生成、图层分解与合成方向的研究者；其子片段加层嵌入的统一建模思路及多阶段LoRA训练策略对处理分层数据稀缺问题具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2506.04228",
     "pdf_url": "https://arxiv.org/pdf/2506.04228",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 13,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=VflPPtAiYz",
     "openreview_average": null,
     "citation_count": 19,
@@ -875,7 +1013,15 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.04228",
+        "upvotes": 13
+      }
+    ]
   },
   {
     "id": "2601.07833",
@@ -906,11 +1052,6 @@
     "why_zh": "适合关注视频编辑与效果迁移的研究者。其自动化数据生成流水线（LoRA适配器与程序化时序效果组合）及三元组数据构建思路，可为视频生成领域的数据工程提供可借鉴方案。",
     "abs_url": "https://arxiv.org/abs/2601.07833",
     "pdf_url": "https://arxiv.org/pdf/2601.07833",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "maxwelljones14/refVFX_dataset",
-    "hf_likes": 1,
-    "hf_downloads": 697,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8,
@@ -935,7 +1076,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.07833",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "maxwelljones14/refVFX_dataset",
+        "url": "https://huggingface.co/maxwelljones14/refVFX_dataset",
+        "downloads": 697
+      }
+    ]
   },
   {
     "id": "2601.14250",
@@ -969,11 +1125,6 @@
     "why_zh": "适合关注视频生成、时空建模及多任务统一框架的研究者；其参考解耦与任务自适应对齐设计可为视频迁移中灵活性与效率的权衡提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2601.14250",
     "pdf_url": "https://arxiv.org/pdf/2601.14250",
-    "github_repo": "PangzeCheung/OmniTransfer",
-    "github_stars": 237,
-    "hf_repo": null,
-    "hf_likes": 48,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 7,
@@ -998,7 +1149,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.14250",
+        "upvotes": 48
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PangzeCheung/OmniTransfer",
+        "url": "https://github.com/PangzeCheung/OmniTransfer",
+        "stars": 237
+      }
+    ]
   },
   {
     "id": "2607.24591",
@@ -1036,11 +1202,6 @@
     "why_zh": "适合关注可控视频生成与相机参数建模的研究者；其逐像素射线注入与解耦训练策略为多参数联合控制提供了可借鉴的技术路径，合成数据管线设计亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2607.24591",
     "pdf_url": "https://arxiv.org/pdf/2607.24591",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=KKFDkF2c5t",
     "openreview_average": null,
     "citation_count": 16,
@@ -1096,11 +1257,6 @@
     "why_zh": "适合关注视频生成中相机可控性与位置编码设计的读者；其将相机控制内化为坐标系属性的思路及Normalize-Gate-Inject训练策略，对位姿条件注入与预训练模型改造均有参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.27345",
     "pdf_url": "https://arxiv.org/pdf/2606.27345",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Michaelqaz/SCoPE-Gallery",
-    "hf_likes": 1,
-    "hf_downloads": 741,
     "openreview_url": "https://openreview.net/forum?id=XqhqthjC3r",
     "openreview_average": null,
     "citation_count": 27,
@@ -1125,7 +1281,22 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.27345",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Michaelqaz/SCoPE-Gallery",
+        "url": "https://huggingface.co/Michaelqaz/SCoPE-Gallery",
+        "downloads": 741
+      }
+    ]
   },
   {
     "id": "2510.02226",
@@ -1153,11 +1324,6 @@
     "why_zh": "适合关注视频生成时序可控性的研究者；其基于注意力图优化的免训练思路可迁移至其他扩散模型的时间控制任务，三个互补原则的设计具有方法论参考价值。",
     "abs_url": "https://arxiv.org/abs/2510.02226",
     "pdf_url": "https://arxiv.org/pdf/2510.02226",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Fy8egglbEZ",
     "openreview_average": null,
     "citation_count": 14,
@@ -1212,11 +1378,6 @@
     "why_zh": "适合关注视频生成可控性与多主体一致性方向的研究者；其时间戳条件化与逐标记拼接设计为轻量级时间控制提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2512.10943",
     "pdf_url": "https://arxiv.org/pdf/2512.10943",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10,
@@ -1274,11 +1435,6 @@
     "why_zh": "适合关注角色动画、运动迁移与DiT架构的研究者。其分而治之的异构运动表征设计、身份无关学习策略及多阶段蒸馏加速方案，对构建可控、高保真视频生成系统具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.03160",
     "pdf_url": "https://arxiv.org/pdf/2603.03160",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 25,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11,
@@ -1303,6 +1459,14 @@
     "tags": [
       "Controllable Video Generation & Editing"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.03160",
+        "upvotes": 25
+      }
+    ]
   }
 ]

@@ -33,11 +33,6 @@
     "why_zh": "适合关注扩散/流匹配模型与RL对齐的研究者；ODE-to-SDE转换思路可迁移至其他确定性生成模型的探索采样，去噪缩减策略对训练效率优化有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2505.05470",
     "pdf_url": "https://arxiv.org/pdf/2505.05470",
-    "github_repo": "yifan123/flow_grpo",
-    "github_stars": 2623,
-    "hf_repo": "jieliu/SD3.5M-FlowGRPO-Text",
-    "hf_likes": 88,
-    "hf_downloads": 337,
     "openreview_url": "https://openreview.net/forum?id=oCBKGw5HNf",
     "openreview_average": null,
     "citation_count": 985,
@@ -63,7 +58,29 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.05470",
+        "upvotes": 88
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "jieliu/SD3.5M-FlowGRPO-Text",
+        "url": "https://huggingface.co/jieliu/SD3.5M-FlowGRPO-Text",
+        "downloads": 337
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "yifan123/flow_grpo",
+        "url": "https://github.com/yifan123/flow_grpo",
+        "stars": 2623
+      }
+    ]
   },
   {
     "id": "2501.13918",
@@ -104,11 +121,6 @@
     "why_zh": "适合关注视频生成对齐与强化学习微调的研究者。其多维度偏好数据构建流程、VideoReward设计消融及三种flow对齐算法的对比实验，可为flow-based生成模型的RLHF实践提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2501.13918",
     "pdf_url": "https://arxiv.org/pdf/2501.13918",
-    "github_repo": "KwaiVGI/VideoAlign",
-    "github_stars": 536,
-    "hf_repo": "KlingTeam/VideoGen-RewardBench",
-    "hf_likes": 53,
-    "hf_downloads": 6784,
     "openreview_url": "https://openreview.net/forum?id=nHkg4yc7SP",
     "openreview_average": null,
     "citation_count": 418,
@@ -134,7 +146,29 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.13918",
+        "upvotes": 53
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/VideoGen-RewardBench",
+        "url": "https://huggingface.co/KlingTeam/VideoGen-RewardBench",
+        "downloads": 6784
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "KwaiVGI/VideoAlign",
+        "url": "https://github.com/KwaiVGI/VideoAlign",
+        "stars": 536
+      }
+    ]
   },
   {
     "id": "2508.03789",
@@ -165,11 +199,6 @@
     "why_zh": "适合关注文生图评估与人类偏好对齐的研究者。HPDv3数据集的规模与质量覆盖范围具有参考价值，不确定性感知排序损失及CoHP迭代精化策略可为图像质量优化提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2508.03789",
     "pdf_url": "https://arxiv.org/pdf/2508.03789",
-    "github_repo": "MizzenAI/HPSv3",
-    "github_stars": 379,
-    "hf_repo": "MizzenAI/HPDv3",
-    "hf_likes": 22,
-    "hf_downloads": 2682,
     "openreview_url": "https://openreview.net/forum?id=MoB3r8UnsX",
     "openreview_average": null,
     "citation_count": 372,
@@ -195,7 +224,29 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2508.03789",
+        "upvotes": 22
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MizzenAI/HPDv3",
+        "url": "https://huggingface.co/MizzenAI/HPDv3",
+        "downloads": 2682
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MizzenAI/HPSv3",
+        "url": "https://github.com/MizzenAI/HPSv3",
+        "stars": 379
+      }
+    ]
   },
   {
     "id": "2505.07818",
@@ -230,11 +281,6 @@
     "why_zh": "适合关注RLHF在视觉生成中落地的研究者，可借鉴GRPO稳定性机制设计多任务、多奖励模型的统一优化框架。",
     "abs_url": "https://arxiv.org/abs/2505.07818",
     "pdf_url": "https://arxiv.org/pdf/2505.07818",
-    "github_repo": "XueZeyue/DanceGRPO",
-    "github_stars": 1663,
-    "hf_repo": "VincentNi/robotwin-blocks-ranking-rgb-rollouts",
-    "hf_likes": 33,
-    "hf_downloads": 188,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 602,
@@ -260,7 +306,29 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.07818",
+        "upvotes": 33
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "VincentNi/robotwin-blocks-ranking-rgb-rollouts",
+        "url": "https://huggingface.co/VincentNi/robotwin-blocks-ranking-rgb-rollouts",
+        "downloads": 188
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "XueZeyue/DanceGRPO",
+        "url": "https://github.com/XueZeyue/DanceGRPO",
+        "stars": 1663
+      }
+    ]
   },
   {
     "id": "2505.10446",
@@ -290,11 +358,6 @@
     "why_zh": "适合关注扩散语言模型推理与强化学习的研究者阅读；其将反向扩散步骤建模为可优化思考动作，并讨论SEDD与LLaDA中的策略设计，可为非自回归推理轨迹优化提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2505.10446",
     "pdf_url": "https://arxiv.org/pdf/2505.10446",
-    "github_repo": "maple-research-lab/LLaDOU",
-    "github_stars": 84,
-    "hf_repo": "maple-research-lab/LLaDOU-v0-Math",
-    "hf_likes": 0,
-    "hf_downloads": 17,
     "openreview_url": "https://openreview.net/forum?id=aDTcN3yZGE",
     "openreview_average": null,
     "citation_count": 83,
@@ -320,7 +383,23 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "maple-research-lab/LLaDOU-v0-Math",
+        "url": "https://huggingface.co/maple-research-lab/LLaDOU-v0-Math",
+        "downloads": 17
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "maple-research-lab/LLaDOU",
+        "url": "https://github.com/maple-research-lab/LLaDOU",
+        "stars": 84
+      }
+    ]
   },
   {
     "id": "2412.14167",
@@ -354,11 +433,6 @@
     "why_zh": "适合关注视频生成质量优化与偏好对齐的研究者；其OmniScore设计与偏好对重加权策略可为多模态扩散模型的对齐训练提供可迁移思路。",
     "abs_url": "https://arxiv.org/abs/2412.14167",
     "pdf_url": "https://arxiv.org/pdf/2412.14167",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Rapidata/text-2-video-human-preferences-seedance-1-pro",
-    "hf_likes": 1,
-    "hf_downloads": 3806,
     "openreview_url": "https://openreview.net/forum?id=DO6ubMbqeH",
     "openreview_average": null,
     "citation_count": 166,
@@ -384,7 +458,22 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.14167",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Rapidata/text-2-video-human-preferences-seedance-1-pro",
+        "url": "https://huggingface.co/Rapidata/text-2-video-human-preferences-seedance-1-pro",
+        "downloads": 3806
+      }
+    ]
   },
   {
     "id": "2605.08063",
@@ -422,11 +511,6 @@
     "why_zh": "适合关注文生图多任务对齐、RL后训练与蒸馏的研究者阅读；其两阶段教师-学生整合、任务路由标注和MAR设计，可为缓解奖励稀疏、梯度干扰及美学退化提供可借鉴方案。",
     "abs_url": "https://arxiv.org/abs/2605.08063",
     "pdf_url": "https://arxiv.org/pdf/2605.08063",
-    "github_repo": "CostaliyA/Flow-OPD",
-    "github_stars": 315,
-    "hf_repo": "CostaliyA/Flow-OPD",
-    "hf_likes": 62,
-    "hf_downloads": 32,
     "openreview_url": "https://openreview.net/forum?id=Zh2CiN2hxc",
     "openreview_average": null,
     "citation_count": 80,
@@ -451,7 +535,29 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.08063",
+        "upvotes": 62
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "CostaliyA/Flow-OPD",
+        "url": "https://huggingface.co/CostaliyA/Flow-OPD",
+        "downloads": 32
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "CostaliyA/Flow-OPD",
+        "url": "https://github.com/CostaliyA/Flow-OPD",
+        "stars": 315
+      }
+    ]
   },
   {
     "id": "2512.00425",
@@ -481,11 +587,6 @@
     "why_zh": "适合关注视频生成物理一致性与后训练方法的研究者；其可验证奖励设计思路（代理量提取＋物理约束）可迁移至其他物理感知生成任务，NewtonBench-60K亦为可复用的评测资源。",
     "abs_url": "https://arxiv.org/abs/2512.00425",
     "pdf_url": "https://arxiv.org/pdf/2512.00425",
-    "github_repo": "cvlab-stonybrook/NewtonRewards",
-    "github_stars": 17,
-    "hf_repo": null,
-    "hf_likes": 51,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=CvIbQVmzvd",
     "openreview_average": null,
     "citation_count": 39,
@@ -511,6 +612,21 @@
     "tags": [
       "Generative Post-Training & Alignment"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.00425",
+        "upvotes": 51
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "cvlab-stonybrook/NewtonRewards",
+        "url": "https://github.com/cvlab-stonybrook/NewtonRewards",
+        "stars": 17
+      }
+    ]
   }
 ]

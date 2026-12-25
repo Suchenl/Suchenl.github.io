@@ -27,11 +27,6 @@
     "why_zh": "适合关注自回归视觉生成、扩散模型替代方案与缩放规律的研究者阅读；其核心价值在于将图像生成重构为多尺度预测，并提供与DiT在质量、速度、数据效率和可扩展性上的系统比较。",
     "abs_url": "https://arxiv.org/abs/2404.02905",
     "pdf_url": "https://arxiv.org/pdf/2404.02905",
-    "github_repo": "FoundationVision/VAR",
-    "github_stars": 8783,
-    "hf_repo": "slz1/wxy_var",
-    "hf_likes": 73,
-    "hf_downloads": 665,
     "openreview_url": "https://openreview.net/forum?id=gojL67CfS8",
     "openreview_average": null,
     "citation_count": 1490,
@@ -60,7 +55,29 @@
       "Oral",
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2404.02905",
+        "upvotes": 73
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "slz1/wxy_var",
+        "url": "https://huggingface.co/slz1/wxy_var",
+        "downloads": 665
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FoundationVision/VAR",
+        "url": "https://github.com/FoundationVision/VAR",
+        "stars": 8783
+      }
+    ]
   },
   {
     "id": "2406.11838",
@@ -90,11 +107,6 @@
     "why_zh": "适合关注自回归图像生成与连续值建模的研究者；其将扩散过程嵌入自回归框架以替代离散tokenizer的思路，可迁移至其他连续值序列生成任务。",
     "abs_url": "https://arxiv.org/abs/2406.11838",
     "pdf_url": "https://arxiv.org/pdf/2406.11838",
-    "github_repo": "LTH14/mar",
-    "github_stars": 1960,
-    "hf_repo": "jadechoghari/mar",
-    "hf_likes": 5,
-    "hf_downloads": 2269,
     "openreview_url": "https://openreview.net/forum?id=VNBIF0gmkb",
     "openreview_average": null,
     "citation_count": 954,
@@ -122,7 +134,29 @@
       "Spotlight",
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.11838",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "jadechoghari/mar",
+        "url": "https://huggingface.co/jadechoghari/mar",
+        "downloads": 2269
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LTH14/mar",
+        "url": "https://github.com/LTH14/mar",
+        "stars": 1960
+      }
+    ]
   },
   {
     "id": "2410.06940",
@@ -155,11 +189,6 @@
     "why_zh": "适合关注扩散模型训练效率与表征学习的读者；REPA以极简正则化实现显著加速，可借鉴其将外部表征知识注入生成模型的思路，降低大规模训练成本。",
     "abs_url": "https://arxiv.org/abs/2410.06940",
     "pdf_url": "https://arxiv.org/pdf/2410.06940",
-    "github_repo": "sihyun-yu/REPA",
-    "github_stars": 1749,
-    "hf_repo": "cpral/HomeIMG-641M-epoch15",
-    "hf_likes": 14,
-    "hf_downloads": 11,
     "openreview_url": "https://openreview.net/forum?id=DJSZGGZYVi",
     "openreview_average": null,
     "citation_count": 1065,
@@ -188,7 +217,29 @@
       "Oral",
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.06940",
+        "upvotes": 14
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "cpral/HomeIMG-641M-epoch15",
+        "url": "https://huggingface.co/cpral/HomeIMG-641M-epoch15",
+        "downloads": 11
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "sihyun-yu/REPA",
+        "url": "https://github.com/sihyun-yu/REPA",
+        "stars": 1749
+      }
+    ]
   },
   {
     "id": "2511.20645",
@@ -218,11 +269,6 @@
     "why_zh": "适合关注扩散模型架构设计与像素空间生成方法的研究者；其双层DiT解耦全局语义与局部纹理的设计，对端到端图像生成及自编码器替代方案具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2511.20645",
     "pdf_url": "https://arxiv.org/pdf/2511.20645",
-    "github_repo": "NVlabs/PixelDiT",
-    "github_stars": 1036,
-    "hf_repo": "nvidia/PixelDiT-1300M-1024px",
-    "hf_likes": 30,
-    "hf_downloads": 174,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 150,
@@ -248,7 +294,29 @@
     "tags": [
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.20645",
+        "upvotes": 30
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nvidia/PixelDiT-1300M-1024px",
+        "url": "https://huggingface.co/nvidia/PixelDiT-1300M-1024px",
+        "downloads": 174
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "NVlabs/PixelDiT",
+        "url": "https://github.com/NVlabs/PixelDiT",
+        "stars": 1036
+      }
+    ]
   },
   {
     "id": "2604.28190",
@@ -278,11 +346,6 @@
     "why_zh": "适合关注生成模型训练目标与评估指标的研究者。FD-loss提供了一种无需对抗训练或蒸馏即可优化分布距离的简洁范式，其关于FID排序失真的讨论对评估实践亦有参考价值。",
     "abs_url": "https://arxiv.org/abs/2604.28190",
     "pdf_url": "https://arxiv.org/pdf/2604.28190",
-    "github_repo": "Jiawei-Yang/FD-loss",
-    "github_stars": 585,
-    "hf_repo": "jjiaweiyang/FD-Loss",
-    "hf_likes": 29,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=9OK87o8Wkf",
     "openreview_average": null,
     "citation_count": 70,
@@ -308,7 +371,29 @@
       "Oral",
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.28190",
+        "upvotes": 29
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "jjiaweiyang/FD-Loss",
+        "url": "https://huggingface.co/jjiaweiyang/FD-Loss",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Jiawei-Yang/FD-loss",
+        "url": "https://github.com/Jiawei-Yang/FD-loss",
+        "stars": 585
+      }
+    ]
   },
   {
     "id": "2507.01467",
@@ -346,11 +431,6 @@
     "why_zh": "适合关注扩散模型训练效率与表征利用的研究者；REG以极低推理代价将语义引导嵌入去噪过程，其纠缠思路可迁移至其他生成架构的表征对齐设计。",
     "abs_url": "https://arxiv.org/abs/2507.01467",
     "pdf_url": "https://arxiv.org/pdf/2507.01467",
-    "github_repo": "Martinser/REG",
-    "github_stars": 282,
-    "hf_repo": "Savoxism/p22-coreg-vreg-routing",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=koEALFNBj1",
     "openreview_average": null,
     "citation_count": 144,
@@ -377,7 +457,23 @@
       "Oral",
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Savoxism/p22-coreg-vreg-routing",
+        "url": "https://huggingface.co/Savoxism/p22-coreg-vreg-routing",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Martinser/REG",
+        "url": "https://github.com/Martinser/REG",
+        "stars": 282
+      }
+    ]
   },
   {
     "id": "2512.10794",
@@ -413,11 +509,6 @@
     "why_zh": "适合关注扩散模型表示对齐与生成训练的研究者阅读；文章用大规模实证厘清空间结构的作用，并给出可直接借鉴的轻量改进iREPA，有助于理解REPA机制并提升训练收敛。",
     "abs_url": "https://arxiv.org/abs/2512.10794",
     "pdf_url": "https://arxiv.org/pdf/2512.10794",
-    "github_repo": "end2end-diffusion/irepa",
-    "github_stars": 276,
-    "hf_repo": "cpral/HomeIMG-641M-epoch15",
-    "hf_likes": 11,
-    "hf_downloads": 11,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 134,
@@ -443,7 +534,29 @@
     "tags": [
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.10794",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "cpral/HomeIMG-641M-epoch15",
+        "url": "https://huggingface.co/cpral/HomeIMG-641M-epoch15",
+        "downloads": 11
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "end2end-diffusion/irepa",
+        "url": "https://github.com/end2end-diffusion/irepa",
+        "stars": 276
+      }
+    ]
   },
   {
     "id": "1601.06759",
@@ -471,11 +584,6 @@
     "why_zh": "适合关注自回归图像生成与像素级概率建模的研究者；其二维循环结构与残差连接设计对构建高效序列模型有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1601.06759",
     "pdf_url": "https://arxiv.org/pdf/1601.06759",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Mubashir-2000/gated-pixelcnn-cifar10",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2648,
@@ -510,7 +618,16 @@
     "tags": [
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Mubashir-2000/gated-pixelcnn-cifar10",
+        "url": "https://huggingface.co/Mubashir-2000/gated-pixelcnn-cifar10",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2602.02493",
@@ -535,11 +652,6 @@
     "why_zh": "适合关注像素空间生成模型与感知损失设计的读者；其噪声门控策略和感知损失组合为简化单阶段扩散管线提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2602.02493",
     "pdf_url": "https://arxiv.org/pdf/2602.02493",
-    "github_repo": "Zehong-Ma/PixelGen",
-    "github_stars": 288,
-    "hf_repo": "linxin02/pixel_gen",
-    "hf_likes": 47,
-    "hf_downloads": 2,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 70,
@@ -565,7 +677,29 @@
     "tags": [
       "Autoregressive & Pixel-Space Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.02493",
+        "upvotes": 47
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "linxin02/pixel_gen",
+        "url": "https://huggingface.co/linxin02/pixel_gen",
+        "downloads": 2
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Zehong-Ma/PixelGen",
+        "url": "https://github.com/Zehong-Ma/PixelGen",
+        "stars": 288
+      }
+    ]
   },
   {
     "id": "2602.11401",
@@ -597,11 +731,6 @@
     "why_zh": "适合关注扩散模型、像素空间生成与 tokenizer 设计的研究者阅读；文章揭示条件信号顺序的关键作用，并提供对现有架构的简单改动思路及可借鉴的分析视角。",
     "abs_url": "https://arxiv.org/abs/2602.11401",
     "pdf_url": "https://arxiv.org/pdf/2602.11401",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=LFUaHUCO1a",
     "openreview_average": null,
     "citation_count": 53,

@@ -35,11 +35,6 @@
     "why_zh": "适合关注 Transformer 在视觉领域应用及模型架构设计的读者；ViT 的图像分块编码与预训练迁移策略对多模态及视觉基础模型研究有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2010.11929",
     "pdf_url": "https://arxiv.org/pdf/2010.11929",
-    "github_repo": "google-research/vision_transformer",
-    "github_stars": 12799,
-    "hf_repo": "google/vit-base-patch16-224",
-    "hf_likes": 26,
-    "hf_downloads": 3612510,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 74604,
@@ -77,7 +72,29 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2010.11929",
+        "upvotes": 26
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/vit-base-patch16-224",
+        "url": "https://huggingface.co/google/vit-base-patch16-224",
+        "downloads": 3612510
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "google-research/vision_transformer",
+        "url": "https://github.com/google-research/vision_transformer",
+        "stars": 12799
+      }
+    ]
   },
   {
     "id": "1706.03762",
@@ -111,11 +128,6 @@
     "why_zh": "作为 Transformer 架构的奠基之作，适合从事 NLP、序列建模及注意力机制研究的读者，可借鉴其多头注意力设计与并行化训练思路。",
     "abs_url": "https://arxiv.org/abs/1706.03762",
     "pdf_url": "https://arxiv.org/pdf/1706.03762",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "nvidia/canary-1b-v2",
-    "hf_likes": 154,
-    "hf_downloads": 237205,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 136912,
@@ -154,7 +166,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1706.03762",
+        "upvotes": 154
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nvidia/canary-1b-v2",
+        "url": "https://huggingface.co/nvidia/canary-1b-v2",
+        "downloads": 237205
+      }
+    ]
   },
   {
     "id": "2309.16588",
@@ -184,11 +211,6 @@
     "why_zh": "适合关注 ViT 内部机制与特征图质量的视觉研究者；register token 设计简洁，可直接迁移至自监督预训练与密集预测任务，对理解注意力机制中 token 的利用方式亦有参考价值。",
     "abs_url": "https://arxiv.org/abs/2309.16588",
     "pdf_url": "https://arxiv.org/pdf/2309.16588",
-    "github_repo": "facebookresearch/dinov2",
-    "github_stars": 13652,
-    "hf_repo": "timm/vit_base_patch14_reg4_dinov2.lvd142m",
-    "hf_likes": 82,
-    "hf_downloads": 1134826,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1672,
@@ -216,7 +238,29 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2309.16588",
+        "upvotes": 82
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "timm/vit_base_patch14_reg4_dinov2.lvd142m",
+        "url": "https://huggingface.co/timm/vit_base_patch14_reg4_dinov2.lvd142m",
+        "downloads": 1134826
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/dinov2",
+        "url": "https://github.com/facebookresearch/dinov2",
+        "stars": 13652
+      }
+    ]
   },
   {
     "id": "1512.03385",
@@ -243,11 +287,6 @@
     "why_zh": "残差连接已成为现代深度网络的标准组件，本文对梯度退化问题的分析及残差模块设计对网络架构研究者具有直接参考价值，实验设置亦为深度网络评估提供了经典基准。",
     "abs_url": "https://arxiv.org/abs/1512.03385",
     "pdf_url": "https://arxiv.org/pdf/1512.03385",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "timm/resnet50.a1_in1k",
-    "hf_likes": 18,
-    "hf_downloads": 1552737,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 18740,
@@ -285,7 +324,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1512.03385",
+        "upvotes": 18
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "timm/resnet50.a1_in1k",
+        "url": "https://huggingface.co/timm/resnet50.a1_in1k",
+        "downloads": 1552737
+      }
+    ]
   },
   {
     "id": "u_01",
@@ -309,11 +363,6 @@
     "why_zh": "适合计算机视觉与深度学习研究者阅读，可了解深度CNN的基本架构、GPU加速训练和dropout正则化等关键设计，以及其在ImageNet竞赛中的实证结果与影响。",
     "abs_url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
     "pdf_url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 57872,
@@ -382,11 +431,6 @@
     "why_zh": "适合关注视觉Transformer训练效率与知识蒸馏的研究者。其蒸馏token机制为跨架构（卷积→Transformer）知识迁移提供了简洁方案，可借鉴于资源受限场景下的模型压缩与迁移。",
     "abs_url": "https://arxiv.org/abs/2012.12877",
     "pdf_url": "https://arxiv.org/pdf/2012.12877",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "facebook/deit-tiny-patch16-224",
-    "hf_likes": 2,
-    "hf_downloads": 87705,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 6101,
@@ -420,7 +464,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2012.12877",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "facebook/deit-tiny-patch16-224",
+        "url": "https://huggingface.co/facebook/deit-tiny-patch16-224",
+        "downloads": 87705
+      }
+    ]
   },
   {
     "id": "1505.04597",
@@ -446,11 +505,6 @@
     "why_zh": "U-Net是生物医学图像分割的里程碑架构，其编码器-解码器加跳跃连接的设计被广泛沿用；适合从事医学影像、细胞分割及小样本分割任务的研究者参考其数据增强与端到端训练策略。",
     "abs_url": "https://arxiv.org/abs/1505.04597",
     "pdf_url": "https://arxiv.org/pdf/1505.04597",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "keras-io/denoising-diffusion-implicit-models",
-    "hf_likes": 19,
-    "hf_downloads": 170,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 19898,
@@ -486,7 +540,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1505.04597",
+        "upvotes": 19
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "keras-io/denoising-diffusion-implicit-models",
+        "url": "https://huggingface.co/keras-io/denoising-diffusion-implicit-models",
+        "downloads": 170
+      }
+    ]
   },
   {
     "id": "1409.5185",
@@ -518,11 +587,6 @@
     "why_zh": "适合关注深度网络训练机制与卷积架构的研究者阅读；其隐藏层伴随目标的设计为改善早期特征判别性、缓解梯度问题提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/1409.5185",
     "pdf_url": "https://arxiv.org/pdf/1409.5185",
-    "github_repo": "ellisdg/3DUnetCNN",
-    "github_stars": 2242,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1704,
@@ -559,7 +623,16 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ellisdg/3DUnetCNN",
+        "url": "https://github.com/ellisdg/3DUnetCNN",
+        "stars": 2242
+      }
+    ]
   },
   {
     "id": "2103.03404",
@@ -586,11 +659,6 @@
     "why_zh": "适合关注Transformer表达力与退化机制的研究者阅读；其分解视角和收敛证明有助于理解跳跃连接与MLP为何必要，并可借鉴到架构分析与理论研究中。",
     "abs_url": "https://arxiv.org/abs/2103.03404",
     "pdf_url": "https://arxiv.org/pdf/2103.03404",
-    "github_repo": "twistedcubic/attention-rank-collapse",
-    "github_stars": 173,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 711,
@@ -621,7 +689,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2103.03404",
+        "upvotes": 2
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "twistedcubic/attention-rank-collapse",
+        "url": "https://github.com/twistedcubic/attention-rank-collapse",
+        "stars": 173
+      }
+    ]
   },
   {
     "id": "2603.15031",
@@ -654,11 +737,6 @@
     "why_zh": "适合关注LLM架构改进与训练效率的研究者；Block AttnRes的块级注意力设计与两阶段计算策略对大规模分布式训练中的显存优化有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.15031",
     "pdf_url": "https://arxiv.org/pdf/2603.15031",
-    "github_repo": "MoonshotAI/Attention-Residuals",
-    "github_stars": 3592,
-    "hf_repo": "MinimaLabs/KLM-1.6-Chat",
-    "hf_likes": 202,
-    "hf_downloads": 3736,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 209,
@@ -684,7 +762,29 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.15031",
+        "upvotes": 202
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MinimaLabs/KLM-1.6-Chat",
+        "url": "https://huggingface.co/MinimaLabs/KLM-1.6-Chat",
+        "downloads": 3736
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MoonshotAI/Attention-Residuals",
+        "url": "https://github.com/MoonshotAI/Attention-Residuals",
+        "stars": 3592
+      }
+    ]
   },
   {
     "id": "2411.04996",
@@ -719,11 +819,6 @@
     "why_zh": "适合关注多模态基础模型预训练效率与稀疏架构的研究者阅读；可借鉴其按模态解耦参数的设计、跨设置评估方式及FLOPs与实际耗时分析。",
     "abs_url": "https://arxiv.org/abs/2411.04996",
     "pdf_url": "https://arxiv.org/pdf/2411.04996",
-    "github_repo": "allenzren/open-pi-zero",
-    "github_stars": 1542,
-    "hf_repo": null,
-    "hf_likes": 47,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Nu6N69i8SB",
     "openreview_average": null,
     "citation_count": 313,
@@ -749,7 +844,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.04996",
+        "upvotes": 47
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "allenzren/open-pi-zero",
+        "url": "https://github.com/allenzren/open-pi-zero",
+        "stars": 1542
+      }
+    ]
   },
   {
     "id": "u_04",
@@ -774,11 +884,6 @@
     "why_zh": "适合关注深层网络训练与激活函数设计的读者；本文从生物合理性、稀疏性与纯监督训练三个角度论证 ReLU 的优势，为理解深层网络训练难点提供了经典参考。",
     "abs_url": "https://proceedings.mlr.press/v15/glorot11a.html",
     "pdf_url": "https://proceedings.mlr.press/v15/glorot11a/glorot11a.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 12381,
@@ -843,11 +948,6 @@
     "why_zh": "适合关注模块化神经网络与混合专家模型的研究者；其将监督学习与竞争学习建立理论联系的分析框架，以及任务自动分解的实验设计，对设计可扩展的专家系统具有参考价值。",
     "abs_url": "https://doi.org/10.1162/neco.1991.3.1.79",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8415,
@@ -914,11 +1014,6 @@
     "why_zh": "适合关注卷积网络结构设计与可解释性的研究者阅读；可借鉴其以微型网络增强局部建模、用全局平均池化减少过拟合的思路，并了解NIN在多个图像分类数据集上的表现。",
     "abs_url": "https://arxiv.org/abs/1312.4400",
     "pdf_url": "https://arxiv.org/pdf/1312.4400",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 4903,
@@ -957,7 +1052,15 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1312.4400",
+        "upvotes": 1
+      }
+    ]
   },
   {
     "id": "1810.00825",
@@ -988,11 +1091,6 @@
     "why_zh": "适合关注置换不变网络设计与高效注意力机制的研究者；其诱导点注意力方案为处理大规模集合输入提供了可借鉴的复杂度优化思路。",
     "abs_url": "https://arxiv.org/abs/1810.00825",
     "pdf_url": "https://arxiv.org/pdf/1810.00825",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "mrjackspade/s2srec2-booru-tags",
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1976,
@@ -1024,7 +1122,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1810.00825",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "mrjackspade/s2srec2-booru-tags",
+        "url": "https://huggingface.co/mrjackspade/s2srec2-booru-tags",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2307.06304",
@@ -1061,11 +1174,6 @@
     "why_zh": "适合关注 ViT 架构设计与多分辨率训练的研究者；序列打包策略及分辨率-性能权衡机制对大规模预训练和推理部署优化均有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2307.06304",
     "pdf_url": "https://arxiv.org/pdf/2307.06304",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "HuggingFaceM4/idefics2-8b",
-    "hf_likes": 36,
-    "hf_downloads": 3776,
     "openreview_url": "https://openreview.net/forum?id=VpGFHmI7e5",
     "openreview_average": null,
     "citation_count": 377,
@@ -1093,7 +1201,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2307.06304",
+        "upvotes": 36
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "HuggingFaceM4/idefics2-8b",
+        "url": "https://huggingface.co/HuggingFaceM4/idefics2-8b",
+        "downloads": 3776
+      }
+    ]
   },
   {
     "id": "2512.24880",
@@ -1131,11 +1254,6 @@
     "why_zh": "适合关注Transformer架构改进与残差连接设计的读者；其流形约束思路可借鉴于其他连接拓扑的稳定性优化，对大规模模型训练的工程实践亦有参考价值。",
     "abs_url": "https://arxiv.org/abs/2512.24880",
     "pdf_url": "https://arxiv.org/pdf/2512.24880",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF",
-    "hf_likes": 335,
-    "hf_downloads": 977,
     "openreview_url": "https://openreview.net/forum?id=mDhyxu8WRb",
     "openreview_average": null,
     "citation_count": 249,
@@ -1163,7 +1281,22 @@
       "Spotlight",
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.24880",
+        "upvotes": 335
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF",
+        "url": "https://huggingface.co/sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF",
+        "downloads": 977
+      }
+    ]
   },
   {
     "id": "1609.09106",
@@ -1189,11 +1322,6 @@
     "why_zh": "适合关注循环网络权重共享范式与参数效率的研究者；超网络作为跨层权重共享的松弛形式，为LSTM和CNN的轻量化设计提供了可借鉴的新思路。",
     "abs_url": "https://arxiv.org/abs/1609.09106",
     "pdf_url": "https://arxiv.org/pdf/1609.09106",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "LatentWraith/Puppet-166M",
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=dCXD9BnVcC",
     "openreview_average": null,
     "citation_count": 1666,
@@ -1228,7 +1356,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1609.09106",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "LatentWraith/Puppet-166M",
+        "url": "https://huggingface.co/LatentWraith/Puppet-166M",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2203.09795",
@@ -1257,11 +1400,6 @@
     "why_zh": "适合关注视觉Transformer部署效率与微调策略的研究者；三项发现均基于简单变体，易于复现，可为模型轻量化和跨任务迁移提供实用参考。",
     "abs_url": "https://arxiv.org/abs/2203.09795",
     "pdf_url": "https://arxiv.org/pdf/2203.09795",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
-    "hf_likes": 1,
-    "hf_downloads": 151,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 236,
@@ -1290,7 +1428,22 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2203.09795",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
+        "url": "https://huggingface.co/birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
+        "downloads": 151
+      }
+    ]
   },
   {
     "id": "2004.10102",
@@ -1315,11 +1468,6 @@
     "why_zh": "适合关注 Transformer 可解释性与注意力机制分析的研究者。其将向量范数纳入注意力分析框架的思路，可为后续模型内部机制研究提供方法论参考。",
     "abs_url": "https://arxiv.org/abs/2004.10102",
     "pdf_url": "https://arxiv.org/pdf/2004.10102",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 415,
@@ -1383,11 +1531,6 @@
     "why_zh": "适合关注大模型本地部署、推理成本与可复现性的研究者阅读；可借鉴其将基础模型用作一次性工具构建器而非逐输入求解器的思路，以及编译产物复用和轻量解释器执行的方案。",
     "abs_url": "https://arxiv.org/abs/2607.02512",
     "pdf_url": "https://arxiv.org/pdf/2607.02512",
-    "github_repo": "programasweights/programasweights-python",
-    "github_stars": 382,
-    "hf_repo": "yuntian-deng/fuzzy_bench_verified",
-    "hf_likes": 89,
-    "hf_downloads": 107,
     "openreview_url": "https://openreview.net/forum?id=ppCD0mb6ty",
     "openreview_average": null,
     "citation_count": 9,
@@ -1412,7 +1555,29 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.02512",
+        "upvotes": 89
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "yuntian-deng/fuzzy_bench_verified",
+        "url": "https://huggingface.co/yuntian-deng/fuzzy_bench_verified",
+        "downloads": 107
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "programasweights/programasweights-python",
+        "url": "https://github.com/programasweights/programasweights-python",
+        "stars": 382
+      }
+    ]
   },
   {
     "id": "2506.05340",
@@ -1451,11 +1616,6 @@
     "why_zh": "适合关注扩散模型架构设计与高效预训练的研究者；可借鉴其以预训练模型为基座低成本评估架构变体的思路，以及注意力与 MLP 替换的具体实验设计。",
     "abs_url": "https://arxiv.org/abs/2506.05340",
     "pdf_url": "https://arxiv.org/pdf/2506.05340",
-    "github_repo": "keshik6/grafting",
-    "github_stars": 76,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=CaSQgef484",
     "openreview_average": null,
     "citation_count": 18,
@@ -1482,7 +1642,16 @@
       "Oral",
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "keshik6/grafting",
+        "url": "https://github.com/keshik6/grafting",
+        "stars": 76
+      }
+    ]
   },
   {
     "id": "2309.01826",
@@ -1510,11 +1679,6 @@
     "why_zh": "适合关注Transformer效率与参数冗余的研究者。文章用移除和共享FFN的简洁实验揭示FFN冗余，并展示扩大共享FFN可兼顾准确率与延迟，可为模型压缩和架构设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2309.01826",
     "pdf_url": "https://arxiv.org/pdf/2309.01826",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 34,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=t3JSQlcGLk",
     "openreview_average": null,
     "citation_count": 46,
@@ -1542,7 +1706,15 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2309.01826",
+        "upvotes": 34
+      }
+    ]
   },
   {
     "id": "2601.15275",
@@ -1572,11 +1744,6 @@
     "why_zh": "适合关注多视角 Transformer 位置编码设计的研究者；其射线参数化与不确定性建模思路可迁移至其他 3D 感知任务，实验覆盖新视角合成与 3DGS 重建，具有较强参考价值。",
     "abs_url": "https://arxiv.org/abs/2601.15275",
     "pdf_url": "https://arxiv.org/pdf/2601.15275",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Lucas7W7/RayRoPE",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 41,
@@ -1601,7 +1768,16 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Lucas7W7/RayRoPE",
+        "url": "https://huggingface.co/Lucas7W7/RayRoPE",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2505.24333",
@@ -1629,11 +1805,6 @@
     "why_zh": "适合关注Transformer初始化、训练稳定性及信号传播理论的研究者；其将自注意力与统计物理随机能量模型建立映射的方法，以及可训练性图算法，对设计新架构的初始化策略有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2505.24333",
     "pdf_url": "https://arxiv.org/pdf/2505.24333",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=utSqpxQHXq",
     "openreview_average": null,
     "citation_count": 28,
@@ -1688,11 +1859,6 @@
     "why_zh": "适合关注流匹配或扩散模型训练目标设计的读者；可借鉴其将已知计算外移至读出层的思路及FLUX.2频谱分析方法，理解接口选择对有限容量网络学习的影响。",
     "abs_url": "https://arxiv.org/abs/2605.27102",
     "pdf_url": "https://arxiv.org/pdf/2605.27102",
-    "github_repo": "akatsuki-neo/JLT",
-    "github_stars": 52,
-    "hf_repo": "BiliSakura/JLT-diffusers",
-    "hf_likes": 28,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=Ei6W7EmO05",
     "openreview_average": null,
     "citation_count": 6,
@@ -1717,7 +1883,29 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.27102",
+        "upvotes": 28
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BiliSakura/JLT-diffusers",
+        "url": "https://huggingface.co/BiliSakura/JLT-diffusers",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "akatsuki-neo/JLT",
+        "url": "https://github.com/akatsuki-neo/JLT",
+        "stars": 52
+      }
+    ]
   },
   {
     "id": "2605.01711",
@@ -1743,11 +1931,6 @@
     "why_zh": "适合关注高效视觉Transformer与线性复杂度序列建模的研究者；其将注意力解耦为动态参数化的理论视角及多种参数预测策略的设计，可为替代显式注意力的架构设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2605.01711",
     "pdf_url": "https://arxiv.org/pdf/2605.01711",
-    "github_repo": "LeapLabTHU/WeightFormer",
-    "github_stars": 23,
-    "hf_repo": "RuizeHe/weightformer-t",
-    "hf_likes": 6,
-    "hf_downloads": 11,
     "openreview_url": "https://openreview.net/forum?id=KGft5lIHeq",
     "openreview_average": null,
     "citation_count": 2,
@@ -1772,6 +1955,28 @@
     "tags": [
       "Transformer & Attention Architectures"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.01711",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "RuizeHe/weightformer-t",
+        "url": "https://huggingface.co/RuizeHe/weightformer-t",
+        "downloads": 11
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LeapLabTHU/WeightFormer",
+        "url": "https://github.com/LeapLabTHU/WeightFormer",
+        "stars": 23
+      }
+    ]
   }
 ]

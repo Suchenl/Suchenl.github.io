@@ -22,11 +22,6 @@
     "why_zh": "适合从事光流估计、视频理解或密集匹配任务的研究者阅读；其全对相关体积与循环更新的设计思路对构建高效迭代式视觉匹配网络具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2003.12039",
     "pdf_url": "https://arxiv.org/pdf/2003.12039",
-    "github_repo": "princeton-vl/RAFT",
-    "github_stars": 4136,
-    "hf_repo": "opencv/optical_flow_estimation_raft",
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 5403,
@@ -57,7 +52,29 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2003.12039",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "opencv/optical_flow_estimation_raft",
+        "url": "https://huggingface.co/opencv/optical_flow_estimation_raft",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "princeton-vl/RAFT",
+        "url": "https://github.com/princeton-vl/RAFT",
+        "stars": 4136
+      }
+    ]
   },
   {
     "id": "1709.02371",
@@ -84,11 +101,6 @@
     "why_zh": "适合关注光流估计或视频理解的研究者。其将经典光流先验（金字塔、warping、cost volume）与端到端CNN融合的设计思路，对设计轻量级视觉匹配网络具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/1709.02371",
     "pdf_url": "https://arxiv.org/pdf/1709.02371",
-    "github_repo": "NVlabs/PWC-Net",
-    "github_stars": 1738,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3584,
@@ -124,7 +136,16 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "NVlabs/PWC-Net",
+        "url": "https://github.com/NVlabs/PWC-Net",
+        "stars": 1738
+      }
+    ]
   },
   {
     "id": "2111.13680",
@@ -154,11 +175,6 @@
     "why_zh": "适合关注光流估计与全局匹配的研究者阅读。论文清晰展示如何用全局特征匹配替代局部代价体积回归，并以单次细化兼顾精度与效率，可为高效光流模型设计及 Transformer 在匹配任务中的应用提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2111.13680",
     "pdf_url": "https://arxiv.org/pdf/2111.13680",
-    "github_repo": "haofeixu/gmflow",
-    "github_stars": 807,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 796,
@@ -188,7 +204,16 @@
       "Oral",
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "haofeixu/gmflow",
+        "url": "https://github.com/haofeixu/gmflow",
+        "stars": 807
+      }
+    ]
   },
   {
     "id": "2405.14793",
@@ -214,11 +239,6 @@
     "why_zh": "适合从事光流估计或迭代细化网络设计的研究者。其损失函数设计与预训练策略对提升收敛速度和跨域泛化具有直接借鉴价值，且代码开源便于复现与对比。",
     "abs_url": "https://arxiv.org/abs/2405.14793",
     "pdf_url": "https://arxiv.org/pdf/2405.14793",
-    "github_repo": "princeton-vl/SEA-RAFT",
-    "github_stars": 730,
-    "hf_repo": "MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=16witlcr1b",
     "openreview_average": null,
     "citation_count": 350,
@@ -246,7 +266,29 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2405.14793",
+        "upvotes": 7
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
+        "url": "https://huggingface.co/MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "princeton-vl/SEA-RAFT",
+        "url": "https://github.com/princeton-vl/SEA-RAFT",
+        "stars": 730
+      }
+    ]
   },
   {
     "id": "2104.02409",
@@ -276,11 +318,6 @@
     "why_zh": "适合关注光流估计与遮挡处理的研究者。其将Transformer长程建模引入运动聚合的思路，可为处理局部证据不足场景提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2104.02409",
     "pdf_url": "https://arxiv.org/pdf/2104.02409",
-    "github_repo": "zacjiang/GMA",
-    "github_stars": 335,
-    "hf_repo": "pxlpshr/pytti-models",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 577,
@@ -310,7 +347,23 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "pxlpshr/pytti-models",
+        "url": "https://huggingface.co/pxlpshr/pytti-models",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zacjiang/GMA",
+        "url": "https://github.com/zacjiang/GMA",
+        "stars": 335
+      }
+    ]
   },
   {
     "id": "2506.21526",
@@ -335,11 +388,6 @@
     "why_zh": "适合关注光流与视觉对应估计的研究者阅读：它质疑 cost volume 的必要性，展示简洁元架构的潜力，并可借鉴其精度、内存与速度权衡及零样本泛化结果。",
     "abs_url": "https://arxiv.org/abs/2506.21526",
     "pdf_url": "https://arxiv.org/pdf/2506.21526",
-    "github_repo": "princeton-vl/WAFT",
-    "github_stars": 297,
-    "hf_repo": "LibreYOLO/LibreWAFTm-flow",
-    "hf_likes": 0,
-    "hf_downloads": 57,
     "openreview_url": "https://openreview.net/forum?id=HTqGE0KcuF",
     "openreview_average": null,
     "citation_count": 60,
@@ -366,7 +414,23 @@
       "Oral",
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "LibreYOLO/LibreWAFTm-flow",
+        "url": "https://huggingface.co/LibreYOLO/LibreWAFTm-flow",
+        "downloads": 57
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "princeton-vl/WAFT",
+        "url": "https://github.com/princeton-vl/WAFT",
+        "stars": 297
+      }
+    ]
   },
   {
     "id": "2503.14880",
@@ -396,11 +460,6 @@
     "why_zh": "适合关注高分辨率光流估计及模型跨分辨率泛化能力的研究者；其双金字塔自适应架构设计与Kubric-NK基准的构建思路可为高分辨率视觉任务提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2503.14880",
     "pdf_url": "https://arxiv.org/pdf/2503.14880",
-    "github_repo": "hmorimitsu/ptlflow",
-    "github_stars": 565,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=WnLPsdoso2",
     "openreview_average": null,
     "citation_count": 80,
@@ -426,7 +485,22 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.14880",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hmorimitsu/ptlflow",
+        "url": "https://github.com/hmorimitsu/ptlflow",
+        "stars": 565
+      }
+    ]
   },
   {
     "id": "10.1109_cvpr.2006.19",
@@ -455,11 +529,6 @@
     "why_zh": "适合从事三维重建与多视图立体研究的读者，其算法分类体系、数据集构建流程及评估方法可作为设计新算法或搭建评测基准的参考。",
     "abs_url": "https://doi.org/10.1109/cvpr.2006.19",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3123,
@@ -532,11 +601,6 @@
     "why_zh": "适合关注无监督光流与自监督学习的研究者。论文用增强变换构造更可靠监督，并给出共享解码器的多帧轻量设计，可借鉴其训练流程改造与精度—参数权衡思路。",
     "abs_url": "https://arxiv.org/abs/2003.13045",
     "pdf_url": "https://arxiv.org/pdf/2003.13045",
-    "github_repo": "lliuz/ARFlow",
-    "github_stars": 269,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 269,
@@ -568,7 +632,16 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "lliuz/ARFlow",
+        "url": "https://github.com/lliuz/ARFlow",
+        "stars": 269
+      }
+    ]
   },
   {
     "id": "2303.01943",
@@ -596,11 +669,6 @@
     "why_zh": "适合从事运动估计、立体匹配及场景流研究的读者。其超分辨率UHD真值评估方法和区域级性能统计可为精细结构建模提供新视角，数据集规模与质量也适合训练与评测。",
     "abs_url": "https://arxiv.org/abs/2303.01943",
     "pdf_url": "https://arxiv.org/pdf/2303.01943",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "dronefreak/Spring",
-    "hf_likes": 0,
-    "hf_downloads": 441,
     "openreview_url": "https://openreview.net/forum?id=JY05wVsoL5",
     "openreview_average": null,
     "citation_count": 294,
@@ -628,7 +696,16 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "dronefreak/Spring",
+        "url": "https://huggingface.co/dronefreak/Spring",
+        "downloads": 441
+      }
+    ]
   },
   {
     "id": "10.1109_cvpr.2017.291",
@@ -651,11 +728,6 @@
     "why_zh": "适合关注光流估计与经典方法融合的研究者；其金字塔分解思路、小位移卷积建模及可解释滤波器设计对轻量化光流网络设计有直接借鉴价值。",
     "abs_url": "https://doi.org/10.1109/cvpr.2017.291",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1484,
@@ -718,11 +790,6 @@
     "why_zh": "适合关注光流估计显存优化与高分辨率训练的研究者；其系统梳理RAFT类架构设计选择及多帧估计与显存权衡的实验设计，对资源受限场景下的光流方法设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2506.23151",
     "pdf_url": "https://arxiv.org/pdf/2506.23151",
-    "github_repo": "msu-video-group/memfof",
-    "github_stars": 112,
-    "hf_repo": "egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
-    "hf_likes": 24,
-    "hf_downloads": 7840,
     "openreview_url": "https://openreview.net/forum?id=f8HxI0bZNb",
     "openreview_average": null,
     "citation_count": 18,
@@ -748,7 +815,29 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2506.23151",
+        "upvotes": 24
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
+        "url": "https://huggingface.co/egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
+        "downloads": 7840
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "msu-video-group/memfof",
+        "url": "https://github.com/msu-video-group/memfof",
+        "stars": 112
+      }
+    ]
   },
   {
     "id": "2203.16194",
@@ -782,11 +871,6 @@
     "why_zh": "适合关注光流估计与Transformer架构设计的研究者。其代价体token化与AGT编码策略、动态位置代价查询解码机制，对设计高效视觉匹配网络具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2203.16194",
     "pdf_url": "https://arxiv.org/pdf/2203.16194",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 655,
@@ -840,11 +924,6 @@
     "why_zh": "适合关注可微渲染与视频插值的研究者；softmax splatting为正向warping中多对一映射冲突提供了简洁可微的解决方案，可借鉴于其他需要正向采样的视觉任务。",
     "abs_url": "https://arxiv.org/abs/2003.05534",
     "pdf_url": "https://arxiv.org/pdf/2003.05534",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 597,
@@ -910,11 +989,6 @@
     "why_zh": "适合关注光流估计与Transformer预训练的研究者；其块共享掩码策略和预训练-微调一致性设计对代价体类方法的自监督预训练具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2303.01237",
     "pdf_url": "https://arxiv.org/pdf/2303.01237",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=LweNnlCmAU",
     "openreview_average": null,
     "citation_count": 244,
@@ -968,11 +1042,6 @@
     "why_zh": "适合关注光流估计、无监督/自监督学习及域适应的研究者。其将经典能量基方法思想融入深度网络损失设计的思路，对真值稀缺场景下的预训练策略具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/1711.07837",
     "pdf_url": "https://arxiv.org/pdf/1711.07837",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 472,
@@ -1041,11 +1110,6 @@
     "why_zh": "适合从事光流、场景流或立体视觉研究的开发者，可借鉴其退化施加策略与精度-鲁棒性双轴评估框架，用于诊断模型在真实退化条件下的薄弱环节。",
     "abs_url": "https://arxiv.org/abs/2505.09368",
     "pdf_url": "https://arxiv.org/pdf/2505.09368",
-    "github_repo": "cv-stuttgart/sceneflow_from_blender",
-    "github_stars": 46,
-    "hf_repo": "jeschmalfuss/RobustSpring",
-    "hf_likes": 0,
-    "hf_downloads": 58,
     "openreview_url": "https://openreview.net/forum?id=RebPBMrMmk",
     "openreview_average": null,
     "citation_count": 16,
@@ -1071,7 +1135,23 @@
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "jeschmalfuss/RobustSpring",
+        "url": "https://huggingface.co/jeschmalfuss/RobustSpring",
+        "downloads": 58
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "cv-stuttgart/sceneflow_from_blender",
+        "url": "https://github.com/cv-stuttgart/sceneflow_from_blender",
+        "stars": 46
+      }
+    ]
   },
   {
     "id": "1504.06852",
@@ -1105,11 +1185,6 @@
     "why_zh": "本文是深度学习光流估计的开创性工作，适合从事光流估计、视频理解或CNN架构设计的研究者阅读，其相关层设计与合成数据训练策略对后续工作有重要借鉴价值。",
     "abs_url": "https://arxiv.org/abs/1504.06852",
     "pdf_url": "https://arxiv.org/pdf/1504.06852",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 513,
@@ -1174,11 +1249,6 @@
     "why_zh": "适合关注光流估计、扩散模型与生成式视觉建模的研究者阅读；其范式转换、Conditional-RDD 与 HSD 设计及与现有网络集成方式可借鉴，实验覆盖 Sintel 和 KITTI。",
     "abs_url": "https://doi.org/10.1109/cvpr52733.2024.01813",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 102,
@@ -1232,11 +1302,6 @@
     "why_zh": "适合从事立体匹配、光流估计及场景流研究的读者；其遮挡联合估计机制与通用网络设计可为多任务运动估计提供可借鉴的建模思路。",
     "abs_url": "https://arxiv.org/abs/1808.01838",
     "pdf_url": "https://arxiv.org/pdf/1808.01838",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 246,
@@ -1297,11 +1362,6 @@
     "why_zh": "该工作将几何先验与深度特征结合构建代价体，其soft argmin设计对端到端立体匹配训练具有通用参考价值，适合从事立体视觉、深度估计及3D卷积网络设计的研究者阅读。",
     "abs_url": "https://arxiv.org/abs/1703.04309",
     "pdf_url": "https://arxiv.org/pdf/1703.04309",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 140,

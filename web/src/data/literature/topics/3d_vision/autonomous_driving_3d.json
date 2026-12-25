@@ -30,11 +30,6 @@
     "why_zh": "适合关注纯视觉自动驾驶感知及BEV表示学习的研究者。其空间交叉注意力与时间自注意力的设计思路可迁移至其他多视角时序建模任务，且开源代码便于复现与扩展。",
     "abs_url": "https://arxiv.org/abs/2203.17270",
     "pdf_url": "https://arxiv.org/pdf/2203.17270",
-    "github_repo": "zhiqi-li/BEVFormer",
-    "github_stars": 24,
-    "hf_repo": "AXERA-TECH/bevformer",
-    "hf_likes": 0,
-    "hf_downloads": 70,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2556,
@@ -63,7 +58,23 @@
     "tags": [
       "Autonomous Driving 3D Perception"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "AXERA-TECH/bevformer",
+        "url": "https://huggingface.co/AXERA-TECH/bevformer",
+        "downloads": 70
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zhiqi-li/BEVFormer",
+        "url": "https://github.com/zhiqi-li/BEVFormer",
+        "stars": 24
+      }
+    ]
   },
   {
     "id": "2302.07817",
@@ -94,11 +105,6 @@
     "why_zh": "适合关注纯视觉3D感知与占据预测的研究者；TPV的多平面分解思路及TPVFormer的注意力聚合机制可为BEV或体素表示的改进提供设计参考。",
     "abs_url": "https://arxiv.org/abs/2302.07817",
     "pdf_url": "https://arxiv.org/pdf/2302.07817",
-    "github_repo": "wzzheng/TPVFormer",
-    "github_stars": 1369,
-    "hf_repo": "gntmky/mm3dtest",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=lFMOWLuNQI",
     "openreview_average": null,
     "citation_count": 740,
@@ -126,7 +132,23 @@
     "tags": [
       "Autonomous Driving 3D Perception"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "gntmky/mm3dtest",
+        "url": "https://huggingface.co/gntmky/mm3dtest",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "wzzheng/TPVFormer",
+        "url": "https://github.com/wzzheng/TPVFormer",
+        "stars": 1369
+      }
+    ]
   },
   {
     "id": "2112.00726",
@@ -153,11 +175,6 @@
     "why_zh": "适合从事单目三维重建与语义场景补全的研究者；其 2D-3D 特征投影机制和视锥损失设计对从稀疏输入推断稠密 3D 语义的任务具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2112.00726",
     "pdf_url": "https://arxiv.org/pdf/2112.00726",
-    "github_repo": "cv-rits/MonoScene",
-    "github_stars": 822,
-    "hf_repo": "HugMaster2002/traffic3d-monocular-reconstruction",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 689,
@@ -186,6 +203,22 @@
     "tags": [
       "Autonomous Driving 3D Perception"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "HugMaster2002/traffic3d-monocular-reconstruction",
+        "url": "https://huggingface.co/HugMaster2002/traffic3d-monocular-reconstruction",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "cv-rits/MonoScene",
+        "url": "https://github.com/cv-rits/MonoScene",
+        "stars": 822
+      }
+    ]
   }
 ]

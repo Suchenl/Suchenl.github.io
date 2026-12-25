@@ -37,11 +37,6 @@
     "why_zh": "适合关注统一多模态模型的研究者阅读，可了解在 LLM 框架内直接训练 rectified flow 的极简方案，以及编码器解耦与表示对齐两项可借鉴策略。",
     "abs_url": "https://arxiv.org/abs/2411.07975",
     "pdf_url": "https://arxiv.org/pdf/2411.07975",
-    "github_repo": "deepseek-ai/janus",
-    "github_stars": 17766,
-    "hf_repo": "deepseek-ai/JanusFlow-1.3B",
-    "hf_likes": 32,
-    "hf_downloads": 949,
     "openreview_url": "https://openreview.net/forum?id=hwvuRXP08e",
     "openreview_average": null,
     "citation_count": 323,
@@ -68,7 +63,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2411.07975",
+        "upvotes": 32
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "deepseek-ai/JanusFlow-1.3B",
+        "url": "https://huggingface.co/deepseek-ai/JanusFlow-1.3B",
+        "downloads": 949
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "deepseek-ai/janus",
+        "url": "https://github.com/deepseek-ai/janus",
+        "stars": 17766
+      }
+    ]
   },
   {
     "id": "2510.08377",
@@ -100,11 +117,6 @@
     "why_zh": "适合关注统一多模态视频生成与编辑的研究者；其双流架构设计及从图像编辑到视频编辑的零样本迁移策略，对构建通用视频生成系统具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2510.08377",
     "pdf_url": "https://arxiv.org/pdf/2510.08377",
-    "github_repo": "KlingTeam/UniVideo",
-    "github_stars": 575,
-    "hf_repo": "KlingTeam/UniVideo",
-    "hf_likes": 82,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 135,
@@ -130,7 +142,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.08377",
+        "upvotes": 82
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "KlingTeam/UniVideo",
+        "url": "https://huggingface.co/KlingTeam/UniVideo",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "KlingTeam/UniVideo",
+        "url": "https://github.com/KlingTeam/UniVideo",
+        "stars": 575
+      }
+    ]
   },
   {
     "id": "2510.26583",
@@ -163,11 +197,6 @@
     "why_zh": "适合关注多模态统一建模、世界模型及高效推理的研究者；DiDA 的并行解码思路与大规模 RL 后训练流程对多模态生成系统设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2510.26583",
     "pdf_url": "https://arxiv.org/pdf/2510.26583",
-    "github_repo": "baaivision/Emu3.5",
-    "github_stars": 1570,
-    "hf_repo": "BAAI/Emu3.5-VisionTokenizer",
-    "hf_likes": 117,
-    "hf_downloads": 468,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 234,
@@ -193,7 +222,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.26583",
+        "upvotes": 117
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BAAI/Emu3.5-VisionTokenizer",
+        "url": "https://huggingface.co/BAAI/Emu3.5-VisionTokenizer",
+        "downloads": 468
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "baaivision/Emu3.5",
+        "url": "https://github.com/baaivision/Emu3.5",
+        "stars": 1570
+      }
+    ]
   },
   {
     "id": "2505.14683",
@@ -231,11 +282,6 @@
     "why_zh": "适合关注统一多模态架构设计与涌现现象的研究者；其数据构建协议、预训练细节及开源权重可作为多模态生成-理解一体化研究的实用参考。",
     "abs_url": "https://arxiv.org/abs/2505.14683",
     "pdf_url": "https://arxiv.org/pdf/2505.14683",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "ByteDance-Seed/BAGEL-7B-MoT",
-    "hf_likes": 137,
-    "hf_downloads": 9869,
     "openreview_url": "https://openreview.net/forum?id=5GMMXtFpuw",
     "openreview_average": null,
     "citation_count": 1260,
@@ -262,7 +308,22 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.14683",
+        "upvotes": 137
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "ByteDance-Seed/BAGEL-7B-MoT",
+        "url": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT",
+        "downloads": 9869
+      }
+    ]
   },
   {
     "id": "2509.09666",
@@ -300,11 +361,6 @@
     "why_zh": "适合关注多模态统一建模、强化学习后训练及图文双向生成的读者。其将 I2T 与 T2I 置于自编码框架并以重建奖励联合优化，可借鉴其任务耦合与协同增益思路。",
     "abs_url": "https://arxiv.org/abs/2509.09666",
     "pdf_url": "https://arxiv.org/pdf/2509.09666",
-    "github_repo": "PKU-YuanGroup/UAE",
-    "github_stars": 165,
-    "hf_repo": "zhiyuanyan1/UAE",
-    "hf_likes": 34,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 37,
@@ -330,7 +386,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.09666",
+        "upvotes": 34
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zhiyuanyan1/UAE",
+        "url": "https://huggingface.co/zhiyuanyan1/UAE",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PKU-YuanGroup/UAE",
+        "url": "https://github.com/PKU-YuanGroup/UAE",
+        "stars": 165
+      }
+    ]
   },
   {
     "id": "2604.15804",
@@ -353,11 +431,6 @@
     "why_zh": "适合关注多模态大模型架构设计、流式语音合成对齐策略及音视频理解评测的研究者；Hybrid Attention MoE 与 ARIA 方案对长序列推理和语音韵律优化有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2604.15804",
     "pdf_url": "https://arxiv.org/pdf/2604.15804",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "albertstarfield/LittleFluffyOwl-58B",
-    "hf_likes": 60,
-    "hf_downloads": 709,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 523,
@@ -383,7 +456,22 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.15804",
+        "upvotes": 60
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "albertstarfield/LittleFluffyOwl-58B",
+        "url": "https://huggingface.co/albertstarfield/LittleFluffyOwl-58B",
+        "downloads": 709
+      }
+    ]
   },
   {
     "id": "2607.06560",
@@ -421,11 +509,6 @@
     "why_zh": "适合关注统一多模态模型与视觉任务融合的研究者；其将视觉标注转化为指令-响应语料的范式及无专用头的训练策略，对构建可扩展视觉基础模型有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2607.06560",
     "pdf_url": "https://arxiv.org/pdf/2607.06560",
-    "github_repo": "OpenSenseNova/SenseNova-Vision",
-    "github_stars": 744,
-    "hf_repo": "sensenova/SenseNova-Vision-Corpus-50M",
-    "hf_likes": 47,
-    "hf_downloads": 10831,
     "openreview_url": "https://openreview.net/forum?id=4lMpdQ0xnO",
     "openreview_average": null,
     "citation_count": 23,
@@ -450,7 +533,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.06560",
+        "upvotes": 47
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "sensenova/SenseNova-Vision-Corpus-50M",
+        "url": "https://huggingface.co/sensenova/SenseNova-Vision-Corpus-50M",
+        "downloads": 10831
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenSenseNova/SenseNova-Vision",
+        "url": "https://github.com/OpenSenseNova/SenseNova-Vision",
+        "stars": 744
+      }
+    ]
   },
   {
     "id": "2601.02204",
@@ -489,11 +594,6 @@
     "why_zh": "适合关注统一多模态模型与自回归视觉生成的研究者；其以 next-scale 预测替代栅格扫描的建模思路及多尺度训练稳定性方案具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2601.02204",
     "pdf_url": "https://arxiv.org/pdf/2601.02204",
-    "github_repo": "ByteVisionLab/NextFlow",
-    "github_stars": 331,
-    "hf_repo": "madebyollin/megalith-10m",
-    "hf_likes": 64,
-    "hf_downloads": 1462,
     "openreview_url": "https://openreview.net/forum?id=6TZ86Zjfiq",
     "openreview_average": null,
     "citation_count": 21,
@@ -518,7 +618,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.02204",
+        "upvotes": 64
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "madebyollin/megalith-10m",
+        "url": "https://huggingface.co/madebyollin/megalith-10m",
+        "downloads": 1462
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ByteVisionLab/NextFlow",
+        "url": "https://github.com/ByteVisionLab/NextFlow",
+        "stars": 331
+      }
+    ]
   },
   {
     "id": "2601.02358",
@@ -549,11 +671,6 @@
     "why_zh": "适合关注统一多模态生成架构的研究者；其交错条件 token 设计与多阶段渐进训练策略可为构建跨模态扩散模型提供可借鉴的工程路径。",
     "abs_url": "https://arxiv.org/abs/2601.02358",
     "pdf_url": "https://arxiv.org/pdf/2601.02358",
-    "github_repo": "SOTAMak1r/VINO-code",
-    "github_stars": 236,
-    "hf_repo": "SOTAMak1r/VINO-weight",
-    "hf_likes": 30,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=FmpbkXwEje",
     "openreview_average": null,
     "citation_count": 48,
@@ -578,7 +695,29 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.02358",
+        "upvotes": 30
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "SOTAMak1r/VINO-weight",
+        "url": "https://huggingface.co/SOTAMak1r/VINO-weight",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "SOTAMak1r/VINO-code",
+        "url": "https://github.com/SOTAMak1r/VINO-code",
+        "stars": 236
+      }
+    ]
   },
   {
     "id": "2504.06256",
@@ -613,11 +752,6 @@
     "why_zh": "适合关注统一多模态理解与生成架构的研究者；其冻结主干、仅用配对图文数据即可完成迁移的方案，为降低多模态生成训练复杂度提供了简洁可复现的思路。",
     "abs_url": "https://arxiv.org/abs/2504.06256",
     "pdf_url": "https://arxiv.org/pdf/2504.06256",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=L2PjBCQCN2",
     "openreview_average": null,
     "citation_count": 328,
@@ -643,6 +777,14 @@
     "tags": [
       "Unified Understanding & Generation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.06256",
+        "upvotes": 2
+      }
+    ]
   }
 ]

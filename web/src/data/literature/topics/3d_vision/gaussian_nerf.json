@@ -28,11 +28,6 @@
     "why_zh": "适合从事三维重建、新视角合成及实时渲染的研究者。其将连续辐射场离散为可微3D高斯并设计高效光栅化管线以兼顾质量与速度的思路，对渲染管线设计具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2308.04079",
     "pdf_url": "https://arxiv.org/pdf/2308.04079",
-    "github_repo": "graphdeco-inria/gaussian-splatting",
-    "github_stars": 24764,
-    "hf_repo": "Voxel51/gaussian_splatting",
-    "hf_likes": 206,
-    "hf_downloads": 2640,
     "openreview_url": "https://openreview.net/forum?id=ccJLjyoHPM",
     "openreview_average": null,
     "citation_count": 13902,
@@ -63,7 +58,29 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2308.04079",
+        "upvotes": 206
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Voxel51/gaussian_splatting",
+        "url": "https://huggingface.co/Voxel51/gaussian_splatting",
+        "downloads": 2640
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "graphdeco-inria/gaussian-splatting",
+        "url": "https://github.com/graphdeco-inria/gaussian-splatting",
+        "stars": 24764
+      }
+    ]
   },
   {
     "id": "2403.17888",
@@ -93,11 +110,6 @@
     "why_zh": "适合从事NeRF/3DGS几何重建与表面提取的研究者；其2D splatting机制及深度畸变、法线一致性正则化设计可直接借鉴于需要视角一致几何的场景重建任务。",
     "abs_url": "https://arxiv.org/abs/2403.17888",
     "pdf_url": "https://arxiv.org/pdf/2403.17888",
-    "github_repo": "hbb1/2d-gaussian-splatting",
-    "github_stars": 3377,
-    "hf_repo": null,
-    "hf_likes": 30,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jYBd7lmtJ2",
     "openreview_average": null,
     "citation_count": 2251,
@@ -125,7 +137,22 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2403.17888",
+        "upvotes": 30
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hbb1/2d-gaussian-splatting",
+        "url": "https://github.com/hbb1/2d-gaussian-splatting",
+        "stars": 3377
+      }
+    ]
   },
   {
     "id": "2312.12337",
@@ -155,11 +182,6 @@
     "why_zh": "适合关注前馈式 3D 重建与高斯泼溅可微优化的研究者；其稠密分布采样与重参数化设计为稀疏表示的梯度传播提供了可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2312.12337",
     "pdf_url": "https://arxiv.org/pdf/2312.12337",
-    "github_repo": "dcharatan/pixelsplat",
-    "github_stars": 1290,
-    "hf_repo": "dylanebert/pixelSplat",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=EQwV8oVhvi",
     "openreview_average": null,
     "citation_count": 1187,
@@ -186,7 +208,29 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.12337",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "dylanebert/pixelSplat",
+        "url": "https://huggingface.co/dylanebert/pixelSplat",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dcharatan/pixelsplat",
+        "url": "https://github.com/dcharatan/pixelsplat",
+        "stars": 1290
+      }
+    ]
   },
   {
     "id": "2403.14627",
@@ -220,11 +264,6 @@
     "why_zh": "适合关注前馈式3D重建与高斯泼溅加速的研究者；其代价体辅助高斯定位的设计思路及仅用光度监督的联合训练策略，对降低前馈式3DGS的参数量和推理开销具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2403.14627",
     "pdf_url": "https://arxiv.org/pdf/2403.14627",
-    "github_repo": "donydchen/mvsplat",
-    "github_stars": 1333,
-    "hf_repo": "dylanebert/mvsplat",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=i4WSkukTed",
     "openreview_average": null,
     "citation_count": 1081,
@@ -251,7 +290,29 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2403.14627",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "dylanebert/mvsplat",
+        "url": "https://huggingface.co/dylanebert/mvsplat",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "donydchen/mvsplat",
+        "url": "https://github.com/donydchen/mvsplat",
+        "stars": 1333
+      }
+    ]
   },
   {
     "id": "2003.08934",
@@ -283,11 +344,6 @@
     "why_zh": "本文是神经渲染领域的奠基性工作，适合从事三维重建、新视角合成及可微渲染方向的研究者阅读，其将场景建模为连续辐射场并以体积渲染实现端到端优化的范式被广泛借鉴。",
     "abs_url": "https://arxiv.org/abs/2003.08934",
     "pdf_url": "https://arxiv.org/pdf/2003.08934",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 9490,
@@ -320,7 +376,15 @@
       "Oral",
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2003.08934",
+        "upvotes": 2
+      }
+    ]
   },
   {
     "id": "2505.23716",
@@ -358,11 +422,6 @@
     "why_zh": "适合关注前馈式 3D 重建与无位姿新视角合成的研究者；其将高斯泼溅与相机估计统一于单次推理的范式，对降低实时渲染延迟和摆脱位姿标注依赖具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2505.23716",
     "pdf_url": "https://arxiv.org/pdf/2505.23716",
-    "github_repo": "OpenRobotLab/AnySplat",
-    "github_stars": 988,
-    "hf_repo": "lhjiang/anysplat",
-    "hf_likes": 31,
-    "hf_downloads": 7098,
     "openreview_url": "https://openreview.net/forum?id=0HMhNlgamV",
     "openreview_average": null,
     "citation_count": 425,
@@ -388,7 +447,29 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2505.23716",
+        "upvotes": 31
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lhjiang/anysplat",
+        "url": "https://huggingface.co/lhjiang/anysplat",
+        "downloads": 7098
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenRobotLab/AnySplat",
+        "url": "https://github.com/OpenRobotLab/AnySplat",
+        "stars": 988
+      }
+    ]
   },
   {
     "id": "2312.00860",
@@ -419,11 +500,6 @@
     "why_zh": "适合关注3D-GS场景下交互式分割与多粒度语义理解的读者；其尺度门控特征设计与SAM蒸馏策略可为3D可提示分割的轻量化方案提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2312.00860",
     "pdf_url": "https://arxiv.org/pdf/2312.00860",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 9,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 341,
@@ -450,7 +526,15 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.00860",
+        "upvotes": 9
+      }
+    ]
   },
   {
     "id": "2205.14330",
@@ -478,11 +562,6 @@
     "why_zh": "适合关注神经渲染效率与实时性的研究者；其点表示与可微溅射渲染的设计思路可迁移至资源受限场景，动态场景无需时间正则化即获连贯结果也具参考价值。",
     "abs_url": "https://arxiv.org/abs/2205.14330",
     "pdf_url": "https://arxiv.org/pdf/2205.14330",
-    "github_repo": "sjtuzq/point-radiance",
-    "github_stars": 129,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 128,
@@ -510,7 +589,16 @@
     "tags": [
       "3DGS, NeRF & View Synthesis"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "sjtuzq/point-radiance",
+        "url": "https://github.com/sjtuzq/point-radiance",
+        "stars": 129
+      }
+    ]
   },
   {
     "id": "2404.17774",
@@ -541,11 +629,6 @@
     "why_zh": "适合关注3D重建与可微渲染的研究者。将高斯点压平为面元的设计思路简洁有效，自监督法线-深度损失和体积切割方法对处理高光、背景干扰及深度图噪声具有借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2404.17774",
     "pdf_url": "https://arxiv.org/pdf/2404.17774",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=bWKTDhdyxX",
     "openreview_average": null,
     "citation_count": 333,
@@ -603,11 +686,6 @@
     "why_zh": "适合关注3D-GS模型压缩与移动端部署的研究者；其基于二阶敏感度分析的剪枝准则可迁移至其他参数化场景表示的压缩任务。",
     "abs_url": "https://arxiv.org/abs/2406.10219",
     "pdf_url": "https://arxiv.org/pdf/2406.10219",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=z0bE6gVyg6",
     "openreview_average": null,
     "citation_count": 237,
@@ -665,11 +743,6 @@
     "why_zh": "适合关注Gaussian splatting在SLAM中应用及三维重建的研究者。其将2DGS深度一致性引入位姿优化、结合基础模型做回环检测的思路，对改进渲染式SLAM的全局一致性有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2506.00970",
     "pdf_url": "https://arxiv.org/pdf/2506.00970",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2CyMhlCKAE",
     "openreview_average": null,
     "citation_count": 12,

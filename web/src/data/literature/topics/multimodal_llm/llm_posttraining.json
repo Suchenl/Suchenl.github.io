@@ -37,11 +37,6 @@
     "why_zh": "适合关注LLM推理训练范式的研究者。本文提供了纯RL替代监督微调的完整路径，其对涌现推理模式（自我反思、验证等）的分析及大小模型间知识蒸馏策略具有较高参考价值。",
     "abs_url": "https://arxiv.org/abs/2501.12948",
     "pdf_url": "https://arxiv.org/pdf/2501.12948",
-    "github_repo": "deepseek-ai/deepseek-r1",
-    "github_stars": 92108,
-    "hf_repo": "deepseek-ai/DeepSeek-R1",
-    "hf_likes": 458,
-    "hf_downloads": 2325523,
     "openreview_url": "https://openreview.net/forum?id=AtAeSKdHr3",
     "openreview_average": null,
     "citation_count": 21100,
@@ -76,7 +71,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": "/research/papers/2025/deepseek-r1/"
+    "note_href": "/research/papers/2025/deepseek-r1/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.12948",
+        "upvotes": 458
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "deepseek-ai/DeepSeek-R1",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+        "downloads": 2325523
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "deepseek-ai/deepseek-r1",
+        "url": "https://github.com/deepseek-ai/deepseek-r1",
+        "stars": 92108
+      }
+    ]
   },
   {
     "id": "2402.03300",
@@ -114,11 +131,6 @@
     "why_zh": "适合关注开源模型数学推理、RLHF 训练策略及大规模数据筛选管线的研究者；GRPO 作为 PPO 变体在内存效率上的改进具有实际借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2402.03300",
     "pdf_url": "https://arxiv.org/pdf/2402.03300",
-    "github_repo": "deepseek-ai/deepseek-math",
-    "github_stars": 3525,
-    "hf_repo": "deepseek-ai/deepseek-math-7b-instruct",
-    "hf_likes": 152,
-    "hf_downloads": 2093,
     "openreview_url": "https://openreview.net/forum?id=UTsCnrhVSB",
     "openreview_average": null,
     "citation_count": 14684,
@@ -146,7 +158,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2402.03300",
+        "upvotes": 152
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "deepseek-ai/deepseek-math-7b-instruct",
+        "url": "https://huggingface.co/deepseek-ai/deepseek-math-7b-instruct",
+        "downloads": 2093
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "deepseek-ai/deepseek-math",
+        "url": "https://github.com/deepseek-ai/deepseek-math",
+        "stars": 3525
+      }
+    ]
   },
   {
     "id": "2305.18290",
@@ -178,11 +212,6 @@
     "why_zh": "适合关注RLHF替代方案及偏好对齐方法的研究者；DPO将强化学习问题简化为分类问题的参数化推导思路，对设计轻量对齐算法有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2305.18290",
     "pdf_url": "https://arxiv.org/pdf/2305.18290",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "HuggingFaceH4/zephyr-7b-beta",
-    "hf_likes": 74,
-    "hf_downloads": 47630,
     "openreview_url": "https://openreview.net/forum?id=HPuSIXJaa9",
     "openreview_average": null,
     "citation_count": 13748,
@@ -213,7 +242,22 @@
       "Oral",
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2305.18290",
+        "upvotes": 74
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "HuggingFaceH4/zephyr-7b-beta",
+        "url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
+        "downloads": 47630
+      }
+    ]
   },
   {
     "id": "1707.06347",
@@ -241,11 +285,6 @@
     "why_zh": "适合强化学习研究者与算法工程师阅读，可理解PPO如何用代理目标兼顾多轮小批量更新与实现简洁性，并借鉴其在机器人运动与Atari基准上的评估方式。",
     "abs_url": "https://arxiv.org/abs/1707.06347",
     "pdf_url": "https://arxiv.org/pdf/1707.06347",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "EpicPinkPenguin/procgen",
-    "hf_likes": 12,
-    "hf_downloads": 14420,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 44587,
@@ -282,7 +321,22 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1707.06347",
+        "upvotes": 12
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "EpicPinkPenguin/procgen",
+        "url": "https://huggingface.co/EpicPinkPenguin/procgen",
+        "downloads": 14420
+      }
+    ]
   },
   {
     "id": "2501.17161",
@@ -319,11 +373,6 @@
     "why_zh": "适合关注基础模型后训练策略的研究者，可借鉴其将泛化与记忆分离评估的实验设计（GeneralPoints、V-IRL），以及SFT与RL互补关系的分析框架。",
     "abs_url": "https://arxiv.org/abs/2501.17161",
     "pdf_url": "https://arxiv.org/pdf/2501.17161",
-    "github_repo": "LeslieTrue/SFTvsRL",
-    "github_stars": 336,
-    "hf_repo": "tianzhechu/SFTvsRL_Data",
-    "hf_likes": 122,
-    "hf_downloads": 71,
     "openreview_url": "https://openreview.net/forum?id=dYur3yabMj",
     "openreview_average": null,
     "citation_count": 996,
@@ -350,7 +399,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.17161",
+        "upvotes": 122
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tianzhechu/SFTvsRL_Data",
+        "url": "https://huggingface.co/tianzhechu/SFTvsRL_Data",
+        "downloads": 71
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LeslieTrue/SFTvsRL",
+        "url": "https://github.com/LeslieTrue/SFTvsRL",
+        "stars": 336
+      }
+    ]
   },
   {
     "id": "2604.13016",
@@ -389,11 +460,6 @@
     "why_zh": "适合关注大模型后训练与蒸馏机制的研究者阅读；文章给出可检验的成功条件、词元级对齐证据及修复策略，有助于诊断 OPD 失效并设计实验。",
     "abs_url": "https://arxiv.org/abs/2604.13016",
     "pdf_url": "https://arxiv.org/pdf/2604.13016",
-    "github_repo": "thunlp/OPD",
-    "github_stars": 1088,
-    "hf_repo": "openbmb/MiniCPM5-1B",
-    "hf_likes": 113,
-    "hf_downloads": 253063,
     "openreview_url": "https://openreview.net/forum?id=IiwJEHxlA1",
     "openreview_average": null,
     "citation_count": 426,
@@ -418,7 +484,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.13016",
+        "upvotes": 113
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "openbmb/MiniCPM5-1B",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-1B",
+        "downloads": 253063
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "thunlp/OPD",
+        "url": "https://github.com/thunlp/OPD",
+        "stars": 1088
+      }
+    ]
   },
   {
     "id": "2012.13255",
@@ -446,11 +534,6 @@
     "why_zh": "适合关注预训练模型微调机制、参数高效微调及泛化理论的研究者。论文将内在维度与压缩泛化界结合，为理解低数据微调提供了新视角，可借鉴其实验设计与理论框架。",
     "abs_url": "https://arxiv.org/abs/2012.13255",
     "pdf_url": "https://arxiv.org/pdf/2012.13255",
-    "github_repo": "anonymousxzy/compacter",
-    "github_stars": 1,
-    "hf_repo": "thomas-schweich/pawn-large-legacy",
-    "hf_likes": 6,
-    "hf_downloads": 10,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1381,
@@ -481,7 +564,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2012.13255",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "thomas-schweich/pawn-large-legacy",
+        "url": "https://huggingface.co/thomas-schweich/pawn-large-legacy",
+        "downloads": 10
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "anonymousxzy/compacter",
+        "url": "https://github.com/anonymousxzy/compacter",
+        "stars": 1
+      }
+    ]
   },
   {
     "id": "2509.25123",
@@ -518,11 +623,6 @@
     "why_zh": "适合关注LLM后训练与强化学习机制的研究者阅读；其合成框架可控制任务复杂度并排除数据污染，为检验RL是否带来新技能及技能迁移提供可借鉴的实验设计。",
     "abs_url": "https://arxiv.org/abs/2509.25123",
     "pdf_url": "https://arxiv.org/pdf/2509.25123",
-    "github_repo": "PRIME-RL/RL-Compositionality",
-    "github_stars": 74,
-    "hf_repo": "weizechen/RL-Compositionality-Stage1-RFT-Data",
-    "hf_likes": 22,
-    "hf_downloads": 77,
     "openreview_url": "https://openreview.net/forum?id=jt7oCtYqHE",
     "openreview_average": null,
     "citation_count": 73,
@@ -548,7 +648,29 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.25123",
+        "upvotes": 22
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "weizechen/RL-Compositionality-Stage1-RFT-Data",
+        "url": "https://huggingface.co/weizechen/RL-Compositionality-Stage1-RFT-Data",
+        "downloads": 77
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PRIME-RL/RL-Compositionality",
+        "url": "https://github.com/PRIME-RL/RL-Compositionality",
+        "stars": 74
+      }
+    ]
   },
   {
     "id": "2509.04664",
@@ -576,11 +698,6 @@
     "why_zh": "适合关注LLM可靠性、评测与对齐的研究者阅读；它从统计与评测激励角度解释幻觉为何持续，并给出可操作的基准评分改进思路。",
     "abs_url": "https://arxiv.org/abs/2509.04664",
     "pdf_url": "https://arxiv.org/pdf/2509.04664",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "tomazf8/Geometric_reasoning-Hidden-layer-not-seeing-the-obvious",
-    "hf_likes": 200,
-    "hf_downloads": 108,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1096,
@@ -607,7 +724,22 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.04664",
+        "upvotes": 200
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tomazf8/Geometric_reasoning-Hidden-layer-not-seeing-the-obvious",
+        "url": "https://huggingface.co/tomazf8/Geometric_reasoning-Hidden-layer-not-seeing-the-obvious",
+        "downloads": 108
+      }
+    ]
   },
   {
     "id": "2604.10079",
@@ -645,11 +777,6 @@
     "why_zh": "适合从事LLM微调、数据质量分析或模型诊断的研究者。论文将学不会拆解为五类可定位成因并提供因果干预实验，对设计更可靠的SFT流程和细粒度评估体系有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2604.10079",
     "pdf_url": "https://arxiv.org/pdf/2604.10079",
-    "github_repo": "xccc-8071/why-supervised-fine-tuning-fails-to-learn",
-    "github_stars": 8,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=yBQCjrIPtD",
     "openreview_average": null,
     "citation_count": 32,
@@ -675,7 +802,22 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.10079",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "xccc-8071/why-supervised-fine-tuning-fails-to-learn",
+        "url": "https://github.com/xccc-8071/why-supervised-fine-tuning-fails-to-learn",
+        "stars": 8
+      }
+    ]
   },
   {
     "id": "2509.06948",
@@ -705,11 +847,6 @@
     "why_zh": "适合关注LLM后训练中SFT与RL协同机制及多目标优化稳定性的研究者；其协作增益信号定义与LoRA协调策略可为单阶段整合训练提供可借鉴的设计思路。",
     "abs_url": "https://arxiv.org/abs/2509.06948",
     "pdf_url": "https://arxiv.org/pdf/2509.06948",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=xWvj03N4sJ",
     "openreview_average": null,
     "citation_count": 40,
@@ -758,11 +895,6 @@
     "why_zh": "适合关注高效决策、LLM 推理与微调的研究者阅读；可借鉴其免训练读出、Thinking Jev 测试时推理及 KL 锚点微调设计，并了解何时需要微调。",
     "abs_url": "https://arxiv.org/abs/2610.02076",
     "pdf_url": "https://arxiv.org/pdf/2610.02076",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Athekunal/ultrabert-jev-380m-sigmoid-norm",
-    "hf_likes": 16,
-    "hf_downloads": 115,
     "openreview_url": "https://openreview.net/forum?id=vKQv7IWyC3",
     "openreview_average": null,
     "citation_count": 63,
@@ -787,7 +919,22 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.02076",
+        "upvotes": 16
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Athekunal/ultrabert-jev-380m-sigmoid-norm",
+        "url": "https://huggingface.co/Athekunal/ultrabert-jev-380m-sigmoid-norm",
+        "downloads": 115
+      }
+    ]
   },
   {
     "id": "2606.24014",
@@ -817,11 +964,6 @@
     "why_zh": "适合关注RL对齐泛化、奖励黑客与模型持久性问题的研究者；其跨域迁移实验设计与有益特质数据集构建方法可直接借鉴，对设计现实场景下的对齐训练流程有参考价值。",
     "abs_url": "https://arxiv.org/abs/2606.24014",
     "pdf_url": "https://arxiv.org/pdf/2606.24014",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Aansh123/beneficial-trait-rl",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 14,
@@ -846,7 +988,16 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Aansh123/beneficial-trait-rl",
+        "url": "https://huggingface.co/Aansh123/beneficial-trait-rl",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2610.11291",
@@ -878,11 +1029,6 @@
     "why_zh": "适合关注知识蒸馏与模型压缩的研究者。本文通过大规模实验揭示OPD并非普适最优，并给出基于token重叠率的选择准则，对设计蒸馏策略有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2610.11291",
     "pdf_url": "https://arxiv.org/pdf/2610.11291",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 25,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=mQdSEGvYYk",
     "openreview_average": null,
     "citation_count": 7,
@@ -907,7 +1053,15 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.11291",
+        "upvotes": 25
+      }
+    ]
   },
   {
     "id": "2609.29421",
@@ -942,11 +1096,6 @@
     "why_zh": "适合关注LLM后训练流程设计与复现的研究者；其阶段排序原则、难度过滤策略及工程实践细节对构建多阶段RL训练管线有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2609.29421",
     "pdf_url": "https://arxiv.org/pdf/2609.29421",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 35,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3,
@@ -971,6 +1120,14 @@
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2609.29421",
+        "upvotes": 35
+      }
+    ]
   }
 ]

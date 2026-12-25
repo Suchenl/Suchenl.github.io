@@ -32,11 +32,6 @@
     "why_zh": "适合从事机器人运动规划与GPU并行计算的研究者。其将简单优化策略与大规模并行种子结合的思路，以及并行几何规划器和无碰撞IK求解器的设计，对实时运动规划系统开发有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2310.17274",
     "pdf_url": "https://arxiv.org/pdf/2310.17274",
-    "github_repo": "nvlabs/curobo",
-    "github_stars": 2101,
-    "hf_repo": "JiayiChenPKU/BODex_lfs",
-    "hf_likes": 0,
-    "hf_downloads": 198,
     "openreview_url": "https://openreview.net/forum?id=RhI19q2KAu",
     "openreview_average": null,
     "citation_count": 209,
@@ -63,7 +58,23 @@
     "tags": [
       "Motion Planning & Control"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "JiayiChenPKU/BODex_lfs",
+        "url": "https://huggingface.co/JiayiChenPKU/BODex_lfs",
+        "downloads": 198
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "nvlabs/curobo",
+        "url": "https://github.com/nvlabs/curobo",
+        "stars": 2101
+      }
+    ]
   },
   {
     "id": "2603.05493",
@@ -87,11 +98,6 @@
     "why_zh": "适合从事机器人运动规划、全身控制及 GPU 加速计算的研究者；其 TSDF/ESDF 感知管线与可微逆动力学设计对高自由度系统建模有直接借鉴价值，代码库结构亦为 LLM 辅助开发提供参考。",
     "abs_url": "https://arxiv.org/abs/2603.05493",
     "pdf_url": "https://arxiv.org/pdf/2603.05493",
-    "github_repo": "NVlabs/curobo",
-    "github_stars": 2101,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 35,
@@ -116,7 +122,16 @@
     "tags": [
       "Motion Planning & Control"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "NVlabs/curobo",
+        "url": "https://github.com/NVlabs/curobo",
+        "stars": 2101
+      }
+    ]
   },
   {
     "id": "2505.03728",
@@ -145,11 +160,6 @@
     "why_zh": "适合从事机器人运动规划、逆运动学求解或运动重定向的研究者。其模块化代价函数设计与跨平台优化架构可作为构建自定义运动学优化流水线的参考。",
     "abs_url": "https://arxiv.org/abs/2505.03728",
     "pdf_url": "https://arxiv.org/pdf/2505.03728",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=SvXHPLcL3p",
     "openreview_average": null,
     "citation_count": 88,
@@ -208,11 +218,6 @@
     "why_zh": "适合关注机器人模仿学习与扩散策略的研究者。其将动作与感知解耦、利用物体位姿轨迹隐式编码规划约束的思路，对少样本跨具身操作学习有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2411.00965",
     "pdf_url": "https://arxiv.org/pdf/2411.00965",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2hNwwP32gk",
     "openreview_average": null,
     "citation_count": 76,
@@ -270,11 +275,6 @@
     "why_zh": "适合从事机器人视觉感知、手眼标定及关键点估计的研究者；其将高维回归拆解为2D检测加扩散生成的思路，以及NCCS跨相机对齐设计，可为类似高维姿态估计任务提供可借鉴的框架。",
     "abs_url": "https://arxiv.org/abs/2403.18259",
     "pdf_url": "https://arxiv.org/pdf/2403.18259",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "dccc2025/ovok_experimental_datasets",
-    "hf_likes": 0,
-    "hf_downloads": 202,
     "openreview_url": "https://openreview.net/forum?id=JD3gsqn0js",
     "openreview_average": null,
     "citation_count": 27,
@@ -302,7 +302,16 @@
     "tags": [
       "Motion Planning & Control"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "dccc2025/ovok_experimental_datasets",
+        "url": "https://huggingface.co/dccc2025/ovok_experimental_datasets",
+        "downloads": 202
+      }
+    ]
   },
   {
     "id": "2509.20703",
@@ -332,11 +341,6 @@
     "why_zh": "适合关注视频演示学习、流匹配建模及机器人抓取规划的研究者；其将多模态概率建模与运动学可行性约束统一为可微目标的设计思路，对解决具身差异下的模仿学习问题具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2509.20703",
     "pdf_url": "https://arxiv.org/pdf/2509.20703",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=De5yaGXDjF",
     "openreview_average": null,
     "citation_count": 6,
@@ -392,11 +396,6 @@
     "why_zh": "适合关注机器人示教学习与轨迹优化的研究者；其将DTW与频域去噪结合构建代价函数的思路，以及MSTOMP对参数鲁棒性的改进，可为类似优化框架设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2408.03131",
     "pdf_url": "https://arxiv.org/pdf/2408.03131",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=fXPQWOQHLq",
     "openreview_average": null,
     "citation_count": 3,

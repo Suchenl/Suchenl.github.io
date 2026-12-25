@@ -36,11 +36,6 @@
     "why_zh": "适合从事机器人操作策略与VLA模型研究的人员；其开源代码、LoRA微调流程及量化部署方案可直接复用，DINOv2+SigLIP视觉融合架构与97万条多源数据配比亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2406.09246",
     "pdf_url": "https://arxiv.org/pdf/2406.09246",
-    "github_repo": "openvla/openvla",
-    "github_stars": 7437,
-    "hf_repo": "yshedan/datasets",
-    "hf_likes": 46,
-    "hf_downloads": 231182,
     "openreview_url": "https://openreview.net/forum?id=ZMnD6QZAE6",
     "openreview_average": null,
     "citation_count": 6129,
@@ -68,7 +63,29 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.09246",
+        "upvotes": 46
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "yshedan/datasets",
+        "url": "https://huggingface.co/yshedan/datasets",
+        "downloads": 231182
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "openvla/openvla",
+        "url": "https://github.com/openvla/openvla",
+        "stars": 7437
+      }
+    ]
   },
   {
     "id": "2504.16054",
@@ -102,11 +119,6 @@
     "why_zh": "适合关注机器人操作泛化与VLA模型研究的读者；其异构数据协同训练策略及多模态样本设计对构建开放世界机器人系统具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2504.16054",
     "pdf_url": "https://arxiv.org/pdf/2504.16054",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "lerobot/pi05_libero_finetuned_v044",
-    "hf_likes": 5,
-    "hf_downloads": 49605,
     "openreview_url": "https://openreview.net/forum?id=vlhoswksBO",
     "openreview_average": null,
     "citation_count": 3171,
@@ -135,7 +147,22 @@
       "Oral",
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.16054",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lerobot/pi05_libero_finetuned_v044",
+        "url": "https://huggingface.co/lerobot/pi05_libero_finetuned_v044",
+        "downloads": 49605
+      }
+    ]
   },
   {
     "id": "2507.02029",
@@ -168,11 +195,6 @@
     "why_zh": "适合关注具身智能、视觉-语言模型及机器人规划的研究者；其异构架构设计、多阶段训练策略及空间/时间能力评估体系具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2507.02029",
     "pdf_url": "https://arxiv.org/pdf/2507.02029",
-    "github_repo": "FlagOpen/RoboBrain2.0",
-    "github_stars": 1159,
-    "hf_repo": "BAAI/RoboBrain2.0-3B",
-    "hf_likes": 36,
-    "hf_downloads": 268,
     "openreview_url": "https://openreview.net/forum?id=DGyMYH3ho3",
     "openreview_average": null,
     "citation_count": 175,
@@ -198,7 +220,29 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": "/research/papers/2025/robobrain2/"
+    "note_href": "/research/papers/2025/robobrain2/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2507.02029",
+        "upvotes": 36
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BAAI/RoboBrain2.0-3B",
+        "url": "https://huggingface.co/BAAI/RoboBrain2.0-3B",
+        "downloads": 268
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FlagOpen/RoboBrain2.0",
+        "url": "https://github.com/FlagOpen/RoboBrain2.0",
+        "stars": 1159
+      }
+    ]
   },
   {
     "id": "2601.14352",
@@ -231,11 +275,6 @@
     "why_zh": "适合关注具身智能中三维空间定位与操作进度建模的研究者；其深度感知坐标预测范式及步骤感知时序价值估计方法，可为机器人操作规划与强化学习反馈设计提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2601.14352",
     "pdf_url": "https://arxiv.org/pdf/2601.14352",
-    "github_repo": "FlagOpen/RoboBrain2.5",
-    "github_stars": 1159,
-    "hf_repo": "BAAI/RoboBrain2.5-4B",
-    "hf_likes": 13,
-    "hf_downloads": 904,
     "openreview_url": "https://openreview.net/forum?id=yMcEigeMoi",
     "openreview_average": null,
     "citation_count": 92,
@@ -261,7 +300,29 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.14352",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "BAAI/RoboBrain2.5-4B",
+        "url": "https://huggingface.co/BAAI/RoboBrain2.5-4B",
+        "downloads": 904
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FlagOpen/RoboBrain2.5",
+        "url": "https://github.com/FlagOpen/RoboBrain2.5",
+        "stars": 1159
+      }
+    ]
   },
   {
     "id": "2607.15330",
@@ -295,11 +356,6 @@
     "why_zh": "适合关注VLA模型规模化训练与机器人基础策略的研究者；其自动标注流水线设计和数据-性能缩放规律对构建大规模操作数据集有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2607.15330",
     "pdf_url": "https://arxiv.org/pdf/2607.15330",
-    "github_repo": "XiaomiRobotics/Xiaomi-Robotics-1",
-    "github_stars": 782,
-    "hf_repo": "XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
-    "hf_likes": 69,
-    "hf_downloads": 188,
     "openreview_url": "https://openreview.net/forum?id=CFW8kwJTgt",
     "openreview_average": null,
     "citation_count": 133,
@@ -324,7 +380,29 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.15330",
+        "upvotes": 69
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
+        "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
+        "downloads": 188
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "XiaomiRobotics/Xiaomi-Robotics-1",
+        "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1",
+        "stars": 782
+      }
+    ]
   },
   {
     "id": "2607.01804",
@@ -359,11 +437,6 @@
     "why_zh": "适合关注VLA推理效率与闭环鲁棒性的研究者阅读；其无需重训主干的检测—校正机制和事件触发自适应时域，可为动作块策略的误差累积与重规划设计提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2607.01804",
     "pdf_url": "https://arxiv.org/pdf/2607.01804",
-    "github_repo": "ZJU-OmniAI/vla-corrector",
-    "github_stars": 117,
-    "hf_repo": null,
-    "hf_likes": 26,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=ro5UbANNbJ",
     "openreview_average": null,
     "citation_count": 36,
@@ -388,7 +461,22 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2607.01804",
+        "upvotes": 26
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ZJU-OmniAI/vla-corrector",
+        "url": "https://github.com/ZJU-OmniAI/vla-corrector",
+        "stars": 117
+      }
+    ]
   },
   {
     "id": "2604.04161",
@@ -422,11 +510,6 @@
     "why_zh": "适合关注VLA模型推理效率与操作流畅性的研究者；其以动作熵为信号动态调整分块长度的思路，可为机器人控制中固定超参数的自适应化提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2604.04161",
     "pdf_url": "https://arxiv.org/pdf/2604.04161",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=87BO0o4n4i",
     "openreview_average": null,
     "citation_count": 78,
@@ -480,11 +563,6 @@
     "why_zh": "适合关注VLA模型推理效率与鲁棒性的机器人学习研究者；其注意力分析视角和免训练的测试时自适应策略可借鉴于其他序列生成任务。",
     "abs_url": "https://arxiv.org/abs/2602.21445",
     "pdf_url": "https://arxiv.org/pdf/2602.21445",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 53,
@@ -545,11 +623,6 @@
     "why_zh": "适合关注VLA预训练数据扩展与跨具身迁移的研究者。其视频到伪动作流水线、统一动作表示设计及可靠性感知加权策略，对缓解机器人数据稀缺问题具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2606.17200",
     "pdf_url": "https://arxiv.org/pdf/2606.17200",
-    "github_repo": "ACERobotics-VLA/ACE-Ego-0",
-    "github_stars": 60,
-    "hf_repo": null,
-    "hf_likes": 52,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 30,
@@ -574,7 +647,22 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.17200",
+        "upvotes": 52
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ACERobotics-VLA/ACE-Ego-0",
+        "url": "https://github.com/ACERobotics-VLA/ACE-Ego-0",
+        "stars": 60
+      }
+    ]
   },
   {
     "id": "2604.02965",
@@ -607,11 +695,6 @@
     "why_zh": "适合关注VLA推理效率与闭环控制的研究者阅读；其将低频长时程规划与轻量在线验证结合，可为降低动作分块开环执行风险、设计按需重规划机制提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2604.02965",
     "pdf_url": "https://arxiv.org/pdf/2604.02965",
-    "github_repo": "edsad122/SV-VLA",
-    "github_stars": 10,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 14,
@@ -636,7 +719,16 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "edsad122/SV-VLA",
+        "url": "https://github.com/edsad122/SV-VLA",
+        "stars": 10
+      }
+    ]
   },
   {
     "id": "2609.22966",
@@ -669,11 +761,6 @@
     "why_zh": "适合关注 VLM 具身智能与机器人控制交叉方向的研究者；其离散指令接口设计与少样本 ICL 锚定策略可为免训练机器人控制提供可借鉴范式。",
     "abs_url": "https://arxiv.org/abs/2609.22966",
     "pdf_url": "https://arxiv.org/pdf/2609.22966",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 51,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=4JYwAQLsjJ",
     "openreview_average": null,
     "citation_count": 47,
@@ -698,7 +785,15 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2609.22966",
+        "upvotes": 51
+      }
+    ]
   },
   {
     "id": "2602.04315",
@@ -728,11 +823,6 @@
     "why_zh": "适合关注零样本机器人操作与VLA泛化的研究者；其分层架构及无需真实数据的轨迹生成范式，可为机器人数据自动化与跨任务迁移提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2602.04315",
     "pdf_url": "https://arxiv.org/pdf/2602.04315",
-    "github_repo": "AIGeeksGroup/GeneralVLA",
-    "github_stars": 11,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=yIhNSAS68l",
     "openreview_average": null,
     "citation_count": 9,
@@ -757,7 +847,22 @@
     "tags": [
       "VLA & Embodied Foundation Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.04315",
+        "upvotes": 1
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "AIGeeksGroup/GeneralVLA",
+        "url": "https://github.com/AIGeeksGroup/GeneralVLA",
+        "stars": 11
+      }
+    ]
   },
   {
     "id": "2603.00182",
@@ -788,11 +893,6 @@
     "why_zh": "适合关注跨具身形态策略泛化与Transformer架构设计的机器人学习研究者；其将运动学拓扑作为注意力归纳偏置的思路可迁移至其他结构化序列建模任务。",
     "abs_url": "https://arxiv.org/abs/2603.00182",
     "pdf_url": "https://arxiv.org/pdf/2603.00182",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=1cn4Nr73LS",
     "openreview_average": null,
     "citation_count": 15,
@@ -850,11 +950,6 @@
     "why_zh": "适合关注机器人跨形态迁移与VLA模型表征设计的研究者；其仿真基准构建思路及末端执行器轨迹作为跨形态不变表征的发现，可为多形态数据融合与无动作标注数据的利用提供参考。",
     "abs_url": "https://arxiv.org/abs/2607.27549",
     "pdf_url": "https://arxiv.org/pdf/2607.27549",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=SL5KpNthFu",
     "openreview_average": null,
     "citation_count": 4,
@@ -911,11 +1006,6 @@
     "why_zh": "适合关注机器人长时程操作与VLM/VLA协同部署的研究者；其Critic动态路由机制与人类启发式重试规则对降低VLM调用成本、提升OOD鲁棒性具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2603.05185",
     "pdf_url": "https://arxiv.org/pdf/2603.05185",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=5DB5KCR2jb",
     "openreview_average": null,
     "citation_count": 12,
@@ -975,11 +1065,6 @@
     "why_zh": "适合关注机器人基础模型生成效率与推理速度的研究者；其以历史替代高斯先验的思路简洁通用，可借鉴于其他时序生成任务的源分布设计。",
     "abs_url": "https://arxiv.org/abs/2610.15794",
     "pdf_url": "https://arxiv.org/pdf/2610.15794",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=E388QxeWxx",
     "openreview_average": null,
     "citation_count": 8,
@@ -1026,11 +1111,6 @@
     "why_zh": "适合关注VLA架构设计、自回归动作生成及跨具身泛化的研究者。其将推理与动作统一于单token流的设计思路、跨具身分词器方案及思维链与动作token交错机制，对构建端到端机器人基础模型具有直接参考价值。",
     "abs_url": "https://opengalaxea.github.io/G05/",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,

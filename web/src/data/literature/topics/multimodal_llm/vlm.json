@@ -33,11 +33,6 @@
     "why_zh": "适合关注多模态预训练、零样本迁移及视觉表征学习的读者；其图文对比预训练范式与大规模弱监督数据利用策略对设计通用视觉模型具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2103.00020",
     "pdf_url": "https://arxiv.org/pdf/2103.00020",
-    "github_repo": "OpenAI/CLIP",
-    "github_stars": 34749,
-    "hf_repo": "openai/clip-vit-large-patch14",
-    "hf_likes": 23,
-    "hf_downloads": 4728869,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 69249,
@@ -73,7 +68,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2103.00020",
+        "upvotes": 23
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "openai/clip-vit-large-patch14",
+        "url": "https://huggingface.co/openai/clip-vit-large-patch14",
+        "downloads": 4728869
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenAI/CLIP",
+        "url": "https://github.com/OpenAI/CLIP",
+        "stars": 34749
+      }
+    ]
   },
   {
     "id": "2502.13923",
@@ -107,11 +124,6 @@
     "why_zh": "适合关注多模态大模型架构设计与视觉智能体落地的研究者。其原生动态分辨率 ViT 训练方案、Window Attention 降开销策略及绝对时间编码机制，对长视频理解与文档解析方向具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2502.13923",
     "pdf_url": "https://arxiv.org/pdf/2502.13923",
-    "github_repo": "QwenLM/Qwen2.5-VL",
-    "github_stars": 20358,
-    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
-    "hf_likes": 214,
-    "hf_downloads": 2748929,
     "openreview_url": "https://openreview.net/forum?id=9YK1IundBE",
     "openreview_average": null,
     "citation_count": 11706,
@@ -139,7 +151,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.13923",
+        "upvotes": 214
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Qwen/Qwen3-VL-8B-Instruct",
+        "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+        "downloads": 2748929
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "QwenLM/Qwen2.5-VL",
+        "url": "https://github.com/QwenLM/Qwen2.5-VL",
+        "stars": 20358
+      }
+    ]
   },
   {
     "id": "2409.12191",
@@ -176,11 +210,6 @@
     "why_zh": "适合关注多模态大模型架构设计与缩放实验的研究者，可借鉴其动态分辨率token化策略、M-RoPE跨模态位置编码方案及LVLM规模扩展方法论。",
     "abs_url": "https://arxiv.org/abs/2409.12191",
     "pdf_url": "https://arxiv.org/pdf/2409.12191",
-    "github_repo": "QwenLM/Qwen2-VL",
-    "github_stars": 20358,
-    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
-    "hf_likes": 83,
-    "hf_downloads": 2748929,
     "openreview_url": "https://openreview.net/forum?id=0BVdsoRCcr",
     "openreview_average": null,
     "citation_count": 6806,
@@ -209,7 +238,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2409.12191",
+        "upvotes": 83
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Qwen/Qwen3-VL-8B-Instruct",
+        "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+        "downloads": 2748929
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "QwenLM/Qwen2-VL",
+        "url": "https://github.com/QwenLM/Qwen2-VL",
+        "stars": 20358
+      }
+    ]
   },
   {
     "id": "2308.12966",
@@ -242,11 +293,6 @@
     "why_zh": "适合关注多模态大模型架构设计与训练流程的研究者。其视觉感受器设计、三阶段训练策略及grounding数据对齐方案对构建具备定位与OCR能力的LVLM具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2308.12966",
     "pdf_url": "https://arxiv.org/pdf/2308.12966",
-    "github_repo": "QwenLM/Qwen-VL",
-    "github_stars": 6731,
-    "hf_repo": "Qwen/Qwen3-VL-8B-Instruct",
-    "hf_likes": 13,
-    "hf_downloads": 2748929,
     "openreview_url": "https://openreview.net/forum?id=qrGjFJVl3m",
     "openreview_average": null,
     "citation_count": 5697,
@@ -274,7 +320,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2308.12966",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Qwen/Qwen3-VL-8B-Instruct",
+        "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+        "downloads": 2748929
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "QwenLM/Qwen-VL",
+        "url": "https://github.com/QwenLM/Qwen-VL",
+        "stars": 6731
+      }
+    ]
   },
   {
     "id": "2511.21631",
@@ -308,11 +376,6 @@
     "why_zh": "适合关注多模态大模型架构设计与长上下文处理的读者；其 DeepStack 多层级 ViT 特征融合与文本时间戳对齐方案对视频理解及视觉-语言对齐研究有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2511.21631",
     "pdf_url": "https://arxiv.org/pdf/2511.21631",
-    "github_repo": "QwenLM/Qwen3-VL",
-    "github_stars": 20358,
-    "hf_repo": "FunAILab/TVBench",
-    "hf_likes": 165,
-    "hf_downloads": 5373,
     "openreview_url": "https://openreview.net/forum?id=bZwSHFf7zs",
     "openreview_average": null,
     "citation_count": 7363,
@@ -340,7 +403,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": "/research/papers/2025/qwen3-vl/"
+    "note_href": "/research/papers/2025/qwen3-vl/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2511.21631",
+        "upvotes": 165
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "FunAILab/TVBench",
+        "url": "https://huggingface.co/FunAILab/TVBench",
+        "downloads": 5373
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "QwenLM/Qwen3-VL",
+        "url": "https://github.com/QwenLM/Qwen3-VL",
+        "stars": 20358
+      }
+    ]
   },
   {
     "id": "2311.10122",
@@ -370,11 +455,6 @@
     "why_zh": "适合关注多模态大模型统一表示与训练策略的研究者阅读；其“投影前对齐”思路和图像-视频混合训练实验，可为构建统一 LVLM、分析跨模态相互增益提供可借鉴的基线。",
     "abs_url": "https://arxiv.org/abs/2311.10122",
     "pdf_url": "https://arxiv.org/pdf/2311.10122",
-    "github_repo": "PKU-YuanGroup/Video-LLaVA",
-    "github_stars": 3507,
-    "hf_repo": "LanguageBind/Video-LLaVA-7B-hf",
-    "hf_likes": 28,
-    "hf_downloads": 8462,
     "openreview_url": "https://openreview.net/forum?id=miF13SNGpI",
     "openreview_average": null,
     "citation_count": 2300,
@@ -402,7 +482,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2311.10122",
+        "upvotes": 28
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "LanguageBind/Video-LLaVA-7B-hf",
+        "url": "https://huggingface.co/LanguageBind/Video-LLaVA-7B-hf",
+        "downloads": 8462
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "PKU-YuanGroup/Video-LLaVA",
+        "url": "https://github.com/PKU-YuanGroup/Video-LLaVA",
+        "stars": 3507
+      }
+    ]
   },
   {
     "id": "2311.03079",
@@ -438,11 +540,6 @@
     "why_zh": "适合关注多模态大模型架构设计的读者。其视觉专家模块在冻结LLM内部实现深度融合而非浅层对齐的思路，对设计兼顾视觉理解与NLP能力的模型具有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2311.03079",
     "pdf_url": "https://arxiv.org/pdf/2311.03079",
-    "github_repo": "THUDM/CogVLM",
-    "github_stars": 6736,
-    "hf_repo": "zai-org/glm-4v-9b",
-    "hf_likes": 25,
-    "hf_downloads": 10417,
     "openreview_url": "https://openreview.net/forum?id=6dYBP3BIwx",
     "openreview_average": null,
     "citation_count": 1538,
@@ -470,7 +567,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2311.03079",
+        "upvotes": 25
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zai-org/glm-4v-9b",
+        "url": "https://huggingface.co/zai-org/glm-4v-9b",
+        "downloads": 10417
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "THUDM/CogVLM",
+        "url": "https://github.com/THUDM/CogVLM",
+        "stars": 6736
+      }
+    ]
   },
   {
     "id": "2502.14786",
@@ -504,11 +623,6 @@
     "why_zh": "适合关注多语言视觉-语言预训练、VLM 视觉骨干选型及密集预测任务的研究者；其统一训练配方与多分辨率变体设计可直接借鉴于实际部署中的性能-成本权衡。",
     "abs_url": "https://arxiv.org/abs/2502.14786",
     "pdf_url": "https://arxiv.org/pdf/2502.14786",
-    "github_repo": "google-research/big_vision",
-    "github_stars": 3590,
-    "hf_repo": "google/siglip2-base-patch16-224",
-    "hf_likes": 170,
-    "hf_downloads": 1475146,
     "openreview_url": "https://openreview.net/forum?id=UMYki5QwMj",
     "openreview_average": null,
     "citation_count": 2310,
@@ -536,7 +650,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.14786",
+        "upvotes": 170
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/siglip2-base-patch16-224",
+        "url": "https://huggingface.co/google/siglip2-base-patch16-224",
+        "downloads": 1475146
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "google-research/big_vision",
+        "url": "https://github.com/google-research/big_vision",
+        "stars": 3590
+      }
+    ]
   },
   {
     "id": "2310.03744",
@@ -566,11 +702,6 @@
     "why_zh": "适合关注多模态模型高效训练与基线复现的研究者；其极简架构改动与数据策略对资源受限场景下的 LMM 实验设计有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2310.03744",
     "pdf_url": "https://arxiv.org/pdf/2310.03744",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "llava-hf/llava-v1.6-mistral-7b-hf",
-    "hf_likes": 39,
-    "hf_downloads": 130821,
     "openreview_url": "https://openreview.net/forum?id=FA0vQYfmr4",
     "openreview_average": null,
     "citation_count": 7504,
@@ -598,7 +729,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2310.03744",
+        "upvotes": 39
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "llava-hf/llava-v1.6-mistral-7b-hf",
+        "url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf",
+        "downloads": 130821
+      }
+    ]
   },
   {
     "id": "2311.17043",
@@ -625,11 +771,6 @@
     "why_zh": "适合关注VLM长视频理解效率的研究者。其双token压缩策略设计简洁、对现有框架改动小，可作为降低视觉token冗余的参考方案。",
     "abs_url": "https://arxiv.org/abs/2311.17043",
     "pdf_url": "https://arxiv.org/pdf/2311.17043",
-    "github_repo": "dvlab-research/LLaMA-VID",
-    "github_stars": 863,
-    "hf_repo": "YanweiLi/llama-vid-7b-full-224-video-fps-1",
-    "hf_likes": 0,
-    "hf_downloads": 61,
     "openreview_url": "https://openreview.net/forum?id=6GLzpViiuG",
     "openreview_average": null,
     "citation_count": 990,
@@ -657,7 +798,23 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "YanweiLi/llama-vid-7b-full-224-video-fps-1",
+        "url": "https://huggingface.co/YanweiLi/llama-vid-7b-full-224-video-fps-1",
+        "downloads": 61
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "dvlab-research/LLaMA-VID",
+        "url": "https://github.com/dvlab-research/LLaMA-VID",
+        "stars": 863
+      }
+    ]
   },
   {
     "id": "2203.12119",
@@ -689,11 +846,6 @@
     "why_zh": "适合关注视觉大模型参数高效微调的研究者；VPT的输入空间提示设计思路可迁移至其他模态，其跨模型容量与数据规模的对比实验对选择微调策略有参考价值。",
     "abs_url": "https://arxiv.org/abs/2203.12119",
     "pdf_url": "https://arxiv.org/pdf/2203.12119",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
-    "hf_likes": 1,
-    "hf_downloads": 11,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 3953,
@@ -722,7 +874,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2203.12119",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
+        "url": "https://huggingface.co/zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
+        "downloads": 11
+      }
+    ]
   },
   {
     "id": "2205.01917",
@@ -753,11 +920,6 @@
     "why_zh": "适合关注多模态基础模型架构与预训练策略的研究者。其省略前半解码器交叉注意力以分离单模态/多模态表示的设计，以及共享计算图联合优化对比与生成目标的训练范式，对设计高效多任务预训练模型具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2205.01917",
     "pdf_url": "https://arxiv.org/pdf/2205.01917",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "google/magenta-realtime-2",
-    "hf_likes": 6,
-    "hf_downloads": 46619,
     "openreview_url": "https://openreview.net/forum?id=Ee277P3AYC",
     "openreview_average": null,
     "citation_count": 2451,
@@ -786,7 +948,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2205.01917",
+        "upvotes": 6
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/magenta-realtime-2",
+        "url": "https://huggingface.co/google/magenta-realtime-2",
+        "downloads": 46619
+      }
+    ]
   },
   {
     "id": "2506.23825",
@@ -818,11 +995,6 @@
     "why_zh": "适合关注长视频理解效率与实时推理的研究者。其Flash Memory中信息密度建模与分层记忆检索的设计思路，可为长上下文多模态模型的显存优化提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2506.23825",
     "pdf_url": "https://arxiv.org/pdf/2506.23825",
-    "github_repo": "IVGSZ/Flash-VStream",
-    "github_stars": 294,
-    "hf_repo": "zhang9302002/Flash-VStream-Qwen-7b",
-    "hf_likes": 0,
-    "hf_downloads": 68,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 185,
@@ -848,7 +1020,23 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zhang9302002/Flash-VStream-Qwen-7b",
+        "url": "https://huggingface.co/zhang9302002/Flash-VStream-Qwen-7b",
+        "downloads": 68
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "IVGSZ/Flash-VStream",
+        "url": "https://github.com/IVGSZ/Flash-VStream",
+        "stars": 294
+      }
+    ]
   },
   {
     "id": "2401.13601",
@@ -880,11 +1068,6 @@
     "why_zh": "适合关注多模态大模型架构设计与训练策略的研究者，可快速掌握126个MM-LLMs的分类体系与训练配方，为模型选型及实验设计提供系统性参考。",
     "abs_url": "https://arxiv.org/abs/2401.13601",
     "pdf_url": "https://arxiv.org/pdf/2401.13601",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 46,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=2Hmm9Wx5oS",
     "openreview_average": null,
     "citation_count": 862,
@@ -913,7 +1096,15 @@
       "Findings",
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2401.13601",
+        "upvotes": 46
+      }
+    ]
   },
   {
     "id": "10.1093_nsr_nwae403",
@@ -943,11 +1134,6 @@
     "why_zh": "适合多模态大模型研究者与入门读者阅读；可快速建立MLLM的架构、训练数据、评估及扩展技术框架，并了解幻觉、上下文学习、思维链与视觉推理等议题。",
     "abs_url": "https://doi.org/10.1093/nsr/nwae403",
     "pdf_url": "",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1925,
@@ -1012,11 +1198,6 @@
     "why_zh": "适合关注长时序视频理解与空间智能的研究者。其快权重适配机制与3D时空卷积结合的设计思路，可为流式场景建模和高效长视频处理提供架构参考。",
     "abs_url": "https://arxiv.org/abs/2603.12255",
     "pdf_url": "https://arxiv.org/pdf/2603.12255",
-    "github_repo": "THU-SI/Spatial-TTT",
-    "github_stars": 287,
-    "hf_repo": "Wuuu3511/TraingTangTian",
-    "hf_likes": 84,
-    "hf_downloads": 352,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 26,
@@ -1041,7 +1222,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.12255",
+        "upvotes": 84
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Wuuu3511/TraingTangTian",
+        "url": "https://huggingface.co/Wuuu3511/TraingTangTian",
+        "downloads": 352
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "THU-SI/Spatial-TTT",
+        "url": "https://github.com/THU-SI/Spatial-TTT",
+        "stars": 287
+      }
+    ]
   },
   {
     "id": "2603.16870",
@@ -1080,11 +1283,6 @@
     "why_zh": "适合关注视频生成模型可解释性与推理机制的研究者。本文首次系统拆解扩散去噪过程中的推理动态，其CoS机制、层级分析及TFE方法可为模型改进与智能基底设计提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2603.16870",
     "pdf_url": "https://arxiv.org/pdf/2603.16870",
-    "github_repo": "OpenSenseNova/Demystifying_Video_Reasoning",
-    "github_stars": 50,
-    "hf_repo": null,
-    "hf_likes": 100,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 31,
@@ -1109,7 +1307,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.16870",
+        "upvotes": 100
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OpenSenseNova/Demystifying_Video_Reasoning",
+        "url": "https://github.com/OpenSenseNova/Demystifying_Video_Reasoning",
+        "stars": 50
+      }
+    ]
   },
   {
     "id": "2505.19536",
@@ -1145,11 +1358,6 @@
     "why_zh": "适合关注多模态模型推理加速与token剪枝的研究者；其信息流分析框架为理解视觉token冗余的跨层动态演化提供了新视角，可借鉴于其他Transformer架构的冗余识别设计。",
     "abs_url": "https://arxiv.org/abs/2505.19536",
     "pdf_url": "https://arxiv.org/pdf/2505.19536",
-    "github_repo": "TungChintao/FlowCut",
-    "github_stars": 34,
-    "hf_repo": "JosephTong/llava-v1.5-7b-flowcut192",
-    "hf_likes": 0,
-    "hf_downloads": 8,
     "openreview_url": "https://openreview.net/forum?id=M6zQNbCaLl",
     "openreview_average": null,
     "citation_count": 47,
@@ -1175,7 +1383,23 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "JosephTong/llava-v1.5-7b-flowcut192",
+        "url": "https://huggingface.co/JosephTong/llava-v1.5-7b-flowcut192",
+        "downloads": 8
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "TungChintao/FlowCut",
+        "url": "https://github.com/TungChintao/FlowCut",
+        "stars": 34
+      }
+    ]
   },
   {
     "id": "2403.16997",
@@ -1208,11 +1432,6 @@
     "why_zh": "适合关注组合检索与多模态对齐的研究者。其将详细语言描述引入上下文编码、分离视觉/文本/联合嵌入进行判别性学习的设计思路，对改进跨模态检索中上下文保留不足的问题有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2403.16997",
     "pdf_url": "https://arxiv.org/pdf/2403.16997",
-    "github_repo": "OmkarThawakar/composed-video-retrieval",
-    "github_stars": 62,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=belI4GHeIZ",
     "openreview_average": null,
     "citation_count": 53,
@@ -1239,7 +1458,16 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "OmkarThawakar/composed-video-retrieval",
+        "url": "https://github.com/OmkarThawakar/composed-video-retrieval",
+        "stars": 62
+      }
+    ]
   },
   {
     "id": "2603.22387",
@@ -1271,11 +1499,6 @@
     "why_zh": "适合关注边缘端视觉编码器与多教师蒸馏的研究者阅读；其“先扩展代理教师再缩减”的蒸馏路径及跨领域评测，可为高效通用表征设计提供参考。",
     "abs_url": "https://arxiv.org/abs/2603.22387",
     "pdf_url": "https://arxiv.org/pdf/2603.22387",
-    "github_repo": "facebookresearch/EUPE",
-    "github_stars": 742,
-    "hf_repo": "collections/facebook",
-    "hf_likes": 11,
-    "hf_downloads": 2134,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 29,
@@ -1300,7 +1523,29 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.22387",
+        "upvotes": 11
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "collections/facebook",
+        "url": "https://huggingface.co/collections/facebook",
+        "downloads": 2134
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/EUPE",
+        "url": "https://github.com/facebookresearch/EUPE",
+        "stars": 742
+      }
+    ]
   },
   {
     "id": "2405.20339",
@@ -1336,11 +1581,6 @@
     "why_zh": "适合关注多模态模型效率优化与参数高效微调的研究者。其将视觉信息编码为权重而非token的思路，为MLLM轻量化设计提供了新视角，可借鉴其低秩感知权重生成器的架构设计。",
     "abs_url": "https://arxiv.org/abs/2405.20339",
     "pdf_url": "https://arxiv.org/pdf/2405.20339",
-    "github_repo": "FeipengMa6/VLoRA",
-    "github_stars": 57,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=JPtobPtxKT",
     "openreview_average": null,
     "citation_count": 34,
@@ -1367,7 +1607,16 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FeipengMa6/VLoRA",
+        "url": "https://github.com/FeipengMa6/VLoRA",
+        "stars": 57
+      }
+    ]
   },
   {
     "id": "2406.08085",
@@ -1399,11 +1648,6 @@
     "why_zh": "适合关注在线视频流理解、长视频记忆机制与高效推理的研究者阅读；可借鉴其记忆模拟设计、延迟与显存优化思路，以及面向异步提问的 VStream-QA 评测基准。",
     "abs_url": "https://arxiv.org/abs/2406.08085",
     "pdf_url": "https://arxiv.org/pdf/2406.08085",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "IVGSZ/VStream-QA",
-    "hf_likes": 13,
-    "hf_downloads": 591,
     "openreview_url": "https://openreview.net/forum?id=x4bukqpcsL",
     "openreview_average": null,
     "citation_count": 226,
@@ -1430,7 +1674,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.08085",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "IVGSZ/VStream-QA",
+        "url": "https://huggingface.co/IVGSZ/VStream-QA",
+        "downloads": 591
+      }
+    ]
   },
   {
     "id": "2410.00741",
@@ -1461,11 +1720,6 @@
     "why_zh": "适合关注视频-文本检索及CLIP长文本适配的研究者；其数据构建流程、TPCM特征对齐策略及LVDR评测基准均可直接借鉴。",
     "abs_url": "https://arxiv.org/abs/2410.00741",
     "pdf_url": "https://arxiv.org/pdf/2410.00741",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "alibaba-pai/VideoCLIP-XL",
-    "hf_likes": 2,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=CfwstvEWBw",
     "openreview_average": null,
     "citation_count": 71,
@@ -1492,7 +1746,22 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2410.00741",
+        "upvotes": 2
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "alibaba-pai/VideoCLIP-XL",
+        "url": "https://huggingface.co/alibaba-pai/VideoCLIP-XL",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2403.19596",
@@ -1527,11 +1796,6 @@
     "why_zh": "适合关注视觉预训练与多任务学习的读者；其将定位信息融入描述器预训练的简洁设计，可为需要兼顾定位与整体理解能力的视觉模型提供低成本借鉴方案。",
     "abs_url": "https://arxiv.org/abs/2403.19596",
     "pdf_url": "https://arxiv.org/pdf/2403.19596",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=jfHkAEgKwH",
     "openreview_average": null,
     "citation_count": 51,
@@ -1598,11 +1862,6 @@
     "why_zh": "适合关注MLLM推理效率与token压缩的研究者；其自蒸馏训练范式、MRoPE坐标下多粒度表示设计及SGLang部署实测数据可为多模态服务优化提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2610.07987",
     "pdf_url": "https://arxiv.org/pdf/2610.07987",
-    "github_repo": "FFY0/VisionWeave",
-    "github_stars": 111,
-    "hf_repo": "YanFang/VisionWeave-Qwen3.5-4B-BF16",
-    "hf_likes": 59,
-    "hf_downloads": 3,
     "openreview_url": "https://openreview.net/forum?id=fWZhqCfsio",
     "openreview_average": null,
     "citation_count": 4,
@@ -1627,6 +1886,28 @@
     "tags": [
       "Vision-Language Models"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2610.07987",
+        "upvotes": 59
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "YanFang/VisionWeave-Qwen3.5-4B-BF16",
+        "url": "https://huggingface.co/YanFang/VisionWeave-Qwen3.5-4B-BF16",
+        "downloads": 3
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FFY0/VisionWeave",
+        "url": "https://github.com/FFY0/VisionWeave",
+        "stars": 111
+      }
+    ]
   }
 ]

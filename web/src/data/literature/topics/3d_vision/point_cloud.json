@@ -32,11 +32,6 @@
     "why_zh": "适合关注点云处理与3D表示学习的研究者阅读。论文展示如何以简单高效的序列化邻域映射替代KNN，在规模化下兼顾精度与效率，并给出多任务与联合训练结果，可借鉴其设计取舍。",
     "abs_url": "https://arxiv.org/abs/2312.10035",
     "pdf_url": "https://arxiv.org/pdf/2312.10035",
-    "github_repo": "Pointcept/PointTransformerV3",
-    "github_stars": 2041,
-    "hf_repo": "AutowareFoundation/ptv3",
-    "hf_likes": 21,
-    "hf_downloads": 482,
     "openreview_url": "https://openreview.net/forum?id=ygikKTXxAJ",
     "openreview_average": null,
     "citation_count": 1841,
@@ -64,7 +59,29 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2312.10035",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "AutowareFoundation/ptv3",
+        "url": "https://huggingface.co/AutowareFoundation/ptv3",
+        "downloads": 482
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Pointcept/PointTransformerV3",
+        "url": "https://github.com/Pointcept/PointTransformerV3",
+        "stars": 2041
+      }
+    ]
   },
   {
     "id": "1612.00593",
@@ -91,11 +108,6 @@
     "why_zh": "作为点云深度学习的奠基性工作，适合从事3D视觉、点云处理及几何深度学习的研究者阅读，可借鉴其排列不变性设计与统一架构思路。",
     "abs_url": "https://arxiv.org/abs/1612.00593",
     "pdf_url": "https://arxiv.org/pdf/1612.00593",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "torch-pointcloud/pointnet.modelnet40.jiawei-ren",
-    "hf_likes": 0,
-    "hf_downloads": 124,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 11735,
@@ -129,7 +141,16 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "torch-pointcloud/pointnet.modelnet40.jiawei-ren",
+        "url": "https://huggingface.co/torch-pointcloud/pointnet.modelnet40.jiawei-ren",
+        "downloads": 124
+      }
+    ]
   },
   {
     "id": "2210.05666",
@@ -158,11 +179,6 @@
     "why_zh": "适合从事3D点云理解与Transformer架构设计的研究者，其分组向量注意力与划分式池化的设计思路可为高效点云网络的构建与优化提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2210.05666",
     "pdf_url": "https://arxiv.org/pdf/2210.05666",
-    "github_repo": "Gofinge/PointTransformerV2",
-    "github_stars": 448,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1202,
@@ -190,7 +206,16 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Gofinge/PointTransformerV2",
+        "url": "https://github.com/Gofinge/PointTransformerV2",
+        "stars": 448
+      }
+    ]
   },
   {
     "id": "2007.10985",
@@ -220,11 +245,6 @@
     "why_zh": "适合关注3D点云表示学习与迁移学习的研究者阅读。论文系统评估无监督预训练在高层场景理解中的效果，并显示其可跨域泛化、接近有监督预训练，可为预训练任务设计和数据规模化策略提供参考。",
     "abs_url": "https://arxiv.org/abs/2007.10985",
     "pdf_url": "https://arxiv.org/pdf/2007.10985",
-    "github_repo": "facebookresearch/PointContrast",
-    "github_stars": 351,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1021,
@@ -256,7 +276,16 @@
       "Spotlight",
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/PointContrast",
+        "url": "https://github.com/facebookresearch/PointContrast",
+        "stars": 351
+      }
+    ]
   },
   {
     "id": "2503.16429",
@@ -289,11 +318,6 @@
     "why_zh": "适合关注3D自监督学习与点云表示的研究者阅读。论文指出几何捷径问题，并给出简单有效的解决思路，可借鉴其线性探测评估、数据效率分析和室内外任务验证方式。",
     "abs_url": "https://arxiv.org/abs/2503.16429",
     "pdf_url": "https://arxiv.org/pdf/2503.16429",
-    "github_repo": "facebookresearch/sonata",
-    "github_stars": 827,
-    "hf_repo": "torch-pointcloud/sonata-lp.scannet20.fair",
-    "hf_likes": 13,
-    "hf_downloads": 159,
     "openreview_url": "https://openreview.net/forum?id=055TOoFFgw",
     "openreview_average": null,
     "citation_count": 238,
@@ -320,7 +344,29 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2503.16429",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "torch-pointcloud/sonata-lp.scannet20.fair",
+        "url": "https://huggingface.co/torch-pointcloud/sonata-lp.scannet20.fair",
+        "downloads": 159
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/sonata",
+        "url": "https://github.com/facebookresearch/sonata",
+        "stars": 827
+      }
+    ]
   },
   {
     "id": "2012.09164",
@@ -351,11 +397,6 @@
     "why_zh": "适合从事三维点云理解与自注意力架构设计的研究者；可借鉴其将自注意力机制适配至无序点云数据的设计思路，以及跨分割、分类任务的统一网络构建方式。",
     "abs_url": "https://arxiv.org/abs/2012.09164",
     "pdf_url": "https://arxiv.org/pdf/2012.09164",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "torch-pointcloud/point-transformer.s3dis-area5.open3d",
-    "hf_likes": 1,
-    "hf_downloads": 147,
     "openreview_url": "https://openreview.net/forum?id=e0kQTW5rnI",
     "openreview_average": null,
     "citation_count": 3858,
@@ -385,7 +426,22 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2012.09164",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "torch-pointcloud/point-transformer.s3dis-area5.open3d",
+        "url": "https://huggingface.co/torch-pointcloud/point-transformer.s3dis-area5.open3d",
+        "downloads": 147
+      }
+    ]
   },
   {
     "id": "2308.09718",
@@ -418,11 +474,6 @@
     "why_zh": "适合关注3D点云表征学习与多数据集预训练的研究者。PPT的提示驱动归一化和语言引导标签对齐机制为跨域负迁移问题提供了可借鉴的解决思路，实验覆盖室内外十余个任务，参考价值较高。",
     "abs_url": "https://arxiv.org/abs/2308.09718",
     "pdf_url": "https://arxiv.org/pdf/2308.09718",
-    "github_repo": "Pointcept/Pointcept",
-    "github_stars": 3346,
-    "hf_repo": "torch-pointcloud/ptv3-ppt.scannet20.pointcept",
-    "hf_likes": 0,
-    "hf_downloads": 100,
     "openreview_url": "https://openreview.net/forum?id=qBfkoYjI9H",
     "openreview_average": null,
     "citation_count": 157,
@@ -450,7 +501,23 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "torch-pointcloud/ptv3-ppt.scannet20.pointcept",
+        "url": "https://huggingface.co/torch-pointcloud/ptv3-ppt.scannet20.pointcept",
+        "downloads": 100
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Pointcept/Pointcept",
+        "url": "https://github.com/Pointcept/Pointcept",
+        "stars": 3346
+      }
+    ]
   },
   {
     "id": "2310.06773",
@@ -482,11 +549,6 @@
     "why_zh": "适合关注3D基础模型与跨模态表示学习的读者；其以2D预训练模型初始化、图文对齐为目标的简洁范式，可为3D领域规模化训练提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2310.06773",
     "pdf_url": "https://arxiv.org/pdf/2310.06773",
-    "github_repo": "baaivision/Uni3D",
-    "github_stars": 692,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=wcaE4Dfgt8",
     "openreview_average": null,
     "citation_count": 354,
@@ -515,7 +577,16 @@
       "Spotlight",
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "baaivision/Uni3D",
+        "url": "https://github.com/baaivision/Uni3D",
+        "stars": 692
+      }
+    ]
   },
   {
     "id": "2303.14191",
@@ -542,11 +613,6 @@
     "why_zh": "适合关注3D点云无监督预训练与对比学习的研究者；其场景级视图混合策略和对比交叉掩码设计对缓解模式坍塌、提升预训练效率具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2303.14191",
     "pdf_url": "https://arxiv.org/pdf/2303.14191",
-    "github_repo": "Pointcept/Pointcept",
-    "github_stars": 3346,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 103,
@@ -574,7 +640,16 @@
     "tags": [
       "Point Clouds & 3D Representation"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "Pointcept/Pointcept",
+        "url": "https://github.com/Pointcept/Pointcept",
+        "stars": 3346
+      }
+    ]
   },
   {
     "id": "2511.05449",
@@ -611,11 +686,6 @@
     "why_zh": "适合关注3D点云Transformer效率与可扩展性的研究者阅读；其token冗余分析与图合并机制可为压缩token表示、降低训练推理开销提供可借鉴思路。",
     "abs_url": "https://arxiv.org/abs/2511.05449",
     "pdf_url": "https://arxiv.org/pdf/2511.05449",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=cFVQJepi4e",
     "openreview_average": null,
     "citation_count": 12,

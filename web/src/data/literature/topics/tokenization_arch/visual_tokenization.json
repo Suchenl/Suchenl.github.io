@@ -26,11 +26,6 @@
     "why_zh": "适合从事离散表示学习、图像生成及密集预测任务的研究者阅读；FSQ以极简设计替代VQ的复杂训练技巧，可作为VQ-VAE的即插即用替代方案参考。",
     "abs_url": "https://arxiv.org/abs/2309.15505",
     "pdf_url": "https://arxiv.org/pdf/2309.15505",
-    "github_repo": "google-research/google-research",
-    "github_stars": 39865,
-    "hf_repo": "nineninesix/gepard-1.0",
-    "hf_likes": 24,
-    "hf_downloads": 184574,
     "openreview_url": "https://openreview.net/forum?id=8ishA3LxN8",
     "openreview_average": null,
     "citation_count": 793,
@@ -57,7 +52,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2309.15505",
+        "upvotes": 24
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nineninesix/gepard-1.0",
+        "url": "https://huggingface.co/nineninesix/gepard-1.0",
+        "downloads": 184574
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "google-research/google-research",
+        "url": "https://github.com/google-research/google-research",
+        "stars": 39865
+      }
+    ]
   },
   {
     "id": "2510.11690",
@@ -85,11 +102,6 @@
     "why_zh": "适合关注扩散模型架构设计与潜在空间表征的研究者。论文系统分析了高维潜在空间中DiT训练困难的根源并给出理论解法，对设计下一代生成模型自编码器有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2510.11690",
     "pdf_url": "https://arxiv.org/pdf/2510.11690",
-    "github_repo": "bytetriper/RAE",
-    "github_stars": 2119,
-    "hf_repo": "nyu-visionx/RAE-collections",
-    "hf_likes": 170,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=0u1LigJaab",
     "openreview_average": null,
     "citation_count": 517,
@@ -115,7 +127,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2510.11690",
+        "upvotes": 170
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nyu-visionx/RAE-collections",
+        "url": "https://huggingface.co/nyu-visionx/RAE-collections",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bytetriper/RAE",
+        "url": "https://github.com/bytetriper/RAE",
+        "stars": 2119
+      }
+    ]
   },
   {
     "id": "2203.01941",
@@ -145,11 +179,6 @@
     "why_zh": "适合关注自回归图像生成中效率与质量权衡的研究者；其残差量化压缩编码序列的思路可迁移至其他离散表示学习场景，两阶段解耦设计亦具参考价值。",
     "abs_url": "https://arxiv.org/abs/2203.01941",
     "pdf_url": "https://arxiv.org/pdf/2203.01941",
-    "github_repo": "kakaobrain/rq-vae-transformer",
-    "github_stars": 1039,
-    "hf_repo": "nineninesix/diamond-1.0",
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1329,
@@ -178,7 +207,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2203.01941",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "nineninesix/diamond-1.0",
+        "url": "https://huggingface.co/nineninesix/diamond-1.0",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "kakaobrain/rq-vae-transformer",
+        "url": "https://github.com/kakaobrain/rq-vae-transformer",
+        "stars": 1039
+      }
+    ]
   },
   {
     "id": "2501.01423",
@@ -205,11 +256,6 @@
     "why_zh": "适合关注扩散模型训练效率与潜在空间设计的读者。VA-VAE的对齐思路可迁移至其他生成模型的tokenizer设计，LightningDiT的训练策略对加速DiT收敛有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2501.01423",
     "pdf_url": "https://arxiv.org/pdf/2501.01423",
-    "github_repo": "hustvl/LightningDiT",
-    "github_stars": 1560,
-    "hf_repo": "hustvl/vavae-imagenet256-f16d32-dinov2",
-    "hf_likes": 43,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 634,
@@ -236,7 +282,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.01423",
+        "upvotes": 43
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "hustvl/vavae-imagenet256-f16d32-dinov2",
+        "url": "https://huggingface.co/hustvl/vavae-imagenet256-f16d32-dinov2",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "hustvl/LightningDiT",
+        "url": "https://github.com/hustvl/LightningDiT",
+        "stars": 1560
+      }
+    ]
   },
   {
     "id": "1711.00937",
@@ -262,11 +330,6 @@
     "why_zh": "适合关注无监督表示学习、生成模型与离散潜变量的研究者阅读；可借鉴其用向量量化避免后验坍塌的思路，以及将离散表示与自回归先验结合用于多模态生成和音素发现的实验设计。",
     "abs_url": "https://arxiv.org/abs/1711.00937",
     "pdf_url": "https://arxiv.org/pdf/1711.00937",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "taresh18/nano-codec",
-    "hf_likes": 0,
-    "hf_downloads": 118,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8298,
@@ -301,7 +364,16 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "taresh18/nano-codec",
+        "url": "https://huggingface.co/taresh18/nano-codec",
+        "downloads": 118
+      }
+    ]
   },
   {
     "id": "2406.07550",
@@ -331,11 +403,6 @@
     "why_zh": "适合关注图像生成效率与token压缩的研究者。其将二维分词转为一维序列的思路可迁移至视频、音频等多模态压缩场景，对设计高效生成架构有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2406.07550",
     "pdf_url": "https://arxiv.org/pdf/2406.07550",
-    "github_repo": "bytedance/1d-tokenizer",
-    "github_stars": 1181,
-    "hf_repo": "fun-research/TiTok",
-    "hf_likes": 59,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=tOXoQPRzPL",
     "openreview_average": null,
     "citation_count": 423,
@@ -362,7 +429,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2406.07550",
+        "upvotes": 59
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "fun-research/TiTok",
+        "url": "https://huggingface.co/fun-research/TiTok",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "bytedance/1d-tokenizer",
+        "url": "https://github.com/bytedance/1d-tokenizer",
+        "stars": 1181
+      }
+    ]
   },
   {
     "id": "2504.10483",
@@ -395,11 +484,6 @@
     "why_zh": "适合关注潜在扩散模型、VAE联合训练与训练加速的研究者阅读；其核心价值在于揭示标准扩散损失难以端到端训练，而REPA损失可解锁联合调优，并同时改善VAE潜在空间与生成性能。",
     "abs_url": "https://arxiv.org/abs/2504.10483",
     "pdf_url": "https://arxiv.org/pdf/2504.10483",
-    "github_repo": "End2End-Diffusion/REPA-E",
-    "github_stars": 530,
-    "hf_repo": "REPA-E/e2e-flux-vae",
-    "hf_likes": 22,
-    "hf_downloads": 186,
     "openreview_url": "https://openreview.net/forum?id=PO8qq6fbnF",
     "openreview_average": null,
     "citation_count": 319,
@@ -425,7 +509,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2504.10483",
+        "upvotes": 22
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "REPA-E/e2e-flux-vae",
+        "url": "https://huggingface.co/REPA-E/e2e-flux-vae",
+        "downloads": 186
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "End2End-Diffusion/REPA-E",
+        "url": "https://github.com/End2End-Diffusion/REPA-E",
+        "stars": 530
+      }
+    ]
   },
   {
     "id": "2502.20321",
@@ -460,11 +566,6 @@
     "why_zh": "适合关注视觉生成与理解统一建模的研究者；其对损失冲突根源的分析及多码本量化设计，可为构建统一tokenizer或改进MLLM视觉模块提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2502.20321",
     "pdf_url": "https://arxiv.org/pdf/2502.20321",
-    "github_repo": "FoundationVision/UniTok",
-    "github_stars": 541,
-    "hf_repo": "FoundationVision/unitok_tokenizer",
-    "hf_likes": 30,
-    "hf_downloads": 88,
     "openreview_url": "https://openreview.net/forum?id=f6aOPkGE8L",
     "openreview_average": null,
     "citation_count": 205,
@@ -491,7 +592,29 @@
       "Spotlight",
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.20321",
+        "upvotes": 30
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "FoundationVision/unitok_tokenizer",
+        "url": "https://huggingface.co/FoundationVision/unitok_tokenizer",
+        "downloads": 88
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "FoundationVision/UniTok",
+        "url": "https://github.com/FoundationVision/UniTok",
+        "stars": 541
+      }
+    ]
   },
   {
     "id": "1808.10805",
@@ -516,11 +639,6 @@
     "why_zh": "适合关注VAE文本建模、潜在变量坍缩与表示学习的研究者阅读；可借鉴其用vMF先验/后验将KL项固定为超参数的做法，以及循环语言建模和词袋文档建模上的对比分析。",
     "abs_url": "https://arxiv.org/abs/1808.10805",
     "pdf_url": "https://arxiv.org/pdf/1808.10805",
-    "github_repo": "jiacheng-xu/vmf_vae_nlp",
-    "github_stars": 172,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 268,
@@ -553,7 +671,16 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "jiacheng-xu/vmf_vae_nlp",
+        "url": "https://github.com/jiacheng-xu/vmf_vae_nlp",
+        "stars": 172
+      }
+    ]
   },
   {
     "id": "2502.13967",
@@ -587,11 +714,6 @@
     "why_zh": "适合关注图像 tokenization 与自回归生成的研究者阅读。其可变长度 1D 序列、rectified flow 解码与 nested dropout 设计，以及由粗到细的视觉词汇分析，可为高效生成和自适应 token 预算提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2502.13967",
     "pdf_url": "https://arxiv.org/pdf/2502.13967",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "EPFL-VILAB/flextok_vae_c8",
-    "hf_likes": 1,
-    "hf_downloads": 199,
     "openreview_url": "https://openreview.net/forum?id=DgdOkUUBzf",
     "openreview_average": null,
     "citation_count": 156,
@@ -617,7 +739,22 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2502.13967",
+        "upvotes": 1
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "EPFL-VILAB/flextok_vae_c8",
+        "url": "https://huggingface.co/EPFL-VILAB/flextok_vae_c8",
+        "downloads": 199
+      }
+    ]
   },
   {
     "id": "2604.12887",
@@ -651,11 +788,6 @@
     "why_zh": "适合关注视频 tokenizer、生成式视频建模与长视频生成的读者。其由粗到细的可变长度表示和任意 token 数解码机制，可为降低训练复杂度、按需分配 token 预算提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2604.12887",
     "pdf_url": "https://arxiv.org/pdf/2604.12887",
-    "github_repo": "apple/ml-videoflextok",
-    "github_stars": 58,
-    "hf_repo": "EPFL-VILAB/videoflextok_d18_d18_k600",
-    "hf_likes": 5,
-    "hf_downloads": 386,
     "openreview_url": "https://openreview.net/forum?id=KyVlaw4BxE",
     "openreview_average": null,
     "citation_count": 19,
@@ -681,7 +813,29 @@
       "Spotlight",
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2604.12887",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "EPFL-VILAB/videoflextok_d18_d18_k600",
+        "url": "https://huggingface.co/EPFL-VILAB/videoflextok_d18_d18_k600",
+        "downloads": 386
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "apple/ml-videoflextok",
+        "url": "https://github.com/apple/ml-videoflextok",
+        "stars": 58
+      }
+    ]
   },
   {
     "id": "2512.13687",
@@ -709,11 +863,6 @@
     "why_zh": "适合关注视觉分词器、VAE与生成模型预训练扩展性的研究者阅读；文章揭示理解对生成的驱动作用，并提供联合损失设计与规模化实验证据，可借鉴其评估思路。",
     "abs_url": "https://arxiv.org/abs/2512.13687",
     "pdf_url": "https://arxiv.org/pdf/2512.13687",
-    "github_repo": "MiniMax-AI/VTP",
-    "github_stars": 509,
-    "hf_repo": "MiniMaxAI/VTP-Large-f16d64",
-    "hf_likes": 105,
-    "hf_downloads": 3493,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 38,
@@ -739,7 +888,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.13687",
+        "upvotes": 105
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "MiniMaxAI/VTP-Large-f16d64",
+        "url": "https://huggingface.co/MiniMaxAI/VTP-Large-f16d64",
+        "downloads": 3493
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "MiniMax-AI/VTP",
+        "url": "https://github.com/MiniMax-AI/VTP",
+        "stars": 509
+      }
+    ]
   },
   {
     "id": "2509.24335",
@@ -765,11 +936,6 @@
     "why_zh": "适合关注连续token自回归图像生成及VAE潜在表示方差问题的研究者；其超球面约束消除尺度分量的理论分析与CFG下稳定解码的实践方案具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2509.24335",
     "pdf_url": "https://arxiv.org/pdf/2509.24335",
-    "github_repo": "guolinke/SphereAR",
-    "github_stars": 115,
-    "hf_repo": "guolinke/SphereAR",
-    "hf_likes": 9,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=H13wHRiL3i",
     "openreview_average": null,
     "citation_count": 21,
@@ -795,7 +961,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2509.24335",
+        "upvotes": 9
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "guolinke/SphereAR",
+        "url": "https://huggingface.co/guolinke/SphereAR",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "guolinke/SphereAR",
+        "url": "https://github.com/guolinke/SphereAR",
+        "stars": 115
+      }
+    ]
   },
   {
     "id": "2602.15030",
@@ -820,11 +1008,6 @@
     "why_zh": "适合关注高效生成模型与扩散模型替代方案的研究者；其球面均匀映射与纯重建损失训练范式为低步数生成提供了简洁思路，可借鉴其架构设计与推理加速策略。",
     "abs_url": "https://arxiv.org/abs/2602.15030",
     "pdf_url": "https://arxiv.org/pdf/2602.15030",
-    "github_repo": "facebookresearch/sphere-encoder",
-    "github_stars": 55,
-    "hf_repo": "kaiyuyue/sphere-encoder-fid-artifacts",
-    "hf_likes": 21,
-    "hf_downloads": 143,
     "openreview_url": "https://openreview.net/forum?id=EVOUKJOEFW",
     "openreview_average": null,
     "citation_count": 15,
@@ -850,7 +1033,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.15030",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "kaiyuyue/sphere-encoder-fid-artifacts",
+        "url": "https://huggingface.co/kaiyuyue/sphere-encoder-fid-artifacts",
+        "downloads": 143
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/sphere-encoder",
+        "url": "https://github.com/facebookresearch/sphere-encoder",
+        "stars": 55
+      }
+    ]
   },
   {
     "id": "2605.07915",
@@ -887,11 +1092,6 @@
     "why_zh": "适合关注潜在扩散模型分词器设计与潜在空间表征的研究者。论文从流形组织角度系统分析生成友好性，其显式正则化策略与VFM先验利用思路可迁移至其他生成模型的潜在空间设计。",
     "abs_url": "https://arxiv.org/abs/2605.07915",
     "pdf_url": "https://arxiv.org/pdf/2605.07915",
-    "github_repo": "ZhengrongYue/PAE",
-    "github_stars": 88,
-    "hf_repo": null,
-    "hf_likes": 7,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=44Ctpt6ZWD",
     "openreview_average": null,
     "citation_count": 20,
@@ -916,7 +1116,22 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.07915",
+        "upvotes": 7
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ZhengrongYue/PAE",
+        "url": "https://github.com/ZhengrongYue/PAE",
+        "stars": 88
+      }
+    ]
   },
   {
     "id": "2305.08842",
@@ -945,11 +1160,6 @@
     "why_zh": "适合关注向量量化网络训练稳定性与量化误差优化的研究者；所提仿射重参数化与交替优化策略可迁移至其他离散化训练场景，对理解直通估计的梯度偏差机制亦有参考价值。",
     "abs_url": "https://arxiv.org/abs/2305.08842",
     "pdf_url": "https://arxiv.org/pdf/2305.08842",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=LJn8O3FcTN",
     "openreview_average": null,
     "citation_count": 153,
@@ -1011,11 +1221,6 @@
     "why_zh": "适合关注扩散模型、表征自编码器与训练效率的研究者阅读；可借鉴其层和表征、REPA互补机制及免额外模型引导的重参数化思路，并关注EPFID@k效率指标。",
     "abs_url": "https://arxiv.org/abs/2605.18324",
     "pdf_url": "https://arxiv.org/pdf/2605.18324",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
-    "hf_likes": 0,
-    "hf_downloads": 9,
     "openreview_url": "https://openreview.net/forum?id=nikMBZQUOk",
     "openreview_average": null,
     "citation_count": 89,
@@ -1040,7 +1245,16 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
+        "url": "https://huggingface.co/quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
+        "downloads": 9
+      }
+    ]
   },
   {
     "id": "2603.12267",
@@ -1070,11 +1284,6 @@
     "why_zh": "适合关注视频生成效率与token压缩的研究者；其自适应token分配机制和轻量路由器设计可为其他模态的变长token化方案提供直接借鉴。",
     "abs_url": "https://arxiv.org/abs/2603.12267",
     "pdf_url": "https://arxiv.org/pdf/2603.12267",
-    "github_repo": "HKU-MMLab/EVATok",
-    "github_stars": 67,
-    "hf_repo": "YuuTennYi/EVATok",
-    "hf_likes": 13,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=tJN1GogTmR",
     "openreview_average": null,
     "citation_count": 13,
@@ -1100,7 +1309,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2603.12267",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "YuuTennYi/EVATok",
+        "url": "https://huggingface.co/YuuTennYi/EVATok",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "HKU-MMLab/EVATok",
+        "url": "https://github.com/HKU-MMLab/EVATok",
+        "stars": 67
+      }
+    ]
   },
   {
     "id": "2501.09755",
@@ -1136,11 +1367,6 @@
     "why_zh": "适合关注视觉生成模型中分词器设计与规模化策略的研究者；其关于编码器、解码器与瓶颈层扩展的实证结论可为自编码器架构设计提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2501.09755",
     "pdf_url": "https://arxiv.org/pdf/2501.09755",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 32,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=MumOAOs9HY",
     "openreview_average": null,
     "citation_count": 54,
@@ -1167,7 +1393,15 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2501.09755",
+        "upvotes": 32
+      }
+    ]
   },
   {
     "id": "2603.22283",
@@ -1199,11 +1433,6 @@
     "why_zh": "适合关注潜扩散模型、tokenizer与生成模型联合训练的研究者阅读；其共享编码器与单阶段训练思路可借鉴，且对表征对齐和压缩的分析有助于理解统一潜在空间的设计。",
     "abs_url": "https://arxiv.org/abs/2603.22283",
     "pdf_url": "https://arxiv.org/pdf/2603.22283",
-    "github_repo": "ShivamDuggal4/UNITE-tokenization-generation",
-    "github_stars": 124,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=28rLEQtSjg",
     "openreview_average": null,
     "citation_count": 12,
@@ -1228,7 +1457,16 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "ShivamDuggal4/UNITE-tokenization-generation",
+        "url": "https://github.com/ShivamDuggal4/UNITE-tokenization-generation",
+        "stars": 124
+      }
+    ]
   },
   {
     "id": "2410.08368",
@@ -1259,11 +1497,6 @@
     "why_zh": "适合关注视频理解、多模态生成及世界模型中token效率问题的研究者；其自适应token分配与随机掩码训练策略可借鉴于长序列建模及计算资源受限场景。",
     "abs_url": "https://arxiv.org/abs/2410.08368",
     "pdf_url": "https://arxiv.org/pdf/2410.08368",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=tFV5GrWOGm",
     "openreview_average": null,
     "citation_count": 71,
@@ -1326,11 +1559,6 @@
     "why_zh": "适合关注扩散模型潜在空间设计与表征编码器生成适配的研究者；其语义-像素联合正则化思路及紧凑潜在表示设计对统一生成与理解任务具有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2512.17909",
     "pdf_url": "https://arxiv.org/pdf/2512.17909",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "lopho/Nanosaur-250M",
-    "hf_likes": 37,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=UmlXZ4t44h",
     "openreview_average": null,
     "citation_count": 37,
@@ -1355,7 +1583,22 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.17909",
+        "upvotes": 37
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "lopho/Nanosaur-250M",
+        "url": "https://huggingface.co/lopho/Nanosaur-250M",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2503.11056",
@@ -1384,11 +1627,6 @@
     "why_zh": "适合关注图像分词器设计与扩散模型压缩的研究者。其两阶段训练范式（mode-matching到mode-seeking）为扩散自编码器突破重建性能瓶颈提供了新思路，且完全摒弃卷积与对抗损失，对纯Transformer架构的视觉压缩有参考价值。",
     "abs_url": "https://arxiv.org/abs/2503.11056",
     "pdf_url": "https://arxiv.org/pdf/2503.11056",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 49,
@@ -1448,11 +1686,6 @@
     "why_zh": "适合关注视觉tokenization、非参数量化及自回归图像生成的研究者；其格编码统一视角与Leech格设计思路可为码本设计与训练简化提供新参考。",
     "abs_url": "https://arxiv.org/abs/2512.14697",
     "pdf_url": "https://arxiv.org/pdf/2512.14697",
-    "github_repo": "zhaoyue-zephyrus/InfinityCC",
-    "github_stars": 15,
-    "hf_repo": "zhaoyue-zephyrus/InfinityCC_L24SQ",
-    "hf_likes": 8,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=MJeyMzPLCF",
     "openreview_average": null,
     "citation_count": 11,
@@ -1477,7 +1710,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2512.14697",
+        "upvotes": 8
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "zhaoyue-zephyrus/InfinityCC_L24SQ",
+        "url": "https://huggingface.co/zhaoyue-zephyrus/InfinityCC_L24SQ",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zhaoyue-zephyrus/InfinityCC",
+        "url": "https://github.com/zhaoyue-zephyrus/InfinityCC",
+        "stars": 15
+      }
+    ]
   },
   {
     "id": "2512.16975",
@@ -1515,11 +1770,6 @@
     "why_zh": "适合关注视频表示压缩与离散token化效率的研究者；其信息论视角下的ELBO推导及自适应token分配策略可为多模态大模型的token预算优化提供理论参考。",
     "abs_url": "https://arxiv.org/abs/2512.16975",
     "pdf_url": "https://arxiv.org/pdf/2512.16975",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "qyoo/infotok-flex",
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=JEYWpFGzvn",
     "openreview_average": null,
     "citation_count": 17,
@@ -1546,7 +1796,16 @@
       "Oral",
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "qyoo/infotok-flex",
+        "url": "https://huggingface.co/qyoo/infotok-flex",
+        "downloads": 0
+      }
+    ]
   },
   {
     "id": "2608.13556",
@@ -1573,11 +1832,6 @@
     "why_zh": "适合关注视频生成潜在空间设计与VAE架构的研究者。论文揭示了重建质量与生成效用的脱节，提出的tFVD诊断指标及冻结表征加时间池化范式可迁移至视频预测等任务。",
     "abs_url": "https://arxiv.org/abs/2608.13556",
     "pdf_url": "https://arxiv.org/pdf/2608.13556",
-    "github_repo": "V-RAE/V-RAE",
-    "github_stars": 142,
-    "hf_repo": "Guomh0707/V-RAE-Models",
-    "hf_likes": 28,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=MWISUplWMj",
     "openreview_average": null,
     "citation_count": 15,
@@ -1602,7 +1856,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2608.13556",
+        "upvotes": 28
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Guomh0707/V-RAE-Models",
+        "url": "https://huggingface.co/Guomh0707/V-RAE-Models",
+        "downloads": 0
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "V-RAE/V-RAE",
+        "url": "https://github.com/V-RAE/V-RAE",
+        "stars": 142
+      }
+    ]
   },
   {
     "id": "2506.08257",
@@ -1632,11 +1908,6 @@
     "why_zh": "适合关注图像分词器潜空间结构与生成机制的研究者；其无需训练生成模型、仅靠测试时优化离散token即可完成编辑与生成的思路，对探索高度压缩表征的生成潜力具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2506.08257",
     "pdf_url": "https://arxiv.org/pdf/2506.08257",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=rcjgzbYvhF",
     "openreview_average": null,
     "citation_count": 25,
@@ -1696,11 +1967,6 @@
     "why_zh": "适合关注图像生成潜空间设计与扩散模型训练效率的研究者；其非对称无注意力架构、语义对齐策略及 OmniDoc-TokenBench 评测方法对高压缩 VAE 设计与文本密集场景评估均有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2605.13565",
     "pdf_url": "https://arxiv.org/pdf/2605.13565",
-    "github_repo": "alibaba/OmniDoc-TokenBench",
-    "github_stars": 73,
-    "hf_repo": "alibabagroup/OmniDoc-TokenBench",
-    "hf_likes": 63,
-    "hf_downloads": 449,
     "openreview_url": "https://openreview.net/forum?id=s4UwIRnv7H",
     "openreview_average": null,
     "citation_count": 8,
@@ -1725,7 +1991,29 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.13565",
+        "upvotes": 63
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "alibabagroup/OmniDoc-TokenBench",
+        "url": "https://huggingface.co/alibabagroup/OmniDoc-TokenBench",
+        "downloads": 449
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "alibaba/OmniDoc-TokenBench",
+        "url": "https://github.com/alibaba/OmniDoc-TokenBench",
+        "stars": 73
+      }
+    ]
   },
   {
     "id": "2601.01535",
@@ -1757,11 +2045,6 @@
     "why_zh": "适合关注自回归图像生成与变长token表示的研究者。其冗余填充与层次化正则化设计对缓解序列模型中信息分布不均问题有借鉴价值，实验设置可作为灵活分词器评测的参考。",
     "abs_url": "https://arxiv.org/abs/2601.01535",
     "pdf_url": "https://arxiv.org/pdf/2601.01535",
-    "github_repo": "zfu006/ReTok",
-    "github_stars": 5,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=neJJASNqpr",
     "openreview_average": null,
     "citation_count": 9,
@@ -1786,7 +2069,16 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "zfu006/ReTok",
+        "url": "https://github.com/zfu006/ReTok",
+        "stars": 5
+      }
+    ]
   },
   {
     "id": "2602.17270",
@@ -1814,11 +2106,6 @@
     "why_zh": "适合关注潜在空间设计与扩散模型训练效率的研究者；其将编码器噪声与先验噪声水平直接绑定的思路简洁，对降低训练开销、控制潜在码率有直接借鉴价值。",
     "abs_url": "https://arxiv.org/abs/2602.17270",
     "pdf_url": "https://arxiv.org/pdf/2602.17270",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 63,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 35,
@@ -1843,7 +2130,15 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.17270",
+        "upvotes": 63
+      }
+    ]
   },
   {
     "id": "2603.22125",
@@ -1870,11 +2165,6 @@
     "why_zh": "适合关注高分辨率潜在扩散、token压缩与VAE-扩散联合适配的研究者阅读；重点看显式通道布局、细节对齐机制及热启动微调如何在不重训扩散模型下提升压缩率。",
     "abs_url": "https://arxiv.org/abs/2603.22125",
     "pdf_url": "https://arxiv.org/pdf/2603.22125",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 10,
@@ -1939,11 +2229,6 @@
     "why_zh": "适合关注图像分词器与生成模型联合扩展的研究者；可借鉴其用感知损失替代 GAN 实现稳定大规模训练的思路，以及压缩比与重建-生成帕累托前沿的分析框架。",
     "abs_url": "https://arxiv.org/abs/2605.05331",
     "pdf_url": "https://arxiv.org/pdf/2605.05331",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=GkNfX22VXf",
     "openreview_average": null,
     "citation_count": 3,
@@ -1995,11 +2280,6 @@
     "why_zh": "适合关注VQ图像生成中分词与生成解耦问题的研究者；其因果依赖建模思路及分层训练策略可为token化与自回归生成的联合优化提供借鉴。",
     "abs_url": "https://arxiv.org/abs/2601.22837",
     "pdf_url": "https://arxiv.org/pdf/2601.22837",
-    "github_repo": "wangbei1/Nativetok",
-    "github_stars": 7,
-    "hf_repo": null,
-    "hf_likes": 9,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 1,
@@ -2024,7 +2304,22 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.22837",
+        "upvotes": 9
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "wangbei1/Nativetok",
+        "url": "https://github.com/wangbei1/Nativetok",
+        "stars": 7
+      }
+    ]
   },
   {
     "id": "2602.04202",
@@ -2052,11 +2347,6 @@
     "why_zh": "适合关注视频分词效率与多模态统一建模的研究者；其空间-时间解耦思路及残差token设计可为视频压缩、长视频理解及生成模型中的token预算优化提供直接参考。",
     "abs_url": "https://arxiv.org/abs/2602.04202",
     "pdf_url": "https://arxiv.org/pdf/2602.04202",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 1,
-    "hf_downloads": 0,
     "openreview_url": "https://openreview.net/forum?id=dEmXqr4CXn",
     "openreview_average": null,
     "citation_count": 4,
@@ -2081,6 +2371,14 @@
     "tags": [
       "Visual Tokenizers & VAEs"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2602.04202",
+        "upvotes": 1
+      }
+    ]
   }
 ]

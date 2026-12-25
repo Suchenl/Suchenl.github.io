@@ -31,11 +31,6 @@
     "why_zh": "适合关注开源 LLM 训练流程、RLHF 微调策略及安全对齐实践的研究者与工程师；可借鉴其从预训练到对话微调的完整技术路线及人工评估框架。",
     "abs_url": "https://arxiv.org/abs/2307.09288",
     "pdf_url": "https://arxiv.org/pdf/2307.09288",
-    "github_repo": "facebookresearch/llama",
-    "github_stars": 59699,
-    "hf_repo": "meta-llama/Llama-2-7b-hf",
-    "hf_likes": 252,
-    "hf_downloads": 136438,
     "openreview_url": "https://openreview.net/forum?id=hGtV1kd9BA",
     "openreview_average": null,
     "citation_count": 25656,
@@ -67,7 +62,29 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2307.09288",
+        "upvotes": 252
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "meta-llama/Llama-2-7b-hf",
+        "url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
+        "downloads": 136438
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "facebookresearch/llama",
+        "url": "https://github.com/facebookresearch/llama",
+        "stars": 59699
+      }
+    ]
   },
   {
     "id": "1810.04805",
@@ -92,11 +109,6 @@
     "why_zh": "BERT是预训练语言模型的里程碑工作，其双向掩码预训练与统一微调范式深刻影响了后续NLP研究，适合关注预训练架构设计与迁移学习策略的研究者参考。",
     "abs_url": "https://arxiv.org/abs/1810.04805",
     "pdf_url": "https://arxiv.org/pdf/1810.04805",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "google-bert/bert-base-uncased",
-    "hf_likes": 32,
-    "hf_downloads": 27494041,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 162063,
@@ -135,7 +147,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/1810.04805",
+        "upvotes": 32
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google-bert/bert-base-uncased",
+        "url": "https://huggingface.co/google-bert/bert-base-uncased",
+        "downloads": 27494041
+      }
+    ]
   },
   {
     "id": "2203.15556",
@@ -171,11 +198,6 @@
     "why_zh": "本文系统量化了模型规模与数据量的最优配比关系，对大模型预训练的资源分配策略具有直接指导意义，适合从事大模型训练、算力规划及scaling law研究的读者参考。",
     "abs_url": "https://arxiv.org/abs/2203.15556",
     "pdf_url": "https://arxiv.org/pdf/2203.15556",
-    "github_repo": "karpathy/llama2.c",
-    "github_stars": 20585,
-    "hf_repo": "tiiuae/falcon-refinedweb",
-    "hf_likes": 13,
-    "hf_downloads": 21686,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 8249,
@@ -210,7 +232,29 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2203.15556",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tiiuae/falcon-refinedweb",
+        "url": "https://huggingface.co/tiiuae/falcon-refinedweb",
+        "downloads": 21686
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "karpathy/llama2.c",
+        "url": "https://github.com/karpathy/llama2.c",
+        "stars": 20585
+      }
+    ]
   },
   {
     "id": "2412.19437",
@@ -244,11 +288,6 @@
     "why_zh": "适合关注大规模MoE模型训练效率与架构设计的读者，可借鉴其无辅助损失负载均衡、多token预测目标及全程无回滚的稳定训练工程实践。",
     "abs_url": "https://arxiv.org/abs/2412.19437",
     "pdf_url": "https://arxiv.org/pdf/2412.19437",
-    "github_repo": "deepseek-ai/DeepSeek-V3",
-    "github_stars": 105051,
-    "hf_repo": "deepseek-ai/DeepSeek-V3",
-    "hf_likes": 90,
-    "hf_downloads": 1108229,
     "openreview_url": "https://openreview.net/forum?id=flMS0vfo9P",
     "openreview_average": null,
     "citation_count": 10532,
@@ -279,7 +318,29 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2412.19437",
+        "upvotes": 90
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "deepseek-ai/DeepSeek-V3",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "downloads": 1108229
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "deepseek-ai/DeepSeek-V3",
+        "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+        "stars": 105051
+      }
+    ]
   },
   {
     "id": "2005.14165",
@@ -315,11 +376,6 @@
     "why_zh": "本文是大规模语言模型少样本学习的奠基性工作，适合关注模型规模效应、提示工程及NLP范式转变的研究者，可借鉴其少样本评测框架与任务设计思路。",
     "abs_url": "https://arxiv.org/abs/2005.14165",
     "pdf_url": "https://arxiv.org/pdf/2005.14165",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "cais/mmlu",
-    "hf_likes": 21,
-    "hf_downloads": 1139222,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 66765,
@@ -357,7 +413,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2005.14165",
+        "upvotes": 21
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "cais/mmlu",
+        "url": "https://huggingface.co/cais/mmlu",
+        "downloads": 1139222
+      }
+    ]
   },
   {
     "id": "2407.21783",
@@ -396,11 +467,6 @@
     "why_zh": "适合关注大规模语言模型训练、后训练对齐及多模态扩展的研究者；可借鉴其稠密 Transformer 架构设计、预训练与后训练流程，以及组合式多模态能力集成方案。",
     "abs_url": "https://arxiv.org/abs/2407.21783",
     "pdf_url": "https://arxiv.org/pdf/2407.21783",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "meta-llama/Llama-Guard-4-12B",
-    "hf_likes": 118,
-    "hf_downloads": 404602,
     "openreview_url": "https://openreview.net/forum?id=6Ill3PYwFO",
     "openreview_average": null,
     "citation_count": 33531,
@@ -431,7 +497,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2407.21783",
+        "upvotes": 118
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "meta-llama/Llama-Guard-4-12B",
+        "url": "https://huggingface.co/meta-llama/Llama-Guard-4-12B",
+        "downloads": 404602
+      }
+    ]
   },
   {
     "id": "2303.08774",
@@ -465,11 +546,6 @@
     "why_zh": "适合关注大模型训练方法论、多模态架构设计及可扩展性预测的研究者；可借鉴其训练后对齐流程与跨规模性能预测的工程实践。",
     "abs_url": "https://arxiv.org/abs/2303.08774",
     "pdf_url": "https://arxiv.org/pdf/2303.08774",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "openchat/openchat-3.5-0106",
-    "hf_likes": 5,
-    "hf_downloads": 10526,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 59702,
@@ -505,7 +581,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2303.08774",
+        "upvotes": 5
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "openchat/openchat-3.5-0106",
+        "url": "https://huggingface.co/openchat/openchat-3.5-0106",
+        "downloads": 10526
+      }
+    ]
   },
   {
     "id": "2302.13971",
@@ -538,11 +629,6 @@
     "why_zh": "适合关注基础语言模型训练数据来源与规模效率的研究者阅读；可了解仅用公开数据训练强基础模型的可行性，以及不同参数规模模型的基准表现与开放发布策略。",
     "abs_url": "https://arxiv.org/abs/2302.13971",
     "pdf_url": "https://arxiv.org/pdf/2302.13971",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "Open-Orca/OpenOrca",
-    "hf_likes": 23,
-    "hf_downloads": 15133,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 31163,
@@ -575,7 +661,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2302.13971",
+        "upvotes": 23
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "Open-Orca/OpenOrca",
+        "url": "https://huggingface.co/Open-Orca/OpenOrca",
+        "downloads": 15133
+      }
+    ]
   },
   {
     "id": "2001.08361",
@@ -610,11 +711,6 @@
     "why_zh": "适合关注大模型训练效率与资源分配的研究者；其幂律拟合方法和算力最优分配公式可直接指导实验设计与预算规划。",
     "abs_url": "https://arxiv.org/abs/2001.08361",
     "pdf_url": "https://arxiv.org/pdf/2001.08361",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "TheBlueScrubs/TheBlueScrubs-v2",
-    "hf_likes": 13,
-    "hf_downloads": 47122,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 14384,
@@ -651,7 +747,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2001.08361",
+        "upvotes": 13
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "TheBlueScrubs/TheBlueScrubs-v2",
+        "url": "https://huggingface.co/TheBlueScrubs/TheBlueScrubs-v2",
+        "downloads": 47122
+      }
+    ]
   },
   {
     "id": "2601.07372",
@@ -688,11 +799,6 @@
     "why_zh": "适合关注大模型稀疏化架构与知识检索机制的研究者。论文将N-gram嵌入与MoE统一于稀疏性分配框架，其U形缩放定律和机理分析对设计下一代混合架构有直接参考价值。",
     "abs_url": "https://arxiv.org/abs/2601.07372",
     "pdf_url": "https://arxiv.org/pdf/2601.07372",
-    "github_repo": "deepseek-ai/Engram",
-    "github_stars": 4907,
-    "hf_repo": "puwaer/Susono-10B-A1B-Base",
-    "hf_likes": 54,
-    "hf_downloads": 62,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 208,
@@ -717,7 +823,29 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2601.07372",
+        "upvotes": 54
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "puwaer/Susono-10B-A1B-Base",
+        "url": "https://huggingface.co/puwaer/Susono-10B-A1B-Base",
+        "downloads": 62
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "deepseek-ai/Engram",
+        "url": "https://github.com/deepseek-ai/Engram",
+        "stars": 4907
+      }
+    ]
   },
   {
     "id": "2606.19348",
@@ -751,11 +879,6 @@
     "why_zh": "适合关注长上下文效率与 MoE 架构设计的 NLP 研究者；CSA/HCA 混合注意力与 mHC 连接机制对降低百万 token 推理开销有直接借鉴价值，Muon 优化器的训练稳定性数据亦具参考意义。",
     "abs_url": "https://arxiv.org/abs/2606.19348",
     "pdf_url": "https://arxiv.org/pdf/2606.19348",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "collections/deepseek-ai",
-    "hf_likes": 49,
-    "hf_downloads": 819416,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 2146,
@@ -782,7 +905,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2606.19348",
+        "upvotes": 49
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "collections/deepseek-ai",
+        "url": "https://huggingface.co/collections/deepseek-ai",
+        "downloads": 819416
+      }
+    ]
   },
   {
     "id": "2605.10938",
@@ -815,11 +953,6 @@
     "why_zh": "适合关注扩散语言模型与连续生成建模的研究者；其将图像域扩散技术（如CFG）无缝迁移至语言域的设计思路，对离散-连续混合建模具有参考价值。",
     "abs_url": "https://arxiv.org/abs/2605.10938",
     "pdf_url": "https://arxiv.org/pdf/2605.10938",
-    "github_repo": "lillian039/ELF",
-    "github_stars": 1067,
-    "hf_repo": "tufts-ml/CFRL-data",
-    "hf_likes": 14,
-    "hf_downloads": 168,
     "openreview_url": "https://openreview.net/forum?id=z3I6Aj563f",
     "openreview_average": null,
     "citation_count": 100,
@@ -845,7 +978,29 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2605.10938",
+        "upvotes": 14
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "tufts-ml/CFRL-data",
+        "url": "https://huggingface.co/tufts-ml/CFRL-data",
+        "downloads": 168
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "lillian039/ELF",
+        "url": "https://github.com/lillian039/ELF",
+        "stars": 1067
+      }
+    ]
   },
   {
     "id": "2404.19737",
@@ -876,11 +1031,6 @@
     "why_zh": "适合关注 LLM 预训练目标设计与样本效率的研究者；多词元预测作为辅助任务的实现简洁、无训练开销，可直接借鉴于代码或自然语言模型的训练改进。",
     "abs_url": "https://arxiv.org/abs/2404.19737",
     "pdf_url": "https://arxiv.org/pdf/2404.19737",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "albertstarfield/LittleFluffyOwl-58B",
-    "hf_likes": 80,
-    "hf_downloads": 709,
     "openreview_url": "https://openreview.net/forum?id=pEWAcejiU2",
     "openreview_average": null,
     "citation_count": 603,
@@ -907,7 +1057,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2404.19737",
+        "upvotes": 80
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "albertstarfield/LittleFluffyOwl-58B",
+        "url": "https://huggingface.co/albertstarfield/LittleFluffyOwl-58B",
+        "downloads": 709
+      }
+    ]
   },
   {
     "id": "2205.05131",
@@ -942,11 +1107,6 @@
     "why_zh": "本文系统比较多种预训练目标并给出统一视角，适合关注预训练目标统一、架构与目标解耦及大规模模型扩展的研究者阅读；可借鉴MoD、模式切换、消融设计及FLAN指令微调评估思路。",
     "abs_url": "https://arxiv.org/abs/2205.05131",
     "pdf_url": "https://arxiv.org/pdf/2205.05131",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": "google/ul2",
-    "hf_likes": 4,
-    "hf_downloads": 1228,
     "openreview_url": "https://openreview.net/forum?id=FcQpsp7yqc",
     "openreview_average": null,
     "citation_count": 738,
@@ -975,7 +1135,22 @@
     "tags": [
       "LLM Foundations & Pretraining"
     ],
-    "note_href": null
+    "note_href": null,
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2205.05131",
+        "upvotes": 4
+      },
+      {
+        "type": "model",
+        "platform": "Hugging Face",
+        "id": "google/ul2",
+        "url": "https://huggingface.co/google/ul2",
+        "downloads": 1228
+      }
+    ]
   },
   {
     "id": "u_61",
@@ -1000,11 +1175,6 @@
     "why_zh": "适合关注预训练—微调范式与迁移学习的研究者阅读；可借鉴其用无标注语料预训练、以任务感知输入变换减少架构改动的思路，并了解多任务基准上的实证结果。",
     "abs_url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
     "pdf_url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,
@@ -1054,11 +1224,6 @@
     "why_zh": "适合关注零样本学习、语言模型规模化及无监督预训练的研究者。本文是理解GPT系列无监督多任务能力起源的奠基性工作，其容量-性能对数线性关系对模型设计有直接参考价值。",
     "abs_url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
     "pdf_url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
-    "github_repo": null,
-    "github_stars": 0,
-    "hf_repo": null,
-    "hf_likes": 0,
-    "hf_downloads": 0,
     "openreview_url": null,
     "openreview_average": null,
     "citation_count": 0,
