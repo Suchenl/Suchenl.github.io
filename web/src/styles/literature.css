@@ -449,6 +449,7 @@
 }
 
 .lit-card-tool {
+  position: relative;
   width: 28px;
   height: 28px;
   border: 1px solid transparent;
@@ -472,6 +473,47 @@
 .lit-card-tool:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
+}
+
+.lit-card-tool[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 20;
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  background: #1f2937;
+  color: #f9fafb;
+  font-size: 0.66rem;
+  font-weight: 600;
+  line-height: 1.45;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-2px);
+  transition: opacity 0.08s ease, transform 0.08s ease, visibility 0s linear 0.08s;
+}
+
+.lit-card-tool[data-tip]:hover::after,
+.lit-card-tool[data-tip]:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition: opacity 0.08s ease, transform 0.08s ease, visibility 0s;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lit-card-tool[data-tip]::after {
+    background: #e5e7eb;
+    color: #111827;
+  }
+}
+
+[data-theme='dark'] .lit-card-tool[data-tip]::after {
+  background: #e5e7eb;
+  color: #111827;
 }
 
 .lit-card-tool .ico-check {
@@ -562,10 +604,19 @@
 }
 
 .lit-resource-pill--code {
-  --pill-fg: #4338ca;
-  --pill-bg: #eef2ff;
-  --pill-border: #c7d2fe;
-  --pill-hover-bg: #e0e7ff;
+  --pill-fg: #f0f6fc;
+  --pill-bg: #24292f;
+  --pill-border: #30363d;
+  --pill-hover-bg: #32383f;
+}
+
+.lit-resource-pill--code .lit-resource-pill-label {
+  color: #f0f6fc;
+}
+
+.lit-resource-star {
+  color: #fbbf24;
+  margin-left: 0.05rem;
 }
 
 .lit-resource-pill--model {
@@ -603,10 +654,10 @@
     --pill-hover-bg: rgba(243, 181, 74, 0.2);
   }
   .lit-resource-pill--code {
-    --pill-fg: #a5b4fc;
-    --pill-bg: rgba(99, 102, 241, 0.15);
-    --pill-border: rgba(99, 102, 241, 0.32);
-    --pill-hover-bg: rgba(99, 102, 241, 0.24);
+    --pill-fg: #f0f6fc;
+    --pill-bg: #24292f;
+    --pill-border: #4b5563;
+    --pill-hover-bg: #32383f;
   }
   .lit-resource-pill--model {
     --pill-fg: #7dd3fc;
