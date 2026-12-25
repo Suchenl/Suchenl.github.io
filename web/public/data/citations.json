@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:36:36.867Z",
+  "generatedAt": "2026-12-25T08:36:36.875Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-24T08:36:36.857Z",
+    "fetchedAt": "2026-12-25T08:36:36.861Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,23 +25,23 @@
     }
   },
   "metrics": {
-    "citations": 139,
+    "citations": 141,
     "hIndex": 6,
     "i10Index": 5,
     "paperCount": 15,
     "breakdown": {
-      "scholar": 129,
-      "semanticscholar": 40,
+      "scholar": 130,
+      "semanticscholar": 41,
       "shared": 30,
-      "scholarOnly": 99,
-      "semanticscholarOnly": 10,
+      "scholarOnly": 100,
+      "semanticscholarOnly": 11,
       "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 3
+    "citationDelta": 5
   },
   "papers": [
     {
@@ -75,9 +75,16 @@
     {
       "id": "s:9d9d209a6bdcd8d45411aa37fb4723e0ead0e24b",
       "title": "Lamic: Layout-aware multi-image composition via scalability of multimodal diffusion transformer",
-      "citations": 10,
-      "delta": 0,
+      "citations": 11,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3Ad1gkVwhDpl0C"
+    },
+    {
+      "id": "s:b2fee3512cd21c80e4503b16bbf1359a95cc88df",
+      "title": "LiveAct: Towards real-time multi-agent world models with heterogeneous action interfaces",
+      "citations": 7,
+      "delta": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AUeHWp8X0CEIC"
     },
     {
       "id": "s:196692f765356fc09b5c7ca1199e953056c623ba",
@@ -85,13 +92,6 @@
       "citations": 6,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AIjCSPb-OGe4C"
-    },
-    {
-      "id": "s:b2fee3512cd21c80e4503b16bbf1359a95cc88df",
-      "title": "LiveAct: Towards real-time multi-agent world models with heterogeneous action interfaces",
-      "citations": 6,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AUeHWp8X0CEIC"
     },
     {
       "id": "s:2b57e1982fbe3e995f0edb6ad38820b3164bd0c5",
@@ -112,7 +112,7 @@
       "title": "Arbiter: Preventing Destructive Escalation in Visual Grounding via Preservation-First Selection",
       "citations": 0,
       "delta": null,
-      "url": "https://www.semanticscholar.org/paper/0edb93edf0d58ac03aabc916c9f14fbe7577741a"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AW7OEmFMy1HYC"
     },
     {
       "id": "s:10015d0d678c315d3055aff0c0a7a2e12b19db13",
@@ -166,6 +166,14 @@
     {
       "at": "2026-12-23T20:06:38.680Z",
       "citations": 139
+    },
+    {
+      "at": "2026-12-24T19:36:39.992Z",
+      "citations": 140
+    },
+    {
+      "at": "2026-12-24T21:36:36.880Z",
+      "citations": 141
     }
   ]
 }
