@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "domains": [
     {
       "id": "video_world_models",
@@ -13,8 +13,8 @@
           "title_en": "Video Generation Foundation Models",
           "desc_zh": "文生/图生视频基座模型、视频扩散与流匹配骨干网络。",
           "desc_en": "Text/image-to-video foundation models, video diffusion and flow-matching backbones.",
-          "paper_count": 22,
-          "updated_at": "2026-12-25",
+          "paper_count": 23,
+          "updated_at": "2026-12-26",
           "heat": null
         },
         {
