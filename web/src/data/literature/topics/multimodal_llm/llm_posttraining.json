@@ -1129,5 +1129,62 @@
         "upvotes": 35
       }
     ]
+  },
+  {
+    "id": "2610.21182",
+    "arxiv_id": "2610.21182",
+    "doi": "10.48550/arXiv.2610.21182",
+    "title": "Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning",
+    "authors": [
+      "Jingjie Qiu",
+      "Sheldon Yu",
+      "Xunyi Jiang",
+      "Jiajin Liu",
+      "Zihan Huang",
+      "Zhendong Chu",
+      "Tong Yu",
+      "Julian McAuley",
+      "Junda Wu"
+    ],
+    "affiliations": [
+      "University of California, San Diego",
+      "New York University",
+      "University of Virginia",
+      "Adobe Research"
+    ],
+    "published": "2026-10-15",
+    "venue": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Latent chain-of-thought replaces written reasoning steps with continuous hidden states, giving models additional steps to compute before answering. It remains unclear what computation these steps actually perform. High task accuracy and decodable intermediate answers do not establish that a model uses its latent chain to reach an answer. We study this question across twenty-one model-task configurations covering three training recipes, three reasoning tasks, and two backbones. We combine chain deletion and content replacement with probes and trajectory analysis to test whether the chain affects the answer, what it encodes, and how its states change. On logical tasks, COCONUT often carries an answer that is already readable before the chain begins. Its states settle early, and deleting the chain leaves predictions almost unchanged. Per-step supervision produces an ordered layout of reasoning steps and can make the model depend on the chain. Yet even an ordered chain can act as a placeholder, with deletion hurting performance while content replacement leaves answers unchanged. On arithmetic tasks, all tested recipes show dependence on chain content. These results show why readable latent states alone are insufficient evidence of reasoning. We introduce a taxonomy that separates what a chain represents from how the model uses it. Seen this way, earlier reports no longer compete: placeholder tokens, collapsed superposition and step-dependent causal roles are each consistent with a different kind of chain, each obtained on a different task, training recipe or measurement. Once a study says which property it tested, whether the model uses the chain, what the chain holds, or how its state moves, claims about latent reasoning can be compared.",
+    "abstract_zh": "隐式思维链（latent chain-of-thought）用连续隐藏状态替代显式写出的推理步骤，使模型在回答前获得额外的计算步。但这些步骤究竟执行了什么计算仍不清楚：高任务准确率以及可从中间状态解码出答案，并不能证明模型确实使用了隐式链来得到答案。本文在 21 个“模型-任务”配置上研究这一问题，覆盖 3 种训练配方（COCONUT、CODI、SIM-CoT-COCONUT）、3 个推理任务（ProsQA、PrOntoQA、GSM8K）与 2 个骨干模型（GPT-2、Llama-3.2-1B-Instruct）。作者结合链删除、内容替换、线性探针与轨迹分析，检验隐式链是否影响答案、编码了什么信息以及内部状态如何变化。在逻辑推理任务上，COCONUT 的隐式链往往只是携带一个在链开始之前就已可读的答案：其状态很早就稳定下来，删除整条链几乎不改变预测。逐步监督（per-step supervision）能让各推理步骤形成有序布局，并可使模型依赖隐式链；但即使是有序的链也可能是占位符（placeholder）——删除会损害性能，而替换槽位内容却不改变答案。在算术任务上，所有测试配方都表现出对链内容的依赖。这些结果表明，仅凭隐式状态可读不足以证明模型在推理。作者提出一个统一分类法，区分“链表征了什么”与“模型如何使用链”，将占位符 token、坍缩的叠加表示以及随步骤变化的因果角色等先前看似冲突的报告，归入不同任务、训练配方或测量条件下的不同类型的链。",
+    "tldr_zh": "在 21 个模型-任务配置上结合删除/替换干预、探针与轨迹分析，区分隐式链的“表征内容”与“因果使用”：逻辑任务上 COCONUT 常只是携带链前已可读的答案，逐步监督可建立依赖也能仅形成占位符式有序布局，算术任务则普遍依赖链内容；提出六类链的统一分类法。",
+    "why_zh": "适合关注隐式推理（COCONUT/CODI/SIM-CoT）可解释性与评测方法的研究者；其“删除 vs 内容替换 + 探针 + 状态轨迹”的三问框架清楚区分了可读性与实际计算依赖，也为设计可被模型真正使用的隐式推理训练目标提供了诊断工具。",
+    "abs_url": "https://arxiv.org/abs/2610.21182",
+    "pdf_url": "https://arxiv.org/pdf/2610.21182",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.72,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 0.0
+    },
+    "tags": [
+      "LLM Post-Training & Reinforcement Learning"
+    ],
+    "note_href": null
   }
 ]

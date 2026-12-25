@@ -232,8 +232,8 @@
           "title_en": "LLM Post-Training & Reinforcement Learning",
           "desc_zh": "SFT、DPO、PPO/GRPO、推理强化学习与蒸馏后训练。",
           "desc_en": "SFT, DPO, PPO/GRPO, reasoning RL and distillation post-training.",
-          "paper_count": 15,
-          "updated_at": "2026-12-22",
+          "paper_count": 16,
+          "updated_at": "2026-12-25",
           "heat": null
         },
         {
