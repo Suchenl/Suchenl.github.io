@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-25",
   "domains": [
     {
       "id": "video_world_models",
@@ -24,8 +24,8 @@
           "title_en": "Long & Streaming Video Generation",
           "desc_zh": "长时程、实时流式、自回归视频生成与视觉记忆机制。",
           "desc_en": "Long-horizon, real-time streaming and autoregressive video generation with visual memory.",
-          "paper_count": 25,
-          "updated_at": "2026-12-22",
+          "paper_count": 26,
+          "updated_at": "2026-12-25",
           "heat": null
         },
         {

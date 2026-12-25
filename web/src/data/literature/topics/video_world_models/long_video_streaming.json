@@ -1527,5 +1527,69 @@
       "Long & Streaming Video Generation"
     ],
     "note_href": null
+  },
+  {
+    "id": "2612.41443",
+    "arxiv_id": "2612.41443",
+    "doi": "10.48550/arXiv.2612.41443",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "authors": [
+      "Guian Fang",
+      "Dongyue Lu",
+      "Shengju Qian",
+      "Hanlin Chen",
+      "Dixuan Lin",
+      "Junchao Huang",
+      "Lutao Jiang",
+      "Yuchao Gu",
+      "Xin Wang",
+      "Mike Zheng Shou"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "LIGHTSPEED",
+      "Chinese University of Hong Kong, Shenzhen",
+      "Shanghai Artificial Intelligence Laboratory",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "published": "2026-12-24",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+    "abstract_zh": "生成式参考渲染器将游戏引擎或模拟器输出的粗糙结构转化为逼真视频。交互场景既要求低延迟，也要求对从精确深度图到少量粗粒度 3D 框等不同强度的参考保持可控。现有渲染器中的 3D VAE 同时阻碍这两点：拖慢输入编码，将参考图中的颜色渗入输出外观，且解码一个 chunk 的耗时超过少步去噪本身。本文提出 PixRenderer，一个 5B 的 VAE-free 流式生成参考渲染器，在推理阶段完全不需要 3D VAE。输入端采用 VAE-Free In-Context Structure Conditioning：通过随机改变参考颜色学习几何结构，在去噪步骤间复用已编码的结构特征，并允许用户设置连续遵循强度，即使在四步蒸馏后仍然有效。输出端采用 Feature-Coupled Streaming Decoder，用 2D 卷积把冻结骨干的内部特征直接映射到像素，并在时间维度融合以保持运动平滑。在与使用 3D VAE 的同构模型整体质量相同的情况下，PixRenderer 单 GPU 速度约 2 倍、峰值显存接近减半、响应速度提升 2.3 倍；双工作站 GPU 上达到 25.65 FPS 的实时性能。在通用渲染、长时程展开与几何冲突控制上，它优于同等规模的流式渲染器，表明速度不必以质量和可控性为代价。",
+    "tldr_zh": "PixRenderer 在 5B 流式参考渲染器的推理链路两端用轻量结构编码器与 hidden-state 2D 流式解码器替代 3D VAE，实现约 2 倍加速、接近减半的显存与 25.65 FPS，同时保持质量与连续结构遵循控制。",
+    "why_zh": "适合关注视频生成推理效率、流式渲染与可控结构条件的研究者；其推理期 VAE-bypass、颜色不变结构编码、四步蒸馏后保持连续遵循强度，以及冻结骨干上的 hidden-state 时空融合 readout 值得参考。",
+    "abs_url": "https://arxiv.org/abs/2612.41443",
+    "pdf_url": "https://arxiv.org/pdf/2612.41443",
+    "github_repo": "Enderfga/PixRenderer",
+    "github_stars": 38,
+    "hf_repo": "Enderfga/PixRenderer",
+    "hf_likes": 0,
+    "hf_downloads": 0,
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.04,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Long & Streaming Video Generation"
+    ],
+    "note_href": null
   }
 ]

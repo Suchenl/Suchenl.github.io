@@ -88,7 +88,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
 
 <Base
   title="文献库"
-  description="跨领域公开论文雷达与文献索引：按研究主题浏览，支持热度排序、顶会/开源/OpenReview 筛选、中英摘要与一键复制 BibTeX。"
+  description="跨领域公开论文雷达与文献索引：按研究主题浏览，支持按时间与热度排序、顶会/开源/OpenReview 筛选、中英摘要与一键复制 BibTeX。"
 >
   <div class="lit-page" id="lit-page">
     <header class="lit-hero">
@@ -204,8 +204,8 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
             <label class="lit-select-wrap">
               <span><span data-l="zh">排序</span><span data-l="en">Sort</span></span>
               <select id="lit-sort" aria-label="排序方式">
+                <option value="date" selected>最新发表</option>
                 <option value="cis">综合热度 (CIS)</option>
-                <option value="date">最新发表</option>
                 <option value="citations">引用数</option>
                 <option value="recent">近两年引用</option>
                 <option value="velocity">引用速度 (/yr)</option>
@@ -284,7 +284,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
       const state = {
         scope: 'all',
         query: '',
-        sort: 'cis',
+        sort: 'date',
         filters: { venue: false, code: false, openreview: false, note: false },
         preferZhAbs: true,
         limit: PAGE_SIZE,
@@ -374,7 +374,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
 
         const sorted = items.slice();
         sorted.sort((a, b) => {
-          if (state.sort === 'date') return (b.published || '').localeCompare(a.published || '');
+          if (state.sort === 'date') return (b.published || '').localeCompare(a.published || '') || (b.importance_score || 0) - (a.importance_score || 0);
           if (state.sort === 'citations') return (b.citation_count || 0) - (a.citation_count || 0);
           if (state.sort === 'recent') return (b.recent_citations || 0) - (a.recent_citations || 0);
           if (state.sort === 'velocity') return (b.citations_per_year || 0) - (a.citations_per_year || 0);
@@ -575,7 +575,7 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         else u.searchParams.delete('scope');
         if (state.query) u.searchParams.set('q', state.query);
         else u.searchParams.delete('q');
-        if (state.sort !== 'cis') u.searchParams.set('sort', state.sort);
+        if (state.sort !== 'date') u.searchParams.set('sort', state.sort);
         else u.searchParams.delete('sort');
         history.replaceState(null, '', u.toString());
       }
@@ -589,10 +589,11 @@ const safePayloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
         state.query = initParams.get('q');
         elSearch.value = state.query;
       }
-      if (initParams.get('sort')) {
+      const sortOptions = ['date', 'cis', 'citations', 'recent', 'velocity', 'stars', 'hf', 'openreview'];
+      if (initParams.get('sort') && sortOptions.includes(initParams.get('sort'))) {
         state.sort = initParams.get('sort');
-        elSort.value = state.sort;
       }
+      elSort.value = state.sort;
 
       function updateActiveScopeBtn() {
         elTree.querySelectorAll('[data-lit-scope]').forEach((btn) => {

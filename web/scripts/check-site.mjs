@@ -139,10 +139,12 @@ check(configSource.includes("href: '/literature/'") && configSource.includes("hr
 const literature=page('literature');
 check(literature.includes('id="lit-search"') &&
       literature.includes('id="lit-sort"') &&
+      literature.includes('<option value="date" selected>') &&
+      literature.includes("sort: 'date'") &&
       literature.includes('id="lit-tree"') &&
       literature.includes('id="lit-data-json"') &&
       !literature.includes('Open-Robot-Agent'),
-      'Literature portal renders LivingSurvey-style topic tree, search, sort and public-only index');
+      'Literature portal renders LivingSurvey-style topic tree, search, date-first sort and public-only index');
 const knowledge=page('knowledge');
 check(knowledge.includes('id="kl-search"') &&
       knowledge.includes('id="kl-type"') &&
