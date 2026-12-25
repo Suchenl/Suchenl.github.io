@@ -1837,5 +1837,83 @@
       "World-Action Models & Video Policies"
     ],
     "note_href": null
+  },
+  {
+    "id": "2612.39768",
+    "arxiv_id": "2612.39768",
+    "doi": "10.48550/arXiv.2612.39768",
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "authors": [
+      "Yen-Jen Wang",
+      "Shuying Deng",
+      "Haozhe Jiang",
+      "S. Shankar Sastry",
+      "Haozhi Qi",
+      "Pieter Abbeel"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "University of Chicago"
+    ],
+    "published": "2026-12-23",
+    "venue": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "eess.SY"
+    ],
+    "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+    "abstract_zh": "MimicNow 是一个人形机器人全身动作追踪框架：在单张消费级 GPU 上训练 15 分钟，并在仿真中无失败地跟踪全部 129,514 条 BONES-SEED 动作片段。针对全库零失败训练的两个瓶颈——重复全库物理评估太慢、世界模型在自接触附近失准导致策略梯度受损——它用同一个世界模型引导课程学习：世界模型筛查全库比物理仿真快 10 倍以上，再结合 Thompson Sampling、保留累计漂移的状态重置和精确左右镜像等变性集中训练反复失败的片段；同时以机器人碰撞几何构造可靠区域屏障，在真正接触前惩罚贴近接触的动作，使想象更新保持在模型可靠区域。在单张 RTX 5090 上的 10 次 15 分钟训练全部达到 0/129,514 仿真失败，GPU-hours 相比 SuperMimic 减少 78.4 倍，并零样本迁移到物理 Unitree G1 完成若干动作。",
+    "tldr_zh": "MimicNow 用世界模型筛查课程、Thompson Sampling、carried-state 重置、左右镜像等变性与碰撞几何屏障，在单张 RTX 5090 上 15 分钟训练出全库零失败的人形动作追踪策略，GPU-hours 较 SuperMimic 降低 78.4 倍。",
+    "why_zh": "适合关注人形机器人全身动作追踪、可微世界模型与大规模策略训练效率的研究者；其把同一个世界模型同时用于快速失败筛查与策略想象更新，并通过可靠区域屏障处理自接触失准，是对 SuperMimic 训练范式的直接改进，也提示了全库覆盖评测与跨随机种子稳定性的验证方式。",
+    "abs_url": "https://arxiv.org/abs/2612.39768",
+    "pdf_url": "https://arxiv.org/pdf/2612.39768",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 4.2,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.5,
+      "velocity": 0.0
+    },
+    "tags": [
+      "World-Action Models & Video Policies"
+    ],
+    "note_href": null,
+    "resources": [
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://mimicnow.github.io"
+      }
+    ],
+    "compute": {
+      "status": "reported",
+      "badge": "0.25 RTX 5090·h",
+      "hardware": "1× NVIDIA RTX 5090",
+      "items": [
+        {
+          "stage": "MimicNow 端到端训练（15 分钟）",
+          "gpu_hours": 0.25,
+          "derived": false,
+          "detail": "论文与项目页报告单卡 15 分钟端到端训练，含仿真初始化与编译；15 min = 0.25 GPU-hours。"
+        }
+      ],
+      "listed_total_gpu_hours": 0.25,
+      "listed_total_label": "论文报告值",
+      "notes": "论文报告单张 RTX 5090、15 分钟端到端训练，即 0.25 GPU-hours；10 次独立运行均在 129,514 条 BONES-SEED 动作上达到 0 失败。作为对照，SuperMimic 的零失败成本为 2×H100 × 9.8 h = 19.6 GPU-hours（78.4× 差距）；两者硬件不同，78.4× 是 GPU-hours 比值，不是同一张卡上的 wall-clock 速度比。",
+      "source": "https://arxiv.org/abs/2612.39768"
+    }
   }
 ]

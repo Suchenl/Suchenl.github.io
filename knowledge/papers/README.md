@@ -8,6 +8,7 @@
 
 | 论文 | 发表状态 | 关键问题 |
 |---|---|---|
+| [C2S Diffusion：用功率谱安排分辨率与稀疏注意力](2026/coarse-to-sparse.md) | arXiv 预印本（2026-12-07，v1；截至 2026-12-25 未核实正式录用） | 从 latent 功率谱闭式推导时空 coarse 分辨率与 sparse 注意力日程；图像/视频/世界动作模型加速、消融与证据边界 |
 | [FoveaVLA：主动交互区域、深度与腕部相机替代](2026/foveavla.md) | arXiv 预印本（2026-10-14；v2 2026-10-21） | π₀.₅ 联合预测未来 BBox 与动作；DROID / RoboInter 标签、双目深度、Foveation-Depth 消融与证据边界 |
 | [SuperMimic：可微分世界模型与视觉想象策略学习](2026/supermimic.md) | CoRL 2026 Oral | 共享人形动力学、BPTT 想象策略优化与视觉世界模型的独立增益 |
 | [TSRL：触发式 SFT + RL](2026/tsrl.md) | arXiv 预印本（2026-10-13） | RL 主导，难状态才注入专家监督，减少遗忘 |

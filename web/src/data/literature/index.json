@@ -13,7 +13,7 @@
           "title_en": "Video Generation Foundation Models",
           "desc_zh": "文生/图生视频基座模型、视频扩散与流匹配骨干网络。",
           "desc_en": "Text/image-to-video foundation models, video diffusion and flow-matching backbones.",
-          "paper_count": 21,
+          "paper_count": 22,
           "updated_at": "2026-12-25",
           "heat": null
         },
@@ -334,8 +334,8 @@
           "title_en": "World-Action Models & Video Policies",
           "desc_zh": "动作条件世界模型、WAM、视频生成式策略与未来想象。",
           "desc_en": "Action-conditioned world models, WAM, video-generative policies and future imagination.",
-          "paper_count": 28,
-          "updated_at": "2026-12-22",
+          "paper_count": 29,
+          "updated_at": "2026-12-25",
           "heat": null
         },
         {

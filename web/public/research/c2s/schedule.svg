@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-label="C2S coarse 与 sparse 日程直觉示意">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+      .title{font-size:23px;font-weight:750;fill:#0f172a}
+      .sub{font-size:13px;fill:#64748b}
+      .h{font-size:15px;font-weight:700;fill:#1e293b}
+      .t{font-size:13px;fill:#334155}
+      .s{font-size:12px;fill:#64748b}
+      .axis{stroke:#94a3b8;stroke-width:1.6;fill:none}
+      .grid{stroke:#e2e8f0;stroke-width:1;fill:none}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.4}
+      .arrow{fill:none;stroke:#64748b;stroke-width:2.2;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#f8fafc"/>
+  <text class="title" x="44" y="46">直觉：低频先定结构，高频后补细节；注意力窗口随噪声下降而收缩</text>
+  <text class="sub" x="44" y="72">教学示意，不是论文实测曲线。图像只取空间谱；视频/世界动作模型分别从空间与时间谱推导各向异性日程。</text>
+
+  <!-- Panel A: power spectrum -->
+  <rect class="panel" x="44" y="100" width="326" height="438" rx="14"/>
+  <text class="h" x="64" y="132">A. 功率谱：低频强、高频弱</text>
+  <text class="t" x="64" y="158">自然图像与视频 latent 近似功率律：</text>
+  <text class="t" x="64" y="182" style="font-weight:700;fill:#1e3a5f">P(ω) = A |ω|^(−β)，A, β &gt; 0</text>
+
+  <!-- log-log axes -->
+  <path class="grid" d="M96 430 H338 M96 430 V210"/>
+  <path class="axis" d="M96 430 H338 M96 430 V210"/>
+  <path d="M126 233 L316 388" fill="none" stroke="#2f6fae" stroke-width="3"/>
+  <text class="s" x="250" y="292" fill="#2f6fae" style="font-size:12px;font-weight:700">斜率 −β</text>
+  <text class="s" x="118" y="212">log P(ω)</text>
+  <text class="s" x="286" y="454">log ω</text>
+  <text class="t" x="64" y="478">低频：功率大 → 很早就从噪声中“分辨”出来</text>
+  <text class="t" x="64" y="501">高频：功率小 → 需要更低的噪声才浮现</text>
+  <text class="s" x="64" y="523">空间与时间谱的 β 不同 → 分开拟合、各给尺度</text>
+
+  <!-- Panel B: timeline schedules -->
+  <rect class="panel" x="394" y="100" width="352" height="438" rx="14"/>
+  <text class="h" x="414" y="132">B. 沿去噪时间：分辨率升，窗口缩</text>
+  <text class="t" x="414" y="158">从 t = 1（噪声）走向 t = 0（数据）</text>
+
+  <!-- axis -->
+  <path class="axis" d="M458 186 V442"/>
+  <path d="M458 442 L458 450" stroke="#94a3b8" stroke-width="1.6"/>
+  <text class="s" x="424" y="202">t=1</text>
+  <text class="s" x="424" y="444">t=0</text>
+  <text class="s" x="468" y="202">噪声多</text>
+  <text class="s" x="468" y="444">接近数据</text>
+
+  <!-- staircase coarse resolution -->
+  <path d="M490 220 H552 V292 H606 V366 H660 V442 H700" fill="none" stroke="#4b8f70" stroke-width="3.2"/>
+  <text class="s" x="508" y="212" fill="#2f6f5e" style="font-weight:700;fill:#2f6f5e">Coarse：s*(t) 上升</text>
+  <text class="s" x="560" y="284" style="font-size:11px">0.25 → 0.5 → 1</text>
+  <text class="s" x="514" y="340" style="font-size:11px">低频活动时，Nyquist 只需覆盖 ω_max(t)</text>
+
+  <!-- shrinking window curve -->
+  <path d="M500 236 C538 246 566 272 586 312 C602 350 612 388 628 430" fill="none" stroke="#b7771f" stroke-width="3.2" stroke-dasharray="7 4"/>
+  <text class="s" x="524" y="404" style="font-weight:700;fill:#8a5a12">Sparse：a(t)=G(t)/ω_η(t) 下降</text>
+  <text class="s" x="536" y="426" style="font-size:11px">高噪声时窗口覆盖全图；后期只需局部</text>
+
+  <text class="t" x="414" y="476">分辨率只保持“刚好能表示已激活频率”：</text>
+  <text class="t" x="414" y="499" style="font-weight:700;fill:#1e3a5f">s*(t) = min{ s : ω_max(t) &lt; ω_Nyq(s) } ∪ {1}</text>
+  <text class="s" x="414" y="522">时间轴同理：用 ν_max(t) 与 ν_Nyq(s_tm) 选择时间尺度</text>
+
+  <!-- Panel C: grids -->
+  <rect class="panel" x="766" y="100" width="310" height="438" rx="14"/>
+  <text class="h" x="786" y="132">C. 网格与注意力窗口</text>
+  <text class="s" x="786" y="156">早期：粗网格 + 大窗口（注意力规模小）</text>
+
+  <!-- coarse 4x4 grid -->
+  <g transform="translate(836,174)">
+    <rect x="0" y="0" width="128" height="128" fill="#eef7f1" stroke="#4b8f70" stroke-width="1.5"/>
+    <path d="M32 0 V128 M64 0 V128 M96 0 V128 M0 32 H128 M0 64 H128 M0 96 H128" stroke="#a9cdb8" stroke-width="1"/>
+    <circle cx="64" cy="64" r="11" fill="#4b8f70" opacity=".2"/>
+    <circle cx="64" cy="64" r="4" fill="#4b8f70"/>
+    <rect x="2" y="2" width="124" height="124" fill="none" stroke="#4b8f70" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+  <text class="s" x="984" y="222">每边 token 少</text>
+  <text class="s" x="984" y="242">窗口 ≈ 全图</text>
+  <text class="s" x="984" y="262">→ 保留全局结构</text>
+
+  <path class="arrow" d="M920,314 L920,338"/>
+
+  <!-- fine 8x8 grid with local window -->
+  <text class="s" x="786" y="362">后期：细网格 + 小窗口（只算局部 token 对）</text>
+  <g transform="translate(836,378)">
+    <rect x="0" y="0" width="128" height="128" fill="#eef4fc" stroke="#4c83c4" stroke-width="1.5"/>
+    <path d="M16 0 V128 M32 0 V128 M48 0 V128 M64 0 V128 M80 0 V128 M96 0 V128 M112 0 V128 M0 16 H128 M0 32 H128 M0 48 H128 M0 64 H128 M0 80 H128 M0 96 H128 M0 112 H128" stroke="#b7cde5" stroke-width="1"/>
+    <rect x="48" y="48" width="48" height="48" fill="#d7e7f8" stroke="#2f6fae" stroke-width="2"/>
+    <circle cx="72" cy="72" r="4" fill="#2f6fae"/>
+  </g>
+  <text class="s" x="984" y="426">每边 token 多</text>
+  <text class="s" x="984" y="446">每 token 只看</text>
+  <text class="s" x="984" y="466">局部窗口</text>
+  <text class="s" x="984" y="486">→ 捕捉高频细节</text>
+
+  <text class="sub" x="44" y="574">配合效果：早期降 N，同时减少 MLP 投影与注意力项；后期 N 变大，用稀疏局部窗口控制 O(N²) 注意力项。</text>
+  <text class="sub" x="44" y="598">论文中固定的窗口或去掉任一 schedule 都会在匹配耗时下掉质量，见 Table 1–2 与附录 C.8。</text>
+</svg>

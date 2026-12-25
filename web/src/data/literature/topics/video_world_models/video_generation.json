@@ -1557,5 +1557,66 @@
       "Video Generation Foundation Models"
     ],
     "note_href": null
+  },
+  {
+    "id": "2612.10446",
+    "arxiv_id": "2612.10446",
+    "doi": "10.48550/arXiv.2612.10446",
+    "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+    "authors": [
+      "Howard Xiao",
+      "Weiwei Wu",
+      "Gordon Wetzstein"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "published": "2026-12-07",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with attention increasingly localized as high-frequency details emerge. We propose Coarse-to-Sparse (C2S) Diffusion, a principled framework that accelerates diffusion models by progressively increasing resolution and localizing attention during denoising. To this end, we use the model's power spectrum to determine spatiotemporal coarse and sparse schedules with only two hyperparameters. C2S accelerates pre-trained diffusion models training-free by up to 12.8x on images, 7.6x on videos, and 86.6x with few-step distillation, generating faster than one base-model denoising step while maintaining high generation quality. It also accelerates world-action models while maintaining success rate, improves quality and efficiency with post-training, and supports pre-training with an order of magnitude less compute.",
+    "abstract_zh": "扩散模型广泛用于视觉内容生成，但扩散 Transformer 的自注意力随生成 token 数量平方增长，使高分辨率和长视频的扩展代价很高。图像与视频的幂律频谱提示：扩散模型在去噪早期先确定粗粒度低频结构，随着高频细节出现，注意力逐渐局部化。本文提出 Coarse-to-Sparse（C2S）Diffusion，用模型自身的功率谱推导时空 coarse（逐步提高分辨率）与 sparse（局部注意力窗口）时间表，仅需两个超参数。C2S 可在不训练、不改架构的情况下加速预训练扩散模型：图像最高 12.8×、视频最高 7.6×，与少步蒸馏结合最高 86.6×，并保持生成质量；它也能加速世界动作模型并保持任务成功率，支持后训练以同时改善质量与效率，以及用约一个数量级更少算力进行预训练。",
+    "tldr_zh": "C2S 从数据 latent 的功率谱闭式推导分辨率逐步提高与注意力窗口逐步收缩的时空 schedule，仅两个超参，训练无关地实现最高 12.8× 图像与 7.6× 视频去噪加速，并可叠加蒸馏、后训练与高效预训练。",
+    "why_zh": "适合关注扩散/DiT 推理加速、分辨率与注意力计算分配、世界动作模型效率及频谱先验的研究者；其闭式功率谱 schedule 为自适应 token/可变 patch 分配路线提供了重要的外部时间调度基线：任何更复杂的按内容分配都必须与 C2S 这类几乎零训练成本的方案比较，而不能只与 Full-Dense 比较。",
+    "abs_url": "https://arxiv.org/abs/2612.10446",
+    "pdf_url": "https://arxiv.org/pdf/2612.10446",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 3.6,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.4,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Video Generation Foundation Models"
+    ],
+    "note_href": "/research/papers/2026/coarse-to-sparse/",
+    "resources": [
+      {
+        "type": "daily_paper",
+        "platform": "Hugging Face",
+        "url": "https://huggingface.co/papers/2612.10446",
+        "upvotes": 4
+      },
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://weiweiwu007.github.io/c2s/"
+      }
+    ]
   }
 ]

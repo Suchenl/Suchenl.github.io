@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" role="img" aria-label="C2S 方法总览">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+      .title{font-size:23px;font-weight:750;fill:#0f172a}
+      .sub{font-size:13px;fill:#64748b}
+      .h{font-size:15px;font-weight:700;fill:#1e293b}
+      .t{font-size:13px;fill:#334155}
+      .m{font-size:13px;fill:#1e3a5f;font-weight:600}
+      .small{font-size:12px;fill:#64748b}
+      .box{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.5}
+      .blue{fill:#eaf3ff;stroke:#4c83c4;stroke-width:1.5}
+      .green{fill:#ecf8f1;stroke:#4b8f70;stroke-width:1.5}
+      .amber{fill:#fff6e5;stroke:#c08a2e;stroke-width:1.5}
+      .flow{fill:none;stroke:#64748b;stroke-width:2.2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#f8fafc"/>
+  <text class="title" x="44" y="46">C2S：用数据功率谱闭式决定“分辨率 + 注意力窗口”日程</text>
+  <text class="sub" x="44" y="72">教学性重绘，对应论文 §3–§4 与 §4.3；不是原论文原图，也不是实测曲线。权重在训练无关推理时完全不变。</text>
+
+  <!-- Step 1: power spectrum -->
+  <rect class="blue" x="48" y="104" width="292" height="178" rx="13"/>
+  <text class="h" x="68" y="134">① 离线拟合一次功率谱</text>
+  <text class="t" x="68" y="161">clean latent x₀ → 正交频域变换 Φ</text>
+  <text class="m" x="68" y="187">P(ω) = A |ω|^(−β)</text>
+  <text class="t" x="68" y="213">空间 2D 与时间 1D 分别最小二乘拟合</text>
+  <text class="t" x="68" y="237">图像 10k、视频 1k、世界动作 1,600 demos</text>
+  <text class="small" x="68" y="262">→ 全数据集共享的平均谱，不是逐样本/逐 prompt 的谱</text>
+
+  <!-- Step 2: coarse -->
+  <rect class="green" x="404" y="104" width="310" height="178" rx="13"/>
+  <text class="h" x="424" y="134">② Coarse：逐步提高分辨率</text>
+  <text class="t" x="424" y="161">频率 ω 的激活时刻 t_ω（Eq. 5）</text>
+  <text class="t" x="424" y="185">当前截止：ω_max(t) = max{ |ω| : t ≤ t_ω }</text>
+  <text class="t" x="424" y="209">选最小 s 使 Nyquist(s) &gt; ω_max(t)</text>
+  <text class="t" x="424" y="233">得空间 s_sp*(t) 与时间 s_tm*(t)</text>
+  <text class="small" x="424" y="259">低频先激活 → 早期用更低分辨率；两域共用 δ</text>
+
+  <!-- Step 3: sparse -->
+  <rect class="amber" x="404" y="312" width="310" height="176" rx="13"/>
+  <text class="h" x="424" y="342">③ Sparse：逐步收缩注意力窗口</text>
+  <text class="t" x="424" y="368">高斯先验 → Wiener 后验不确定度 U_ω(t)</text>
+  <text class="t" x="424" y="392">阈值 U_ω(t) ≤ η 定义最高已分辨频率</text>
+  <text class="m" x="424" y="417">ω_η(t) = [Aη / (σ_t²(1−η))]^(1/β)</text>
+  <text class="t" x="424" y="442">窗口 a(t) = G(t) / ω_η(t)，G(t) 为当前网格尺度</text>
+  <text class="small" x="424" y="467">噪声 σ_t 下降 → 窗口收缩；空间/时间各一套，共用 η</text>
+
+  <!-- Step 4: inference loop -->
+  <rect class="box" x="770" y="104" width="306" height="384" rx="13"/>
+  <text class="h" x="790" y="134">④ 训练无关推理循环</text>
+  <text class="t" x="790" y="161">t: 1（噪声）→ 0（数据），不改网络权重</text>
+  <rect x="790" y="180" width="266" height="52" rx="9" fill="#f1f5f9" stroke="#d8e1ec"/>
+  <text class="t" x="802" y="202">当前 t → 选择 (s_sp*, s_tm*)</text>
+  <text class="t" x="802" y="221">token 网格 G(t) 随之变化</text>
+  <path class="flow" d="M923,232 L923,252"/>
+  <rect x="790" y="256" width="266" height="55" rx="9" fill="#f1f5f9" stroke="#d8e1ec"/>
+  <text class="t" x="802" y="278">每个 token 只看局部窗口</text>
+  <text class="t" x="802" y="297">a_tm(t) × a_sp(t) × a_sp(t)</text>
+  <path class="flow" d="M923,311 L923,331"/>
+  <rect x="790" y="335" width="266" height="55" rx="9" fill="#f1f5f9" stroke="#d8e1ec"/>
+  <text class="t" x="802" y="357">文本/动作条件 token 仍全注意力</text>
+  <text class="t" x="802" y="376">图像 1D FlashAttention；视频 NA3D</text>
+  <path class="flow" d="M923,390 L923,410"/>
+  <rect x="790" y="414" width="266" height="52" rx="9" fill="#eaf3ff" stroke="#9bbbd9"/>
+  <text class="t" x="802" y="436">预测速度 v_θ → 更新 x_t</text>
+  <text class="t" x="802" y="455">输出图像 / 视频 / 动作</text>
+
+  <!-- arrows -->
+  <path class="flow" d="M340,190 L404,190"/>
+  <text class="m" x="343" y="179">δ</text>
+  <text class="small" x="326" y="211">误差容限</text>
+  <path class="flow" d="M340,240 C372,240 372,380 404,380"/>
+  <text class="m" x="343" y="382">η</text>
+  <text class="small" x="316" y="401">不确定度阈值</text>
+  <path class="flow" d="M714,190 L770,190"/>
+  <path class="flow" d="M714,380 L758,380 C764,380 764,320 770,300"/>
+
+  <!-- optional training path -->
+  <rect class="box" x="48" y="514" width="1028" height="78" rx="12"/>
+  <text class="h" x="68" y="542">可选训练路径（§4.3）：post-training / pre-training 使用同一 coarse + sparse 日程</text>
+  <text class="t" x="68" y="566">逐频路径 x_t^(ω) = (1 − t/τ_ω) x₀^(ω) + t ε^(ω)，回归 v^(ω) = ε^(ω) − x₀^(ω)/τ_ω（Eq. 13）；δ、η 在训练前固定。</text>
+  <text class="small" x="68" y="584">每个频率从自身可用时刻 τ_ω 开始走向数据；高于当前 Nyquist 的频率不进入该步损失。训练路径仍需测量或更新功率谱。</text>
+
+  <text class="sub" x="48" y="620">核心：用一条闭式频谱先验，同时回答“每一步需要多高的分辨率”和“注意力需要看多远”。</text>
+</svg>

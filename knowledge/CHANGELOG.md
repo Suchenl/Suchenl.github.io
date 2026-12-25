@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-25 · 文献库新增 MimicNow 与 C2S Diffusion；新增 C2S 深度精读
+- 文献库新增 MimicNow（arXiv:2612.39768，`robotics/world_action_models`），链接项目主页并记录 0.25 RTX 5090·h 的端到端训练算力；未找到可核验的公开代码或 Hugging Face Daily Paper 页面，因此不添加对应资源。
+- 文献库新增 Coarse-to-Sparse Diffusion（C2S，arXiv:2612.10446，`video_world_models/video_generation`），链接 Hugging Face Daily Paper（核验时 4 upvotes）与项目主页；截至 2026-12-25 官方代码仍显示 “Code soon”。
+- 新增 [C2S Diffusion 深度精读](papers/2026/coarse-to-sparse.md)，覆盖功率律、coarse 激活/分辨率日程、Wiener 不确定度与稀疏窗口、逐频训练目标、手算实例、主张—证据对照、横向比较、局限与自测；新绘两张教学性 SVG 于 `web/public/research/c2s/`。公开正文不包含任何私人项目名称、路径、内部实验或私人指标。
+- 更新 [论文卡片总索引](papers/README.md) 与文献库主题计数/日期；核验日期：2026-12-25。
+
 ## 2026-11-09 · 文本检索专题：从 grep 到 BM25 和 Hybrid Search
 - 新增 [文本检索专题](topics/text-retrieval/README.md) 与六篇顺序阅读的深度文章：grep/倒排索引、TF-IDF/BM25、Dense/SPLADE/ColBERT、Hybrid/RRF/Rerank、评测选型、Agent/RAG 检索。
 - 单独创建 [检索术语权威词典](glossary/information-retrieval.md)，明确“匹配/排序模型—索引结构—系统流水线”三层关系；新增领域“信息检索与知识系统”。
