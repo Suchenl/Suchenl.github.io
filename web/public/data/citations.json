@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T08:36:36.875Z",
+  "generatedAt": "2026-12-26T08:36:39.475Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-25T08:36:36.861Z",
+    "fetchedAt": "2026-12-26T08:36:39.458Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -28,12 +28,12 @@
     "citations": 141,
     "hIndex": 6,
     "i10Index": 5,
-    "paperCount": 15,
+    "paperCount": 16,
     "breakdown": {
       "scholar": 130,
-      "semanticscholar": 41,
-      "shared": 30,
-      "scholarOnly": 100,
+      "semanticscholar": 42,
+      "shared": 31,
+      "scholarOnly": 99,
       "semanticscholarOnly": 11,
       "complete": true
     }
@@ -141,6 +141,13 @@
       "citations": 0,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AY0pCki6q_DkC"
+    },
+    {
+      "id": "s:e12f7fcfad6f10bac4efa50eceb0c4df58ac6ddb",
+      "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+      "citations": 0,
+      "delta": null,
+      "url": "https://www.semanticscholar.org/paper/e12f7fcfad6f10bac4efa50eceb0c4df58ac6ddb"
     },
     {
       "id": "s:e7ec17a09d2117ce0f77690bf276d3be3585bc47",
