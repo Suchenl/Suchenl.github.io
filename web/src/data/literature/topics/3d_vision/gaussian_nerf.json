@@ -852,5 +852,75 @@
       "notes": "静态计时从场景初始化后开始，不含配准、加载、预计算或保存。流式重建时间不能直接推算用户输入到显示的延迟。",
       "source": "https://arxiv.org/html/2612.29510v1#S4"
     }
+  },
+  {
+    "id": "2604.28016",
+    "arxiv_id": "2604.28016",
+    "doi": "10.1145/3799902.3811212",
+    "title": "Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification",
+    "authors": [
+      "Linjie Lyu",
+      "Ayush Tewari",
+      "Jianchun Chen",
+      "Thomas Leimkühler",
+      "Christian Theobalt"
+    ],
+    "affiliations": [
+      "Max Planck Institute for Informatics",
+      "University of Cambridge",
+      "Saarbrücken Research Center for Visual Computing, Interaction, and Artificial Intelligence (VIA)"
+    ],
+    "published": "2026-04-30",
+    "venue": "SIGGRAPH 2026",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "abstract": "3D Gaussian Splatting has emerged as a powerful scene representation for real-time novel-view synthesis. However, its standard adaptive density control relies on screen-space positional gradients, which do not distinguish between geometric misplacement and frequency aliasing, often leading to either over-blurred high-frequency textures or inefficient over-densification. We present a structure-aware densification framework. Our key insight is that the decision to subdivide a Gaussian should be driven by an explicit comparison between its projected screen-space extent and the local structure of the texture it seeks to represent. We introduce a multi-scale frequency analysis combining structure tensors with Laplacian scale space analysis to estimate the dominant frequency at each pixel, enabling robust supervision across varying texture scales. Based on this analysis, we define $η$, a per-Gaussian, per-axis frequency violation metric that indicates when a primitive may be under-resolving local texture details. Unlike methods that perform isotropic splitting (e.g., splitting each Gaussian into two smaller ones with uniform shape), our approach performs anisotropic splitting. For each axis with high $η$, we compute a split factor to better resolve the local frequency content. We further introduce a multiview consistency criterion that aggregates $η$ observations across multiple views. By performing densification early and faster, we skip the lengthy iterative densification phases required by baseline methods and achieve significantly faster convergence. Experiments on standard benchmarks demonstrate that our method also achieves superior reconstruction quality, particularly in high-frequency regions.",
+    "abstract_zh": "3D 高斯泼溅（3DGS）已成为实时新视角合成的一种强场景表示，但其标准自适应密度控制依赖屏幕空间位置梯度，无法区分几何位置错误与频率混叠，往往导致高频纹理过度模糊或低效的过度致密化。本文提出结构感知的致密化框架。核心思想是：是否细分一个高斯，应由其投影到屏幕空间的范围与它所要表示的局部纹理结构之间的显式比较来决定。作者结合结构张量与拉普拉斯尺度空间分析进行多尺度频率分析，估计每个像素的主导频率，从而在不同纹理尺度下提供稳健监督。基于该分析，作者定义逐高斯、逐轴的频率违背度量 η，用于指示基元何时可能未充分解析局部纹理细节。与各向同性分裂（例如将每个高斯均匀分裂为两个更小高斯）不同，本文方法执行各向异性分裂：对每个 η 较高的轴计算分裂因子，以更好解析局部频率内容；并进一步引入多视图一致性准则，聚合多个视角下的 η 观测。通过更早、更快地执行致密化，方法跳过了基线所需的漫长迭代致密化阶段，实现显著更快的收敛。标准基准实验表明，该方法还取得更优的重建质量，尤其在高频区域。",
+    "tldr_zh": "提出结构感知致密化 SAD-GS，用频率违背度量 η 指导各向异性高斯分裂，在 Mip-NeRF 360 上仅 3k 步约 53 秒收敛。",
+    "why_zh": "适合关注 3DGS 加速与高频细节重建的研究者；其用结构张量和多视图一致性指导各向异性分裂，为减少迭代致密化开销提供直接对照。",
+    "abs_url": "https://arxiv.org/abs/2604.28016",
+    "pdf_url": "https://arxiv.org/pdf/2604.28016",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 17,
+    "citations_per_year": 25.8,
+    "recent_citations": 17,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 17
+    },
+    "momentum": null,
+    "importance_score": 4.22,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 2.41,
+      "github_star": 3.76,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 2.63
+    },
+    "tags": [
+      "3DGS, NeRF & View Synthesis"
+    ],
+    "note_href": null,
+    "resources": [
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://vcai.mpi-inf.mpg.de/projects/SAD-GS/"
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LinjieLyu/SADGS",
+        "url": "https://github.com/LinjieLyu/SADGS",
+        "stars": 76
+      }
+    ]
   }
 ]

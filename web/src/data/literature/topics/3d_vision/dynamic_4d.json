@@ -598,5 +598,129 @@
       "Dynamic 4D Scene Modeling"
     ],
     "note_href": null
+  },
+  {
+    "id": "2603.25042",
+    "arxiv_id": "2603.25042",
+    "doi": "10.1109/CVPR54509.2026.03825",
+    "title": "MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes",
+    "authors": [
+      "Wonjoon Lee",
+      "Sungmin Woo",
+      "Donghyeong Kim",
+      "Jungho Lee",
+      "Sangheon Park",
+      "Sangyoun Lee"
+    ],
+    "affiliations": [
+      "Yonsei University",
+      "Electronics and Telecommunications Research Institute (ETRI)"
+    ],
+    "published": "2026-03-26",
+    "venue": "CVPR 2026",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Online reconstruction of dynamic scenes aims to learn from streaming multi-view inputs under low-latency constraints. The fast training and real-time rendering capabilities of 3D Gaussian Splatting have made on-the-fly reconstruction practically feasible, enabling online 4D reconstruction. However, existing online approaches, despite their efficiency and visual quality, fail to learn per-Gaussian motion that reflects true scene dynamics. Without explicit motion cues, appearance and motion are optimized solely under photometric loss, causing per-Gaussian motion to chase pixel residuals rather than true 3D motion. To address this, we propose MoRGS, an efficient online per-Gaussian motion reasoning framework that explicitly models per-Gaussian motion to improve 4D reconstruction quality. Specifically, we leverage optical flow on a sparse set of key views as lightweight motion cues that regularize per-Gaussian motion beyond photometric supervision. To compensate for the sparsity of flow supervision, we learn a per-Gaussian motion offset field that reconciles discrepancies between projected 3D motion and observed flow across views and time. In addition, we introduce a per-Gaussian motion confidence that separates dynamic from static Gaussians and weights Gaussian attribute residual updates, thereby suppressing redundant motion in static regions for better temporal consistency and accelerating the modeling of large motions. Extensive experiments demonstrate that MoRGS achieves state-of-the-art reconstruction quality and motion fidelity among online methods, while maintaining streamable performance.",
+    "abstract_zh": "动态场景的在线重建旨在低延迟约束下从流式多视角输入中学习。3D 高斯泼溅训练快、可实时渲染，使即时重建在实践上可行，从而支持在线 4D 重建。然而，现有在线方法虽高效且视觉质量好，却未能学到反映真实场景动态的逐高斯运动。在缺乏显式运动线索时，外观与运动仅由光度损失优化，导致逐高斯运动追逐像素残差而非真实 3D 运动。为此，作者提出 MoRGS，一种高效的在线逐高斯运动推理框架，显式建模逐高斯运动以提升 4D 重建质量。具体而言，方法利用稀疏关键视角上的光流作为轻量级运动线索，在光度监督之外正则化逐高斯运动；为弥补光流监督的稀疏性，学习逐高斯运动偏移场，协调跨视角、跨时间的投影 3D 运动与观测光流之间的差异；此外引入逐高斯运动置信度，将动态与静态高斯分离并加权高斯属性残差更新，从而抑制静态区域中的冗余运动、提升时间一致性并加速大运动建模。大量实验表明，MoRGS 在保持可流式性能的同时，在在线方法中取得最先进的重建质量与运动保真度。",
+    "tldr_zh": "提出在线逐高斯运动推理框架 MoRGS，用稀疏关键视角光流、运动偏移场与运动置信度提升动态 3DGS 质量，轻量版 MoRGS-s 在 N3DV 达 215 FPS。",
+    "why_zh": "适合关注在线动态 4D 重建、流式 3DGS 与运动正则化的研究者；其用稀疏光流和运动置信度分离动静高斯的思路对低延迟重建有直接参考价值。",
+    "abs_url": "https://arxiv.org/abs/2603.25042",
+    "pdf_url": "https://arxiv.org/pdf/2603.25042",
+    "openreview_url": "https://openreview.net/forum?id=rQ27myckUN",
+    "openreview_average": null,
+    "citation_count": 7,
+    "citations_per_year": 9.3,
+    "recent_citations": 7,
+    "influential_citations": 0,
+    "counts_by_year": {
+      "2026": 7
+    },
+    "momentum": null,
+    "importance_score": 3.72,
+    "venue_score": 7.0,
+    "cis_components": {
+      "citation": 1.73,
+      "github_star": 2.28,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 7.0,
+      "novelty": 9.6,
+      "velocity": 1.9
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null,
+    "resources": [
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://leewonjoon9868.github.io/MoRGS/"
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "LeeWonJoon9868/MoRGS",
+        "url": "https://github.com/LeeWonJoon9868/MoRGS",
+        "stars": 13
+      }
+    ]
+  },
+  {
+    "id": "2612.21437",
+    "arxiv_id": "2612.21437",
+    "doi": "10.48550/arXiv.2612.21437",
+    "title": "Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes",
+    "authors": [
+      "Yunqi Gao",
+      "Zhanfeng Liao",
+      "Jiajun Zhang",
+      "Guoqing Zheng",
+      "Wei Min",
+      "Leyuan Liu",
+      "Yebin Liu"
+    ],
+    "affiliations": [
+      "Central China Normal University",
+      "Tsinghua University",
+      "Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences",
+      "Shadow AI"
+    ],
+    "published": "2026-12-14",
+    "venue": "",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "4D Gaussian Splatting (4DGS) enables high-quality dynamic novel-view synthesis with real-time rendering, yet reconstruction remains slow due to large-scale spatiotemporal optimization. Existing 4DGS methods largely rely on iteration-intensive first-order optimizers such as Adam. Although recent work has explored second-order optimization to accelerate static 3DGS, extending them to 4DGS is non-trivial: global solvers are prohibitively expensive, whereas attribute-wise local solvers ignore structured couplings induced by motion and temporal visibility. To this end, we present Fast4DGS, a structure-aware second-order optimization framework for efficient 4DGS reconstruction. Our observation is that the local Hessian of each dynamic Gaussian exhibits a clear block structure, with dominant second-order interactions concentrated within a few parameter groups and weaker interactions across groups. We therefore partition each Gaussian parameters into compact blocks and solve the resulting local Newton systems in parallel across Gaussians, preserving dominant couplings without forming the global Hessian. To stabilize stochastic local updates across views and time, we introduce spatiotemporal selected-tile supervision, which traces the Gaussians contributing to high-error tiles and leverages their projections in neighboring observations to provide complementary constraints. Finally, we reuse these error-weighted contribution statistics for contribution-aware density control, focusing densification on persistently under-reconstructed regions and pruning ineffective Gaussians. Experiments on multiple benchmarks demonstrate that Fast4DGS achieves a 5x optimization speedup over prior arts while maintaining competitive rendering quality.",
+    "abstract_zh": "4D 高斯泼溅（4DGS）能够以实时渲染实现高质量动态新视角合成，但由于大规模时空优化，重建仍然很慢。现有 4DGS 方法主要依赖 Adam 等迭代密集型一阶优化器。尽管近期工作探索了二阶优化以加速静态 3DGS，将其扩展到 4DGS 并不简单：全局求解器代价过高，而逐属性局部求解器忽略了运动与时间可见性带来的结构化耦合。为此，本文提出 Fast4DGS，一种面向高效 4DGS 重建的结构感知二阶优化框架。作者观察到，每个动态高斯的局部 Hessian 呈现清晰的块结构：主导的二阶交互集中在少数参数组内部，组间交互较弱。因此，方法将每个高斯的参数划分为紧凑块，并在不同高斯间并行求解局部牛顿系统，在无需构造全局 Hessian 的情况下保留主导耦合。为稳定跨视角、跨时间的随机局部更新，作者引入时空选定 tile 监督：追踪对高误差 tile 有贡献的高斯，并利用它们在相邻观测中的投影提供互补约束。最后，复用这些误差加权贡献统计进行贡献感知密度控制，将致密化集中在持续重建不足的区域并剪除低效高斯。多个基准实验表明，Fast4DGS 相比现有方法实现 5 倍优化加速，同时保持有竞争力的渲染质量。",
+    "tldr_zh": "提出 Fast4DGS，以块结构局部牛顿更新、时空选定 tile 监督与贡献感知密度控制加速 4DGS，相比现有方法实现约 5 倍优化加速。",
+    "why_zh": "适合关注 4DGS 训练加速与二阶优化器设计的研究者；其按 Hessian 块结构并行求解局部牛顿系统并结合误差 tile 监督与密度控制的思路具有参考价值。",
+    "abs_url": "https://arxiv.org/abs/2612.21437",
+    "pdf_url": "https://arxiv.org/pdf/2612.21437",
+    "openreview_url": null,
+    "openreview_average": null,
+    "citation_count": 0,
+    "citations_per_year": 0.0,
+    "recent_citations": 0,
+    "influential_citations": 0,
+    "counts_by_year": {},
+    "momentum": null,
+    "importance_score": 2.04,
+    "venue_score": 1.0,
+    "cis_components": {
+      "citation": 0.0,
+      "github_star": 0.0,
+      "huggingface_downloads": 0.0,
+      "openreview": 5.0,
+      "venue": 1.0,
+      "novelty": 9.6,
+      "velocity": 0.0
+    },
+    "tags": [
+      "Dynamic 4D Scene Modeling"
+    ],
+    "note_href": null,
+    "resources": []
   }
 ]

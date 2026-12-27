@@ -272,7 +272,7 @@
           "title_en": "3DGS, NeRF & View Synthesis",
           "desc_zh": "高斯泼溅、NeRF、辐射场与实时新视角合成。",
           "desc_en": "Gaussian splatting, NeRF, radiance fields and real-time novel-view synthesis.",
-          "paper_count": 12,
+          "paper_count": 13,
           "updated_at": "2026-12-27",
           "heat": null
         },
@@ -294,8 +294,8 @@
           "title_en": "Dynamic 4D Scene Modeling",
           "desc_zh": "动态场景重建、4D 高斯与时空视图合成。",
           "desc_en": "Dynamic scene reconstruction, 4D Gaussians and spatio-temporal view synthesis.",
-          "paper_count": 9,
-          "updated_at": "2026-12-22",
+          "paper_count": 11,
+          "updated_at": "2026-12-27",
           "heat": null
         },
         {
