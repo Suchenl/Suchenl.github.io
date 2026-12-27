@@ -769,5 +769,73 @@
       "3DGS, NeRF & View Synthesis"
     ],
     "note_href": null
+  },
+  {
+    "id": "2612.29510",
+    "arxiv_id": "2612.29510",
+    "doi": "10.48550/arXiv.2612.29510",
+    "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+    "authors": [
+      "Jongyoon Kim",
+      "Jungdam Won"
+    ],
+    "affiliations": [
+      "Seoul National University"
+    ],
+    "published": "2026-12-17",
+    "venue": "",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "abstract": "InstantGS combines selective Gaussian refinement with a GPU training loop that batches views and fuses gradient computation and parameter updates. On one RTX 5090, the authors report mean optimization times of 0.60 s on Mip-NeRF 360, 0.53 s on Tanks & Temples and 0.31 s on Deep Blending. These timings start after scene preparation. Separate demonstrations cover incremental mapping of static scenes and multi-camera reconstruction of dynamic scenes.",
+    "abstract_zh": "多视角照片完成配准后，InstantGS 用训练中已有的梯度和纹理信息决定在哪里增加高斯，并用优化器保存的统计量估计删除代价。多个视角共享排序与光栅化调度，反向传播直接更新参数。单张 RTX 5090 上，三个基准的平均场景优化时间为 0.31 至 0.60 秒。作者还分别展示了静态场景在线建图和动态多机位重建。",
+    "tldr_zh": "单张 RTX 5090 上，已配准的 Mip-NeRF 360 场景平均用 0.60 秒完成 3DGS 优化。接入 MoRGS-s 后，N3DV 动态场景平均每帧重建用时 24 毫秒。",
+    "why_zh": "值得对照表 2 和附录表 7。只把新训练设置套到 SAD-GS 上，耗时从 40.8 秒降到 37.1 秒。把多视角合批、显存访问和训练步数一起改，才降到 0.60 秒。",
+    "abs_url": "https://arxiv.org/abs/2612.29510",
+    "pdf_url": "https://arxiv.org/pdf/2612.29510",
+    "openreview_url": null,
+    "openreview_average": null,
+    "tags": [
+      "3DGS, NeRF & View Synthesis",
+      "3DGS",
+      "Streaming 4D Reconstruction"
+    ],
+    "note_href": null,
+    "resources": [
+      {
+        "type": "project",
+        "platform": "Project Page",
+        "url": "https://jonggul2.github.io/instantgs/"
+      },
+      {
+        "type": "code",
+        "platform": "GitHub",
+        "id": "jonggul2/InstantGS",
+        "url": "https://github.com/jonggul2/InstantGS",
+        "stars": 415
+      }
+    ],
+    "compute": {
+      "status": "reported",
+      "badge": "0.31–0.60 s / 场景",
+      "hardware": "1× NVIDIA RTX 5090",
+      "items": [
+        {
+          "stage": "静态场景优化",
+          "detail": "Mip-NeRF 360、Tanks & Temples 和 Deep Blending 平均各用 0.60、0.53、0.31 秒。高画质配置各用 2.41、1.91、1.07 秒。"
+        },
+        {
+          "stage": "在线静态建图",
+          "detail": "i3DGS 每个关键帧优化 30 步，平均耗时从 230 降到 24 毫秒。"
+        },
+        {
+          "stage": "流式多视角动态重建",
+          "detail": "MoRGS-s 在 N3DV 上从 2755 降到平均每帧 24 毫秒，首帧成本计入平均值。"
+        }
+      ],
+      "notes": "静态计时从场景初始化后开始，不含配准、加载、预计算或保存。流式重建时间不能直接推算用户输入到显示的延迟。",
+      "source": "https://arxiv.org/html/2612.29510v1#S4"
+    }
   }
 ]
