@@ -29,30 +29,30 @@
     "pdf_url": "https://arxiv.org/pdf/2104.00680",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3018,
-    "citations_per_year": 527.2,
-    "recent_citations": 1856,
+    "citation_count": 3048,
+    "citations_per_year": 530.9,
+    "recent_citations": 1885,
     "influential_citations": 404,
     "counts_by_year": {
       "2020": 1,
       "2021": 22,
       "2022": 175,
       "2023": 371,
-      "2024": 592,
-      "2025": 804,
-      "2026": 1052
+      "2024": 593,
+      "2025": 805,
+      "2026": 1080
     },
     "momentum": 3.46,
     "importance_score": 5.38,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.68,
+      "citation": 6.69,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 6.86
+      "velocity": 6.87
     },
     "tags": [
       "Feature Matching & Visual Localization"
@@ -94,27 +94,27 @@
     "pdf_url": "https://arxiv.org/pdf/2308.00688",
     "openreview_url": "https://openreview.net/forum?id=LaSykZykpj",
     "openreview_average": null,
-    "citation_count": 445,
-    "citations_per_year": 131.2,
-    "recent_citations": 373,
+    "citation_count": 453,
+    "citations_per_year": 132.9,
+    "recent_citations": 380,
     "influential_citations": 43,
     "counts_by_year": {
       "2023": 2,
-      "2024": 69,
+      "2024": 70,
       "2025": 150,
-      "2026": 223
+      "2026": 230
     },
     "momentum": 4.23,
-    "importance_score": 5.29,
+    "importance_score": 5.3,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 5.09,
+      "citation": 5.1,
       "github_star": 5.62,
       "huggingface_downloads": 0.81,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.69,
-      "velocity": 5.4
+      "velocity": 5.42
     },
     "tags": [
       "Feature Matching & Visual Localization"
@@ -132,7 +132,7 @@
         "platform": "GitHub",
         "id": "AnyLoc/AnyLoc",
         "url": "https://github.com/AnyLoc/AnyLoc",
-        "stars": 663
+        "stars": 664
       }
     ]
   },
@@ -163,21 +163,21 @@
     "pdf_url": "https://arxiv.org/pdf/2308.10832",
     "openreview_url": "https://openreview.net/forum?id=nyfNsUh6pR",
     "openreview_average": null,
-    "citation_count": 306,
-    "citations_per_year": 91.7,
-    "recent_citations": 261,
+    "citation_count": 308,
+    "citations_per_year": 91.8,
+    "recent_citations": 263,
     "influential_citations": 32,
     "counts_by_year": {
       "2023": 1,
       "2024": 44,
       "2025": 96,
-      "2026": 165
+      "2026": 167
     },
     "momentum": 4.27,
     "importance_score": 5.29,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.77,
+      "citation": 4.78,
       "github_star": 4.45,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -231,34 +231,34 @@
     "pdf_url": "https://arxiv.org/pdf/1511.07247",
     "openreview_url": "https://openreview.net/forum?id=aYyvRpZX3H",
     "openreview_average": null,
-    "citation_count": 3457,
-    "citations_per_year": 312.0,
-    "recent_citations": 963,
+    "citation_count": 3473,
+    "citations_per_year": 313.0,
+    "recent_citations": 977,
     "influential_citations": 748,
     "counts_by_year": {
       "2016": 26,
       "2017": 96,
       "2018": 147,
       "2019": 281,
-      "2020": 278,
+      "2020": 280,
       "2021": 374,
       "2022": 417,
       "2023": 391,
       "2024": 483,
-      "2025": 473,
-      "2026": 490
+      "2025": 475,
+      "2026": 502
     },
     "momentum": 1.71,
-    "importance_score": 5.23,
+    "importance_score": 5.24,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.79,
+      "citation": 6.8,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.26
+      "velocity": 6.28
     },
     "tags": [
       "Feature Matching & Visual Localization"
@@ -270,6 +270,7 @@
         "platform": "Hugging Face",
         "id": "qualcomm/NetVLAD",
         "url": "https://huggingface.co/qualcomm/NetVLAD",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -304,27 +305,27 @@
     "pdf_url": "https://arxiv.org/pdf/2109.13912",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 159,
-    "citations_per_year": 30.4,
-    "recent_citations": 90,
+    "citation_count": 160,
+    "citations_per_year": 30.5,
+    "recent_citations": 91,
     "influential_citations": 19,
     "counts_by_year": {
       "2023": 16,
       "2024": 53,
       "2025": 51,
-      "2026": 39
+      "2026": 40
     },
     "momentum": 1.48,
     "importance_score": 5.17,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.23,
+      "citation": 4.24,
       "github_star": 5.73,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 4.11
+      "velocity": 4.12
     },
     "tags": [
       "Feature Matching & Visual Localization"
@@ -343,7 +344,7 @@
   {
     "id": "2604.04931",
     "arxiv_id": "2604.04931",
-    "doi": "10.48550/arXiv.2604.04931",
+    "doi": "10.1007/978-3-032-37026-6_35",
     "title": "LoMa: Local Feature Matching Revisited",
     "authors": [
       "David Nordström",
@@ -375,24 +376,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.04931",
     "openreview_url": "https://openreview.net/forum?id=psUWbmOI12",
     "openreview_average": null,
-    "citation_count": 35,
-    "citations_per_year": 49.2,
-    "recent_citations": 35,
+    "citation_count": 41,
+    "citations_per_year": 56.3,
+    "recent_citations": 41,
     "influential_citations": 6,
     "counts_by_year": {
-      "2026": 35
+      "2026": 41
     },
     "momentum": null,
-    "importance_score": 5.11,
+    "importance_score": 5.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.99,
-      "github_star": 5.42,
+      "citation": 3.12,
+      "github_star": 5.43,
       "huggingface_downloads": 3.77,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 3.27
+      "velocity": 3.41
     },
     "tags": [
       "Feature Matching & Visual Localization"
@@ -417,14 +418,14 @@
         "platform": "GitHub",
         "id": "davnords/LoMa",
         "url": "https://github.com/davnords/LoMa",
-        "stars": 528
+        "stars": 529
       }
     ]
   },
   {
     "id": "2208.14201",
     "arxiv_id": "2208.14201",
-    "doi": "10.48550/arXiv.2208.14201",
+    "doi": "10.1007/978-3-031-19824-3_2",
     "title": "ASpanFormer: Detector-Free Image Matching with Adaptive Span Transformer",
     "authors": [
       "Hongkai Chen",
@@ -454,16 +455,16 @@
     "pdf_url": "https://arxiv.org/pdf/2208.14201",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 469,
-    "citations_per_year": 108.8,
-    "recent_citations": 321,
+    "citation_count": 472,
+    "citations_per_year": 109.0,
+    "recent_citations": 323,
     "influential_citations": 58,
     "counts_by_year": {
       "2022": 2,
       "2023": 45,
-      "2024": 101,
+      "2024": 102,
       "2025": 145,
-      "2026": 176
+      "2026": 178
     },
     "momentum": 2.94,
     "importance_score": 4.74,
@@ -475,7 +476,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 5.26
+      "velocity": 5.27
     },
     "tags": [
       "Feature Matching & Visual Localization"

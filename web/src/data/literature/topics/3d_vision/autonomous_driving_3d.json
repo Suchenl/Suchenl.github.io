@@ -2,7 +2,7 @@
   {
     "id": "2203.17270",
     "arxiv_id": "2203.17270",
-    "doi": "10.48550/arXiv.2203.17270",
+    "doi": "10.1007/978-3-031-20077-9_1",
     "title": "BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers",
     "authors": [
       "Zhiqi Li",
@@ -32,28 +32,28 @@
     "pdf_url": "https://arxiv.org/pdf/2203.17270",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2556,
-    "citations_per_year": 540.6,
-    "recent_citations": 1514,
+    "citation_count": 2576,
+    "citations_per_year": 542.9,
+    "recent_citations": 1535,
     "influential_citations": 432,
     "counts_by_year": {
       "2022": 35,
       "2023": 314,
-      "2024": 692,
+      "2024": 691,
       "2025": 761,
-      "2026": 753
+      "2026": 774
     },
     "momentum": 2.19,
     "importance_score": 5.97,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.54,
+      "citation": 6.55,
       "github_star": 2.78,
-      "huggingface_downloads": 2.49,
+      "huggingface_downloads": 2.43,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 6.67
+      "velocity": 6.69
     },
     "tags": [
       "Autonomous Driving 3D Perception"
@@ -65,7 +65,8 @@
         "platform": "Hugging Face",
         "id": "AXERA-TECH/bevformer",
         "url": "https://huggingface.co/AXERA-TECH/bevformer",
-        "downloads": 70
+        "likes": 0,
+        "downloads": 63
       },
       {
         "type": "code",
@@ -107,27 +108,27 @@
     "pdf_url": "https://arxiv.org/pdf/2302.07817",
     "openreview_url": "https://openreview.net/forum?id=lFMOWLuNQI",
     "openreview_average": null,
-    "citation_count": 740,
-    "citations_per_year": 192.2,
-    "recent_citations": 543,
+    "citation_count": 749,
+    "citations_per_year": 193.7,
+    "recent_citations": 552,
     "influential_citations": 92,
     "counts_by_year": {
       "2023": 31,
       "2024": 166,
-      "2025": 240,
-      "2026": 303
+      "2025": 239,
+      "2026": 313
     },
     "momentum": 2.44,
-    "importance_score": 5.85,
+    "importance_score": 5.86,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.51,
+      "citation": 5.52,
       "github_star": 6.25,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 5.74
+      "velocity": 5.76
     },
     "tags": [
       "Autonomous Driving 3D Perception"
@@ -139,6 +140,7 @@
         "platform": "Hugging Face",
         "id": "gntmky/mm3dtest",
         "url": "https://huggingface.co/gntmky/mm3dtest",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -177,28 +179,28 @@
     "pdf_url": "https://arxiv.org/pdf/2112.00726",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 689,
-    "citations_per_year": 136.3,
-    "recent_citations": 491,
+    "citation_count": 696,
+    "citations_per_year": 137.2,
+    "recent_citations": 498,
     "influential_citations": 109,
     "counts_by_year": {
       "2022": 3,
       "2023": 45,
       "2024": 150,
-      "2025": 222,
-      "2026": 269
+      "2025": 220,
+      "2026": 278
     },
     "momentum": 3.36,
     "importance_score": 5.77,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.45,
+      "citation": 5.46,
       "github_star": 5.81,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.77,
-      "velocity": 5.65
+      "velocity": 5.66
     },
     "tags": [
       "Autonomous Driving 3D Perception"
@@ -210,6 +212,7 @@
         "platform": "Hugging Face",
         "id": "HugMaster2002/traffic3d-monocular-reconstruction",
         "url": "https://huggingface.co/HugMaster2002/traffic3d-monocular-reconstruction",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -217,7 +220,7 @@
         "platform": "GitHub",
         "id": "cv-rits/MonoScene",
         "url": "https://github.com/cv-rits/MonoScene",
-        "stars": 822
+        "stars": 823
       }
     ]
   }

@@ -27,25 +27,25 @@
     "pdf_url": "https://arxiv.org/pdf/2603.16666",
     "openreview_url": "https://openreview.net/forum?id=mBYJRAFq7D",
     "openreview_average": null,
-    "citation_count": 868,
-    "citations_per_year": 1132.3,
-    "recent_citations": 868,
+    "citation_count": 906,
+    "citations_per_year": 1157.1,
+    "recent_citations": 906,
     "influential_citations": 271,
     "counts_by_year": {
       "2025": 1,
-      "2026": 867
+      "2026": 905
     },
     "momentum": null,
-    "importance_score": 5.61,
+    "importance_score": 5.62,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 5.64,
+      "citation": 5.68,
       "github_star": 0.0,
       "huggingface_downloads": 4.79,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.6,
-      "velocity": 6.17
+      "velocity": 6.21
     },
     "tags": [
       "Spotlight",
@@ -107,24 +107,24 @@
     "pdf_url": "https://arxiv.org/pdf/2512.13030",
     "openreview_url": "https://openreview.net/forum?id=V7PhlFnurA",
     "openreview_average": null,
-    "citation_count": 565,
-    "citations_per_year": 554.7,
-    "recent_citations": 565,
+    "citation_count": 581,
+    "citations_per_year": 561.4,
+    "recent_citations": 581,
     "influential_citations": 109,
     "counts_by_year": {
-      "2026": 565
+      "2026": 581
     },
     "momentum": null,
     "importance_score": 5.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.28,
+      "citation": 5.31,
       "github_star": 0.0,
-      "huggingface_downloads": 2.85,
+      "huggingface_downloads": 2.78,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 5.78
+      "velocity": 5.8
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -136,14 +136,15 @@
         "platform": "Hugging Face",
         "id": "motus-robotics/Motus_robotwin2",
         "url": "https://huggingface.co/motus-robotics/Motus_robotwin2",
-        "downloads": 131
+        "likes": 5,
+        "downloads": 115
       }
     ]
   },
   {
     "id": "2603.17240",
     "arxiv_id": "2603.17240",
-    "doi": "10.48550/arXiv.2603.17240",
+    "doi": "10.1007/978-3-032-37553-7_18",
     "title": "GigaWorld-Policy: An Efficient Action-Centered World--Action Model",
     "authors": [
       "Angen Ye",
@@ -176,25 +177,25 @@
     "pdf_url": "https://arxiv.org/pdf/2603.17240",
     "openreview_url": "https://openreview.net/forum?id=o9TpdfGEgZ",
     "openreview_average": null,
-    "citation_count": 273,
-    "citations_per_year": 357.4,
-    "recent_citations": 273,
+    "citation_count": 276,
+    "citations_per_year": 353.7,
+    "recent_citations": 276,
     "influential_citations": 25,
     "counts_by_year": {
       "2025": 1,
-      "2026": 272
+      "2026": 275
     },
     "momentum": null,
-    "importance_score": 5.15,
+    "importance_score": 5.16,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.68,
+      "citation": 4.69,
       "github_star": 6.28,
       "huggingface_downloads": 1.97,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.54,
-      "velocity": 5.12
+      "velocity": 5.13
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -321,24 +322,24 @@
     "pdf_url": "https://arxiv.org/pdf/2608.26103",
     "openreview_url": "https://openreview.net/forum?id=QmqnmbGnSn",
     "openreview_average": null,
-    "citation_count": 60,
-    "citations_per_year": 120.0,
-    "recent_citations": 60,
+    "citation_count": 62,
+    "citations_per_year": 124.0,
+    "recent_citations": 62,
     "influential_citations": 9,
     "counts_by_year": {
-      "2026": 60
+      "2026": 62
     },
     "momentum": null,
-    "importance_score": 4.68,
+    "importance_score": 4.69,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.43,
-      "github_star": 5.3,
+      "citation": 3.45,
+      "github_star": 5.31,
       "huggingface_downloads": 3.96,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 3.75
+      "velocity": 3.78
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -363,7 +364,7 @@
         "platform": "GitHub",
         "id": "robbyant-research/Zero-WAM",
         "url": "https://github.com/robbyant-research/Zero-WAM",
-        "stars": 460
+        "stars": 462
       }
     ]
   },
@@ -405,24 +406,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.26694",
     "openreview_url": "https://openreview.net/forum?id=hFEngp5WHJ",
     "openreview_average": null,
-    "citation_count": 173,
-    "citations_per_year": 266.6,
-    "recent_citations": 173,
+    "citation_count": 179,
+    "citations_per_year": 269.1,
+    "recent_citations": 179,
     "influential_citations": 32,
     "counts_by_year": {
-      "2026": 173
+      "2026": 179
     },
     "momentum": null,
-    "importance_score": 4.4,
+    "importance_score": 4.41,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.3,
+      "citation": 4.33,
       "github_star": 0.0,
       "huggingface_downloads": 5.46,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.56,
-      "velocity": 4.7
+      "velocity": 4.73
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -474,24 +475,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.28480",
     "openreview_url": "https://openreview.net/forum?id=psNqjklVOK",
     "openreview_average": null,
-    "citation_count": 111,
-    "citations_per_year": 222.0,
-    "recent_citations": 111,
+    "citation_count": 140,
+    "citations_per_year": 280.0,
+    "recent_citations": 140,
     "influential_citations": 36,
     "counts_by_year": {
-      "2026": 111
+      "2026": 140
     },
     "momentum": null,
-    "importance_score": 4.4,
+    "importance_score": 4.48,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 3.93,
+      "citation": 4.13,
       "github_star": 0.0,
-      "huggingface_downloads": 2.76,
+      "huggingface_downloads": 2.8,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.7,
-      "velocity": 4.3
+      "velocity": 4.51
     },
     "tags": [
       "Oral",
@@ -510,7 +511,8 @@
         "platform": "Hugging Face",
         "id": "pantelismanouselis/g1-supermimic-lafan1",
         "url": "https://huggingface.co/pantelismanouselis/g1-supermimic-lafan1",
-        "downloads": 112
+        "likes": 1,
+        "downloads": 121
       }
     ],
     "awards": [
@@ -552,24 +554,24 @@
     "pdf_url": "https://arxiv.org/pdf/2508.13104",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 33,
-    "citations_per_year": 24.5,
-    "recent_citations": 33,
+    "citation_count": 35,
+    "citations_per_year": 25.7,
+    "recent_citations": 35,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 33
+      "2026": 35
     },
     "momentum": null,
-    "importance_score": 4.03,
+    "importance_score": 4.05,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.94,
+      "citation": 2.99,
       "github_star": 0.0,
       "huggingface_downloads": 1.45,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 3.21
+      "velocity": 3.27
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -621,24 +623,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.26789",
     "openreview_url": "https://openreview.net/forum?id=j7FNFtNviu",
     "openreview_average": null,
-    "citation_count": 27,
-    "citations_per_year": 54.0,
-    "recent_citations": 27,
+    "citation_count": 29,
+    "citations_per_year": 58.0,
+    "recent_citations": 29,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 27
+      "2026": 29
     },
     "momentum": null,
-    "importance_score": 3.84,
+    "importance_score": 3.86,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.78,
+      "citation": 2.84,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 3.04
+      "velocity": 3.1
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -648,7 +650,7 @@
   {
     "id": "2603.16195",
     "arxiv_id": "2603.16195",
-    "doi": "10.48550/arXiv.2603.16195",
+    "doi": "10.1007/978-3-032-37035-8_36",
     "title": "S-VAM: Shortcut Video-Action Model by Self-Distilling Geometric and Semantic Foresight",
     "authors": [
       "Haodong Yan",
@@ -733,24 +735,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.04463",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 33,
+    "citation_count": 34,
     "citations_per_year": 59.7,
-    "recent_citations": 33,
+    "recent_citations": 34,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 33
+      "2026": 34
     },
     "momentum": null,
-    "importance_score": 3.78,
+    "importance_score": 3.79,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.94,
+      "citation": 2.96,
       "github_star": 0.0,
       "huggingface_downloads": 4.94,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 3.21
+      "velocity": 3.24
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -809,12 +811,12 @@
       "2026": 25
     },
     "momentum": null,
-    "importance_score": 3.74,
+    "importance_score": 3.68,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 2.72,
       "github_star": 0.0,
-      "huggingface_downloads": 5.43,
+      "huggingface_downloads": 4.88,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
@@ -836,7 +838,8 @@
         "platform": "Hugging Face",
         "id": "open-gigaai/Giga-World-Policy-0.5",
         "url": "https://huggingface.co/open-gigaai/Giga-World-Policy-0.5",
-        "downloads": 10931
+        "likes": 8,
+        "downloads": 4305
       }
     ]
   },
@@ -934,24 +937,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.05254",
     "openreview_url": "https://openreview.net/forum?id=uFh1lX7xJk",
     "openreview_average": null,
-    "citation_count": 54,
-    "citations_per_year": 97.6,
-    "recent_citations": 54,
+    "citation_count": 56,
+    "citations_per_year": 98.3,
+    "recent_citations": 56,
     "influential_citations": 14,
     "counts_by_year": {
-      "2026": 54
+      "2026": 56
     },
     "momentum": null,
-    "importance_score": 3.59,
+    "importance_score": 3.6,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.34,
+      "citation": 3.37,
       "github_star": 0.0,
       "huggingface_downloads": 1.21,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.69,
-      "velocity": 3.65
+      "velocity": 3.69
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -969,6 +972,7 @@
         "platform": "Hugging Face",
         "id": "NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
         "url": "https://huggingface.co/NU-World-Model-Embodied-AI/FlashWAM-RoboTwin",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1004,24 +1008,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.06222",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 35,
-    "citations_per_year": 55.8,
-    "recent_citations": 35,
+    "citation_count": 37,
+    "citations_per_year": 57.5,
+    "recent_citations": 37,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 35
+      "2026": 37
     },
     "momentum": null,
-    "importance_score": 3.54,
+    "importance_score": 3.56,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.99,
+      "citation": 3.03,
       "github_star": 0.0,
       "huggingface_downloads": 2.18,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 3.27
+      "velocity": 3.32
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1069,24 +1073,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.23085",
     "openreview_url": "https://openreview.net/forum?id=JR4E8zagiD",
     "openreview_average": null,
-    "citation_count": 29,
-    "citations_per_year": 57.9,
-    "recent_citations": 29,
+    "citation_count": 30,
+    "citations_per_year": 58.0,
+    "recent_citations": 30,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 29
+      "2026": 30
     },
     "momentum": null,
-    "importance_score": 3.41,
+    "importance_score": 3.42,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.84,
+      "citation": 2.86,
       "github_star": 0.0,
       "huggingface_downloads": 1.5,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.71,
-      "velocity": 3.1
+      "velocity": 3.13
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1220,24 +1224,24 @@
     "pdf_url": "https://arxiv.org/pdf/2608.24885",
     "openreview_url": "https://openreview.net/forum?id=7J91hd103b",
     "openreview_average": null,
-    "citation_count": 38,
-    "citations_per_year": 76.0,
-    "recent_citations": 38,
+    "citation_count": 40,
+    "citations_per_year": 80.0,
+    "recent_citations": 40,
     "influential_citations": 5,
     "counts_by_year": {
-      "2026": 38
+      "2026": 40
     },
     "momentum": null,
-    "importance_score": 3.35,
+    "importance_score": 3.36,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.05,
+      "citation": 3.1,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 3.34
+      "velocity": 3.38
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1249,6 +1253,7 @@
         "platform": "Hugging Face",
         "id": "CSCSXX/WorldSync",
         "url": "https://huggingface.co/CSCSXX/WorldSync",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1281,24 +1286,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.22535",
     "openreview_url": "https://openreview.net/forum?id=2nityiXWGJ",
     "openreview_average": null,
-    "citation_count": 21,
-    "citations_per_year": 42.0,
-    "recent_citations": 21,
+    "citation_count": 24,
+    "citations_per_year": 48.0,
+    "recent_citations": 24,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 21
+      "2026": 24
     },
     "momentum": null,
-    "importance_score": 3.34,
+    "importance_score": 3.39,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 2.58,
+      "citation": 2.68,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.69,
-      "velocity": 2.82
+      "velocity": 2.93
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1310,6 +1315,7 @@
         "platform": "Hugging Face",
         "id": "byungjun-kim/RoFacto-Wan2.1-14B",
         "url": "https://huggingface.co/byungjun-kim/RoFacto-Wan2.1-14B",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1346,24 +1352,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.05468",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 31,
-    "citations_per_year": 62.0,
-    "recent_citations": 31,
+    "citation_count": 32,
+    "citations_per_year": 64.0,
+    "recent_citations": 32,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 31
+      "2026": 32
     },
     "momentum": null,
-    "importance_score": 3.26,
+    "importance_score": 3.28,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.89,
+      "citation": 2.91,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.61,
-      "velocity": 3.16
+      "velocity": 3.19
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1397,24 +1403,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.25859",
     "openreview_url": "https://openreview.net/forum?id=uPQxEtobnT",
     "openreview_average": null,
-    "citation_count": 13,
-    "citations_per_year": 20.0,
-    "recent_citations": 13,
+    "citation_count": 15,
+    "citations_per_year": 22.5,
+    "recent_citations": 15,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 13
+      "2026": 15
     },
     "momentum": null,
-    "importance_score": 3.13,
+    "importance_score": 3.17,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.2,
+      "citation": 2.31,
       "github_star": 0.0,
       "huggingface_downloads": 1.4,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 2.41
+      "velocity": 2.53
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1426,6 +1432,7 @@
         "platform": "Hugging Face",
         "id": "AmberJar/PFD",
         "url": "https://huggingface.co/AmberJar/PFD",
+        "likes": 0,
         "downloads": 10
       }
     ]
@@ -1485,7 +1492,7 @@
   {
     "id": "2606.00113",
     "arxiv_id": "2606.00113",
-    "doi": "10.48550/arXiv.2606.00113",
+    "doi": "10.1002/smb2.70053",
     "title": "World Models for Robotic Manipulation: A Survey",
     "authors": [
       "Fangyuan Wang",
@@ -1680,7 +1687,7 @@
       "University of Sussex"
     ],
     "published": "2026-03-19",
-    "venue": "",
+    "venue": "ICML 2026",
     "categories": [
       "cs.RO"
     ],
@@ -1700,14 +1707,14 @@
       "2026": 11
     },
     "momentum": null,
-    "importance_score": 2.91,
-    "venue_score": 1.0,
+    "importance_score": 3.51,
+    "venue_score": 7.0,
     "cis_components": {
       "citation": 2.07,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 7.0,
       "novelty": 9.57,
       "velocity": 2.26
     },
@@ -1751,24 +1758,24 @@
     "pdf_url": "https://arxiv.org/pdf/2608.01381",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 16.0,
-    "recent_citations": 8,
+    "citation_count": 9,
+    "citations_per_year": 18.0,
+    "recent_citations": 9,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 8
+      "2026": 9
     },
     "momentum": null,
-    "importance_score": 2.83,
+    "importance_score": 2.86,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 1.92,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.67,
-      "velocity": 2.0
+      "velocity": 2.1
     },
     "tags": [
       "World-Action Models & Video Policies"
@@ -1814,24 +1821,24 @@
     "pdf_url": "https://arxiv.org/pdf/2608.05799",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 7,
-    "citations_per_year": 14.0,
-    "recent_citations": 7,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 7
+      "2026": 8
     },
     "momentum": null,
-    "importance_score": 2.79,
+    "importance_score": 2.83,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.73,
+      "citation": 1.83,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 1.9
+      "velocity": 2.0
     },
     "tags": [
       "World-Action Models & Video Policies"

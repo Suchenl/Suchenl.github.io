@@ -26,9 +26,9 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 9408,
-    "citations_per_year": 400.7,
-    "recent_citations": 844,
+    "citation_count": 7414,
+    "citations_per_year": 315.6,
+    "recent_citations": 855,
     "influential_citations": 610,
     "counts_by_year": {
       "2012": 359,
@@ -36,28 +36,28 @@
       "2014": 374,
       "2015": 426,
       "2016": 417,
-      "2017": 367,
+      "2017": 368,
       "2018": 365,
       "2019": 377,
-      "2020": 319,
+      "2020": 318,
       "2021": 274,
       "2022": 309,
       "2023": 339,
-      "2024": 362,
+      "2024": 363,
       "2025": 349,
-      "2026": 495
+      "2026": 506
     },
     "momentum": 0.97,
-    "importance_score": 4.96,
+    "importance_score": 4.93,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 7.63,
+      "citation": 7.43,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.87,
-      "velocity": 6.14
+      "velocity": 6.15
     },
     "tags": [
       "Video Coding & Visual Perception"
@@ -94,8 +94,8 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 168,
-    "citations_per_year": 17.2,
+    "citation_count": 203,
+    "citations_per_year": 20.8,
     "recent_citations": 49,
     "influential_citations": 23,
     "counts_by_year": {
@@ -111,10 +111,10 @@
       "2026": 28
     },
     "momentum": 1.09,
-    "importance_score": 4.21,
+    "importance_score": 4.23,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.28,
+      "citation": 4.43,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,

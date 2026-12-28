@@ -30,25 +30,25 @@
     "pdf_url": "https://arxiv.org/pdf/2410.18775",
     "openreview_url": "https://openreview.net/forum?id=16O8GCm8Wn",
     "openreview_average": null,
-    "citation_count": 197,
-    "citations_per_year": 91.2,
-    "recent_citations": 197,
+    "citation_count": 200,
+    "citations_per_year": 91.9,
+    "recent_citations": 200,
     "influential_citations": 29,
     "counts_by_year": {
       "2025": 64,
-      "2026": 133
+      "2026": 136
     },
     "momentum": null,
-    "importance_score": 5.79,
+    "importance_score": 5.8,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.41,
+      "citation": 4.42,
       "github_star": 5.16,
       "huggingface_downloads": 5.19,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
-      "velocity": 4.82
+      "velocity": 4.83
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -109,26 +109,26 @@
     "pdf_url": "https://arxiv.org/pdf/2411.07231",
     "openreview_url": "https://openreview.net/forum?id=IkZVDzdC8M",
     "openreview_average": null,
-    "citation_count": 133,
-    "citations_per_year": 63.0,
-    "recent_citations": 132,
+    "citation_count": 139,
+    "citations_per_year": 65.3,
+    "recent_citations": 138,
     "influential_citations": 17,
     "counts_by_year": {
       "2024": 1,
       "2025": 27,
-      "2026": 105
+      "2026": 111
     },
     "momentum": 5.0,
-    "importance_score": 5.46,
+    "importance_score": 5.47,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.08,
+      "citation": 4.12,
       "github_star": 6.08,
       "huggingface_downloads": 1.8,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
-      "velocity": 4.46
+      "velocity": 4.5
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -146,6 +146,7 @@
         "platform": "Hugging Face",
         "id": "facebook/watermark-anything",
         "url": "https://huggingface.co/facebook/watermark-anything",
+        "likes": 19,
         "downloads": 0
       },
       {
@@ -160,7 +161,7 @@
   {
     "id": "1807.09937",
     "arxiv_id": "1807.09937",
-    "doi": "10.48550/arXiv.1807.09937",
+    "doi": "10.1007/978-3-030-01267-0_40",
     "title": "HiDDeN: Hiding Data With Deep Networks",
     "authors": [
       "Jiren Zhu",
@@ -185,32 +186,32 @@
     "pdf_url": "https://arxiv.org/pdf/1807.09937",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1800,
-    "citations_per_year": 214.1,
-    "recent_citations": 1012,
+    "citation_count": 1823,
+    "citations_per_year": 216.4,
+    "recent_citations": 1034,
     "influential_citations": 311,
     "counts_by_year": {
       "2012": 1,
       "2019": 28,
       "2020": 67,
       "2021": 94,
-      "2022": 121,
+      "2022": 122,
       "2023": 180,
       "2024": 297,
       "2025": 386,
-      "2026": 626
+      "2026": 648
     },
     "momentum": 3.43,
     "importance_score": 5.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.25,
+      "citation": 6.26,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 6.31
+      "velocity": 6.33
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -220,7 +221,7 @@
   {
     "id": "2404.14055",
     "arxiv_id": "2404.14055",
-    "doi": "10.48550/arXiv.2404.14055",
+    "doi": "10.1007/978-3-031-73390-1_20",
     "title": "RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification",
     "authors": [
       "Hai Ci",
@@ -244,26 +245,26 @@
     "pdf_url": "https://arxiv.org/pdf/2404.14055",
     "openreview_url": "https://openreview.net/forum?id=Ybz2ru1cdo",
     "openreview_average": null,
-    "citation_count": 183,
-    "citations_per_year": 68.6,
-    "recent_citations": 174,
+    "citation_count": 186,
+    "citations_per_year": 69.3,
+    "recent_citations": 177,
     "influential_citations": 31,
     "counts_by_year": {
       "2024": 9,
       "2025": 59,
-      "2026": 115
+      "2026": 118
     },
     "momentum": 5.0,
     "importance_score": 4.99,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.35,
+      "citation": 4.36,
       "github_star": 3.27,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.79,
-      "velocity": 4.71
+      "velocity": 4.72
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -282,7 +283,7 @@
   {
     "id": "1904.05343",
     "arxiv_id": "1904.05343",
-    "doi": "10.48550/arXiv.1904.05343",
+    "doi": "10.1109/cvpr42600.2020.00219",
     "title": "StegaStamp: Invisible Hyperlinks in Physical Photographs",
     "authors": [
       "Matthew Tancik",
@@ -305,9 +306,9 @@
     "pdf_url": "https://arxiv.org/pdf/1904.05343",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 957,
-    "citations_per_year": 124.3,
-    "recent_citations": 585,
+    "citation_count": 973,
+    "citations_per_year": 126.1,
+    "recent_citations": 601,
     "influential_citations": 157,
     "counts_by_year": {
       "2012": 1,
@@ -318,19 +319,19 @@
       "2023": 107,
       "2024": 158,
       "2025": 223,
-      "2026": 362
+      "2026": 378
     },
     "momentum": 4.2,
-    "importance_score": 4.98,
+    "importance_score": 4.99,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.72,
+      "citation": 5.74,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.79,
-      "velocity": 5.81
+      "velocity": 5.83
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -366,15 +367,15 @@
     "pdf_url": "https://arxiv.org/pdf/2305.20030",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 327,
-    "citations_per_year": 91.8,
-    "recent_citations": 245,
+    "citation_count": 329,
+    "citations_per_year": 91.9,
+    "recent_citations": 247,
     "influential_citations": 64,
     "counts_by_year": {
       "2023": 12,
       "2024": 70,
       "2025": 95,
-      "2026": 150
+      "2026": 152
     },
     "momentum": 2.32,
     "importance_score": 4.94,
@@ -386,7 +387,7 @@
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 5.02
+      "velocity": 5.03
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -439,26 +440,26 @@
     "pdf_url": "https://arxiv.org/pdf/2404.04956",
     "openreview_url": "https://openreview.net/forum?id=U7et9xBcrp",
     "openreview_average": null,
-    "citation_count": 408,
-    "citations_per_year": 150.7,
-    "recent_citations": 386,
+    "citation_count": 414,
+    "citations_per_year": 152.0,
+    "recent_citations": 392,
     "influential_citations": 51,
     "counts_by_year": {
       "2024": 22,
       "2025": 98,
-      "2026": 288
+      "2026": 294
     },
     "momentum": 4.45,
-    "importance_score": 4.76,
+    "importance_score": 4.77,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.01,
+      "citation": 5.03,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 5.43
+      "velocity": 5.45
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -494,27 +495,27 @@
     "pdf_url": "https://arxiv.org/pdf/2312.08883",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 292,
-    "citations_per_year": 96.4,
-    "recent_citations": 272,
+    "citation_count": 299,
+    "citations_per_year": 98.2,
+    "recent_citations": 279,
     "influential_citations": 33,
     "counts_by_year": {
       "2020": 1,
       "2024": 19,
       "2025": 97,
-      "2026": 175
+      "2026": 182
     },
     "momentum": 5.0,
-    "importance_score": 4.66,
+    "importance_score": 4.67,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.74,
+      "citation": 4.75,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.8,
-      "velocity": 5.11
+      "velocity": 5.14
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -549,26 +550,26 @@
     "pdf_url": "https://arxiv.org/pdf/2311.18297",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 108,
-    "citations_per_year": 35.3,
-    "recent_citations": 100,
+    "citation_count": 110,
+    "citations_per_year": 35.7,
+    "recent_citations": 102,
     "influential_citations": 24,
     "counts_by_year": {
       "2024": 7,
       "2025": 35,
-      "2026": 65
+      "2026": 67
     },
     "momentum": 5.0,
     "importance_score": 4.4,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.91,
+      "citation": 3.93,
       "github_star": 4.62,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.77,
-      "velocity": 4.21
+      "velocity": 4.22
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -580,6 +581,7 @@
         "platform": "Hugging Face",
         "id": "jean-is/trustmark-onnx",
         "url": "https://huggingface.co/jean-is/trustmark-onnx",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -622,25 +624,25 @@
     "pdf_url": "https://arxiv.org/pdf/2412.01615",
     "openreview_url": "https://openreview.net/forum?id=OHfWbONr9X",
     "openreview_average": null,
-    "citation_count": 123,
-    "citations_per_year": 59.9,
-    "recent_citations": 123,
+    "citation_count": 128,
+    "citations_per_year": 61.8,
+    "recent_citations": 128,
     "influential_citations": 10,
     "counts_by_year": {
       "2025": 19,
-      "2026": 104
+      "2026": 109
     },
     "momentum": null,
-    "importance_score": 4.35,
+    "importance_score": 4.37,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.02,
+      "citation": 4.05,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 4.39
+      "velocity": 4.43
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -678,25 +680,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.23484",
     "openreview_url": "https://openreview.net/forum?id=kx5HntnsMJ",
     "openreview_average": null,
-    "citation_count": 23,
-    "citations_per_year": 15.6,
-    "recent_citations": 23,
+    "citation_count": 24,
+    "citations_per_year": 16.1,
+    "recent_citations": 24,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 1,
-      "2026": 22
+      "2026": 23
     },
     "momentum": null,
-    "importance_score": 4.18,
+    "importance_score": 4.19,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.65,
+      "citation": 2.68,
       "github_star": 2.71,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 2.9
+      "velocity": 2.93
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -708,6 +710,7 @@
         "platform": "Hugging Face",
         "id": "Suchenl/TAG-WM",
         "url": "https://huggingface.co/Suchenl/TAG-WM",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -742,9 +745,9 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 376,
+    "citation_count": 378,
     "citations_per_year": 14.5,
-    "recent_citations": 17,
+    "recent_citations": 19,
     "influential_citations": 0,
     "counts_by_year": {
       "2012": 21,
@@ -761,10 +764,10 @@
       "2023": 6,
       "2024": 9,
       "2025": 9,
-      "2026": 8
+      "2026": 10
     },
     "momentum": 0.62,
-    "importance_score": 4.09,
+    "importance_score": 4.11,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 4.95,
@@ -773,7 +776,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.91,
-      "velocity": 2.63
+      "velocity": 2.73
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -809,26 +812,26 @@
     "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28344/28675",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 56,
-    "citations_per_year": 20.4,
-    "recent_citations": 50,
+    "citation_count": 57,
+    "citations_per_year": 20.6,
+    "recent_citations": 51,
     "influential_citations": 0,
     "counts_by_year": {
       "2024": 6,
       "2025": 20,
-      "2026": 30
+      "2026": 31
     },
     "momentum": 3.33,
-    "importance_score": 4.05,
+    "importance_score": 4.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.37,
+      "citation": 3.38,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.58
+      "velocity": 3.6
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -917,25 +920,25 @@
     "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34128/36283",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 22,
-    "citations_per_year": 13.0,
-    "recent_citations": 22,
+    "citation_count": 23,
+    "citations_per_year": 13.4,
+    "recent_citations": 23,
     "influential_citations": 0,
     "counts_by_year": {
       "2025": 3,
-      "2026": 19
+      "2026": 20
     },
     "momentum": null,
-    "importance_score": 3.77,
+    "importance_score": 3.78,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.61,
+      "citation": 2.65,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 2.86
+      "velocity": 2.9
     },
     "tags": [
       "Image & Generative Watermarking"
@@ -970,8 +973,8 @@
     "pdf_url": "",
     "openreview_url": "https://openreview.net/forum?id=ktMvfLYFas",
     "openreview_average": null,
-    "citation_count": 12,
-    "citations_per_year": 5.6,
+    "citation_count": 19,
+    "citations_per_year": 8.8,
     "recent_citations": 19,
     "influential_citations": 0,
     "counts_by_year": {
@@ -979,10 +982,10 @@
       "2026": 13
     },
     "momentum": null,
-    "importance_score": 3.65,
+    "importance_score": 3.71,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.14,
+      "citation": 2.5,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -1057,6 +1060,7 @@
         "platform": "Hugging Face",
         "id": "Donnyll/EW-LoRA",
         "url": "https://huggingface.co/Donnyll/EW-LoRA",
+        "likes": 1,
         "downloads": 0
       },
       {

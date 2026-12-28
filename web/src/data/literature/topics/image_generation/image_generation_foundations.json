@@ -28,9 +28,9 @@
     "pdf_url": "https://arxiv.org/pdf/2112.10752",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 40607,
-    "citations_per_year": 8113.6,
-    "recent_citations": 28719,
+    "citation_count": 40891,
+    "citations_per_year": 8143.6,
+    "recent_citations": 28998,
     "influential_citations": 6116,
     "counts_by_year": {
       "2017": 1,
@@ -39,9 +39,9 @@
       "2021": 4,
       "2022": 184,
       "2023": 3270,
-      "2024": 8402,
-      "2025": 13112,
-      "2026": 15607
+      "2024": 8407,
+      "2025": 13111,
+      "2026": 15887
     },
     "momentum": 5.0,
     "importance_score": 8.45,
@@ -49,11 +49,11 @@
     "cis_components": {
       "citation": 8.85,
       "github_star": 8.27,
-      "huggingface_downloads": 8.99,
+      "huggingface_downloads": 9.01,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
-      "velocity": 9.36
+      "velocity": 9.37
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -71,14 +71,15 @@
         "platform": "Hugging Face",
         "id": "stabilityai/stable-diffusion-xl-base-1.0",
         "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
-        "downloads": 4865657
+        "likes": 8508,
+        "downloads": 5054042
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "CompVis/latent-diffusion",
         "url": "https://github.com/CompVis/latent-diffusion",
-        "stars": 14188
+        "stars": 14191
       }
     ]
   },
@@ -110,29 +111,29 @@
     "pdf_url": "https://arxiv.org/pdf/2105.05233",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 6998,
-    "citations_per_year": 1246.2,
-    "recent_citations": 4179,
+    "citation_count": 7047,
+    "citations_per_year": 1251.3,
+    "recent_citations": 4227,
     "influential_citations": 1260,
     "counts_by_year": {
       "2021": 37,
       "2022": 151,
       "2023": 900,
-      "2024": 1728,
-      "2025": 2200,
-      "2026": 1979
+      "2024": 1729,
+      "2025": 2203,
+      "2026": 2024
     },
     "momentum": 3.12,
     "importance_score": 6.89,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.38,
+      "citation": 7.39,
       "github_star": 7.71,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.75,
-      "velocity": 7.6
+      "velocity": 7.61
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -150,6 +151,7 @@
         "platform": "Hugging Face",
         "id": "lowlevelware/512x512_diffusion_unconditional_ImageNet",
         "url": "https://huggingface.co/lowlevelware/512x512_diffusion_unconditional_ImageNet",
+        "likes": 16,
         "downloads": 0
       },
       {
@@ -194,21 +196,21 @@
     "pdf_url": "https://arxiv.org/pdf/2112.10741",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 5411,
-    "citations_per_year": 1081.2,
-    "recent_citations": 2592,
+    "citation_count": 5431,
+    "citations_per_year": 1081.6,
+    "recent_citations": 2611,
     "influential_citations": 365,
     "counts_by_year": {
       "2019": 2,
       "2021": 3,
       "2022": 166,
       "2023": 979,
-      "2024": 1665,
+      "2024": 1666,
       "2025": 1594,
-      "2026": 998
+      "2026": 1017
     },
     "momentum": 2.83,
-    "importance_score": 6.68,
+    "importance_score": 6.69,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 7.17,
@@ -217,7 +219,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 7.16
+      "velocity": 7.17
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -235,6 +237,7 @@
         "platform": "Hugging Face",
         "id": "fusing/glide-base",
         "url": "https://huggingface.co/fusing/glide-base",
+        "likes": 2,
         "downloads": 1
       },
       {
@@ -294,7 +297,7 @@
     "cis_components": {
       "citation": 6.41,
       "github_star": 7.83,
-      "huggingface_downloads": 7.51,
+      "huggingface_downloads": 7.54,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.57,
@@ -316,21 +319,22 @@
         "platform": "Hugging Face",
         "id": "Qwen/Qwen-Image",
         "url": "https://huggingface.co/Qwen/Qwen-Image",
-        "downloads": 385489
+        "likes": 2709,
+        "downloads": 407418
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "QwenLM/Qwen-Image",
         "url": "https://github.com/QwenLM/Qwen-Image",
-        "stars": 8556
+        "stars": 8567
       }
     ]
   },
   {
     "id": "2401.08740",
     "arxiv_id": "2401.08740",
-    "doi": "10.48550/arXiv.2401.08740",
+    "doi": "10.1007/978-3-031-72980-5_2",
     "title": "SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers",
     "authors": [
       "Nanye Ma",
@@ -357,27 +361,27 @@
     "pdf_url": "https://arxiv.org/pdf/2401.08740",
     "openreview_url": "https://openreview.net/forum?id=kI3WgWl6N1",
     "openreview_average": null,
-    "citation_count": 1136,
-    "citations_per_year": 387.4,
-    "recent_citations": 1078,
+    "citation_count": 1150,
+    "citations_per_year": 390.0,
+    "recent_citations": 1092,
     "influential_citations": 203,
     "counts_by_year": {
       "2023": 1,
       "2024": 57,
-      "2025": 294,
-      "2026": 784
+      "2025": 295,
+      "2026": 797
     },
     "momentum": 5.0,
     "importance_score": 6.46,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.87,
+      "citation": 5.88,
       "github_star": 6.16,
       "huggingface_downloads": 4.02,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 6.37
+      "velocity": 6.38
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -433,28 +437,28 @@
     "pdf_url": "https://arxiv.org/pdf/2212.09748",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 11267,
-    "citations_per_year": 2811.0,
-    "recent_citations": 10243,
+    "citation_count": 11428,
+    "citations_per_year": 2839.5,
+    "recent_citations": 10403,
     "influential_citations": 994,
     "counts_by_year": {
       "2022": 2,
       "2023": 112,
-      "2024": 906,
-      "2025": 3190,
-      "2026": 7053
+      "2024": 907,
+      "2025": 3189,
+      "2026": 7214
     },
     "momentum": 5.0,
-    "importance_score": 6.33,
+    "importance_score": 6.34,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.78,
+      "citation": 7.79,
       "github_star": 0.0,
       "huggingface_downloads": 4.02,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.75,
-      "velocity": 8.42
+      "velocity": 8.43
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -509,25 +513,25 @@
     "pdf_url": "https://arxiv.org/pdf/2511.22699",
     "openreview_url": "https://openreview.net/forum?id=jUGD3e9U0a",
     "openreview_average": null,
-    "citation_count": 465,
-    "citations_per_year": 435.5,
-    "recent_citations": 465,
+    "citation_count": 468,
+    "citations_per_year": 431.7,
+    "recent_citations": 468,
     "influential_citations": 62,
     "counts_by_year": {
       "2025": 9,
-      "2026": 456
+      "2026": 459
     },
     "momentum": null,
-    "importance_score": 6.26,
+    "importance_score": 6.27,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.12,
+      "citation": 5.13,
       "github_star": 8.15,
-      "huggingface_downloads": 8.21,
+      "huggingface_downloads": 8.31,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 5.6
+      "velocity": 5.61
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -545,14 +549,15 @@
         "platform": "Hugging Face",
         "id": "unsloth/Z-Image-Turbo-GGUF",
         "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF",
-        "downloads": 1279446
+        "likes": 318,
+        "downloads": 1510501
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Tongyi-MAI/Z-Image",
         "url": "https://github.com/Tongyi-MAI/Z-Image",
-        "stars": 12308
+        "stars": 12343
       }
     ]
   },
@@ -588,22 +593,22 @@
     "pdf_url": "https://arxiv.org/pdf/2401.11708",
     "openreview_url": "https://openreview.net/forum?id=DgLFkAPwuZ",
     "openreview_average": null,
-    "citation_count": 329,
-    "citations_per_year": 112.8,
-    "recent_citations": 274,
+    "citation_count": 330,
+    "citations_per_year": 112.5,
+    "recent_citations": 275,
     "influential_citations": 30,
     "counts_by_year": {
       "2023": 1,
       "2024": 53,
-      "2025": 125,
-      "2026": 149
+      "2025": 124,
+      "2026": 151
     },
     "momentum": 4.63,
     "importance_score": 5.84,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.83,
-      "github_star": 6.5,
+      "citation": 4.84,
+      "github_star": 6.51,
       "huggingface_downloads": 2.0,
       "openreview": 5.0,
       "venue": 7.0,
@@ -626,6 +631,7 @@
         "platform": "Hugging Face",
         "id": "BitStarWalkin/RPG_models",
         "url": "https://huggingface.co/BitStarWalkin/RPG_models",
+        "likes": 23,
         "downloads": 0
       },
       {
@@ -633,7 +639,7 @@
         "platform": "GitHub",
         "id": "YangLing0818/RPG-DiffusionMaster",
         "url": "https://github.com/YangLing0818/RPG-DiffusionMaster",
-        "stars": 1845
+        "stars": 1847
       }
     ]
   },
@@ -666,21 +672,21 @@
     "pdf_url": "https://arxiv.org/pdf/2504.05741",
     "openreview_url": "https://openreview.net/forum?id=MTHHKMTKGo",
     "openreview_average": null,
-    "citation_count": 182,
-    "citations_per_year": 106.7,
-    "recent_citations": 182,
+    "citation_count": 183,
+    "citations_per_year": 106.3,
+    "recent_citations": 183,
     "influential_citations": 13,
     "counts_by_year": {
       "2025": 9,
-      "2026": 173
+      "2026": 174
     },
     "momentum": null,
     "importance_score": 5.56,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.34,
+      "citation": 4.35,
       "github_star": 5.24,
-      "huggingface_downloads": 2.8,
+      "huggingface_downloads": 2.79,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
@@ -695,14 +701,15 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2504.05741",
-        "upvotes": 78
+        "upvotes": 77
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "MCG-NJU/DDT-XL-22en6de-R512",
         "url": "https://huggingface.co/MCG-NJU/DDT-XL-22en6de-R512",
-        "downloads": 120
+        "likes": 1,
+        "downloads": 117
       },
       {
         "type": "code",
@@ -716,7 +723,7 @@
   {
     "id": "2406.02507",
     "arxiv_id": "2406.02507",
-    "doi": "10.48550/arXiv.2406.02507",
+    "doi": "10.52202/079017-1679",
     "title": "Guiding a Diffusion Model with a Bad Version of Itself",
     "authors": [
       "Tero Karras",
@@ -747,26 +754,26 @@
     "pdf_url": "https://arxiv.org/pdf/2406.02507",
     "openreview_url": "https://openreview.net/forum?id=bg6fVPVs3s",
     "openreview_average": null,
-    "citation_count": 426,
-    "citations_per_year": 167.1,
-    "recent_citations": 415,
+    "citation_count": 432,
+    "citations_per_year": 168.4,
+    "recent_citations": 421,
     "influential_citations": 87,
     "counts_by_year": {
       "2024": 11,
       "2025": 127,
-      "2026": 288
+      "2026": 294
     },
     "momentum": 5.0,
-    "importance_score": 5.27,
+    "importance_score": 5.28,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.05,
+      "citation": 5.06,
       "github_star": 0.0,
-      "huggingface_downloads": 2.85,
+      "huggingface_downloads": 2.87,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.71,
-      "velocity": 5.5
+      "velocity": 5.51
     },
     "tags": [
       "Oral",
@@ -785,7 +792,8 @@
         "platform": "Hugging Face",
         "id": "Logolabs/agate-preview-003",
         "url": "https://huggingface.co/Logolabs/agate-preview-003",
-        "downloads": 132
+        "likes": 20,
+        "downloads": 135
       }
     ]
   },
@@ -829,12 +837,12 @@
       "2026": 22
     },
     "momentum": null,
-    "importance_score": 4.52,
+    "importance_score": 4.53,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 2.65,
       "github_star": 3.12,
-      "huggingface_downloads": 2.91,
+      "huggingface_downloads": 2.95,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
@@ -856,7 +864,8 @@
         "platform": "Hugging Face",
         "id": "byungki-kwon/JointDiT",
         "url": "https://huggingface.co/byungki-kwon/JointDiT",
-        "downloads": 146
+        "likes": 2,
+        "downloads": 155
       },
       {
         "type": "code",
@@ -910,7 +919,7 @@
     "venue_score": 7.0,
     "cis_components": {
       "citation": 2.61,
-      "github_star": 3.9,
+      "github_star": 3.91,
       "huggingface_downloads": 1.28,
       "openreview": 5.0,
       "venue": 7.0,
@@ -933,6 +942,7 @@
         "platform": "Hugging Face",
         "id": "CVLUESTC/Internal-Guidance",
         "url": "https://huggingface.co/CVLUESTC/Internal-Guidance",
+        "likes": 2,
         "downloads": 0
       },
       {
@@ -940,7 +950,7 @@
         "platform": "GitHub",
         "id": "CVL-UESTC/Internal-Guidance",
         "url": "https://github.com/CVL-UESTC/Internal-Guidance",
-        "stars": 90
+        "stars": 91
       }
     ]
   },
@@ -977,14 +987,14 @@
     "pdf_url": "https://arxiv.org/pdf/2509.20427",
     "openreview_url": "https://openreview.net/forum?id=hcP0By9dBI",
     "openreview_average": null,
-    "citation_count": 363,
-    "citations_per_year": 292.0,
-    "recent_citations": 362,
+    "citation_count": 365,
+    "citations_per_year": 289.8,
+    "recent_citations": 364,
     "influential_citations": 76,
     "counts_by_year": {
       "2024": 1,
-      "2025": 27,
-      "2026": 335
+      "2025": 26,
+      "2026": 338
     },
     "momentum": 5.0,
     "importance_score": 4.38,
@@ -996,7 +1006,7 @@
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.58,
-      "velocity": 5.37
+      "velocity": 5.38
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -1014,7 +1024,7 @@
   {
     "id": "2604.09168",
     "arxiv_id": "2604.09168",
-    "doi": "10.48550/arXiv.2604.09168",
+    "doi": "10.1007/978-3-032-37324-3_17",
     "title": "ELT: Elastic Looped Transformers for Visual Generation",
     "authors": [
       "Sahil Goyal",
@@ -1040,24 +1050,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.09168",
     "openreview_url": "https://openreview.net/forum?id=7DB1Xc8e7o",
     "openreview_average": null,
-    "citation_count": 40,
-    "citations_per_year": 57.1,
-    "recent_citations": 40,
+    "citation_count": 42,
+    "citations_per_year": 58.6,
+    "recent_citations": 42,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 40
+      "2026": 42
     },
     "momentum": null,
-    "importance_score": 4.14,
+    "importance_score": 4.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.1,
+      "citation": 3.14,
       "github_star": 0.0,
       "huggingface_downloads": 1.86,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 3.38
+      "velocity": 3.43
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -1075,7 +1085,7 @@
   {
     "id": "2506.20879",
     "arxiv_id": "2506.20879",
-    "doi": "10.48550/arXiv.2506.20879",
+    "doi": "10.52202/085713-3491",
     "title": "MultiHuman-Testbench: Benchmarking Image Generation for Multiple Humans",
     "authors": [
       "Shubhankar Borse",
@@ -1239,25 +1249,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.21573",
     "openreview_url": "https://openreview.net/forum?id=0gu3KpSpPm",
     "openreview_average": null,
-    "citation_count": 14,
-    "citations_per_year": 23.7,
-    "recent_citations": 14,
+    "citation_count": 16,
+    "citations_per_year": 26.3,
+    "recent_citations": 16,
     "influential_citations": 0,
     "counts_by_year": {
-      "2025": 1,
-      "2026": 13
+      "2026": 16
     },
     "momentum": null,
     "importance_score": 3.63,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.26,
-      "github_star": 1.2,
-      "huggingface_downloads": 4.54,
+      "citation": 2.36,
+      "github_star": 1.39,
+      "huggingface_downloads": 3.87,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.58,
-      "velocity": 2.47
+      "velocity": 2.58
     },
     "tags": [
       "Image Generation Foundation Models"
@@ -1275,14 +1284,15 @@
         "platform": "Hugging Face",
         "id": "vantagewithai/Lens-Turbo-GGUF-ComfyUI",
         "url": "https://huggingface.co/vantagewithai/Lens-Turbo-GGUF-ComfyUI",
-        "downloads": 2403
+        "likes": 3,
+        "downloads": 756
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "microsoft/Lens",
         "url": "https://github.com/microsoft/Lens",
-        "stars": 3
+        "stars": 4
       }
     ]
   },

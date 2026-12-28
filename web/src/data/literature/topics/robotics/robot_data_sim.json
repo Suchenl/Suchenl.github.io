@@ -33,25 +33,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.08645",
     "openreview_url": "https://openreview.net/forum?id=mylrtjcvwJ",
     "openreview_average": null,
-    "citation_count": 116,
-    "citations_per_year": 62.5,
-    "recent_citations": 116,
+    "citation_count": 124,
+    "citations_per_year": 66.2,
+    "recent_citations": 124,
     "influential_citations": 7,
     "counts_by_year": {
       "2025": 15,
-      "2026": 101
+      "2026": 109
     },
     "momentum": null,
-    "importance_score": 5.16,
+    "importance_score": 5.19,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 3.97,
+      "citation": 4.03,
       "github_star": 4.56,
       "huggingface_downloads": 3.52,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.65,
-      "velocity": 4.34
+      "velocity": 4.4
     },
     "tags": [
       "Robot Data & Simulation"
@@ -77,7 +77,7 @@
   {
     "id": "2502.08623",
     "arxiv_id": "2502.08623",
-    "doi": "10.48550/arXiv.2502.08623",
+    "doi": "10.15607/rss.2025.xxi.023",
     "title": "Robot Data Curation with Mutual Information Estimators",
     "authors": [
       "Joey Hejna",
@@ -108,25 +108,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.08623",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 88,
-    "citations_per_year": 47.4,
-    "recent_citations": 88,
+    "citation_count": 89,
+    "citations_per_year": 47.5,
+    "recent_citations": 89,
     "influential_citations": 7,
     "counts_by_year": {
       "2025": 9,
-      "2026": 79
+      "2026": 80
     },
     "momentum": null,
-    "importance_score": 4.13,
+    "importance_score": 4.14,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.74,
+      "citation": 3.75,
       "github_star": 0.0,
       "huggingface_downloads": 2.98,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.68,
-      "velocity": 4.09
+      "velocity": 4.1
     },
     "tags": [
       "Robot Data & Simulation"
@@ -181,24 +181,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.24744",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 27,
-    "citations_per_year": 54.0,
-    "recent_citations": 27,
+    "citation_count": 29,
+    "citations_per_year": 58.0,
+    "recent_citations": 29,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 27
+      "2026": 29
     },
     "momentum": null,
-    "importance_score": 4.13,
+    "importance_score": 4.16,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.78,
-      "github_star": 4.66,
+      "citation": 2.84,
+      "github_star": 4.68,
       "huggingface_downloads": 2.08,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.67,
-      "velocity": 3.04
+      "velocity": 3.1
     },
     "tags": [
       "Robot Data & Simulation"
@@ -216,7 +216,7 @@
         "platform": "GitHub",
         "id": "worldbench/awesome-embodied-data-pyramid",
         "url": "https://github.com/worldbench/awesome-embodied-data-pyramid",
-        "stars": 219
+        "stars": 222
       }
     ]
   },
@@ -258,24 +258,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.10093",
     "openreview_url": "https://openreview.net/forum?id=CtcahYuPBL",
     "openreview_average": null,
-    "citation_count": 79,
-    "citations_per_year": 91.6,
-    "recent_citations": 79,
+    "citation_count": 86,
+    "citations_per_year": 97.9,
+    "recent_citations": 86,
     "influential_citations": 21,
     "counts_by_year": {
-      "2026": 79
+      "2026": 86
     },
     "momentum": null,
-    "importance_score": 4.1,
+    "importance_score": 4.13,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.65,
+      "citation": 3.72,
       "github_star": 0.0,
       "huggingface_downloads": 3.11,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.6,
-      "velocity": 3.99
+      "velocity": 4.07
     },
     "tags": [
       "Robot Data & Simulation"
@@ -329,24 +329,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.13083",
     "openreview_url": "https://openreview.net/forum?id=j6YBToNK0X",
     "openreview_average": null,
-    "citation_count": 32,
-    "citations_per_year": 52.4,
-    "recent_citations": 32,
+    "citation_count": 33,
+    "citations_per_year": 52.6,
+    "recent_citations": 33,
     "influential_citations": 7,
     "counts_by_year": {
-      "2026": 32
+      "2026": 33
     },
     "momentum": null,
-    "importance_score": 3.89,
+    "importance_score": 3.9,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.91,
+      "citation": 2.94,
       "github_star": 0.0,
       "huggingface_downloads": 6.12,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.62,
-      "velocity": 3.19
+      "velocity": 3.21
     },
     "tags": [
       "Robot Data & Simulation"
@@ -397,24 +397,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.06699",
     "openreview_url": "https://openreview.net/forum?id=MWj9u2VZPx",
     "openreview_average": null,
-    "citation_count": 17,
-    "citations_per_year": 34.0,
-    "recent_citations": 17,
+    "citation_count": 20,
+    "citations_per_year": 40.0,
+    "recent_citations": 20,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 17
+      "2026": 20
     },
     "momentum": null,
-    "importance_score": 3.78,
+    "importance_score": 3.84,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 2.41,
+      "citation": 2.54,
       "github_star": 0.0,
       "huggingface_downloads": 5.18,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.63,
-      "velocity": 2.63
+      "velocity": 2.78
     },
     "tags": [
       "Robot Data & Simulation"
@@ -467,24 +467,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.04233",
     "openreview_url": "https://openreview.net/forum?id=RdvH11pAfJ",
     "openreview_average": null,
-    "citation_count": 37,
-    "citations_per_year": 66.6,
-    "recent_citations": 37,
+    "citation_count": 42,
+    "citations_per_year": 73.4,
+    "recent_citations": 42,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 37
+      "2026": 42
     },
     "momentum": null,
-    "importance_score": 3.75,
+    "importance_score": 3.79,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 3.03,
+      "citation": 3.14,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.77,
-      "velocity": 3.32
+      "velocity": 3.43
     },
     "tags": [
       "Oral",
@@ -522,24 +522,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.19333",
     "openreview_url": "https://openreview.net/forum?id=sitHOFsi2x",
     "openreview_average": null,
-    "citation_count": 62,
-    "citations_per_year": 120.5,
-    "recent_citations": 62,
+    "citation_count": 63,
+    "citations_per_year": 118.6,
+    "recent_citations": 63,
     "influential_citations": 14,
     "counts_by_year": {
-      "2026": 62
+      "2026": 63
     },
     "momentum": null,
-    "importance_score": 3.72,
+    "importance_score": 3.73,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.45,
+      "citation": 3.47,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.73,
-      "velocity": 3.78
+      "velocity": 3.79
     },
     "tags": [
       "Robot Data & Simulation"
@@ -631,25 +631,25 @@
     "pdf_url": "https://arxiv.org/pdf/2410.13851",
     "openreview_url": "https://openreview.net/forum?id=lt0Yf8Wh5O",
     "openreview_average": null,
-    "citation_count": 32,
-    "citations_per_year": 14.7,
-    "recent_citations": 32,
+    "citation_count": 33,
+    "citations_per_year": 15.0,
+    "recent_citations": 33,
     "influential_citations": 8,
     "counts_by_year": {
       "2025": 14,
-      "2026": 18
+      "2026": 19
     },
     "momentum": null,
-    "importance_score": 3.49,
+    "importance_score": 3.5,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 2.91,
+      "citation": 2.94,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.7,
-      "velocity": 3.19
+      "velocity": 3.21
     },
     "tags": [
       "Robot Data & Simulation"
@@ -692,24 +692,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.20033",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 24,
-    "citations_per_year": 48.0,
-    "recent_citations": 24,
+    "citation_count": 27,
+    "citations_per_year": 54.0,
+    "recent_citations": 27,
     "influential_citations": 5,
     "counts_by_year": {
-      "2026": 24
+      "2026": 27
     },
     "momentum": null,
-    "importance_score": 3.39,
+    "importance_score": 3.4,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.68,
+      "citation": 2.78,
       "github_star": 0.0,
-      "huggingface_downloads": 1.97,
+      "huggingface_downloads": 1.65,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.69,
-      "velocity": 2.93
+      "velocity": 3.04
     },
     "tags": [
       "Robot Data & Simulation"
@@ -727,7 +727,8 @@
         "platform": "Hugging Face",
         "id": "Guangyan/HOST",
         "url": "https://huggingface.co/Guangyan/HOST",
-        "downloads": 28
+        "likes": 4,
+        "downloads": 16
       }
     ]
   },

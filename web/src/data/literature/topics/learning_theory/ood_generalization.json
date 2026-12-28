@@ -27,9 +27,9 @@
     "pdf_url": "https://arxiv.org/pdf/1805.08974",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2133,
-    "citations_per_year": 248.5,
-    "recent_citations": 726,
+    "citation_count": 2143,
+    "citations_per_year": 249.2,
+    "recent_citations": 736,
     "influential_citations": 142,
     "counts_by_year": {
       "2014": 1,
@@ -41,8 +41,8 @@
       "2022": 276,
       "2023": 271,
       "2024": 289,
-      "2025": 293,
-      "2026": 433
+      "2025": 294,
+      "2026": 442
     },
     "momentum": 1.88,
     "importance_score": 5.3,
@@ -54,7 +54,7 @@
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.6,
-      "velocity": 6.01
+      "velocity": 6.02
     },
     "tags": [
       "Oral",
@@ -167,32 +167,32 @@
     "pdf_url": "https://arxiv.org/pdf/1907.02893",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3800,
-    "citations_per_year": 509.0,
-    "recent_citations": 1778,
+    "citation_count": 3824,
+    "citations_per_year": 511.1,
+    "recent_citations": 1801,
     "influential_citations": 672,
     "counts_by_year": {
       "2016": 1,
       "2019": 8,
       "2020": 116,
-      "2021": 220,
+      "2021": 221,
       "2022": 454,
-      "2023": 595,
-      "2024": 625,
+      "2023": 594,
+      "2024": 626,
       "2025": 693,
-      "2026": 1085
+      "2026": 1108
     },
     "momentum": 2.4,
-    "importance_score": 5.03,
+    "importance_score": 5.04,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.87,
+      "citation": 6.88,
       "github_star": 0.0,
       "huggingface_downloads": 2.27,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.79,
-      "velocity": 6.82
+      "velocity": 6.83
     },
     "tags": [
       "OOD Generalization & Domain Adaptation"
@@ -233,20 +233,20 @@
     "pdf_url": "https://arxiv.org/pdf/1802.03601",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2866,
-    "citations_per_year": 323.4,
-    "recent_citations": 759,
+    "citation_count": 2877,
+    "citations_per_year": 324.0,
+    "recent_citations": 768,
     "influential_citations": 59,
     "counts_by_year": {
       "2018": 16,
       "2019": 108,
-      "2020": 263,
+      "2020": 264,
       "2021": 361,
       "2022": 432,
       "2023": 515,
-      "2024": 410,
+      "2024": 411,
       "2025": 363,
-      "2026": 396
+      "2026": 405
     },
     "momentum": 1.21,
     "importance_score": 4.75,
@@ -258,7 +258,7 @@
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.59,
-      "velocity": 6.05
+      "velocity": 6.06
     },
     "tags": [
       "OOD Generalization & Domain Adaptation"
@@ -300,15 +300,15 @@
     "openreview_average": null,
     "citation_count": 201,
     "citations_per_year": 39.7,
-    "recent_citations": 89,
+    "recent_citations": 90,
     "influential_citations": 12,
     "counts_by_year": {
       "2021": 1,
       "2022": 12,
-      "2023": 43,
+      "2023": 42,
       "2024": 56,
       "2025": 52,
-      "2026": 37
+      "2026": 38
     },
     "momentum": 1.86,
     "importance_score": 4.55,
@@ -320,7 +320,7 @@
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.72,
-      "velocity": 4.1
+      "velocity": 4.11
     },
     "tags": [
       "Oral",
@@ -358,9 +358,9 @@
     "pdf_url": "https://arxiv.org/pdf/2108.13624",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 959,
-    "citations_per_year": 180.6,
-    "recent_citations": 459,
+    "citation_count": 961,
+    "citations_per_year": 180.5,
+    "recent_citations": 461,
     "influential_citations": 30,
     "counts_by_year": {
       "2016": 1,
@@ -369,13 +369,13 @@
       "2023": 179,
       "2024": 212,
       "2025": 246,
-      "2026": 213
+      "2026": 215
     },
     "momentum": 2.46,
     "importance_score": 4.32,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.72,
+      "citation": 5.73,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -419,28 +419,28 @@
     "pdf_url": "",
     "openreview_url": "https://openreview.net/forum?id=QXxFsPL6lg",
     "openreview_average": null,
-    "citation_count": 66,
-    "citations_per_year": 17.8,
-    "recent_citations": 53,
+    "citation_count": 78,
+    "citations_per_year": 20.9,
+    "recent_citations": 54,
     "influential_citations": 1,
     "counts_by_year": {
       "2021": 1,
       "2023": 6,
       "2024": 17,
       "2025": 28,
-      "2026": 25
+      "2026": 26
     },
     "momentum": 3.5,
-    "importance_score": 3.68,
+    "importance_score": 3.71,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.51,
+      "citation": 3.64,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.66,
-      "velocity": 3.64
+      "velocity": 3.65
     },
     "tags": [
       "OOD Generalization & Domain Adaptation"

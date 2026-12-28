@@ -34,26 +34,26 @@
     "pdf_url": "https://arxiv.org/pdf/2310.17274",
     "openreview_url": "https://openreview.net/forum?id=RhI19q2KAu",
     "openreview_average": null,
-    "citation_count": 209,
-    "citations_per_year": 66.2,
-    "recent_citations": 201,
+    "citation_count": 214,
+    "citations_per_year": 67.4,
+    "recent_citations": 206,
     "influential_citations": 19,
     "counts_by_year": {
       "2024": 8,
-      "2025": 50,
-      "2026": 151
+      "2025": 51,
+      "2026": 155
     },
     "momentum": 5.0,
-    "importance_score": 5.25,
+    "importance_score": 5.26,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.46,
+      "citation": 4.48,
       "github_star": 6.62,
       "huggingface_downloads": 3.09,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.78,
-      "velocity": 4.84
+      "velocity": 4.86
     },
     "tags": [
       "Motion Planning & Control"
@@ -72,7 +72,7 @@
         "platform": "GitHub",
         "id": "nvlabs/curobo",
         "url": "https://github.com/nvlabs/curobo",
-        "stars": 2101
+        "stars": 2113
       }
     ]
   },
@@ -100,24 +100,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.05493",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 35,
-    "citations_per_year": 43.8,
-    "recent_citations": 35,
+    "citation_count": 37,
+    "citations_per_year": 45.3,
+    "recent_citations": 37,
     "influential_citations": 4,
     "counts_by_year": {
-      "2026": 35
+      "2026": 37
     },
     "momentum": null,
-    "importance_score": 4.31,
+    "importance_score": 4.33,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.99,
+      "citation": 3.03,
       "github_star": 6.62,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.71,
-      "velocity": 3.27
+      "velocity": 3.32
     },
     "tags": [
       "Motion Planning & Control"
@@ -129,7 +129,7 @@
         "platform": "GitHub",
         "id": "NVlabs/curobo",
         "url": "https://github.com/NVlabs/curobo",
-        "stars": 2101
+        "stars": 2113
       }
     ]
   },
@@ -162,25 +162,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.03728",
     "openreview_url": "https://openreview.net/forum?id=SvXHPLcL3p",
     "openreview_average": null,
-    "citation_count": 88,
-    "citations_per_year": 54.0,
-    "recent_citations": 88,
+    "citation_count": 91,
+    "citations_per_year": 55.3,
+    "recent_citations": 91,
     "influential_citations": 9,
     "counts_by_year": {
       "2025": 6,
-      "2026": 82
+      "2026": 85
     },
     "momentum": null,
-    "importance_score": 4.06,
+    "importance_score": 4.07,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 3.74,
+      "citation": 3.77,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.85,
-      "velocity": 4.09
+      "velocity": 4.12
     },
     "tags": [
       "Motion Planning & Control"
@@ -220,25 +220,25 @@
     "pdf_url": "https://arxiv.org/pdf/2411.00965",
     "openreview_url": "https://openreview.net/forum?id=2hNwwP32gk",
     "openreview_average": null,
-    "citation_count": 76,
-    "citations_per_year": 35.5,
-    "recent_citations": 76,
+    "citation_count": 77,
+    "citations_per_year": 35.7,
+    "recent_citations": 77,
     "influential_citations": 3,
     "counts_by_year": {
       "2025": 18,
-      "2026": 58
+      "2026": 59
     },
     "momentum": null,
-    "importance_score": 3.99,
+    "importance_score": 4.0,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 3.62,
+      "citation": 3.63,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.72,
-      "velocity": 3.96
+      "velocity": 3.97
     },
     "tags": [
       "Motion Planning & Control"
@@ -277,27 +277,27 @@
     "pdf_url": "https://arxiv.org/pdf/2403.18259",
     "openreview_url": "https://openreview.net/forum?id=JD3gsqn0js",
     "openreview_average": null,
-    "citation_count": 27,
-    "citations_per_year": 9.9,
-    "recent_citations": 25,
+    "citation_count": 28,
+    "citations_per_year": 10.2,
+    "recent_citations": 26,
     "influential_citations": 5,
     "counts_by_year": {
       "2023": 1,
       "2024": 1,
       "2025": 9,
-      "2026": 16
+      "2026": 17
     },
     "momentum": 5.0,
-    "importance_score": 3.92,
+    "importance_score": 3.93,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 2.78,
+      "citation": 2.81,
       "github_star": 0.0,
       "huggingface_downloads": 3.1,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.68,
-      "velocity": 2.97
+      "velocity": 3.0
     },
     "tags": [
       "Motion Planning & Control"

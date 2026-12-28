@@ -28,26 +28,26 @@
     "pdf_url": "https://arxiv.org/pdf/2309.15505",
     "openreview_url": "https://openreview.net/forum?id=8ishA3LxN8",
     "openreview_average": null,
-    "citation_count": 793,
-    "citations_per_year": 245.0,
-    "recent_citations": 720,
+    "citation_count": 800,
+    "citations_per_year": 246.0,
+    "recent_citations": 726,
     "influential_citations": 106,
     "counts_by_year": {
-      "2024": 73,
+      "2024": 74,
       "2025": 232,
-      "2026": 488
+      "2026": 494
     },
     "momentum": 3.18,
-    "importance_score": 7.07,
+    "importance_score": 6.86,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 5.57,
       "github_star": 9.16,
-      "huggingface_downloads": 7.08,
+      "huggingface_downloads": 5.01,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.0
+      "velocity": 6.01
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -65,14 +65,15 @@
         "platform": "Hugging Face",
         "id": "nineninesix/gepard-1.0",
         "url": "https://huggingface.co/nineninesix/gepard-1.0",
-        "downloads": 184574
+        "likes": 134,
+        "downloads": 5364
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "google-research/google-research",
         "url": "https://github.com/google-research/google-research",
-        "stars": 39865
+        "stars": 39944
       }
     ]
   },
@@ -104,25 +105,25 @@
     "pdf_url": "https://arxiv.org/pdf/2510.11690",
     "openreview_url": "https://openreview.net/forum?id=0u1LigJaab",
     "openreview_average": null,
-    "citation_count": 517,
-    "citations_per_year": 434.1,
-    "recent_citations": 517,
+    "citation_count": 528,
+    "citations_per_year": 437.3,
+    "recent_citations": 528,
     "influential_citations": 88,
     "counts_by_year": {
-      "2025": 19,
-      "2026": 498
+      "2025": 18,
+      "2026": 510
     },
     "momentum": null,
-    "importance_score": 6.14,
+    "importance_score": 6.15,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.21,
-      "github_star": 6.62,
+      "citation": 5.23,
+      "github_star": 6.63,
       "huggingface_downloads": 3.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 5.7
+      "velocity": 5.72
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -140,6 +141,7 @@
         "platform": "Hugging Face",
         "id": "nyu-visionx/RAE-collections",
         "url": "https://huggingface.co/nyu-visionx/RAE-collections",
+        "likes": 49,
         "downloads": 0
       },
       {
@@ -147,7 +149,7 @@
         "platform": "GitHub",
         "id": "bytetriper/RAE",
         "url": "https://github.com/bytetriper/RAE",
-        "stars": 2119
+        "stars": 2121
       }
     ]
   },
@@ -181,16 +183,16 @@
     "pdf_url": "https://arxiv.org/pdf/2203.01941",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1329,
-    "citations_per_year": 276.6,
-    "recent_citations": 1117,
+    "citation_count": 1338,
+    "citations_per_year": 277.5,
+    "recent_citations": 1126,
     "influential_citations": 148,
     "counts_by_year": {
       "2022": 7,
       "2023": 60,
       "2024": 145,
       "2025": 377,
-      "2026": 740
+      "2026": 749
     },
     "momentum": 5.0,
     "importance_score": 6.1,
@@ -202,7 +204,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 6.4
+      "velocity": 6.41
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -220,6 +222,7 @@
         "platform": "Hugging Face",
         "id": "nineninesix/diamond-1.0",
         "url": "https://huggingface.co/nineninesix/diamond-1.0",
+        "likes": 83,
         "downloads": 0
       },
       {
@@ -258,26 +261,26 @@
     "pdf_url": "https://arxiv.org/pdf/2501.01423",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 634,
-    "citations_per_year": 322.1,
-    "recent_citations": 633,
+    "citation_count": 644,
+    "citations_per_year": 324.4,
+    "recent_citations": 643,
     "influential_citations": 108,
     "counts_by_year": {
       "2024": 1,
       "2025": 97,
-      "2026": 536
+      "2026": 546
     },
     "momentum": 5.0,
-    "importance_score": 6.09,
+    "importance_score": 6.1,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.38,
+      "citation": 5.39,
       "github_star": 6.36,
       "huggingface_downloads": 2.21,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 5.88
+      "velocity": 5.9
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -295,6 +298,7 @@
         "platform": "Hugging Face",
         "id": "hustvl/vavae-imagenet256-f16d32-dinov2",
         "url": "https://huggingface.co/hustvl/vavae-imagenet256-f16d32-dinov2",
+        "likes": 6,
         "downloads": 0
       },
       {
@@ -302,7 +306,7 @@
         "platform": "GitHub",
         "id": "hustvl/LightningDiT",
         "url": "https://github.com/hustvl/LightningDiT",
-        "stars": 1560
+        "stars": 1559
       }
     ]
   },
@@ -332,9 +336,9 @@
     "pdf_url": "https://arxiv.org/pdf/1711.00937",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8298,
-    "citations_per_year": 908.3,
-    "recent_citations": 4644,
+    "citation_count": 8358,
+    "citations_per_year": 913.2,
+    "recent_citations": 4700,
     "influential_citations": 1095,
     "counts_by_year": {
       "2012": 1,
@@ -343,23 +347,23 @@
       "2019": 89,
       "2020": 249,
       "2021": 334,
-      "2022": 575,
-      "2023": 912,
-      "2024": 1439,
-      "2025": 2082,
-      "2026": 2562
+      "2022": 576,
+      "2023": 913,
+      "2024": 1441,
+      "2025": 2085,
+      "2026": 2615
     },
     "momentum": 5.0,
     "importance_score": 5.99,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.52,
+      "citation": 7.53,
       "github_star": 0.0,
-      "huggingface_downloads": 2.79,
+      "huggingface_downloads": 2.78,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 7.7
+      "velocity": 7.71
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -371,14 +375,15 @@
         "platform": "Hugging Face",
         "id": "taresh18/nano-codec",
         "url": "https://huggingface.co/taresh18/nano-codec",
-        "downloads": 118
+        "likes": 3,
+        "downloads": 115
       }
     ]
   },
   {
     "id": "2406.07550",
     "arxiv_id": "2406.07550",
-    "doi": "10.48550/arXiv.2406.07550",
+    "doi": "10.52202/079017-4096",
     "title": "An Image is Worth 32 Tokens for Reconstruction and Generation",
     "authors": [
       "Qihang Yu",
@@ -405,20 +410,20 @@
     "pdf_url": "https://arxiv.org/pdf/2406.07550",
     "openreview_url": "https://openreview.net/forum?id=tOXoQPRzPL",
     "openreview_average": null,
-    "citation_count": 423,
-    "citations_per_year": 167.2,
-    "recent_citations": 402,
+    "citation_count": 426,
+    "citations_per_year": 167.3,
+    "recent_citations": 405,
     "influential_citations": 61,
     "counts_by_year": {
       "2024": 21,
       "2025": 146,
-      "2026": 256
+      "2026": 259
     },
     "momentum": 5.0,
     "importance_score": 5.92,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.04,
+      "citation": 5.05,
       "github_star": 6.12,
       "huggingface_downloads": 2.39,
       "openreview": 5.0,
@@ -442,6 +447,7 @@
         "platform": "Hugging Face",
         "id": "fun-research/TiTok",
         "url": "https://huggingface.co/fun-research/TiTok",
+        "likes": 16,
         "downloads": 0
       },
       {
@@ -486,25 +492,25 @@
     "pdf_url": "https://arxiv.org/pdf/2504.10483",
     "openreview_url": "https://openreview.net/forum?id=PO8qq6fbnF",
     "openreview_average": null,
-    "citation_count": 319,
-    "citations_per_year": 188.8,
-    "recent_citations": 319,
+    "citation_count": 327,
+    "citations_per_year": 191.7,
+    "recent_citations": 327,
     "influential_citations": 45,
     "counts_by_year": {
       "2025": 29,
-      "2026": 290
+      "2026": 298
     },
     "momentum": null,
-    "importance_score": 5.8,
+    "importance_score": 5.83,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.81,
+      "citation": 4.83,
       "github_star": 5.43,
-      "huggingface_downloads": 3.05,
+      "huggingface_downloads": 3.3,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 5.26
+      "velocity": 5.28
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -522,7 +528,8 @@
         "platform": "Hugging Face",
         "id": "REPA-E/e2e-flux-vae",
         "url": "https://huggingface.co/REPA-E/e2e-flux-vae",
-        "downloads": 186
+        "likes": 18,
+        "downloads": 283
       },
       {
         "type": "code",
@@ -536,7 +543,7 @@
   {
     "id": "2502.20321",
     "arxiv_id": "2502.20321",
-    "doi": "10.48550/arXiv.2502.20321",
+    "doi": "10.52202/085713-4306",
     "title": "UniTok: A Unified Tokenizer for Visual Generation and Understanding",
     "authors": [
       "Chuofan Ma",
@@ -582,7 +589,7 @@
     "cis_components": {
       "citation": 4.44,
       "github_star": 5.44,
-      "huggingface_downloads": 2.62,
+      "huggingface_downloads": 2.58,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.67,
@@ -605,7 +612,8 @@
         "platform": "Hugging Face",
         "id": "FoundationVision/unitok_tokenizer",
         "url": "https://huggingface.co/FoundationVision/unitok_tokenizer",
-        "downloads": 88
+        "likes": 11,
+        "downloads": 82
       },
       {
         "type": "code",
@@ -641,9 +649,9 @@
     "pdf_url": "https://arxiv.org/pdf/1808.10805",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 268,
+    "citation_count": 269,
     "citations_per_year": 32.3,
-    "recent_citations": 71,
+    "recent_citations": 72,
     "influential_citations": 15,
     "counts_by_year": {
       "2018": 5,
@@ -654,19 +662,19 @@
       "2023": 32,
       "2024": 25,
       "2025": 31,
-      "2026": 40
+      "2026": 41
     },
     "momentum": 1.1,
     "importance_score": 5.0,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.66,
+      "citation": 4.67,
       "github_star": 4.46,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 3.9
+      "velocity": 3.91
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -716,25 +724,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.13967",
     "openreview_url": "https://openreview.net/forum?id=DgdOkUUBzf",
     "openreview_average": null,
-    "citation_count": 156,
-    "citations_per_year": 84.9,
-    "recent_citations": 156,
+    "citation_count": 159,
+    "citations_per_year": 85.8,
+    "recent_citations": 159,
     "influential_citations": 24,
     "counts_by_year": {
       "2025": 25,
-      "2026": 131
+      "2026": 134
     },
     "momentum": null,
     "importance_score": 4.74,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.22,
+      "citation": 4.23,
       "github_star": 0.0,
-      "huggingface_downloads": 3.09,
+      "huggingface_downloads": 3.05,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 4.61
+      "velocity": 4.63
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -752,7 +760,8 @@
         "platform": "Hugging Face",
         "id": "EPFL-VILAB/flextok_vae_c8",
         "url": "https://huggingface.co/EPFL-VILAB/flextok_vae_c8",
-        "downloads": 199
+        "likes": 0,
+        "downloads": 186
       }
     ]
   },
@@ -790,24 +799,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.12887",
     "openreview_url": "https://openreview.net/forum?id=KyVlaw4BxE",
     "openreview_average": null,
-    "citation_count": 19,
-    "citations_per_year": 27.5,
-    "recent_citations": 19,
+    "citation_count": 20,
+    "citations_per_year": 28.3,
+    "recent_citations": 20,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 19
+      "2026": 20
     },
     "momentum": null,
-    "importance_score": 4.67,
+    "importance_score": 4.65,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 2.5,
+      "citation": 2.54,
       "github_star": 3.53,
-      "huggingface_downloads": 3.48,
+      "huggingface_downloads": 3.03,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.6,
-      "velocity": 2.73
+      "velocity": 2.78
     },
     "tags": [
       "Spotlight",
@@ -826,7 +835,8 @@
         "platform": "Hugging Face",
         "id": "EPFL-VILAB/videoflextok_d18_d18_k600",
         "url": "https://huggingface.co/EPFL-VILAB/videoflextok_d18_d18_k600",
-        "downloads": 386
+        "likes": 0,
+        "downloads": 178
       },
       {
         "type": "code",
@@ -840,7 +850,7 @@
   {
     "id": "2512.13687",
     "arxiv_id": "2512.13687",
-    "doi": "10.48550/arXiv.2512.13687",
+    "doi": "10.1007/978-3-032-37627-5_36",
     "title": "Towards Scalable Pre-training of Visual Tokenizers for Generation",
     "authors": [
       "Jingfeng Yao",
@@ -874,12 +884,12 @@
       "2026": 37
     },
     "momentum": null,
-    "importance_score": 4.61,
+    "importance_score": 4.62,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 3.05,
       "github_star": 5.39,
-      "huggingface_downloads": 4.76,
+      "huggingface_downloads": 4.81,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.56,
@@ -901,14 +911,15 @@
         "platform": "Hugging Face",
         "id": "MiniMaxAI/VTP-Large-f16d64",
         "url": "https://huggingface.co/MiniMaxAI/VTP-Large-f16d64",
-        "downloads": 3493
+        "likes": 22,
+        "downloads": 3759
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "MiniMax-AI/VTP",
         "url": "https://github.com/MiniMax-AI/VTP",
-        "stars": 509
+        "stars": 510
       }
     ]
   },
@@ -974,6 +985,7 @@
         "platform": "Hugging Face",
         "id": "guolinke/SphereAR",
         "url": "https://huggingface.co/guolinke/SphereAR",
+        "likes": 1,
         "downloads": 0
       },
       {
@@ -1094,24 +1106,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.07915",
     "openreview_url": "https://openreview.net/forum?id=44Ctpt6ZWD",
     "openreview_average": null,
-    "citation_count": 20,
-    "citations_per_year": 32.0,
-    "recent_citations": 20,
+    "citation_count": 21,
+    "citations_per_year": 32.8,
+    "recent_citations": 21,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 20
+      "2026": 21
     },
     "momentum": null,
-    "importance_score": 4.43,
+    "importance_score": 4.45,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.54,
+      "citation": 2.58,
       "github_star": 3.88,
       "huggingface_downloads": 1.21,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 2.77
+      "velocity": 2.82
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -1164,12 +1176,12 @@
     "openreview_average": null,
     "citation_count": 153,
     "citations_per_year": 42.4,
-    "recent_citations": 126,
+    "recent_citations": 127,
     "influential_citations": 11,
     "counts_by_year": {
-      "2024": 27,
+      "2024": 26,
       "2025": 55,
-      "2026": 71
+      "2026": 72
     },
     "momentum": 2.04,
     "importance_score": 4.39,
@@ -1223,24 +1235,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.18324",
     "openreview_url": "https://openreview.net/forum?id=nikMBZQUOk",
     "openreview_average": null,
-    "citation_count": 89,
-    "citations_per_year": 149.1,
-    "recent_citations": 89,
+    "citation_count": 95,
+    "citations_per_year": 154.9,
+    "recent_citations": 95,
     "influential_citations": 23,
     "counts_by_year": {
-      "2026": 89
+      "2026": 95
     },
     "momentum": null,
-    "importance_score": 4.36,
+    "importance_score": 4.39,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.75,
+      "citation": 3.8,
       "github_star": 0.0,
-      "huggingface_downloads": 1.34,
+      "huggingface_downloads": 1.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 4.1
+      "velocity": 4.16
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -1252,7 +1264,8 @@
         "platform": "Hugging Face",
         "id": "quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
         "url": "https://huggingface.co/quandao10/raev2-t2i-flux2syn2m-dinov3l-k7",
-        "downloads": 9
+        "likes": 1,
+        "downloads": 10
       }
     ]
   },
@@ -1295,11 +1308,11 @@
       "2026": 12
     },
     "momentum": null,
-    "importance_score": 4.28,
+    "importance_score": 4.29,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 2.2,
-      "github_star": 3.65,
+      "github_star": 3.66,
       "huggingface_downloads": 1.54,
       "openreview": 5.0,
       "venue": 7.0,
@@ -1322,6 +1335,7 @@
         "platform": "Hugging Face",
         "id": "YuuTennYi/EVATok",
         "url": "https://huggingface.co/YuuTennYi/EVATok",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -1329,7 +1343,7 @@
         "platform": "GitHub",
         "id": "HKU-MMLab/EVATok",
         "url": "https://github.com/HKU-MMLab/EVATok",
-        "stars": 67
+        "stars": 68
       }
     ]
   },
@@ -1435,24 +1449,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.22283",
     "openreview_url": "https://openreview.net/forum?id=28rLEQtSjg",
     "openreview_average": null,
-    "citation_count": 12,
-    "citations_per_year": 16.0,
-    "recent_citations": 12,
+    "citation_count": 13,
+    "citations_per_year": 17.0,
+    "recent_citations": 13,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 12
+      "2026": 13
     },
     "momentum": null,
-    "importance_score": 4.17,
+    "importance_score": 4.19,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.14,
+      "citation": 2.2,
       "github_star": 4.18,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.56,
-      "velocity": 2.34
+      "velocity": 2.41
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -1499,25 +1513,25 @@
     "pdf_url": "https://arxiv.org/pdf/2410.08368",
     "openreview_url": "https://openreview.net/forum?id=tFV5GrWOGm",
     "openreview_average": null,
-    "citation_count": 71,
-    "citations_per_year": 32.3,
-    "recent_citations": 71,
+    "citation_count": 74,
+    "citations_per_year": 33.4,
+    "recent_citations": 74,
     "influential_citations": 5,
     "counts_by_year": {
       "2025": 20,
-      "2026": 51
+      "2026": 54
     },
     "momentum": null,
-    "importance_score": 4.16,
+    "importance_score": 4.18,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.57,
+      "citation": 3.6,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 3.9
+      "velocity": 3.94
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -1596,6 +1610,7 @@
         "platform": "Hugging Face",
         "id": "lopho/Nanosaur-250M",
         "url": "https://huggingface.co/lopho/Nanosaur-250M",
+        "likes": 7,
         "downloads": 0
       }
     ]
@@ -1723,6 +1738,7 @@
         "platform": "Hugging Face",
         "id": "zhaoyue-zephyrus/InfinityCC_L24SQ",
         "url": "https://huggingface.co/zhaoyue-zephyrus/InfinityCC_L24SQ",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -1803,6 +1819,7 @@
         "platform": "Hugging Face",
         "id": "qyoo/infotok-flex",
         "url": "https://huggingface.co/qyoo/infotok-flex",
+        "likes": 3,
         "downloads": 0
       }
     ]
@@ -1834,24 +1851,24 @@
     "pdf_url": "https://arxiv.org/pdf/2608.13556",
     "openreview_url": "https://openreview.net/forum?id=MWISUplWMj",
     "openreview_average": null,
-    "citation_count": 15,
-    "citations_per_year": 30.0,
-    "recent_citations": 15,
+    "citation_count": 16,
+    "citations_per_year": 32.0,
+    "recent_citations": 16,
     "influential_citations": 4,
     "counts_by_year": {
-      "2026": 15
+      "2026": 16
     },
     "momentum": null,
-    "importance_score": 3.86,
+    "importance_score": 3.88,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.31,
-      "github_star": 4.29,
+      "citation": 2.36,
+      "github_star": 4.3,
       "huggingface_downloads": 1.97,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 2.53
+      "velocity": 2.58
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -1869,6 +1886,7 @@
         "platform": "Hugging Face",
         "id": "Guomh0707/V-RAE-Models",
         "url": "https://huggingface.co/Guomh0707/V-RAE-Models",
+        "likes": 7,
         "downloads": 0
       },
       {
@@ -1876,7 +1894,7 @@
         "platform": "GitHub",
         "id": "V-RAE/V-RAE",
         "url": "https://github.com/V-RAE/V-RAE",
-        "stars": 142
+        "stars": 143
       }
     ]
   },
@@ -1969,24 +1987,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.13565",
     "openreview_url": "https://openreview.net/forum?id=s4UwIRnv7H",
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 13.1,
-    "recent_citations": 8,
+    "citation_count": 9,
+    "citations_per_year": 14.4,
+    "recent_citations": 9,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 8
+      "2026": 9
     },
     "momentum": null,
-    "importance_score": 3.73,
+    "importance_score": 3.77,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 1.92,
       "github_star": 3.72,
       "huggingface_downloads": 3.57,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 2.0
+      "velocity": 2.1
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -2108,24 +2126,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.17270",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 35,
-    "citations_per_year": 41.8,
-    "recent_citations": 35,
+    "citation_count": 37,
+    "citations_per_year": 43.3,
+    "recent_citations": 37,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 35
+      "2026": 37
     },
     "momentum": null,
-    "importance_score": 3.56,
+    "importance_score": 3.58,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.99,
+      "citation": 3.03,
       "github_star": 0.0,
       "huggingface_downloads": 2.43,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 3.27
+      "velocity": 3.32
     },
     "tags": [
       "Visual Tokenizers & VAEs"
@@ -2258,7 +2276,7 @@
   {
     "id": "2601.22837",
     "arxiv_id": "2601.22837",
-    "doi": "10.48550/arXiv.2601.22837",
+    "doi": "10.1109/icassp55912.2026.11462037",
     "title": "NativeTok: Native Visual Tokenization for Improved Image Generation",
     "authors": [
       "Bin Wu",

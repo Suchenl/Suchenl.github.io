@@ -38,27 +38,27 @@
     "pdf_url": "https://arxiv.org/pdf/2406.09246",
     "openreview_url": "https://openreview.net/forum?id=ZMnD6QZAE6",
     "openreview_average": null,
-    "citation_count": 6129,
-    "citations_per_year": 2428.0,
-    "recent_citations": 6070,
+    "citation_count": 6278,
+    "citations_per_year": 2470.9,
+    "recent_citations": 6219,
     "influential_citations": 673,
     "counts_by_year": {
       "2023": 3,
       "2024": 56,
-      "2025": 1094,
-      "2026": 4976
+      "2025": 1093,
+      "2026": 5126
     },
     "momentum": 5.0,
-    "importance_score": 7.19,
+    "importance_score": 7.2,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 7.27,
+      "citation": 7.29,
       "github_star": 7.71,
       "huggingface_downloads": 7.21,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.61,
-      "velocity": 7.94
+      "velocity": 7.96
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -83,7 +83,7 @@
         "platform": "GitHub",
         "id": "openvla/openvla",
         "url": "https://github.com/openvla/openvla",
-        "stars": 7437
+        "stars": 7454
       }
     ]
   },
@@ -121,27 +121,27 @@
     "pdf_url": "https://arxiv.org/pdf/2504.16054",
     "openreview_url": "https://openreview.net/forum?id=vlhoswksBO",
     "openreview_average": null,
-    "citation_count": 3171,
-    "citations_per_year": 1901.8,
-    "recent_citations": 3169,
+    "citation_count": 3299,
+    "citations_per_year": 1959.3,
+    "recent_citations": 3297,
     "influential_citations": 742,
     "counts_by_year": {
       "2023": 1,
       "2024": 1,
       "2025": 221,
-      "2026": 2948
+      "2026": 3076
     },
     "momentum": 5.0,
-    "importance_score": 5.92,
+    "importance_score": 5.93,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 6.72,
+      "citation": 6.75,
       "github_star": 0.0,
-      "huggingface_downloads": 6.31,
+      "huggingface_downloads": 6.27,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.66,
-      "velocity": 7.35
+      "velocity": 7.38
     },
     "tags": [
       "Oral",
@@ -160,7 +160,8 @@
         "platform": "Hugging Face",
         "id": "lerobot/pi05_libero_finetuned_v044",
         "url": "https://huggingface.co/lerobot/pi05_libero_finetuned_v044",
-        "downloads": 49605
+        "likes": 30,
+        "downloads": 46034
       }
     ]
   },
@@ -233,6 +234,7 @@
         "platform": "Hugging Face",
         "id": "BAAI/RoboBrain2.0-3B",
         "url": "https://huggingface.co/BAAI/RoboBrain2.0-3B",
+        "likes": 22,
         "downloads": 268
       },
       {
@@ -240,7 +242,7 @@
         "platform": "GitHub",
         "id": "FlagOpen/RoboBrain2.0",
         "url": "https://github.com/FlagOpen/RoboBrain2.0",
-        "stars": 1159
+        "stars": 1160
       }
     ]
   },
@@ -277,25 +279,25 @@
     "pdf_url": "https://arxiv.org/pdf/2601.14352",
     "openreview_url": "https://openreview.net/forum?id=yMcEigeMoi",
     "openreview_average": null,
-    "citation_count": 92,
-    "citations_per_year": 100.0,
-    "recent_citations": 92,
+    "citation_count": 96,
+    "citations_per_year": 102.5,
+    "recent_citations": 96,
     "influential_citations": 18,
     "counts_by_year": {
       "2025": 2,
-      "2026": 90
+      "2026": 94
     },
     "momentum": null,
-    "importance_score": 4.96,
+    "importance_score": 4.97,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.78,
+      "citation": 3.81,
       "github_star": 6.1,
-      "huggingface_downloads": 3.97,
+      "huggingface_downloads": 3.87,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.67,
-      "velocity": 4.13
+      "velocity": 4.17
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -313,14 +315,15 @@
         "platform": "Hugging Face",
         "id": "BAAI/RoboBrain2.5-4B",
         "url": "https://huggingface.co/BAAI/RoboBrain2.5-4B",
-        "downloads": 904
+        "likes": 16,
+        "downloads": 755
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "FlagOpen/RoboBrain2.5",
         "url": "https://github.com/FlagOpen/RoboBrain2.5",
-        "stars": 1159
+        "stars": 1160
       }
     ]
   },
@@ -358,24 +361,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.15330",
     "openreview_url": "https://openreview.net/forum?id=CFW8kwJTgt",
     "openreview_average": null,
-    "citation_count": 133,
-    "citations_per_year": 266.0,
-    "recent_citations": 133,
+    "citation_count": 142,
+    "citations_per_year": 284.0,
+    "recent_citations": 142,
     "influential_citations": 28,
     "counts_by_year": {
-      "2026": 133
+      "2026": 142
     },
     "momentum": null,
-    "importance_score": 4.93,
+    "importance_score": 4.96,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.08,
-      "github_star": 5.76,
+      "citation": 4.14,
+      "github_star": 5.77,
       "huggingface_downloads": 3.06,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.55,
-      "velocity": 4.46
+      "velocity": 4.52
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -393,6 +396,7 @@
         "platform": "Hugging Face",
         "id": "XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
         "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa",
+        "likes": 12,
         "downloads": 188
       },
       {
@@ -400,7 +404,7 @@
         "platform": "GitHub",
         "id": "XiaomiRobotics/Xiaomi-Robotics-1",
         "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1",
-        "stars": 782
+        "stars": 784
       }
     ]
   },
@@ -439,24 +443,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.01804",
     "openreview_url": "https://openreview.net/forum?id=ro5UbANNbJ",
     "openreview_average": null,
-    "citation_count": 36,
-    "citations_per_year": 72.0,
-    "recent_citations": 36,
+    "citation_count": 38,
+    "citations_per_year": 76.0,
+    "recent_citations": 38,
     "influential_citations": 4,
     "counts_by_year": {
-      "2026": 36
+      "2026": 38
     },
     "momentum": null,
-    "importance_score": 4.74,
+    "importance_score": 4.76,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.01,
+      "citation": 3.05,
       "github_star": 4.13,
       "huggingface_downloads": 1.92,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 3.29
+      "velocity": 3.34
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -512,24 +516,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.04161",
     "openreview_url": "https://openreview.net/forum?id=87BO0o4n4i",
     "openreview_average": null,
-    "citation_count": 78,
-    "citations_per_year": 109.2,
-    "recent_citations": 78,
+    "citation_count": 82,
+    "citations_per_year": 112.2,
+    "recent_citations": 82,
     "influential_citations": 11,
     "counts_by_year": {
-      "2026": 78
+      "2026": 82
     },
     "momentum": null,
-    "importance_score": 4.19,
+    "importance_score": 4.2,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.64,
+      "citation": 3.68,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.98
+      "velocity": 4.03
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -565,24 +569,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.21445",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 53,
-    "citations_per_year": 64.3,
-    "recent_citations": 53,
+    "citation_count": 54,
+    "citations_per_year": 64.2,
+    "recent_citations": 54,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 53
+      "2026": 54
     },
     "momentum": null,
     "importance_score": 4.07,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.33,
+      "citation": 3.34,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 3.64
+      "velocity": 3.65
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -625,24 +629,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.17200",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 30,
-    "citations_per_year": 57.7,
-    "recent_citations": 30,
+    "citation_count": 33,
+    "citations_per_year": 61.5,
+    "recent_citations": 33,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 30
+      "2026": 33
     },
     "momentum": null,
-    "importance_score": 4.02,
+    "importance_score": 4.05,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.86,
+      "citation": 2.94,
       "github_star": 3.56,
       "huggingface_downloads": 2.32,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.61,
-      "velocity": 3.13
+      "velocity": 3.21
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -763,24 +767,24 @@
     "pdf_url": "https://arxiv.org/pdf/2609.22966",
     "openreview_url": "https://openreview.net/forum?id=4JYwAQLsjJ",
     "openreview_average": null,
-    "citation_count": 47,
-    "citations_per_year": 94.0,
-    "recent_citations": 47,
+    "citation_count": 49,
+    "citations_per_year": 98.0,
+    "recent_citations": 49,
     "influential_citations": 10,
     "counts_by_year": {
-      "2026": 47
+      "2026": 49
     },
     "momentum": null,
-    "importance_score": 3.65,
+    "importance_score": 3.66,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.23,
+      "citation": 3.26,
       "github_star": 0.0,
       "huggingface_downloads": 2.31,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.66,
-      "velocity": 3.53
+      "velocity": 3.57
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -825,24 +829,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.04315",
     "openreview_url": "https://openreview.net/forum?id=yIhNSAS68l",
     "openreview_average": null,
-    "citation_count": 9,
-    "citations_per_year": 10.2,
-    "recent_citations": 9,
+    "citation_count": 10,
+    "citations_per_year": 11.2,
+    "recent_citations": 10,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 9
+      "2026": 10
     },
     "momentum": null,
-    "importance_score": 3.21,
+    "importance_score": 3.24,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.92,
+      "citation": 2.0,
       "github_star": 2.15,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.55,
-      "velocity": 2.1
+      "velocity": 2.19
     },
     "tags": [
       "VLA & Embodied Foundation Models"
@@ -1067,24 +1071,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.15794",
     "openreview_url": "https://openreview.net/forum?id=E388QxeWxx",
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 16.0,
-    "recent_citations": 8,
+    "citation_count": 10,
+    "citations_per_year": 20.0,
+    "recent_citations": 10,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 8
+      "2026": 10
     },
     "momentum": null,
-    "importance_score": 2.81,
+    "importance_score": 2.89,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 2.0,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 2.0
+      "velocity": 2.19
     },
     "tags": [
       "VLA & Embodied Foundation Models"

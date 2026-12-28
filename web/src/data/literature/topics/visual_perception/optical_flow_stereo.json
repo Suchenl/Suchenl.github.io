@@ -2,7 +2,7 @@
   {
     "id": "2003.12039",
     "arxiv_id": "2003.12039",
-    "doi": "10.48550/arXiv.2003.12039",
+    "doi": "10.1007/978-3-030-58536-5_24",
     "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
     "authors": [
       "Zachary Teed",
@@ -24,30 +24,30 @@
     "pdf_url": "https://arxiv.org/pdf/2003.12039",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 5403,
-    "citations_per_year": 801.6,
-    "recent_citations": 3128,
+    "citation_count": 5457,
+    "citations_per_year": 807.6,
+    "recent_citations": 3181,
     "influential_citations": 775,
     "counts_by_year": {
       "2020": 17,
       "2021": 230,
       "2022": 415,
       "2023": 673,
-      "2024": 939,
+      "2024": 940,
       "2025": 1254,
-      "2026": 1874
+      "2026": 1927
     },
     "momentum": 2.76,
     "importance_score": 6.69,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.16,
+      "citation": 7.17,
       "github_star": 7.2,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 7.34
+      "velocity": 7.35
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -65,6 +65,7 @@
         "platform": "Hugging Face",
         "id": "opencv/optical_flow_estimation_raft",
         "url": "https://huggingface.co/opencv/optical_flow_estimation_raft",
+        "likes": 4,
         "downloads": 0
       },
       {
@@ -72,14 +73,14 @@
         "platform": "GitHub",
         "id": "princeton-vl/RAFT",
         "url": "https://github.com/princeton-vl/RAFT",
-        "stars": 4136
+        "stars": 4138
       }
     ]
   },
   {
     "id": "1709.02371",
     "arxiv_id": "1709.02371",
-    "doi": "10.48550/arXiv.1709.02371",
+    "doi": "10.1109/cvpr.2018.00931",
     "title": "PWC-Net: CNNs for Optical Flow Using Pyramid, Warping, and Cost Volume",
     "authors": [
       "Deqing Sun",
@@ -103,9 +104,9 @@
     "pdf_url": "https://arxiv.org/pdf/1709.02371",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3584,
-    "citations_per_year": 385.8,
-    "recent_citations": 900,
+    "citation_count": 3598,
+    "citations_per_year": 386.6,
+    "recent_citations": 912,
     "influential_citations": 524,
     "counts_by_year": {
       "2012": 1,
@@ -115,23 +116,23 @@
       "2019": 229,
       "2020": 379,
       "2021": 487,
-      "2022": 511,
+      "2022": 512,
       "2023": 542,
-      "2024": 495,
-      "2025": 423,
-      "2026": 477
+      "2024": 496,
+      "2025": 425,
+      "2026": 487
     },
     "momentum": 1.58,
     "importance_score": 6.2,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.82,
+      "citation": 6.83,
       "github_star": 6.45,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 6.2
+      "velocity": 6.21
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -177,28 +178,28 @@
     "pdf_url": "https://arxiv.org/pdf/2111.13680",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 796,
-    "citations_per_year": 157.0,
-    "recent_citations": 463,
+    "citation_count": 802,
+    "citations_per_year": 157.7,
+    "recent_citations": 469,
     "influential_citations": 75,
     "counts_by_year": {
       "2022": 13,
       "2023": 132,
       "2024": 188,
-      "2025": 232,
-      "2026": 231
+      "2025": 234,
+      "2026": 235
     },
     "momentum": 2.09,
-    "importance_score": 5.95,
+    "importance_score": 5.96,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.57,
+      "citation": 5.58,
       "github_star": 5.79,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.66,
-      "velocity": 5.6
+      "velocity": 5.61
     },
     "tags": [
       "Oral",
@@ -218,7 +219,7 @@
   {
     "id": "2405.14793",
     "arxiv_id": "2405.14793",
-    "doi": "10.48550/arXiv.2405.14793",
+    "doi": "10.1007/978-3-031-72667-5_3",
     "title": "SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow",
     "authors": [
       "Yihan Wang",
@@ -241,27 +242,27 @@
     "pdf_url": "https://arxiv.org/pdf/2405.14793",
     "openreview_url": "https://openreview.net/forum?id=16witlcr1b",
     "openreview_average": null,
-    "citation_count": 350,
-    "citations_per_year": 135.6,
-    "recent_citations": 344,
+    "citation_count": 357,
+    "citations_per_year": 137.4,
+    "recent_citations": 351,
     "influential_citations": 52,
     "counts_by_year": {
       "2023": 1,
       "2024": 5,
-      "2025": 95,
-      "2026": 249
+      "2025": 94,
+      "2026": 257
     },
     "momentum": 5.0,
-    "importance_score": 5.69,
+    "importance_score": 5.7,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.89,
-      "github_star": 5.7,
+      "citation": 4.9,
+      "github_star": 5.71,
       "huggingface_downloads": 1.21,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.33
+      "velocity": 5.34
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -279,6 +280,7 @@
         "platform": "Hugging Face",
         "id": "MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
         "url": "https://huggingface.co/MemorySlices/Tartan-C-T-TSKH-spring540x960-M",
+        "likes": 5,
         "downloads": 0
       },
       {
@@ -286,7 +288,7 @@
         "platform": "GitHub",
         "id": "princeton-vl/SEA-RAFT",
         "url": "https://github.com/princeton-vl/SEA-RAFT",
-        "stars": 730
+        "stars": 732
       }
     ]
   },
@@ -320,9 +322,9 @@
     "pdf_url": "https://arxiv.org/pdf/2104.02409",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 577,
-    "citations_per_year": 101.0,
-    "recent_citations": 244,
+    "citation_count": 581,
+    "citations_per_year": 101.4,
+    "recent_citations": 248,
     "influential_citations": 100,
     "counts_by_year": {
       "2021": 4,
@@ -330,19 +332,19 @@
       "2023": 119,
       "2024": 141,
       "2025": 129,
-      "2026": 115
+      "2026": 119
     },
     "momentum": 1.55,
     "importance_score": 5.45,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.3,
+      "citation": 5.31,
       "github_star": 5.03,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 5.01
+      "velocity": 5.03
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -354,6 +356,7 @@
         "platform": "Hugging Face",
         "id": "pxlpshr/pytti-models",
         "url": "https://huggingface.co/pxlpshr/pytti-models",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -390,25 +393,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.21526",
     "openreview_url": "https://openreview.net/forum?id=HTqGE0KcuF",
     "openreview_average": null,
-    "citation_count": 60,
-    "citations_per_year": 40.3,
-    "recent_citations": 60,
+    "citation_count": 61,
+    "citations_per_year": 40.5,
+    "recent_citations": 61,
     "influential_citations": 11,
     "counts_by_year": {
-      "2025": 3,
-      "2026": 57
+      "2025": 2,
+      "2026": 59
     },
     "momentum": null,
-    "importance_score": 5.28,
+    "importance_score": 5.34,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 3.43,
+      "citation": 3.44,
       "github_star": 4.93,
-      "huggingface_downloads": 2.37,
+      "huggingface_downloads": 2.89,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.68,
-      "velocity": 3.75
+      "velocity": 3.76
     },
     "tags": [
       "Oral",
@@ -421,7 +424,8 @@
         "platform": "Hugging Face",
         "id": "LibreYOLO/LibreWAFTm-flow",
         "url": "https://huggingface.co/LibreYOLO/LibreWAFTm-flow",
-        "downloads": 57
+        "likes": 0,
+        "downloads": 141
       },
       {
         "type": "code",
@@ -462,25 +466,25 @@
     "pdf_url": "https://arxiv.org/pdf/2503.14880",
     "openreview_url": "https://openreview.net/forum?id=WnLPsdoso2",
     "openreview_average": null,
-    "citation_count": 80,
-    "citations_per_year": 45.4,
-    "recent_citations": 80,
+    "citation_count": 82,
+    "citations_per_year": 46.1,
+    "recent_citations": 82,
     "influential_citations": 12,
     "counts_by_year": {
       "2025": 11,
-      "2026": 69
+      "2026": 71
     },
     "momentum": null,
-    "importance_score": 5.06,
+    "importance_score": 5.07,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.66,
+      "citation": 3.68,
       "github_star": 5.48,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 4.01
+      "velocity": 4.03
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -498,7 +502,7 @@
         "platform": "GitHub",
         "id": "hmorimitsu/ptlflow",
         "url": "https://github.com/hmorimitsu/ptlflow",
-        "stars": 565
+        "stars": 566
       }
     ]
   },
@@ -531,26 +535,26 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3123,
-    "citations_per_year": 152.7,
-    "recent_citations": 380,
+    "citation_count": 3130,
+    "citations_per_year": 152.9,
+    "recent_citations": 384,
     "influential_citations": 0,
     "counts_by_year": {
       "2012": 179,
       "2013": 163,
       "2014": 199,
-      "2015": 175,
+      "2015": 176,
       "2016": 175,
       "2017": 186,
-      "2018": 152,
+      "2018": 153,
       "2019": 164,
       "2020": 152,
       "2021": 169,
       "2022": 127,
-      "2023": 166,
-      "2024": 145,
-      "2025": 162,
-      "2026": 218
+      "2023": 165,
+      "2024": 147,
+      "2025": 164,
+      "2026": 220
     },
     "momentum": 0.98,
     "importance_score": 5.04,
@@ -562,7 +566,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.87,
-      "velocity": 5.42
+      "velocity": 5.43
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -572,7 +576,7 @@
   {
     "id": "2003.13045",
     "arxiv_id": "2003.13045",
-    "doi": "10.48550/arXiv.2003.13045",
+    "doi": "10.1109/cvpr42600.2020.00652",
     "title": "Learning by Analogy: Reliable Supervision from Transformations for Unsupervised Optical Flow Estimation",
     "authors": [
       "Liang Liu",
@@ -603,9 +607,9 @@
     "pdf_url": "https://arxiv.org/pdf/2003.13045",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 269,
+    "citation_count": 270,
     "citations_per_year": 40.0,
-    "recent_citations": 69,
+    "recent_citations": 70,
     "influential_citations": 41,
     "counts_by_year": {
       "2012": 1,
@@ -615,7 +619,7 @@
       "2023": 58,
       "2024": 43,
       "2025": 33,
-      "2026": 36
+      "2026": 37
     },
     "momentum": 0.99,
     "importance_score": 5.04,
@@ -627,7 +631,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 3.87
+      "velocity": 3.89
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -671,27 +675,27 @@
     "pdf_url": "https://arxiv.org/pdf/2303.01943",
     "openreview_url": "https://openreview.net/forum?id=JY05wVsoL5",
     "openreview_average": null,
-    "citation_count": 294,
-    "citations_per_year": 77.3,
-    "recent_citations": 261,
+    "citation_count": 299,
+    "citations_per_year": 78.2,
+    "recent_citations": 266,
     "influential_citations": 33,
     "counts_by_year": {
       "2023": 9,
       "2024": 24,
-      "2025": 77,
-      "2026": 184
+      "2025": 76,
+      "2026": 190
     },
     "momentum": 4.67,
     "importance_score": 4.99,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.74,
+      "citation": 4.75,
       "github_star": 0.0,
       "huggingface_downloads": 3.56,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.08
+      "velocity": 5.09
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -730,9 +734,9 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1484,
-    "citations_per_year": 156.6,
-    "recent_citations": 434,
+    "citation_count": 1691,
+    "citations_per_year": 178.1,
+    "recent_citations": 437,
     "influential_citations": 133,
     "counts_by_year": {
       "2017": 9,
@@ -744,13 +748,13 @@
       "2023": 256,
       "2024": 239,
       "2025": 230,
-      "2026": 204
+      "2026": 207
     },
     "momentum": 1.47,
-    "importance_score": 4.94,
+    "importance_score": 4.96,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.09,
+      "citation": 6.2,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -801,12 +805,12 @@
       "2026": 16
     },
     "momentum": null,
-    "importance_score": 4.82,
+    "importance_score": 4.81,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 2.45,
       "github_star": 4.09,
-      "huggingface_downloads": 5.23,
+      "huggingface_downloads": 5.13,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
@@ -828,7 +832,8 @@
         "platform": "Hugging Face",
         "id": "egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
         "url": "https://huggingface.co/egorchistov/optical-flow-MEMFOF-Tartan-T-TSKH",
-        "downloads": 7840
+        "likes": 8,
+        "downloads": 6523
       },
       {
         "type": "code",
@@ -842,7 +847,7 @@
   {
     "id": "2203.16194",
     "arxiv_id": "2203.16194",
-    "doi": "10.48550/arXiv.2203.16194",
+    "doi": "10.1007/978-3-031-19790-1_40",
     "title": "FlowFormer: A Transformer Architecture for Optical Flow",
     "authors": [
       "Zhaoyang Huang",
@@ -873,16 +878,16 @@
     "pdf_url": "https://arxiv.org/pdf/2203.16194",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 655,
+    "citation_count": 657,
     "citations_per_year": 138.4,
-    "recent_citations": 373,
+    "recent_citations": 375,
     "influential_citations": 61,
     "counts_by_year": {
       "2022": 12,
       "2023": 110,
       "2024": 160,
       "2025": 190,
-      "2026": 183
+      "2026": 185
     },
     "momentum": 2.02,
     "importance_score": 4.81,
@@ -926,9 +931,9 @@
     "pdf_url": "https://arxiv.org/pdf/2003.05534",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 597,
-    "citations_per_year": 88.0,
-    "recent_citations": 224,
+    "citation_count": 599,
+    "citations_per_year": 88.1,
+    "recent_citations": 226,
     "influential_citations": 95,
     "counts_by_year": {
       "2020": 7,
@@ -937,7 +942,7 @@
       "2023": 106,
       "2024": 105,
       "2025": 116,
-      "2026": 108
+      "2026": 110
     },
     "momentum": 1.55,
     "importance_score": 4.68,
@@ -998,8 +1003,8 @@
     "counts_by_year": {
       "2023": 15,
       "2024": 68,
-      "2025": 72,
-      "2026": 89
+      "2025": 71,
+      "2026": 90
     },
     "momentum": 1.73,
     "importance_score": 4.5,
@@ -1021,7 +1026,7 @@
   {
     "id": "1711.07837",
     "arxiv_id": "1711.07837",
-    "doi": "10.48550/arXiv.1711.07837",
+    "doi": "10.1609/aaai.v32i1.12276",
     "title": "UnFlow: Unsupervised Learning of Optical Flow with a Bidirectional Census Loss",
     "authors": [
       "Simon Meister",
@@ -1044,9 +1049,9 @@
     "pdf_url": "https://arxiv.org/pdf/1711.07837",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 472,
+    "citation_count": 473,
     "citations_per_year": 52.0,
-    "recent_citations": 81,
+    "recent_citations": 82,
     "influential_citations": 74,
     "counts_by_year": {
       "2017": 1,
@@ -1058,19 +1063,19 @@
       "2023": 77,
       "2024": 67,
       "2025": 32,
-      "2026": 49
+      "2026": 50
     },
     "momentum": 0.65,
     "importance_score": 4.42,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.13,
+      "citation": 5.14,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 4.02
+      "velocity": 4.03
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -1112,25 +1117,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.09368",
     "openreview_url": "https://openreview.net/forum?id=RebPBMrMmk",
     "openreview_average": null,
-    "citation_count": 16,
-    "citations_per_year": 10.0,
-    "recent_citations": 16,
+    "citation_count": 17,
+    "citations_per_year": 10.5,
+    "recent_citations": 17,
     "influential_citations": 1,
     "counts_by_year": {
       "2025": 5,
-      "2026": 11
+      "2026": 12
     },
     "momentum": null,
-    "importance_score": 4.39,
+    "importance_score": 4.41,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.36,
+      "citation": 2.41,
       "github_star": 3.33,
       "huggingface_downloads": 2.38,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 2.58
+      "velocity": 2.63
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -1187,35 +1192,36 @@
     "pdf_url": "https://arxiv.org/pdf/1504.06852",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 513,
-    "citations_per_year": 44.0,
-    "recent_citations": 62,
+    "citation_count": 5323,
+    "citations_per_year": 456.0,
+    "recent_citations": 1057,
     "influential_citations": 657,
     "counts_by_year": {
-      "2015": 10,
-      "2016": 34,
-      "2017": 65,
-      "2018": 53,
-      "2019": 55,
-      "2020": 51,
-      "2021": 60,
-      "2022": 52,
-      "2023": 33,
-      "2024": 38,
-      "2025": 32,
-      "2026": 30
+      "2012": 1,
+      "2015": 4,
+      "2016": 62,
+      "2017": 192,
+      "2018": 333,
+      "2019": 498,
+      "2020": 585,
+      "2021": 688,
+      "2022": 654,
+      "2023": 649,
+      "2024": 598,
+      "2025": 525,
+      "2026": 532
     },
     "momentum": 0.71,
-    "importance_score": 4.37,
+    "importance_score": 5.3,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.2,
+      "citation": 7.15,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.78
+      "velocity": 6.35
     },
     "tags": [
       "Optical Flow, Stereo & Frame Interpolation"
@@ -1280,7 +1286,7 @@
   {
     "id": "1808.01838",
     "arxiv_id": "1808.01838",
-    "doi": "10.48550/arXiv.1808.01838",
+    "doi": "10.1007/978-3-030-01258-8_38",
     "title": "Occlusions, Motion and Depth Boundaries with a Generic Network for Disparity, Optical Flow or Scene Flow Estimation",
     "authors": [
       "Eddy Ilg",
@@ -1364,15 +1370,15 @@
     "pdf_url": "https://arxiv.org/pdf/1703.04309",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 140,
-    "citations_per_year": 14.3,
+    "citation_count": 141,
+    "citations_per_year": 14.4,
     "recent_citations": 36,
     "influential_citations": 269,
     "counts_by_year": {
       "2017": 8,
       "2018": 24,
       "2019": 22,
-      "2020": 10,
+      "2020": 11,
       "2021": 12,
       "2022": 12,
       "2023": 9,

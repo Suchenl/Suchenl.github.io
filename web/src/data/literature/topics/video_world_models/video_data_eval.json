@@ -37,28 +37,28 @@
     "pdf_url": "https://arxiv.org/pdf/2311.17982",
     "openreview_url": "https://openreview.net/forum?id=kFCQpe3UyB",
     "openreview_average": null,
-    "citation_count": 2947,
-    "citations_per_year": 961.9,
-    "recent_citations": 2844,
+    "citation_count": 3013,
+    "citations_per_year": 978.2,
+    "recent_citations": 2910,
     "influential_citations": 470,
     "counts_by_year": {
       "2013": 1,
       "2023": 1,
       "2024": 100,
-      "2025": 683,
-      "2026": 2161
+      "2025": 684,
+      "2026": 2226
     },
     "momentum": 5.0,
-    "importance_score": 6.92,
+    "importance_score": 6.93,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.66,
-      "github_star": 6.52,
+      "citation": 6.68,
+      "github_star": 6.53,
       "huggingface_downloads": 4.79,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 7.25
+      "velocity": 7.27
     },
     "tags": [
       "Video Datasets & Benchmarks"
@@ -83,7 +83,7 @@
         "platform": "GitHub",
         "id": "Vchitect/VBench",
         "url": "https://github.com/Vchitect/VBench",
-        "stars": 1883
+        "stars": 1891
       }
     ]
   },
@@ -123,27 +123,27 @@
     "pdf_url": "https://arxiv.org/pdf/2310.11440",
     "openreview_url": "https://openreview.net/forum?id=PTOubazzGg",
     "openreview_average": null,
-    "citation_count": 595,
-    "citations_per_year": 187.0,
-    "recent_citations": 532,
+    "citation_count": 611,
+    "citations_per_year": 191.1,
+    "recent_citations": 548,
     "influential_citations": 48,
     "counts_by_year": {
       "2023": 1,
       "2024": 62,
-      "2025": 169,
-      "2026": 363
+      "2025": 170,
+      "2026": 378
     },
     "momentum": 5.0,
-    "importance_score": 5.96,
+    "importance_score": 5.97,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.33,
+      "citation": 5.35,
       "github_star": 4.57,
       "huggingface_downloads": 4.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 5.72
+      "velocity": 5.75
     },
     "tags": [
       "Video Datasets & Benchmarks"
@@ -168,7 +168,7 @@
         "platform": "GitHub",
         "id": "EvalCrafter/EvalCrafter",
         "url": "https://github.com/EvalCrafter/EvalCrafter",
-        "stars": 197
+        "stars": 196
       }
     ]
   },
@@ -210,25 +210,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.12201",
     "openreview_url": "https://openreview.net/forum?id=1y1YFKb9pp",
     "openreview_average": null,
-    "citation_count": 127,
-    "citations_per_year": 100.2,
-    "recent_citations": 127,
+    "citation_count": 130,
+    "citations_per_year": 101.2,
+    "recent_citations": 130,
     "influential_citations": 5,
     "counts_by_year": {
       "2025": 1,
-      "2026": 126
+      "2026": 129
     },
     "momentum": null,
-    "importance_score": 5.8,
+    "importance_score": 5.81,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.04,
+      "citation": 4.06,
       "github_star": 5.39,
       "huggingface_downloads": 6.46,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.58,
-      "velocity": 4.42
+      "velocity": 4.44
     },
     "tags": [
       "Video Datasets & Benchmarks"
@@ -239,7 +239,7 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2509.12201",
-        "upvotes": 107
+        "upvotes": 106
       },
       {
         "type": "model",
@@ -260,7 +260,7 @@
   {
     "id": "2007.10937",
     "arxiv_id": "2007.10937",
-    "doi": "10.48550/arXiv.2007.10937",
+    "doi": "10.1007/978-3-030-58548-8_41",
     "title": "MovieNet: A Holistic Dataset for Movie Understanding",
     "authors": [
       "Qingqiu Huang",
@@ -286,32 +286,33 @@
     "pdf_url": "https://arxiv.org/pdf/2007.10937",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 397,
-    "citations_per_year": 61.8,
-    "recent_citations": 210,
+    "citation_count": 401,
+    "citations_per_year": 62.3,
+    "recent_citations": 213,
     "influential_citations": 65,
     "counts_by_year": {
       "2020": 7,
       "2021": 23,
-      "2022": 35,
+      "2022": 36,
       "2023": 55,
       "2024": 67,
-      "2025": 96,
-      "2026": 114
+      "2025": 97,
+      "2026": 116
     },
     "momentum": 2.57,
-    "importance_score": 5.03,
-    "venue_score": 7.0,
+    "importance_score": 5.13,
+    "venue_score": 8.0,
     "cis_components": {
-      "citation": 4.99,
+      "citation": 5.0,
       "github_star": 0.0,
       "huggingface_downloads": 3.88,
       "openreview": 5.0,
-      "venue": 7.0,
+      "venue": 8.0,
       "novelty": 9.8,
-      "velocity": 4.88
+      "velocity": 4.89
     },
     "tags": [
+      "Spotlight",
       "Video Datasets & Benchmarks"
     ],
     "note_href": null,
@@ -358,25 +359,25 @@
     "pdf_url": "https://arxiv.org/pdf/2411.15262",
     "openreview_url": "https://openreview.net/forum?id=Plf3vZv6Oq",
     "openreview_average": null,
-    "citation_count": 63,
-    "citations_per_year": 30.3,
-    "recent_citations": 63,
+    "citation_count": 66,
+    "citations_per_year": 31.5,
+    "recent_citations": 66,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 8,
-      "2026": 55
+      "2026": 58
     },
     "momentum": null,
-    "importance_score": 4.73,
+    "importance_score": 4.74,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.47,
+      "citation": 3.51,
       "github_star": 4.04,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 3.79
+      "velocity": 3.83
     },
     "tags": [
       "Video Datasets & Benchmarks"
@@ -499,25 +500,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.18851",
     "openreview_url": "https://openreview.net/forum?id=IjqKXnzUXx",
     "openreview_average": null,
-    "citation_count": 28,
-    "citations_per_year": 18.7,
-    "recent_citations": 28,
+    "citation_count": 29,
+    "citations_per_year": 19.2,
+    "recent_citations": 29,
     "influential_citations": 0,
     "counts_by_year": {
       "2025": 2,
-      "2026": 26
+      "2026": 27
     },
     "momentum": null,
-    "importance_score": 4.65,
+    "importance_score": 4.67,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.81,
+      "citation": 2.84,
       "github_star": 4.17,
       "huggingface_downloads": 1.97,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.07
+      "velocity": 3.1
     },
     "tags": [
       "Video Datasets & Benchmarks"
@@ -574,24 +575,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.08091",
     "openreview_url": "https://openreview.net/forum?id=xgvtY7U2Rn",
     "openreview_average": null,
-    "citation_count": 26,
-    "citations_per_year": 47.7,
-    "recent_citations": 26,
+    "citation_count": 30,
+    "citations_per_year": 53.5,
+    "recent_citations": 30,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 26
+      "2026": 30
     },
     "momentum": null,
-    "importance_score": 3.73,
+    "importance_score": 3.77,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.75,
+      "citation": 2.86,
       "github_star": 3.43,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 3.0
+      "velocity": 3.13
     },
     "tags": [
       "Video Datasets & Benchmarks"

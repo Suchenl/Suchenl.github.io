@@ -32,25 +32,25 @@
     "pdf_url": "https://arxiv.org/pdf/2501.14195",
     "openreview_url": "https://openreview.net/forum?id=uzz3qAYy0D",
     "openreview_average": null,
-    "citation_count": 51,
-    "citations_per_year": 26.7,
-    "recent_citations": 51,
+    "citation_count": 52,
+    "citations_per_year": 27.0,
+    "recent_citations": 52,
     "influential_citations": 5,
     "counts_by_year": {
       "2025": 10,
-      "2026": 41
+      "2026": 42
     },
     "momentum": null,
-    "importance_score": 4.56,
+    "importance_score": 4.57,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.29,
+      "citation": 3.31,
       "github_star": 3.54,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.55,
-      "velocity": 3.6
+      "velocity": 3.62
     },
     "tags": [
       "Video Watermarking & Tamper Localization"
@@ -93,28 +93,28 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 124,
-    "citations_per_year": 33.2,
-    "recent_citations": 93,
+    "citation_count": 145,
+    "citations_per_year": 38.6,
+    "recent_citations": 98,
     "influential_citations": 14,
     "counts_by_year": {
       "2022": 4,
       "2023": 14,
       "2024": 29,
       "2025": 37,
-      "2026": 56
+      "2026": 61
     },
     "momentum": 2.36,
-    "importance_score": 4.3,
+    "importance_score": 4.33,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.03,
+      "citation": 4.15,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 4.14
+      "velocity": 4.19
     },
     "tags": [
       "Video Watermarking & Tamper Localization"
@@ -150,9 +150,9 @@
     "pdf_url": "https://arxiv.org/pdf/1909.01285",
     "openreview_url": "https://openreview.net/forum?id=OdVo0C24T4",
     "openreview_average": null,
-    "citation_count": 339,
-    "citations_per_year": 46.4,
-    "recent_citations": 246,
+    "citation_count": 343,
+    "citations_per_year": 46.9,
+    "recent_citations": 250,
     "influential_citations": 39,
     "counts_by_year": {
       "2020": 2,
@@ -161,19 +161,19 @@
       "2023": 25,
       "2024": 52,
       "2025": 86,
-      "2026": 160
+      "2026": 164
     },
     "momentum": 4.62,
-    "importance_score": 4.08,
+    "importance_score": 4.09,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.86,
+      "citation": 4.87,
       "github_star": 0.0,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 5.02
+      "velocity": 5.04
     },
     "tags": [
       "Video Watermarking & Tamper Localization"
@@ -216,26 +216,26 @@
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3581783.3612270",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 55,
-    "citations_per_year": 17.4,
-    "recent_citations": 49,
+    "citation_count": 62,
+    "citations_per_year": 19.5,
+    "recent_citations": 52,
     "influential_citations": 8,
     "counts_by_year": {
       "2024": 10,
       "2025": 14,
-      "2026": 35
+      "2026": 38
     },
     "momentum": 1.4,
-    "importance_score": 4.04,
+    "importance_score": 4.07,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.36,
+      "citation": 3.45,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.57
+      "velocity": 3.62
     },
     "tags": [
       "Video Watermarking & Tamper Localization"
@@ -270,22 +270,26 @@
     "pdf_url": "https://arxiv.org/pdf/2404.16824",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 42,
-    "citations_per_year": 19.5,
-    "recent_citations": 39,
+    "citation_count": 47,
+    "citations_per_year": 21.7,
+    "recent_citations": 41,
     "influential_citations": 0,
-    "counts_by_year": {},
+    "counts_by_year": {
+      "2024": 6,
+      "2025": 21,
+      "2026": 20
+    },
     "momentum": null,
-    "importance_score": 3.97,
+    "importance_score": 4.0,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.14,
+      "citation": 3.23,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.75,
-      "velocity": 3.36
+      "velocity": 3.41
     },
     "tags": [
       "Video Watermarking & Tamper Localization"
@@ -316,8 +320,8 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 285,
-    "citations_per_year": 29.9,
+    "citation_count": 333,
+    "citations_per_year": 34.8,
     "recent_citations": 71,
     "influential_citations": 9,
     "counts_by_year": {
@@ -333,10 +337,10 @@
       "2026": 32
     },
     "momentum": 1.19,
-    "importance_score": 3.95,
+    "importance_score": 3.97,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 4.71,
+      "citation": 4.84,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -375,8 +379,8 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 82,
-    "citations_per_year": 7.8,
+    "citation_count": 90,
+    "citations_per_year": 8.6,
     "recent_citations": 12,
     "influential_citations": 9,
     "counts_by_year": {
@@ -392,10 +396,10 @@
       "2026": 5
     },
     "momentum": 0.72,
-    "importance_score": 3.41,
+    "importance_score": 3.42,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.68,
+      "citation": 3.76,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,

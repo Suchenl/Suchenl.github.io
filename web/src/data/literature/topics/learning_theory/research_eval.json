@@ -38,24 +38,24 @@
     "pdf_url": "https://arxiv.org/pdf/2609.36054",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 17,
-    "citations_per_year": 34.0,
-    "recent_citations": 17,
+    "citation_count": 18,
+    "citations_per_year": 36.0,
+    "recent_citations": 18,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 17
+      "2026": 18
     },
     "momentum": null,
-    "importance_score": 3.09,
+    "importance_score": 3.11,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.41,
+      "citation": 2.45,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.8,
-      "velocity": 2.63
+      "velocity": 2.68
     },
     "tags": [
       "Peer Review & AI R&D"
@@ -138,24 +138,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.06591",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2,
-    "citations_per_year": 4.0,
-    "recent_citations": 2,
+    "citation_count": 3,
+    "citations_per_year": 6.0,
+    "recent_citations": 3,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 2
+      "2026": 3
     },
     "momentum": null,
-    "importance_score": 2.46,
+    "importance_score": 2.56,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 0.92,
+      "citation": 1.16,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.81,
-      "velocity": 1.0
+      "velocity": 1.26
     },
     "tags": [
       "Peer Review & AI R&D"

@@ -30,26 +30,26 @@
     "pdf_url": "https://arxiv.org/pdf/2412.03572",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 543,
-    "citations_per_year": 265.1,
-    "recent_citations": 542,
+    "citation_count": 551,
+    "citations_per_year": 266.9,
+    "recent_citations": 550,
     "influential_citations": 59,
     "counts_by_year": {
       "2024": 1,
       "2025": 90,
-      "2026": 452
+      "2026": 460
     },
     "momentum": 5.0,
     "importance_score": 5.8,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.25,
+      "citation": 5.26,
       "github_star": 5.68,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 5.74
+      "velocity": 5.75
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -67,6 +67,7 @@
         "platform": "Hugging Face",
         "id": "facebook/nwm",
         "url": "https://huggingface.co/facebook/nwm",
+        "likes": 80,
         "downloads": 0
       },
       {
@@ -81,7 +82,7 @@
   {
     "id": "2504.12369",
     "arxiv_id": "2504.12369",
-    "doi": "10.48550/arXiv.2504.12369",
+    "doi": "10.52202/085713-1659",
     "title": "WorldMem: Long-term Consistent World Simulation with Memory",
     "authors": [
       "Zeqi Xiao",
@@ -110,25 +111,25 @@
     "pdf_url": "https://arxiv.org/pdf/2504.12369",
     "openreview_url": "https://openreview.net/forum?id=c6CAVKlKmU",
     "openreview_average": null,
-    "citation_count": 327,
-    "citations_per_year": 194.2,
-    "recent_citations": 327,
+    "citation_count": 348,
+    "citations_per_year": 204.7,
+    "recent_citations": 348,
     "influential_citations": 38,
     "counts_by_year": {
       "2025": 36,
-      "2026": 291
+      "2026": 312
     },
     "momentum": null,
-    "importance_score": 5.68,
+    "importance_score": 5.71,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.83,
+      "citation": 4.88,
       "github_star": 5.2,
       "huggingface_downloads": 2.09,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 5.28
+      "velocity": 5.34
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -146,6 +147,7 @@
         "platform": "Hugging Face",
         "id": "BonanDing/DeMemWM",
         "url": "https://huggingface.co/BonanDing/DeMemWM",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -194,24 +196,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.02393",
     "openreview_url": "https://openreview.net/forum?id=27m3BuajLs",
     "openreview_average": null,
-    "citation_count": 68,
-    "citations_per_year": 76.9,
-    "recent_citations": 68,
+    "citation_count": 70,
+    "citations_per_year": 77.7,
+    "recent_citations": 70,
     "influential_citations": 7,
     "counts_by_year": {
-      "2026": 68
+      "2026": 70
     },
     "momentum": null,
-    "importance_score": 5.01,
+    "importance_score": 5.02,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.53,
+      "citation": 3.55,
       "github_star": 4.6,
       "huggingface_downloads": 1.75,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 3.86
+      "velocity": 3.89
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -229,6 +231,7 @@
         "platform": "Hugging Face",
         "id": "MeiGen-AI/Infinite-World",
         "url": "https://huggingface.co/MeiGen-AI/Infinite-World",
+        "likes": 5,
         "downloads": 0
       },
       {
@@ -269,25 +272,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.21657",
     "openreview_url": "https://openreview.net/forum?id=3q9vHEqsNx",
     "openreview_average": null,
-    "citation_count": 57,
-    "citations_per_year": 46.0,
-    "recent_citations": 57,
+    "citation_count": 60,
+    "citations_per_year": 47.7,
+    "recent_citations": 60,
     "influential_citations": 10,
     "counts_by_year": {
       "2025": 2,
-      "2026": 55
+      "2026": 58
     },
     "momentum": null,
-    "importance_score": 4.98,
+    "importance_score": 5.0,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.38,
+      "citation": 3.43,
       "github_star": 5.29,
       "huggingface_downloads": 1.05,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 3.7
+      "velocity": 3.75
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -305,6 +308,7 @@
         "platform": "Hugging Face",
         "id": "acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
         "url": "https://huggingface.co/acvlab/FantasyWorld-Wan2.1-I2V-14B-480P",
+        "likes": 6,
         "downloads": 0
       },
       {
@@ -426,24 +430,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.25716",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 48,
-    "citations_per_year": 64.7,
-    "recent_citations": 48,
+    "citation_count": 50,
+    "citations_per_year": 65.9,
+    "recent_citations": 50,
     "influential_citations": 8,
     "counts_by_year": {
-      "2026": 48
+      "2026": 50
     },
     "momentum": null,
-    "importance_score": 4.57,
+    "importance_score": 4.59,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.24,
+      "citation": 3.28,
       "github_star": 4.91,
       "huggingface_downloads": 4.19,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.62,
-      "velocity": 3.55
+      "velocity": 3.58
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -591,25 +595,25 @@
     "pdf_url": "https://arxiv.org/pdf/2604.08995",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 183,
-    "citations_per_year": 261.1,
-    "recent_citations": 183,
+    "citation_count": 192,
+    "citations_per_year": 267.7,
+    "recent_citations": 192,
     "influential_citations": 48,
     "counts_by_year": {
       "2025": 1,
-      "2026": 182
+      "2026": 191
     },
     "momentum": null,
-    "importance_score": 4.1,
+    "importance_score": 4.12,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.35,
+      "citation": 4.39,
       "github_star": 0.0,
       "huggingface_downloads": 2.3,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.56,
-      "velocity": 4.75
+      "velocity": 4.8
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -627,7 +631,7 @@
   {
     "id": "2511.09057",
     "arxiv_id": "2511.09057",
-    "doi": "10.48550/arXiv.2511.09057",
+    "doi": "10.1093/pnasnexus/pgag452",
     "title": "PAN: A World Model for General, Actionable, and Long-Horizon World Simulation",
     "authors": [
       "PAN Team",
@@ -660,25 +664,25 @@
     "pdf_url": "https://arxiv.org/pdf/2511.09057",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 74,
-    "citations_per_year": 66.7,
-    "recent_citations": 74,
+    "citation_count": 76,
+    "citations_per_year": 67.5,
+    "recent_citations": 76,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 5,
-      "2026": 69
+      "2026": 71
     },
     "momentum": null,
-    "importance_score": 3.83,
+    "importance_score": 3.84,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.6,
+      "citation": 3.62,
       "github_star": 0.0,
       "huggingface_downloads": 2.58,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 3.94
+      "velocity": 3.96
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -696,7 +700,7 @@
   {
     "id": "2508.15720",
     "arxiv_id": "2508.15720",
-    "doi": "10.48550/arXiv.2508.15720",
+    "doi": "10.52202/085713-1540",
     "title": "WorldWeaver: Generating Long-Horizon Video Worlds via Rich Perception",
     "authors": [
       "Zhiheng Liu",
@@ -729,25 +733,25 @@
     "pdf_url": "https://arxiv.org/pdf/2508.15720",
     "openreview_url": "https://openreview.net/forum?id=qI64pCXNXn",
     "openreview_average": null,
-    "citation_count": 23,
-    "citations_per_year": 17.2,
-    "recent_citations": 23,
+    "citation_count": 25,
+    "citations_per_year": 18.5,
+    "recent_citations": 25,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 2,
-      "2026": 21
+      "2026": 23
     },
     "momentum": null,
-    "importance_score": 3.77,
+    "importance_score": 3.79,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.65,
+      "citation": 2.72,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 2.9
+      "velocity": 2.97
     },
     "tags": [
       "World Models & Interactive Simulation"
@@ -822,6 +826,7 @@
         "platform": "Hugging Face",
         "id": "catnip-ai-tech/MaineCoon",
         "url": "https://huggingface.co/catnip-ai-tech/MaineCoon",
+        "likes": 28,
         "downloads": 0
       },
       {
@@ -861,11 +866,11 @@
     "influential_citations": 0,
     "counts_by_year": {},
     "momentum": null,
-    "importance_score": 2.25,
+    "importance_score": 3.21,
     "venue_score": 3.0,
     "cis_components": {
       "citation": 0.0,
-      "github_star": 0.0,
+      "github_star": 6.41,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
@@ -882,7 +887,7 @@
         "platform": "GitHub",
         "id": "Tencent-Hunyuan/HY-WorldPlay",
         "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
-        "stars": 0
+        "stars": 1650
       }
     ]
   }

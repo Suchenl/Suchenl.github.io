@@ -29,26 +29,26 @@
     "pdf_url": "https://arxiv.org/pdf/2503.11651",
     "openreview_url": "https://openreview.net/forum?id=ygXBXaeWjF",
     "openreview_average": null,
-    "citation_count": 3392,
-    "citations_per_year": 1911.9,
-    "recent_citations": 3384,
+    "citation_count": 3482,
+    "citations_per_year": 1944.6,
+    "recent_citations": 3474,
     "influential_citations": 667,
     "counts_by_year": {
       "2024": 7,
       "2025": 297,
-      "2026": 3087
+      "2026": 3177
     },
     "momentum": 5.0,
-    "importance_score": 7.54,
+    "importance_score": 7.55,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.78,
+      "citation": 6.8,
       "github_star": 8.31,
-      "huggingface_downloads": 7.92,
+      "huggingface_downloads": 7.86,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
-      "velocity": 7.41
+      "velocity": 7.43
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -66,14 +66,15 @@
         "platform": "Hugging Face",
         "id": "facebook/VGGT-1B",
         "url": "https://huggingface.co/facebook/VGGT-1B",
-        "downloads": 778452
+        "likes": 163,
+        "downloads": 698201
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "facebookresearch/vggt",
         "url": "https://github.com/facebookresearch/vggt",
-        "stars": 14813
+        "stars": 14855
       }
     ]
   },
@@ -108,27 +109,27 @@
     "pdf_url": "https://arxiv.org/pdf/2401.10891",
     "openreview_url": "https://openreview.net/forum?id=UAq6cctLDE",
     "openreview_average": null,
-    "citation_count": 3139,
-    "citations_per_year": 1073.5,
-    "recent_citations": 2795,
+    "citation_count": 3177,
+    "citations_per_year": 1080.4,
+    "recent_citations": 2832,
     "influential_citations": 285,
     "counts_by_year": {
       "2023": 6,
-      "2024": 338,
-      "2025": 1219,
-      "2026": 1576
+      "2024": 339,
+      "2025": 1220,
+      "2026": 1612
     },
     "momentum": 5.0,
     "importance_score": 7.46,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.71,
+      "citation": 6.72,
       "github_star": 7.8,
       "huggingface_downloads": 8.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 7.23
+      "velocity": 7.25
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -146,7 +147,8 @@
         "platform": "Hugging Face",
         "id": "depth-anything/Depth-Anything-V2-Small-hf",
         "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
-        "downloads": 1445015
+        "likes": 72,
+        "downloads": 1451931
       },
       {
         "type": "code",
@@ -188,25 +190,25 @@
     "pdf_url": "https://arxiv.org/pdf/2511.10647",
     "openreview_url": "https://openreview.net/forum?id=yirunib8l8",
     "openreview_average": null,
-    "citation_count": 1459,
-    "citations_per_year": 1319.1,
-    "recent_citations": 1459,
+    "citation_count": 1520,
+    "citations_per_year": 1354.1,
+    "recent_citations": 1520,
     "influential_citations": 330,
     "counts_by_year": {
       "2025": 5,
-      "2026": 1454
+      "2026": 1515
     },
     "momentum": null,
-    "importance_score": 7.23,
+    "importance_score": 7.27,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 6.07,
+      "citation": 6.11,
       "github_star": 7.64,
-      "huggingface_downloads": 6.61,
+      "huggingface_downloads": 6.88,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.65,
-      "velocity": 6.64
+      "velocity": 6.68
     },
     "tags": [
       "Oral",
@@ -225,14 +227,15 @@
         "platform": "Hugging Face",
         "id": "depth-anything/DA3-BASE",
         "url": "https://huggingface.co/depth-anything/DA3-BASE",
-        "downloads": 82373
+        "likes": 49,
+        "downloads": 131067
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "ByteDance-Seed/depth-anything-3",
         "url": "https://github.com/ByteDance-Seed/depth-anything-3",
-        "stars": 6843
+        "stars": 6878
       }
     ]
   },
@@ -262,29 +265,29 @@
     "pdf_url": "https://arxiv.org/pdf/2103.13413",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 4421,
-    "citations_per_year": 769.3,
-    "recent_citations": 2717,
+    "citation_count": 4460,
+    "citations_per_year": 773.9,
+    "recent_citations": 2754,
     "influential_citations": 397,
     "counts_by_year": {
       "2021": 54,
       "2022": 309,
       "2023": 550,
-      "2024": 790,
-      "2025": 1047,
-      "2026": 1670
+      "2024": 792,
+      "2025": 1046,
+      "2026": 1708
     },
     "momentum": 2.46,
-    "importance_score": 7.15,
+    "importance_score": 7.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.0,
+      "citation": 7.01,
       "github_star": 6.7,
-      "huggingface_downloads": 6.56,
+      "huggingface_downloads": 6.58,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.58,
-      "velocity": 7.21
+      "velocity": 7.22
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -302,14 +305,15 @@
         "platform": "Hugging Face",
         "id": "Intel/dpt-hybrid-midas",
         "url": "https://huggingface.co/Intel/dpt-hybrid-midas",
-        "downloads": 75602
+        "likes": 111,
+        "downloads": 78868
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "intel-isl/DPT",
         "url": "https://github.com/intel-isl/DPT",
-        "stars": 2324
+        "stars": 2325
       }
     ]
   },
@@ -341,27 +345,27 @@
     "pdf_url": "https://arxiv.org/pdf/2312.14132",
     "openreview_url": "https://openreview.net/forum?id=ByOa0E1oPw",
     "openreview_average": null,
-    "citation_count": 2822,
-    "citations_per_year": 939.6,
-    "recent_citations": 2734,
+    "citation_count": 2880,
+    "citations_per_year": 953.7,
+    "recent_citations": 2792,
     "influential_citations": 362,
     "counts_by_year": {
       "2023": 2,
       "2024": 84,
-      "2025": 680,
-      "2026": 2054
+      "2025": 681,
+      "2026": 2111
     },
     "momentum": 5.0,
     "importance_score": 7.14,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.62,
+      "citation": 6.64,
       "github_star": 7.71,
-      "huggingface_downloads": 5.37,
+      "huggingface_downloads": 5.34,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 7.21
+      "velocity": 7.23
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -379,14 +383,15 @@
         "platform": "Hugging Face",
         "id": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
         "url": "https://huggingface.co/naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
-        "downloads": 9920
+        "likes": 18,
+        "downloads": 9325
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "naver/dust3r",
         "url": "https://github.com/naver/dust3r",
-        "stars": 7436
+        "stars": 7441
       }
     ]
   },
@@ -427,27 +432,27 @@
     "pdf_url": "https://arxiv.org/pdf/2311.04400",
     "openreview_url": "https://openreview.net/forum?id=sllU8vvsFF",
     "openreview_average": null,
-    "citation_count": 1155,
-    "citations_per_year": 370.1,
-    "recent_citations": 982,
+    "citation_count": 1164,
+    "citations_per_year": 371.0,
+    "recent_citations": 991,
     "influential_citations": 147,
     "counts_by_year": {
       "2023": 2,
       "2024": 171,
-      "2025": 451,
-      "2026": 531
+      "2025": 452,
+      "2026": 539
     },
     "momentum": 5.0,
-    "importance_score": 7.0,
+    "importance_score": 7.01,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.88,
+      "citation": 5.89,
       "github_star": 6.18,
-      "huggingface_downloads": 7.8,
+      "huggingface_downloads": 7.78,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.63,
-      "velocity": 6.28
+      "velocity": 6.29
     },
     "tags": [
       "Oral",
@@ -466,14 +471,15 @@
         "platform": "Hugging Face",
         "id": "stabilityai/TripoSR",
         "url": "https://huggingface.co/stabilityai/TripoSR",
-        "downloads": 633919
+        "likes": 717,
+        "downloads": 608907
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "3dtopia/openlrm",
         "url": "https://github.com/3dtopia/openlrm",
-        "stars": 1263
+        "stars": 1265
       }
     ]
   },
@@ -514,25 +520,25 @@
     "pdf_url": "https://arxiv.org/pdf/2512.14692",
     "openreview_url": "https://openreview.net/forum?id=lIgcFvx2Bs",
     "openreview_average": null,
-    "citation_count": 380,
-    "citations_per_year": 374.1,
-    "recent_citations": 380,
+    "citation_count": 397,
+    "citations_per_year": 384.6,
+    "recent_citations": 397,
     "influential_citations": 112,
     "counts_by_year": {
       "2025": 2,
-      "2026": 378
+      "2026": 395
     },
     "momentum": null,
-    "importance_score": 6.84,
+    "importance_score": 6.86,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.95,
-      "github_star": 8.25,
-      "huggingface_downloads": 8.63,
+      "citation": 4.99,
+      "github_star": 8.26,
+      "huggingface_downloads": 8.66,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 5.42
+      "velocity": 5.46
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -550,14 +556,15 @@
         "platform": "Hugging Face",
         "id": "microsoft/TRELLIS.2-4B",
         "url": "https://huggingface.co/microsoft/TRELLIS.2-4B",
-        "downloads": 2652955
+        "likes": 1725,
+        "downloads": 2787320
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "microsoft/TRELLIS.2",
         "url": "https://github.com/microsoft/TRELLIS.2",
-        "stars": 13888
+        "stars": 14104
       }
     ]
   },
@@ -597,25 +604,25 @@
     "pdf_url": "https://arxiv.org/pdf/2507.13347",
     "openreview_url": "https://openreview.net/forum?id=DTQIjngDta",
     "openreview_average": null,
-    "citation_count": 823,
-    "citations_per_year": 574.8,
-    "recent_citations": 823,
+    "citation_count": 862,
+    "citations_per_year": 595.2,
+    "recent_citations": 862,
     "influential_citations": 141,
     "counts_by_year": {
       "2025": 20,
-      "2026": 803
+      "2026": 842
     },
     "momentum": null,
     "importance_score": 6.74,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.6,
+      "citation": 5.64,
       "github_star": 6.7,
-      "huggingface_downloads": 7.31,
+      "huggingface_downloads": 7.15,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 6.12
+      "velocity": 6.16
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -633,14 +640,15 @@
         "platform": "Hugging Face",
         "id": "yyfz233/Pi3",
         "url": "https://huggingface.co/yyfz233/Pi3",
-        "downloads": 276062
+        "likes": 22,
+        "downloads": 207910
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "yyfz/Pi3",
         "url": "https://github.com/yyfz/Pi3",
-        "stars": 2314
+        "stars": 2322
       }
     ]
   },
@@ -683,26 +691,26 @@
     "pdf_url": "https://arxiv.org/pdf/2312.16256",
     "openreview_url": "https://openreview.net/forum?id=xYcrJ0Wkas",
     "openreview_average": null,
-    "citation_count": 886,
-    "citations_per_year": 296.3,
-    "recent_citations": 863,
+    "citation_count": 907,
+    "citations_per_year": 301.7,
+    "recent_citations": 884,
     "influential_citations": 171,
     "counts_by_year": {
       "2024": 23,
-      "2025": 187,
-      "2026": 676
+      "2025": 188,
+      "2026": 696
     },
     "momentum": 5.0,
-    "importance_score": 6.43,
+    "importance_score": 6.44,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.66,
+      "citation": 5.68,
       "github_star": 5.67,
       "huggingface_downloads": 5.43,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 6.16
+      "velocity": 6.19
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -727,7 +735,7 @@
         "platform": "GitHub",
         "id": "DL3DV-10K/Dataset",
         "url": "https://github.com/DL3DV-10K/Dataset",
-        "stars": 704
+        "stars": 705
       }
     ]
   },
@@ -764,26 +772,26 @@
     "pdf_url": "https://arxiv.org/pdf/2410.03825",
     "openreview_url": "https://openreview.net/forum?id=lJpqxFgWCM",
     "openreview_average": null,
-    "citation_count": 623,
-    "citations_per_year": 281.3,
-    "recent_citations": 618,
+    "citation_count": 635,
+    "citations_per_year": 284.6,
+    "recent_citations": 630,
     "influential_citations": 77,
     "counts_by_year": {
       "2024": 5,
       "2025": 190,
-      "2026": 428
+      "2026": 440
     },
     "momentum": 5.0,
     "importance_score": 6.31,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 5.37,
+      "citation": 5.38,
       "github_star": 6.26,
-      "huggingface_downloads": 3.59,
+      "huggingface_downloads": 3.55,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.59,
-      "velocity": 5.86
+      "velocity": 5.88
     },
     "tags": [
       "Spotlight",
@@ -802,7 +810,8 @@
         "platform": "Hugging Face",
         "id": "Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
         "url": "https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
-        "downloads": 469
+        "likes": 22,
+        "downloads": 440
       },
       {
         "type": "code",
@@ -842,25 +851,25 @@
     "pdf_url": "https://arxiv.org/pdf/2501.12387",
     "openreview_url": "https://openreview.net/forum?id=XGahg3DVqv",
     "openreview_average": null,
-    "citation_count": 885,
-    "citations_per_year": 461.8,
-    "recent_citations": 885,
+    "citation_count": 910,
+    "citations_per_year": 470.8,
+    "recent_citations": 910,
     "influential_citations": 153,
     "counts_by_year": {
       "2025": 110,
-      "2026": 775
+      "2026": 800
     },
     "momentum": null,
-    "importance_score": 6.09,
+    "importance_score": 6.1,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.66,
+      "citation": 5.68,
       "github_star": 6.35,
       "huggingface_downloads": 0.94,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.19
+      "velocity": 6.21
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -878,6 +887,7 @@
         "platform": "Hugging Face",
         "id": "StarAtNyte1/metafood-cvpr2026-pipeline",
         "url": "https://huggingface.co/StarAtNyte1/metafood-cvpr2026-pipeline",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -885,7 +895,7 @@
         "platform": "GitHub",
         "id": "CUT3R/CUT3R",
         "url": "https://github.com/CUT3R/CUT3R",
-        "stars": 1534
+        "stars": 1535
       }
     ]
   },
@@ -912,26 +922,26 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 21085,
-    "citations_per_year": 604.4,
-    "recent_citations": 2434,
+    "citation_count": 21141,
+    "citations_per_year": 605.7,
+    "recent_citations": 2483,
     "influential_citations": 0,
     "counts_by_year": {
-      "2012": 866,
+      "2012": 867,
       "2013": 954,
       "2014": 939,
-      "2015": 1007,
-      "2016": 948,
-      "2017": 976,
-      "2018": 995,
-      "2019": 967,
+      "2015": 1008,
+      "2016": 950,
+      "2017": 979,
+      "2018": 993,
+      "2019": 968,
       "2020": 833,
       "2021": 976,
-      "2022": 1021,
+      "2022": 1022,
       "2023": 1079,
-      "2024": 1134,
-      "2025": 1119,
-      "2026": 1315
+      "2024": 1135,
+      "2025": 1120,
+      "2026": 1363
     },
     "momentum": 1.15,
     "importance_score": 5.69,
@@ -943,7 +953,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.76,
-      "velocity": 7.11
+      "velocity": 7.13
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -980,25 +990,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.26645",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 224,
-    "citations_per_year": 182.6,
-    "recent_citations": 224,
+    "citation_count": 230,
+    "citations_per_year": 185.0,
+    "recent_citations": 230,
     "influential_citations": 38,
     "counts_by_year": {
       "2025": 5,
-      "2026": 219
+      "2026": 225
     },
     "momentum": null,
-    "importance_score": 5.58,
+    "importance_score": 5.59,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.52,
+      "citation": 4.54,
       "github_star": 5.72,
       "huggingface_downloads": 1.62,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 4.94
+      "velocity": 4.96
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1016,7 +1026,7 @@
         "platform": "GitHub",
         "id": "Inception3D/TTT3R",
         "url": "https://github.com/Inception3D/TTT3R",
-        "stars": 745
+        "stars": 747
       }
     ]
   },
@@ -1050,19 +1060,19 @@
     "pdf_url": "https://arxiv.org/pdf/1901.05103",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 5634,
-    "citations_per_year": 710.3,
-    "recent_citations": 2201,
+    "citation_count": 5657,
+    "citations_per_year": 711.8,
+    "recent_citations": 2221,
     "influential_citations": 576,
     "counts_by_year": {
       "2019": 34,
       "2020": 226,
-      "2021": 449,
-      "2022": 661,
+      "2021": 450,
+      "2022": 663,
       "2023": 1010,
       "2024": 1049,
-      "2025": 1060,
-      "2026": 1141
+      "2025": 1062,
+      "2026": 1159
     },
     "momentum": 1.85,
     "importance_score": 5.49,
@@ -1111,20 +1121,20 @@
     "pdf_url": "https://arxiv.org/pdf/1812.03828",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 4107,
-    "citations_per_year": 511.3,
-    "recent_citations": 1355,
+    "citation_count": 4122,
+    "citations_per_year": 512.1,
+    "recent_citations": 1369,
     "influential_citations": 421,
     "counts_by_year": {
       "2018": 1,
       "2019": 29,
       "2020": 210,
       "2021": 402,
-      "2022": 558,
+      "2022": 559,
       "2023": 773,
       "2024": 777,
-      "2025": 680,
-      "2026": 675
+      "2025": 681,
+      "2026": 688
     },
     "momentum": 1.73,
     "importance_score": 5.33,
@@ -1136,7 +1146,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.57
+      "velocity": 6.58
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1146,7 +1156,7 @@
   {
     "id": "2510.23607",
     "arxiv_id": "2510.23607",
-    "doi": "10.48550/arXiv.2510.23607",
+    "doi": "10.52202/085713-2338",
     "title": "Concerto: Joint 2D-3D Self-Supervised Learning Emerges Spatial Representations",
     "authors": [
       "Yujia Zhang",
@@ -1175,25 +1185,25 @@
     "pdf_url": "https://arxiv.org/pdf/2510.23607",
     "openreview_url": "https://openreview.net/forum?id=fV46JjrrOm",
     "openreview_average": null,
-    "citation_count": 82,
-    "citations_per_year": 71.1,
-    "recent_citations": 82,
+    "citation_count": 83,
+    "citations_per_year": 71.0,
+    "recent_citations": 83,
     "influential_citations": 10,
     "counts_by_year": {
       "2025": 2,
-      "2026": 80
+      "2026": 81
     },
     "momentum": null,
     "importance_score": 5.32,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.68,
+      "citation": 3.69,
       "github_star": 5.45,
-      "huggingface_downloads": 2.91,
+      "huggingface_downloads": 2.92,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 4.03
+      "velocity": 4.04
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1204,14 +1214,15 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2510.23607",
-        "upvotes": 132
+        "upvotes": 131
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "torch-pointcloud/concerto-large.pretrain.pointcept",
         "url": "https://huggingface.co/torch-pointcloud/concerto-large.pretrain.pointcept",
-        "downloads": 145
+        "likes": 0,
+        "downloads": 148
       },
       {
         "type": "code",
@@ -1253,25 +1264,25 @@
     "pdf_url": "https://arxiv.org/pdf/2503.24391",
     "openreview_url": "https://openreview.net/forum?id=jHDBPZcMiW",
     "openreview_average": null,
-    "citation_count": 136,
-    "citations_per_year": 78.7,
-    "recent_citations": 136,
+    "citation_count": 139,
+    "citations_per_year": 79.7,
+    "recent_citations": 139,
     "influential_citations": 11,
     "counts_by_year": {
       "2025": 20,
-      "2026": 116
+      "2026": 119
     },
     "momentum": null,
-    "importance_score": 5.29,
+    "importance_score": 5.3,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.1,
+      "citation": 4.12,
       "github_star": 5.45,
       "huggingface_downloads": 1.14,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.51,
-      "velocity": 4.48
+      "velocity": 4.5
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1316,9 +1327,9 @@
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/258734.258849",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 4253,
-    "citations_per_year": 141.9,
-    "recent_citations": 516,
+    "citation_count": 4263,
+    "citations_per_year": 142.2,
+    "recent_citations": 527,
     "influential_citations": 0,
     "counts_by_year": {
       "2012": 149,
@@ -1326,19 +1337,19 @@
       "2014": 114,
       "2015": 126,
       "2016": 127,
-      "2017": 100,
-      "2018": 119,
+      "2017": 101,
+      "2018": 118,
       "2019": 116,
       "2020": 125,
       "2021": 111,
       "2022": 127,
       "2023": 173,
-      "2024": 189,
+      "2024": 190,
       "2025": 215,
-      "2026": 301
+      "2026": 312
     },
     "momentum": 1.64,
-    "importance_score": 5.15,
+    "importance_score": 5.16,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 6.97,
@@ -1347,7 +1358,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.9,
-      "velocity": 5.69
+      "velocity": 5.71
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1384,24 +1395,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.04090",
     "openreview_url": "https://openreview.net/forum?id=NftukHkAyu",
     "openreview_average": null,
-    "citation_count": 65,
-    "citations_per_year": 68.0,
-    "recent_citations": 65,
+    "citation_count": 69,
+    "citations_per_year": 71.0,
+    "recent_citations": 69,
     "influential_citations": 10,
     "counts_by_year": {
-      "2026": 65
+      "2026": 69
     },
     "momentum": null,
-    "importance_score": 5.14,
+    "importance_score": 5.15,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.49,
+      "citation": 3.54,
       "github_star": 5.18,
-      "huggingface_downloads": 2.34,
+      "huggingface_downloads": 2.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.82
+      "velocity": 3.87
     },
     "tags": [
       "Feed-Forward 3D & Geometry"
@@ -1419,7 +1430,8 @@
         "platform": "Hugging Face",
         "id": "JaceyH919/Gen3R",
         "url": "https://huggingface.co/JaceyH919/Gen3R",
-        "downloads": 54
+        "likes": 4,
+        "downloads": 49
       },
       {
         "type": "code",

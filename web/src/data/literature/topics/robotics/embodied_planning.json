@@ -35,9 +35,9 @@
     "pdf_url": "https://arxiv.org/pdf/2010.03768",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1796,
-    "citations_per_year": 289.5,
-    "recent_citations": 1509,
+    "citation_count": 1820,
+    "citations_per_year": 292.6,
+    "recent_citations": 1533,
     "influential_citations": 390,
     "counts_by_year": {
       "2021": 22,
@@ -45,19 +45,19 @@
       "2023": 69,
       "2024": 166,
       "2025": 307,
-      "2026": 1202
+      "2026": 1226
     },
     "momentum": 4.28,
     "importance_score": 5.78,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.25,
+      "citation": 6.26,
       "github_star": 0.0,
       "huggingface_downloads": 5.11,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 6.67
+      "velocity": 6.69
     },
     "tags": [
       "Embodied Reasoning & Planning"
@@ -187,9 +187,9 @@
     "pdf_url": "https://arxiv.org/pdf/2207.05608",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2143,
-    "citations_per_year": 482.0,
-    "recent_citations": 1477,
+    "citation_count": 2181,
+    "citations_per_year": 488.7,
+    "recent_citations": 1515,
     "influential_citations": 80,
     "counts_by_year": {
       "2020": 1,
@@ -197,19 +197,19 @@
       "2023": 219,
       "2024": 436,
       "2025": 496,
-      "2026": 981
+      "2026": 1019
     },
     "momentum": 2.99,
-    "importance_score": 5.24,
+    "importance_score": 5.25,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 6.39,
+      "citation": 6.41,
       "github_star": 0.0,
       "huggingface_downloads": 3.67,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.66,
-      "velocity": 6.65
+      "velocity": 6.68
     },
     "tags": [
       "Embodied Reasoning & Planning"
@@ -265,27 +265,27 @@
     "pdf_url": "https://arxiv.org/pdf/2310.10625",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 187,
-    "citations_per_year": 58.7,
-    "recent_citations": 158,
+    "citation_count": 190,
+    "citations_per_year": 59.4,
+    "recent_citations": 161,
     "influential_citations": 16,
     "counts_by_year": {
       "2023": 3,
       "2024": 26,
       "2025": 79,
-      "2026": 79
+      "2026": 82
     },
     "momentum": 5.0,
     "importance_score": 4.6,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.37,
+      "citation": 4.38,
       "github_star": 0.0,
       "huggingface_downloads": 1.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 4.62
+      "velocity": 4.64
     },
     "tags": [
       "Embodied Reasoning & Planning"

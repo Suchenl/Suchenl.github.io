@@ -2,7 +2,7 @@
   {
     "id": "2506.08009",
     "arxiv_id": "2506.08009",
-    "doi": "10.48550/arXiv.2506.08009",
+    "doi": "10.52202/085713-5576",
     "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
     "authors": [
       "Xun Huang",
@@ -30,26 +30,26 @@
     "pdf_url": "https://arxiv.org/pdf/2506.08009",
     "openreview_url": "https://openreview.net/forum?id=mSiN7i0BYH",
     "openreview_average": null,
-    "citation_count": 1055,
-    "citations_per_year": 686.9,
-    "recent_citations": 1054,
+    "citation_count": 1089,
+    "citations_per_year": 701.5,
+    "recent_citations": 1088,
     "influential_citations": 303,
     "counts_by_year": {
       "2024": 1,
       "2025": 46,
-      "2026": 1008
+      "2026": 1042
     },
     "momentum": 5.0,
-    "importance_score": 6.87,
+    "importance_score": 6.91,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 5.8,
+      "citation": 5.83,
       "github_star": 7.08,
-      "huggingface_downloads": 6.09,
+      "huggingface_downloads": 6.34,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.62,
-      "velocity": 6.34
+      "velocity": 6.37
     },
     "tags": [
       "Spotlight",
@@ -68,14 +68,15 @@
         "platform": "Hugging Face",
         "id": "gdhe17/Self-Forcing",
         "url": "https://huggingface.co/gdhe17/Self-Forcing",
-        "downloads": 33751
+        "likes": 131,
+        "downloads": 52266
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "guandeh17/Self-Forcing",
         "url": "https://github.com/guandeh17/Self-Forcing",
-        "stars": 3580
+        "stars": 3584
       }
     ]
   },
@@ -108,25 +109,25 @@
     "pdf_url": "https://arxiv.org/pdf/2504.12626",
     "openreview_url": "https://openreview.net/forum?id=J8JCF64aEn",
     "openreview_average": null,
-    "citation_count": 348,
-    "citations_per_year": 207.0,
-    "recent_citations": 348,
+    "citation_count": 356,
+    "citations_per_year": 209.7,
+    "recent_citations": 356,
     "influential_citations": 21,
     "counts_by_year": {
       "2025": 46,
-      "2026": 302
+      "2026": 310
     },
     "momentum": null,
-    "importance_score": 6.49,
+    "importance_score": 6.5,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 4.88,
+      "citation": 4.9,
       "github_star": 8.45,
       "huggingface_downloads": 4.0,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.72,
-      "velocity": 5.34
+      "velocity": 5.36
     },
     "tags": [
       "Spotlight",
@@ -152,7 +153,7 @@
         "platform": "GitHub",
         "id": "lllyasviel/FramePack",
         "url": "https://github.com/lllyasviel/FramePack",
-        "stars": 17523
+        "stars": 17603
       }
     ]
   },
@@ -192,27 +193,27 @@
     "pdf_url": "https://arxiv.org/pdf/2403.14773",
     "openreview_url": "https://openreview.net/forum?id=9V3japyaW4",
     "openreview_average": null,
-    "citation_count": 385,
-    "citations_per_year": 139.8,
-    "recent_citations": 348,
+    "citation_count": 393,
+    "citations_per_year": 141.8,
+    "recent_citations": 356,
     "influential_citations": 16,
     "counts_by_year": {
       "2023": 1,
       "2024": 36,
       "2025": 95,
-      "2026": 253
+      "2026": 261
     },
     "momentum": 5.0,
-    "importance_score": 5.98,
+    "importance_score": 5.99,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.96,
+      "citation": 4.98,
       "github_star": 6.4,
-      "huggingface_downloads": 2.97,
+      "huggingface_downloads": 2.93,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 5.34
+      "velocity": 5.36
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -230,7 +231,8 @@
         "platform": "Hugging Face",
         "id": "benjamin-paine/vidxtend",
         "url": "https://huggingface.co/benjamin-paine/vidxtend",
-        "downloads": 160
+        "likes": 3,
+        "downloads": 151
       },
       {
         "type": "code",
@@ -244,7 +246,7 @@
   {
     "id": "2407.01392",
     "arxiv_id": "2407.01392",
-    "doi": "10.48550/arXiv.2407.01392",
+    "doi": "10.52202/079017-0759",
     "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
     "authors": [
       "Boyuan Chen",
@@ -273,26 +275,26 @@
     "pdf_url": "https://arxiv.org/pdf/2407.01392",
     "openreview_url": "https://openreview.net/forum?id=yDo1ynArjj",
     "openreview_average": null,
-    "citation_count": 1111,
-    "citations_per_year": 448.9,
-    "recent_citations": 1104,
+    "citation_count": 1139,
+    "citations_per_year": 457.2,
+    "recent_citations": 1132,
     "influential_citations": 119,
     "counts_by_year": {
       "2024": 7,
       "2025": 185,
-      "2026": 919
+      "2026": 947
     },
     "momentum": 5.0,
-    "importance_score": 5.93,
+    "importance_score": 5.94,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.85,
+      "citation": 5.87,
       "github_star": 1.99,
       "huggingface_downloads": 4.99,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 6.39
+      "velocity": 6.41
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -310,7 +312,8 @@
         "platform": "Hugging Face",
         "id": "Skywork/SkyReels-V2-T2V-14B-720P",
         "url": "https://huggingface.co/Skywork/SkyReels-V2-T2V-14B-720P",
-        "downloads": 5138
+        "likes": 42,
+        "downloads": 5143
       },
       {
         "type": "code",
@@ -349,13 +352,13 @@
     "pdf_url": "https://arxiv.org/pdf/2510.09212",
     "openreview_url": "https://openreview.net/forum?id=X96Ei9n34a",
     "openreview_average": null,
-    "citation_count": 106,
-    "citations_per_year": 88.4,
-    "recent_citations": 106,
+    "citation_count": 107,
+    "citations_per_year": 88.0,
+    "recent_citations": 107,
     "influential_citations": 7,
     "counts_by_year": {
       "2025": 3,
-      "2026": 103
+      "2026": 104
     },
     "momentum": null,
     "importance_score": 5.87,
@@ -367,7 +370,7 @@
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.68,
-      "velocity": 4.26
+      "velocity": 4.27
     },
     "tags": [
       "Oral",
@@ -400,7 +403,7 @@
   {
     "id": "2603.04379",
     "arxiv_id": "2603.04379",
-    "doi": "10.48550/arXiv.2603.04379",
+    "doi": "10.1109/tpami.2026.3750238",
     "title": "Helios: Real Real-Time Long Video Generation Model",
     "authors": [
       "Shenghai Yuan",
@@ -428,24 +431,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.04379",
     "openreview_url": "https://openreview.net/forum?id=a9qgbpfxiM",
     "openreview_average": null,
-    "citation_count": 113,
-    "citations_per_year": 140.9,
-    "recent_citations": 113,
+    "citation_count": 117,
+    "citations_per_year": 142.9,
+    "recent_citations": 117,
     "influential_citations": 21,
     "counts_by_year": {
-      "2026": 113
+      "2026": 117
     },
     "momentum": null,
-    "importance_score": 5.76,
+    "importance_score": 5.79,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.95,
+      "citation": 3.98,
       "github_star": 6.7,
-      "huggingface_downloads": 4.5,
+      "huggingface_downloads": 4.63,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
-      "velocity": 4.32
+      "velocity": 4.35
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -463,14 +466,15 @@
         "platform": "Hugging Face",
         "id": "BestWishYsh/Helios-Distilled",
         "url": "https://huggingface.co/BestWishYsh/Helios-Distilled",
-        "downloads": 2220
+        "likes": 50,
+        "downloads": 2775
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "PKU-YuanGroup/Helios",
         "url": "https://github.com/PKU-YuanGroup/Helios",
-        "stars": 2317
+        "stars": 2323
       }
     ]
   },
@@ -503,25 +507,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.25161",
     "openreview_url": "https://openreview.net/forum?id=IAyzXjbfwo",
     "openreview_average": null,
-    "citation_count": 365,
-    "citations_per_year": 296.9,
-    "recent_citations": 365,
+    "citation_count": 371,
+    "citations_per_year": 297.8,
+    "recent_citations": 371,
     "influential_citations": 58,
     "counts_by_year": {
       "2025": 11,
-      "2026": 354
+      "2026": 360
     },
     "momentum": null,
-    "importance_score": 5.72,
+    "importance_score": 5.73,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.92,
+      "citation": 4.93,
       "github_star": 5.32,
       "huggingface_downloads": 1.92,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 5.38
+      "velocity": 5.4
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -539,6 +543,7 @@
         "platform": "Hugging Face",
         "id": "TencentARC/RollingForcing",
         "url": "https://huggingface.co/TencentARC/RollingForcing",
+        "likes": 17,
         "downloads": 0
       },
       {
@@ -584,25 +589,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.03141",
     "openreview_url": "https://openreview.net/forum?id=Flq05dHoAM",
     "openreview_average": null,
-    "citation_count": 291,
-    "citations_per_year": 187.5,
-    "recent_citations": 291,
+    "citation_count": 306,
+    "citations_per_year": 195.1,
+    "recent_citations": 306,
     "influential_citations": 33,
     "counts_by_year": {
       "2025": 19,
-      "2026": 272
+      "2026": 287
     },
     "momentum": null,
-    "importance_score": 5.05,
+    "importance_score": 5.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.73,
+      "citation": 4.77,
       "github_star": 0.0,
       "huggingface_downloads": 3.95,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 5.17
+      "velocity": 5.22
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -658,25 +663,25 @@
     "pdf_url": "https://arxiv.org/pdf/2508.21058",
     "openreview_url": "https://openreview.net/forum?id=y6XJZlEC2x",
     "openreview_average": null,
-    "citation_count": 143,
-    "citations_per_year": 108.6,
-    "recent_citations": 143,
+    "citation_count": 149,
+    "citations_per_year": 111.8,
+    "recent_citations": 149,
     "influential_citations": 13,
     "counts_by_year": {
       "2025": 14,
-      "2026": 129
+      "2026": 135
     },
     "momentum": null,
-    "importance_score": 4.62,
+    "importance_score": 4.64,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.14,
+      "citation": 4.18,
       "github_star": 0.0,
       "huggingface_downloads": 2.09,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 4.53
+      "velocity": 4.57
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -794,24 +799,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.02553",
     "openreview_url": "https://openreview.net/forum?id=7DrkJNzqyF",
     "openreview_average": null,
-    "citation_count": 32,
-    "citations_per_year": 57.3,
-    "recent_citations": 32,
+    "citation_count": 35,
+    "citations_per_year": 60.9,
+    "recent_citations": 35,
     "influential_citations": 6,
     "counts_by_year": {
-      "2026": 32
+      "2026": 35
     },
     "momentum": null,
-    "importance_score": 4.07,
+    "importance_score": 4.1,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.91,
-      "github_star": 4.11,
+      "citation": 2.99,
+      "github_star": 4.12,
       "huggingface_downloads": 1.72,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
-      "velocity": 3.19
+      "velocity": 3.27
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -829,6 +834,7 @@
         "platform": "Hugging Face",
         "id": "blockqrel/LongLive-RAG",
         "url": "https://huggingface.co/blockqrel/LongLive-RAG",
+        "likes": 5,
         "downloads": 0
       },
       {
@@ -836,7 +842,7 @@
         "platform": "GitHub",
         "id": "qixinhu11/LongLive-RAG",
         "url": "https://github.com/qixinhu11/LongLive-RAG",
-        "stars": 115
+        "stars": 116
       }
     ]
   },
@@ -904,6 +910,7 @@
         "platform": "Hugging Face",
         "id": "JiaqiFeng/OneForcing",
         "url": "https://huggingface.co/JiaqiFeng/OneForcing",
+        "likes": 2,
         "downloads": 0
       },
       {
@@ -970,7 +977,7 @@
   {
     "id": "2512.23851",
     "arxiv_id": "2512.23851",
-    "doi": "10.48550/arXiv.2512.23851",
+    "doi": "10.1007/978-3-032-37189-8_10",
     "title": "TinyHistory: Lightweight Video History Embeddings via Two-Stage Context Learning",
     "authors": [
       "Lvmin Zhang",
@@ -1002,24 +1009,24 @@
     "pdf_url": "https://arxiv.org/pdf/2512.23851",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 49,
-    "citations_per_year": 50.0,
-    "recent_citations": 49,
+    "citation_count": 51,
+    "citations_per_year": 51.2,
+    "recent_citations": 51,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 49
+      "2026": 51
     },
     "momentum": null,
-    "importance_score": 3.63,
+    "importance_score": 3.64,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.26,
+      "citation": 3.29,
       "github_star": 0.0,
       "huggingface_downloads": 1.9,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 3.57
+      "velocity": 3.6
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1135,25 +1142,25 @@
     "pdf_url": "https://arxiv.org/pdf/2512.04519",
     "openreview_url": "https://openreview.net/forum?id=OnzDWxidGU",
     "openreview_average": null,
-    "citation_count": 55,
-    "citations_per_year": 52.5,
-    "recent_citations": 55,
+    "citation_count": 59,
+    "citations_per_year": 55.4,
+    "recent_citations": 59,
     "influential_citations": 1,
     "counts_by_year": {
       "2025": 2,
-      "2026": 53
+      "2026": 57
     },
     "momentum": null,
-    "importance_score": 3.59,
+    "importance_score": 3.62,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.36,
+      "citation": 3.41,
       "github_star": 0.0,
       "huggingface_downloads": 1.21,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.68,
-      "velocity": 3.67
+      "velocity": 3.73
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1200,24 +1207,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.09056",
     "openreview_url": "https://openreview.net/forum?id=86Z2vQcbuD",
     "openreview_average": null,
-    "citation_count": 9,
-    "citations_per_year": 16.7,
-    "recent_citations": 9,
+    "citation_count": 10,
+    "citations_per_year": 18.0,
+    "recent_citations": 10,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 9
+      "2026": 10
     },
     "momentum": null,
-    "importance_score": 3.58,
+    "importance_score": 3.61,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 1.92,
+      "citation": 2.0,
       "github_star": 0.0,
       "huggingface_downloads": 1.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 2.1
+      "velocity": 2.19
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1235,6 +1242,7 @@
         "platform": "Hugging Face",
         "id": "charatan/millivid",
         "url": "https://huggingface.co/charatan/millivid",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1271,24 +1279,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.14667",
     "openreview_url": "https://openreview.net/forum?id=rW0pCo2qvE",
     "openreview_average": null,
-    "citation_count": 11,
-    "citations_per_year": 20.8,
-    "recent_citations": 11,
+    "citation_count": 12,
+    "citations_per_year": 22.0,
+    "recent_citations": 12,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 11
+      "2026": 12
     },
     "momentum": null,
-    "importance_score": 3.56,
+    "importance_score": 3.58,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.07,
+      "citation": 2.14,
       "github_star": 2.97,
-      "huggingface_downloads": 1.83,
+      "huggingface_downloads": 1.72,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.68,
-      "velocity": 2.26
+      "velocity": 2.34
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1306,7 +1314,8 @@
         "platform": "Hugging Face",
         "id": "ernie-research/Memento",
         "url": "https://huggingface.co/ernie-research/Memento",
-        "downloads": 22
+        "likes": 9,
+        "downloads": 13
       },
       {
         "type": "code",
@@ -1352,24 +1361,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.03655",
     "openreview_url": "https://openreview.net/forum?id=ahs6vAz71V",
     "openreview_average": null,
-    "citation_count": 41,
-    "citations_per_year": 42.9,
-    "recent_citations": 41,
+    "citation_count": 43,
+    "citations_per_year": 44.2,
+    "recent_citations": 43,
     "influential_citations": 4,
     "counts_by_year": {
-      "2026": 41
+      "2026": 43
     },
     "momentum": null,
-    "importance_score": 3.44,
+    "importance_score": 3.45,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.12,
+      "citation": 3.15,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.68,
-      "velocity": 3.41
+      "velocity": 3.45
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1410,24 +1419,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.14898",
     "openreview_url": "https://openreview.net/forum?id=F2iAjltPZV",
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 16.0,
-    "recent_citations": 8,
+    "citation_count": 10,
+    "citations_per_year": 20.0,
+    "recent_citations": 10,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 8
+      "2026": 10
     },
     "momentum": null,
-    "importance_score": 3.42,
+    "importance_score": 3.5,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 2.0,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 2.0
+      "velocity": 2.19
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1462,25 +1471,25 @@
     "pdf_url": "https://arxiv.org/pdf/2510.01784",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 45,
-    "citations_per_year": 36.9,
-    "recent_citations": 45,
+    "citation_count": 46,
+    "citations_per_year": 37.2,
+    "recent_citations": 46,
     "influential_citations": 0,
     "counts_by_year": {
       "2025": 2,
-      "2026": 43
+      "2026": 44
     },
     "momentum": null,
-    "importance_score": 3.4,
+    "importance_score": 3.41,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.19,
+      "citation": 3.21,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.66,
-      "velocity": 3.49
+      "velocity": 3.51
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1614,7 +1623,7 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2605.03849",
-        "upvotes": 127
+        "upvotes": 126
       },
       {
         "type": "code",
@@ -1661,24 +1670,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.25041",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 15,
-    "citations_per_year": 30.0,
-    "recent_citations": 15,
+    "citation_count": 16,
+    "citations_per_year": 31.1,
+    "recent_citations": 16,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 15
+      "2026": 16
     },
     "momentum": null,
-    "importance_score": 3.31,
+    "importance_score": 3.33,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.31,
+      "citation": 2.36,
       "github_star": 0.0,
       "huggingface_downloads": 2.81,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.69,
-      "velocity": 2.53
+      "velocity": 2.58
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1752,6 +1761,7 @@
         "platform": "Hugging Face",
         "id": "Riga27527/I3DM",
         "url": "https://huggingface.co/Riga27527/I3DM",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1787,22 +1797,24 @@
     "pdf_url": "https://arxiv.org/pdf/2611.23226",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 0,
-    "citations_per_year": 0.0,
-    "recent_citations": 0,
+    "citation_count": 3,
+    "citations_per_year": 6.0,
+    "recent_citations": 3,
     "influential_citations": 0,
-    "counts_by_year": {},
+    "counts_by_year": {
+      "2026": 3
+    },
     "momentum": null,
-    "importance_score": 2.76,
+    "importance_score": 3.25,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 0.0,
-      "github_star": 4.8,
+      "citation": 1.16,
+      "github_star": 4.79,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 0.0
+      "velocity": 1.26
     },
     "tags": [
       "Long & Streaming Video Generation"
@@ -1849,7 +1861,7 @@
         "platform": "Hugging Face",
         "id": "apple/FastFrames-S",
         "url": "https://huggingface.co/apple/FastFrames-S",
-        "likes": 95,
+        "likes": 96,
         "downloads": 0
       },
       {
@@ -1857,7 +1869,7 @@
         "platform": "Hugging Face",
         "id": "apple/FastFrames-L",
         "url": "https://huggingface.co/apple/FastFrames-L",
-        "likes": 447,
+        "likes": 448,
         "downloads": 0
       },
       {
@@ -1865,7 +1877,7 @@
         "platform": "GitHub",
         "id": "apple-aiml-research/ml-fastframes",
         "url": "https://github.com/apple-aiml-research/ml-fastframes",
-        "stars": 252
+        "stars": 253
       },
       {
         "type": "project",
@@ -1917,12 +1929,12 @@
     "influential_citations": 0,
     "counts_by_year": {},
     "momentum": null,
-    "importance_score": 2.04,
+    "importance_score": 3.16,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 0.0,
-      "github_star": 0.0,
-      "huggingface_downloads": 0.0,
+      "github_star": 4.88,
+      "huggingface_downloads": 3.87,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
@@ -1937,23 +1949,23 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2612.41443",
-        "upvotes": 23
+        "upvotes": 36
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "Enderfga/PixRenderer",
         "url": "https://huggingface.co/Enderfga/PixRenderer",
-        "likes": 0,
-        "downloads": 0
+        "likes": 23,
+        "downloads": 422
       },
       {
         "type": "dataset",
         "platform": "Hugging Face",
         "id": "Enderfga/PixRenderer-Data",
         "url": "https://huggingface.co/datasets/Enderfga/PixRenderer-Data",
-        "likes": 0,
-        "downloads": 0,
+        "likes": 1,
+        "downloads": 339,
         "rows": 256
       },
       {
@@ -1961,7 +1973,7 @@
         "platform": "GitHub",
         "id": "Enderfga/PixRenderer",
         "url": "https://github.com/Enderfga/PixRenderer",
-        "stars": 38
+        "stars": 280
       },
       {
         "type": "project",

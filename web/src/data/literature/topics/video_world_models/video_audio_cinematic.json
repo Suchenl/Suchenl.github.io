@@ -35,26 +35,26 @@
     "pdf_url": "https://arxiv.org/pdf/2410.13720",
     "openreview_url": "https://openreview.net/forum?id=VJBO1xFcBW",
     "openreview_average": null,
-    "citation_count": 912,
-    "citations_per_year": 418.5,
-    "recent_citations": 890,
+    "citation_count": 924,
+    "citations_per_year": 420.8,
+    "recent_citations": 902,
     "influential_citations": 58,
     "counts_by_year": {
       "2024": 22,
-      "2025": 306,
-      "2026": 584
+      "2025": 305,
+      "2026": 597
     },
     "momentum": 5.0,
-    "importance_score": 5.57,
+    "importance_score": 5.62,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.68,
+      "citation": 5.69,
       "github_star": 5.28,
-      "huggingface_downloads": 3.32,
+      "huggingface_downloads": 3.76,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.64,
-      "velocity": 6.19
+      "velocity": 6.2
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -72,7 +72,8 @@
         "platform": "Hugging Face",
         "id": "kandinskylab/KVAE-Audio",
         "url": "https://huggingface.co/kandinskylab/KVAE-Audio",
-        "downloads": 294
+        "likes": 68,
+        "downloads": 627
       },
       {
         "type": "code",
@@ -180,24 +181,24 @@
     "pdf_url": "https://arxiv.org/pdf/2512.14699",
     "openreview_url": "https://openreview.net/forum?id=p3ykzmiqf9",
     "openreview_average": null,
-    "citation_count": 74,
-    "citations_per_year": 72.9,
-    "recent_citations": 74,
+    "citation_count": 78,
+    "citations_per_year": 75.6,
+    "recent_citations": 78,
     "influential_citations": 20,
     "counts_by_year": {
-      "2026": 74
+      "2026": 78
     },
     "momentum": null,
-    "importance_score": 4.48,
+    "importance_score": 4.5,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.6,
+      "citation": 3.64,
       "github_star": 4.7,
       "huggingface_downloads": 1.99,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 3.94
+      "velocity": 3.98
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -215,6 +216,7 @@
         "platform": "Hugging Face",
         "id": "KlingTeam/MemFlow",
         "url": "https://huggingface.co/KlingTeam/MemFlow",
+        "likes": 13,
         "downloads": 0
       },
       {
@@ -259,25 +261,24 @@
     "pdf_url": "https://arxiv.org/pdf/2508.08244",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 12,
-    "citations_per_year": 8.8,
-    "recent_citations": 12,
+    "citation_count": 13,
+    "citations_per_year": 9.4,
+    "recent_citations": 13,
     "influential_citations": 1,
     "counts_by_year": {
-      "2025": 1,
-      "2026": 11
+      "2026": 13
     },
     "momentum": null,
-    "importance_score": 4.18,
+    "importance_score": 4.21,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.14,
+      "citation": 2.2,
       "github_star": 3.07,
       "huggingface_downloads": 1.54,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 2.34
+      "velocity": 2.41
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -334,25 +335,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.18899",
     "openreview_url": "https://openreview.net/forum?id=ovSDneawKY",
     "openreview_average": null,
-    "citation_count": 51,
-    "citations_per_year": 34.1,
-    "recent_citations": 51,
+    "citation_count": 53,
+    "citations_per_year": 35.0,
+    "recent_citations": 53,
     "influential_citations": 4,
     "counts_by_year": {
       "2025": 3,
-      "2026": 48
+      "2026": 50
     },
     "momentum": null,
-    "importance_score": 4.16,
+    "importance_score": 4.18,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.29,
+      "citation": 3.33,
       "github_star": 0.0,
       "huggingface_downloads": 1.14,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 3.6
+      "velocity": 3.64
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -370,7 +371,7 @@
   {
     "id": "2508.09983",
     "arxiv_id": "2508.09983",
-    "doi": "10.48550/arXiv.2508.09983",
+    "doi": "10.1111/cgf.70319",
     "title": "Story2Board: A Training-Free Approach for Expressive Storyboard Generation",
     "authors": [
       "David Dinkevich",
@@ -434,7 +435,7 @@
         "platform": "GitHub",
         "id": "daviddinkevich/Story2Board",
         "url": "https://github.com/daviddinkevich/Story2Board",
-        "stars": 357
+        "stars": 358
       }
     ]
   },
@@ -472,24 +473,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.18733",
     "openreview_url": "https://openreview.net/forum?id=W66Ni14uAk",
     "openreview_average": null,
-    "citation_count": 15,
-    "citations_per_year": 25.1,
-    "recent_citations": 15,
+    "citation_count": 16,
+    "citations_per_year": 26.1,
+    "recent_citations": 16,
     "influential_citations": 6,
     "counts_by_year": {
-      "2026": 15
+      "2026": 16
     },
     "momentum": null,
-    "importance_score": 4.08,
+    "importance_score": 4.1,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.31,
-      "github_star": 3.05,
+      "citation": 2.36,
+      "github_star": 3.07,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 2.53
+      "velocity": 2.58
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -501,6 +502,7 @@
         "platform": "Hugging Face",
         "id": "Eddie0521/IAMFlow",
         "url": "https://huggingface.co/Eddie0521/IAMFlow",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -508,7 +510,7 @@
         "platform": "GitHub",
         "id": "Eddie0521/IAMFlow",
         "url": "https://github.com/Eddie0521/IAMFlow",
-        "stars": 33
+        "stars": 34
       }
     ]
   },
@@ -548,24 +550,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.21661",
     "openreview_url": "https://openreview.net/forum?id=FRi0qtvNZG",
     "openreview_average": null,
-    "citation_count": 12,
-    "citations_per_year": 23.6,
-    "recent_citations": 12,
+    "citation_count": 13,
+    "citations_per_year": 24.7,
+    "recent_citations": 13,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 12
+      "2026": 13
     },
     "momentum": null,
-    "importance_score": 4.02,
+    "importance_score": 4.04,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.14,
+      "citation": 2.2,
       "github_star": 3.95,
       "huggingface_downloads": 4.6,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.73,
-      "velocity": 2.34
+      "velocity": 2.41
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -680,7 +682,7 @@
       "Chinese University of Hong Kong"
     ],
     "published": "2025-07-24",
-    "venue": "",
+    "venue": "ICLR 2026",
     "categories": [
       "cs.CV"
     ],
@@ -692,25 +694,25 @@
     "pdf_url": "https://arxiv.org/pdf/2507.18634",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 78,
-    "citations_per_year": 55.2,
-    "recent_citations": 78,
+    "citation_count": 80,
+    "citations_per_year": 56.0,
+    "recent_citations": 80,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 7,
-      "2026": 71
+      "2026": 73
     },
     "momentum": null,
-    "importance_score": 3.81,
-    "venue_score": 1.0,
+    "importance_score": 4.42,
+    "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.64,
+      "citation": 3.66,
       "github_star": 0.0,
       "huggingface_downloads": 2.12,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 3.98
+      "velocity": 4.01
     },
     "tags": [
       "Audio-Visual & Cinematic Generation"
@@ -728,7 +730,7 @@
   {
     "id": "2604.11102",
     "arxiv_id": "2604.11102",
-    "doi": "10.48550/arXiv.2604.11102",
+    "doi": "10.1007/978-3-032-37225-3_31",
     "title": "OmniScript: Towards Audio-Visual Script Generation for Long-Form Cinematic Video",
     "authors": [
       "Junfu Pu",
@@ -986,7 +988,7 @@
       "Adobe Systems (United States)"
     ],
     "published": "2025-04-28",
-    "venue": "",
+    "venue": "WACV 2026",
     "categories": [
       "cs.CV"
     ],
@@ -1007,14 +1009,14 @@
       "2026": 6
     },
     "momentum": null,
-    "importance_score": 2.86,
-    "venue_score": 1.0,
+    "importance_score": 3.26,
+    "venue_score": 5.0,
     "cis_components": {
       "citation": 1.92,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 5.0,
       "novelty": 9.64,
       "velocity": 2.1
     },

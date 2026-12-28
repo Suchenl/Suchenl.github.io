@@ -39,26 +39,26 @@
     "pdf_url": "https://arxiv.org/pdf/2411.07975",
     "openreview_url": "https://openreview.net/forum?id=hwvuRXP08e",
     "openreview_average": null,
-    "citation_count": 323,
-    "citations_per_year": 153.2,
-    "recent_citations": 321,
+    "citation_count": 327,
+    "citations_per_year": 153.9,
+    "recent_citations": 325,
     "influential_citations": 14,
     "counts_by_year": {
       "2024": 2,
       "2025": 90,
-      "2026": 231
+      "2026": 235
     },
     "momentum": 5.0,
     "importance_score": 6.36,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.82,
+      "citation": 4.83,
       "github_star": 8.46,
-      "huggingface_downloads": 4.0,
+      "huggingface_downloads": 4.05,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 5.26
+      "velocity": 5.27
     },
     "tags": [
       "Unified Understanding & Generation"
@@ -76,14 +76,15 @@
         "platform": "Hugging Face",
         "id": "deepseek-ai/JanusFlow-1.3B",
         "url": "https://huggingface.co/deepseek-ai/JanusFlow-1.3B",
-        "downloads": 949
+        "likes": 159,
+        "downloads": 1023
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "deepseek-ai/janus",
         "url": "https://github.com/deepseek-ai/janus",
-        "stars": 17766
+        "stars": 17767
       }
     ]
   },
@@ -119,25 +120,25 @@
     "pdf_url": "https://arxiv.org/pdf/2510.08377",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 135,
-    "citations_per_year": 112.3,
-    "recent_citations": 135,
+    "citation_count": 141,
+    "citations_per_year": 115.7,
+    "recent_citations": 141,
     "influential_citations": 27,
     "counts_by_year": {
       "2025": 4,
-      "2026": 131
+      "2026": 137
     },
     "momentum": null,
-    "importance_score": 5.44,
+    "importance_score": 5.46,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.1,
+      "citation": 4.13,
       "github_star": 5.5,
       "huggingface_downloads": 2.58,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.52,
-      "velocity": 4.48
+      "velocity": 4.52
     },
     "tags": [
       "Unified Understanding & Generation"
@@ -155,6 +156,7 @@
         "platform": "Hugging Face",
         "id": "KlingTeam/UniVideo",
         "url": "https://huggingface.co/KlingTeam/UniVideo",
+        "likes": 103,
         "downloads": 0
       },
       {
@@ -162,7 +164,7 @@
         "platform": "GitHub",
         "id": "KlingTeam/UniVideo",
         "url": "https://github.com/KlingTeam/UniVideo",
-        "stars": 575
+        "stars": 577
       }
     ]
   },
@@ -212,7 +214,7 @@
     "venue_score": 1.0,
     "cis_components": {
       "citation": 4.55,
-      "github_star": 6.37,
+      "github_star": 6.36,
       "huggingface_downloads": 3.59,
       "openreview": 5.0,
       "venue": 1.0,
@@ -235,14 +237,15 @@
         "platform": "Hugging Face",
         "id": "BAAI/Emu3.5-VisionTokenizer",
         "url": "https://huggingface.co/BAAI/Emu3.5-VisionTokenizer",
-        "downloads": 468
+        "likes": 27,
+        "downloads": 471
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "baaivision/Emu3.5",
         "url": "https://github.com/baaivision/Emu3.5",
-        "stars": 1570
+        "stars": 1569
       }
     ]
   },
@@ -299,7 +302,7 @@
     "cis_components": {
       "citation": 5.95,
       "github_star": 0.0,
-      "huggingface_downloads": 5.37,
+      "huggingface_downloads": 5.38,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
@@ -321,7 +324,8 @@
         "platform": "Hugging Face",
         "id": "ByteDance-Seed/BAGEL-7B-MoT",
         "url": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT",
-        "downloads": 9869
+        "likes": 1228,
+        "downloads": 10136
       }
     ]
   },
@@ -372,11 +376,11 @@
       "2026": 33
     },
     "momentum": null,
-    "importance_score": 4.79,
+    "importance_score": 4.8,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 3.03,
-      "github_star": 4.42,
+      "github_star": 4.43,
       "huggingface_downloads": 2.08,
       "openreview": 5.0,
       "venue": 7.0,
@@ -399,14 +403,15 @@
         "platform": "Hugging Face",
         "id": "zhiyuanyan1/UAE",
         "url": "https://huggingface.co/zhiyuanyan1/UAE",
-        "downloads": 0
+        "likes": 1,
+        "downloads": 5
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "PKU-YuanGroup/UAE",
         "url": "https://github.com/PKU-YuanGroup/UAE",
-        "stars": 165
+        "stars": 166
       }
     ]
   },
@@ -433,25 +438,25 @@
     "pdf_url": "https://arxiv.org/pdf/2604.15804",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 523,
-    "citations_per_year": 767.2,
-    "recent_citations": 523,
+    "citation_count": 542,
+    "citations_per_year": 776.3,
+    "recent_citations": 542,
     "influential_citations": 33,
     "counts_by_year": {
       "2025": 1,
-      "2026": 522
+      "2026": 541
     },
     "momentum": null,
-    "importance_score": 4.64,
+    "importance_score": 4.66,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.22,
+      "citation": 5.25,
       "github_star": 0.0,
-      "huggingface_downloads": 3.83,
+      "huggingface_downloads": 3.89,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.66,
-      "velocity": 5.71
+      "velocity": 5.74
     },
     "tags": [
       "Unified Understanding & Generation"
@@ -469,7 +474,8 @@
         "platform": "Hugging Face",
         "id": "albertstarfield/LittleFluffyOwl-58B",
         "url": "https://huggingface.co/albertstarfield/LittleFluffyOwl-58B",
-        "downloads": 709
+        "likes": 2,
+        "downloads": 779
       }
     ]
   },
@@ -511,24 +517,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.06560",
     "openreview_url": "https://openreview.net/forum?id=4lMpdQ0xnO",
     "openreview_average": null,
-    "citation_count": 23,
-    "citations_per_year": 46.0,
-    "recent_citations": 23,
+    "citation_count": 24,
+    "citations_per_year": 48.0,
+    "recent_citations": 24,
     "influential_citations": 6,
     "counts_by_year": {
-      "2026": 23
+      "2026": 24
     },
     "momentum": null,
-    "importance_score": 4.56,
+    "importance_score": 4.58,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.65,
+      "citation": 2.68,
       "github_star": 5.72,
       "huggingface_downloads": 5.42,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.61,
-      "velocity": 2.9
+      "velocity": 2.93
     },
     "tags": [
       "Unified Understanding & Generation"
@@ -553,7 +559,7 @@
         "platform": "GitHub",
         "id": "OpenSenseNova/SenseNova-Vision",
         "url": "https://github.com/OpenSenseNova/SenseNova-Vision",
-        "stars": 744
+        "stars": 748
       }
     ]
   },
@@ -673,24 +679,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.02358",
     "openreview_url": "https://openreview.net/forum?id=FmpbkXwEje",
     "openreview_average": null,
-    "citation_count": 48,
-    "citations_per_year": 49.9,
-    "recent_citations": 48,
+    "citation_count": 52,
+    "citations_per_year": 53.2,
+    "recent_citations": 52,
     "influential_citations": 7,
     "counts_by_year": {
-      "2026": 48
+      "2026": 52
     },
     "momentum": null,
-    "importance_score": 4.31,
+    "importance_score": 4.34,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.24,
+      "citation": 3.31,
       "github_star": 4.73,
       "huggingface_downloads": 2.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.54,
-      "velocity": 3.55
+      "velocity": 3.62
     },
     "tags": [
       "Unified Understanding & Generation"
@@ -708,6 +714,7 @@
         "platform": "Hugging Face",
         "id": "SOTAMak1r/VINO-weight",
         "url": "https://huggingface.co/SOTAMak1r/VINO-weight",
+        "likes": 4,
         "downloads": 0
       },
       {
@@ -715,7 +722,7 @@
         "platform": "GitHub",
         "id": "SOTAMak1r/VINO-code",
         "url": "https://github.com/SOTAMak1r/VINO-code",
-        "stars": 236
+        "stars": 237
       }
     ]
   },
@@ -754,25 +761,25 @@
     "pdf_url": "https://arxiv.org/pdf/2504.06256",
     "openreview_url": "https://openreview.net/forum?id=L2PjBCQCN2",
     "openreview_average": null,
-    "citation_count": 328,
-    "citations_per_year": 192.3,
-    "recent_citations": 328,
+    "citation_count": 332,
+    "citations_per_year": 192.8,
+    "recent_citations": 332,
     "influential_citations": 35,
     "counts_by_year": {
       "2025": 76,
-      "2026": 252
+      "2026": 256
     },
     "momentum": null,
     "importance_score": 4.16,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.83,
+      "citation": 4.84,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.64,
-      "velocity": 5.28
+      "velocity": 5.29
     },
     "tags": [
       "Unified Understanding & Generation"

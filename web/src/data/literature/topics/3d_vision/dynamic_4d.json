@@ -27,17 +27,17 @@
     "pdf_url": "https://arxiv.org/pdf/2312.16812",
     "openreview_url": "https://openreview.net/forum?id=AAPvG3i60M",
     "openreview_average": null,
-    "citation_count": 654,
-    "citations_per_year": 219.2,
-    "recent_citations": 590,
+    "citation_count": 661,
+    "citations_per_year": 220.3,
+    "recent_citations": 597,
     "influential_citations": 78,
     "counts_by_year": {
       "2024": 64,
-      "2025": 229,
-      "2026": 361
+      "2025": 228,
+      "2026": 369
     },
     "momentum": 3.58,
-    "importance_score": 5.92,
+    "importance_score": 5.93,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 5.41,
@@ -46,7 +46,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 5.82
+      "velocity": 5.83
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -100,27 +100,27 @@
     "pdf_url": "https://arxiv.org/pdf/2312.14937",
     "openreview_url": "https://openreview.net/forum?id=IQyB8c8Yu3",
     "openreview_average": null,
-    "citation_count": 605,
-    "citations_per_year": 198.4,
-    "recent_citations": 540,
+    "citation_count": 612,
+    "citations_per_year": 199.6,
+    "recent_citations": 547,
     "influential_citations": 80,
     "counts_by_year": {
       "2023": 1,
       "2024": 64,
       "2025": 221,
-      "2026": 319
+      "2026": 326
     },
     "momentum": 5.0,
     "importance_score": 5.77,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.34,
+      "citation": 5.35,
       "github_star": 5.62,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.74
+      "velocity": 5.75
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -176,28 +176,28 @@
     "pdf_url": "https://arxiv.org/pdf/2310.08528",
     "openreview_url": "https://openreview.net/forum?id=dbyp28gUMo",
     "openreview_average": null,
-    "citation_count": 2260,
-    "citations_per_year": 707.3,
-    "recent_citations": 1971,
+    "citation_count": 2289,
+    "citations_per_year": 712.8,
+    "recent_citations": 2000,
     "influential_citations": 291,
     "counts_by_year": {
       "2016": 1,
       "2023": 9,
       "2024": 279,
-      "2025": 758,
-      "2026": 1213
+      "2025": 756,
+      "2026": 1244
     },
     "momentum": 5.0,
     "importance_score": 5.41,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.44,
+      "citation": 6.45,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 6.91
+      "velocity": 6.93
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -242,27 +242,27 @@
     "pdf_url": "https://arxiv.org/pdf/2309.13101",
     "openreview_url": "https://openreview.net/forum?id=Sl2hkqH4OC",
     "openreview_average": null,
-    "citation_count": 1356,
-    "citations_per_year": 417.3,
-    "recent_citations": 1175,
+    "citation_count": 1377,
+    "citations_per_year": 421.6,
+    "recent_citations": 1196,
     "influential_citations": 174,
     "counts_by_year": {
       "2023": 7,
       "2024": 174,
-      "2025": 472,
-      "2026": 703
+      "2025": 471,
+      "2026": 725
     },
     "momentum": 5.0,
-    "importance_score": 5.22,
+    "importance_score": 5.23,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.01,
+      "citation": 6.03,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 6.44
+      "velocity": 6.46
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -310,25 +310,25 @@
     "pdf_url": "https://arxiv.org/pdf/2507.10065",
     "openreview_url": "https://openreview.net/forum?id=B1Zn2v2oXX",
     "openreview_average": null,
-    "citation_count": 42,
-    "citations_per_year": 29.2,
-    "recent_citations": 42,
+    "citation_count": 47,
+    "citations_per_year": 32.3,
+    "recent_citations": 47,
     "influential_citations": 12,
     "counts_by_year": {
       "2025": 1,
-      "2026": 41
+      "2026": 46
     },
     "momentum": null,
-    "importance_score": 4.96,
+    "importance_score": 5.0,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.14,
+      "citation": 3.23,
       "github_star": 5.36,
       "huggingface_downloads": 1.88,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
-      "velocity": 3.43
+      "velocity": 3.53
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -346,6 +346,7 @@
         "platform": "Hugging Face",
         "id": "chenguolin/MoVieS",
         "url": "https://huggingface.co/chenguolin/MoVieS",
+        "likes": 1,
         "downloads": 0
       },
       {
@@ -386,24 +387,24 @@
     "pdf_url": "https://arxiv.org/pdf/2511.19971",
     "openreview_url": "https://openreview.net/forum?id=lG0MLyS9f7",
     "openreview_average": null,
-    "citation_count": 54,
-    "citations_per_year": 50.3,
-    "recent_citations": 54,
+    "citation_count": 56,
+    "citations_per_year": 51.4,
+    "recent_citations": 56,
     "influential_citations": 7,
     "counts_by_year": {
-      "2026": 54
+      "2026": 56
     },
     "momentum": null,
-    "importance_score": 4.12,
+    "importance_score": 4.13,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.34,
+      "citation": 3.37,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 3.65
+      "velocity": 3.69
     },
     "tags": [
       "Findings",
@@ -422,7 +423,7 @@
   {
     "id": "2512.03004",
     "arxiv_id": "2512.03004",
-    "doi": "10.48550/arXiv.2512.03004",
+    "doi": "10.1109/cvpr54509.2026.00124",
     "title": "DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes using Unposed Images",
     "authors": [
       "Xiaoxue Chen",
@@ -457,24 +458,24 @@
     "pdf_url": "https://arxiv.org/pdf/2512.03004",
     "openreview_url": "https://openreview.net/forum?id=jStVJKx41y",
     "openreview_average": null,
-    "citation_count": 64,
-    "citations_per_year": 60.7,
-    "recent_citations": 64,
+    "citation_count": 75,
+    "citations_per_year": 70.1,
+    "recent_citations": 75,
     "influential_citations": 7,
     "counts_by_year": {
-      "2026": 64
+      "2026": 75
     },
     "momentum": null,
-    "importance_score": 4.11,
+    "importance_score": 4.17,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.48,
+      "citation": 3.61,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
-      "velocity": 3.8
+      "velocity": 3.95
     },
     "tags": [
       "Dynamic 4D Scene Modeling"
@@ -514,25 +515,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.05348",
     "openreview_url": "https://openreview.net/forum?id=6smIMSnOB7",
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 5.2,
-    "recent_citations": 8,
+    "citation_count": 9,
+    "citations_per_year": 5.8,
+    "recent_citations": 9,
     "influential_citations": 22,
     "counts_by_year": {
       "2025": 1,
-      "2026": 7
+      "2026": 8
     },
     "momentum": null,
-    "importance_score": 3.54,
+    "importance_score": 3.58,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 1.92,
       "github_star": 0.0,
       "huggingface_downloads": 1.14,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 2.0
+      "velocity": 2.1
     },
     "tags": [
       "Dynamic 4D Scene Modeling"

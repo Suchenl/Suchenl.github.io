@@ -2,7 +2,7 @@
   {
     "id": "2005.12872",
     "arxiv_id": "2005.12872",
-    "doi": "10.48550/arXiv.2005.12872",
+    "doi": "10.1007/978-3-030-58452-8_13",
     "title": "End-to-End Object Detection with Transformers",
     "authors": [
       "Nicolas Carion",
@@ -29,9 +29,9 @@
     "pdf_url": "https://arxiv.org/pdf/2005.12872",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 27456,
-    "citations_per_year": 4176.7,
-    "recent_citations": 13855,
+    "citation_count": 27586,
+    "citations_per_year": 4186.0,
+    "recent_citations": 13977,
     "influential_citations": 2116,
     "counts_by_year": {
       "2013": 1,
@@ -40,24 +40,24 @@
       "2018": 1,
       "2019": 2,
       "2020": 61,
-      "2021": 1030,
-      "2022": 2749,
-      "2023": 4226,
-      "2024": 5524,
+      "2021": 1031,
+      "2022": 2750,
+      "2023": 4227,
+      "2024": 5529,
       "2025": 6614,
-      "2026": 7241
+      "2026": 7363
     },
     "momentum": 4.86,
-    "importance_score": 8.08,
+    "importance_score": 8.06,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 8.52,
       "github_star": 8.34,
-      "huggingface_downloads": 7.26,
+      "huggingface_downloads": 7.06,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 8.69
+      "velocity": 8.7
     },
     "tags": [
       "Object Detection & Segmentation"
@@ -75,14 +75,15 @@
         "platform": "Hugging Face",
         "id": "TahaDouaji/detr-doc-table-detection",
         "url": "https://huggingface.co/TahaDouaji/detr-doc-table-detection",
-        "downloads": 253327
+        "likes": 64,
+        "downloads": 180191
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "facebookresearch/detr",
         "url": "https://github.com/facebookresearch/detr",
-        "stars": 15352
+        "stars": 15348
       }
     ]
   },
@@ -117,30 +118,30 @@
     "pdf_url": "https://arxiv.org/pdf/2010.04159",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 10240,
-    "citations_per_year": 1650.6,
-    "recent_citations": 5647,
+    "citation_count": 10288,
+    "citations_per_year": 1653.9,
+    "recent_citations": 5694,
     "influential_citations": 1070,
     "counts_by_year": {
       "2020": 3,
       "2021": 267,
       "2022": 841,
       "2023": 1479,
-      "2024": 2001,
-      "2025": 2624,
-      "2026": 3023
+      "2024": 2002,
+      "2025": 2623,
+      "2026": 3071
     },
     "momentum": 2.86,
-    "importance_score": 7.62,
+    "importance_score": 7.6,
     "venue_score": 9.0,
     "cis_components": {
       "citation": 7.7,
       "github_star": 7.18,
-      "huggingface_downloads": 5.59,
+      "huggingface_downloads": 5.44,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.71,
-      "velocity": 7.87
+      "velocity": 7.88
     },
     "tags": [
       "Oral",
@@ -159,7 +160,8 @@
         "platform": "Hugging Face",
         "id": "SenseTime/deformable-detr",
         "url": "https://huggingface.co/SenseTime/deformable-detr",
-        "downloads": 14356
+        "likes": 22,
+        "downloads": 11216
       },
       {
         "type": "code",
@@ -173,7 +175,7 @@
   {
     "id": "2403.12042",
     "arxiv_id": "2403.12042",
-    "doi": "10.48550/arXiv.2403.12042",
+    "doi": "10.1007/978-3-031-73254-6_26",
     "title": "Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation",
     "authors": [
       "Zixin Zhu",
@@ -230,6 +232,7 @@
         "platform": "Hugging Face",
         "id": "buxiangzhiren/VD-IT",
         "url": "https://huggingface.co/buxiangzhiren/VD-IT",
+        "likes": 1,
         "downloads": 0
       },
       {

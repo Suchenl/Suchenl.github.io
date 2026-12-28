@@ -26,36 +26,36 @@
     "pdf_url": "https://arxiv.org/pdf/1703.10593",
     "openreview_url": "https://openreview.net/forum?id=sQ0dGcx58m",
     "openreview_average": null,
-    "citation_count": 29605,
-    "citations_per_year": 3042.6,
-    "recent_citations": 7731,
+    "citation_count": 29696,
+    "citations_per_year": 3046.8,
+    "recent_citations": 7808,
     "influential_citations": 937,
     "counts_by_year": {
       "2012": 2,
       "2013": 1,
       "2016": 1,
       "2017": 126,
-      "2018": 923,
-      "2019": 2153,
-      "2020": 2948,
-      "2021": 3705,
-      "2022": 3650,
-      "2023": 4169,
-      "2024": 4181,
-      "2025": 4167,
-      "2026": 3564
+      "2018": 924,
+      "2019": 2154,
+      "2020": 2949,
+      "2021": 3709,
+      "2022": 3655,
+      "2023": 4170,
+      "2024": 4182,
+      "2025": 4173,
+      "2026": 3635
     },
     "momentum": 2.1,
     "importance_score": 7.69,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 8.58,
+      "citation": 8.59,
       "github_star": 8.77,
       "huggingface_downloads": 3.91,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 8.16
+      "velocity": 8.17
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -80,14 +80,14 @@
         "platform": "GitHub",
         "id": "junyanz/pytorch-CycleGAN-and-pix2pix",
         "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
-        "stars": 25293
+        "stars": 25292
       }
     ]
   },
   {
     "id": "1801.03924",
     "arxiv_id": "1801.03924",
-    "doi": "10.48550/arXiv.1801.03924",
+    "doi": "10.1109/cvpr.2018.00068",
     "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
     "authors": [
       "Richard Zhang",
@@ -114,9 +114,9 @@
     "pdf_url": "https://arxiv.org/pdf/1801.03924",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 26818,
-    "citations_per_year": 2998.2,
-    "recent_citations": 16359,
+    "citation_count": 27067,
+    "citations_per_year": 3020.5,
+    "recent_citations": 16605,
     "influential_citations": 2743,
     "counts_by_year": {
       "2012": 1,
@@ -125,23 +125,23 @@
       "2019": 275,
       "2020": 558,
       "2021": 1155,
-      "2022": 1647,
+      "2022": 1649,
       "2023": 2631,
-      "2024": 4132,
-      "2025": 6429,
-      "2026": 9930
+      "2024": 4133,
+      "2025": 6431,
+      "2026": 10174
     },
     "momentum": 5.0,
-    "importance_score": 7.65,
+    "importance_score": 7.66,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 8.5,
+      "citation": 8.51,
       "github_star": 7.24,
-      "huggingface_downloads": 4.33,
+      "huggingface_downloads": 4.38,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 8.84
+      "velocity": 8.86
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -159,7 +159,8 @@
         "platform": "Hugging Face",
         "id": "nvidia/Cosmos3-Nano-Sim-Bimanual",
         "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Sim-Bimanual",
-        "downloads": 1673
+        "likes": 16,
+        "downloads": 1808
       },
       {
         "type": "code",
@@ -201,25 +202,25 @@
     "pdf_url": "https://arxiv.org/pdf/2011.13456",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8739,
-    "citations_per_year": 1439.7,
-    "recent_citations": 5974,
+    "citation_count": 8780,
+    "citations_per_year": 1442.6,
+    "recent_citations": 6015,
     "influential_citations": 2130,
     "counts_by_year": {
       "2021": 44,
       "2022": 137,
       "2023": 751,
       "2024": 1831,
-      "2025": 2758,
-      "2026": 3216
+      "2025": 2760,
+      "2026": 3255
     },
     "momentum": 3.99,
-    "importance_score": 6.63,
+    "importance_score": 6.61,
     "venue_score": 9.0,
     "cis_components": {
       "citation": 7.57,
       "github_star": 1.9,
-      "huggingface_downloads": 3.77,
+      "huggingface_downloads": 3.57,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.67,
@@ -242,7 +243,8 @@
         "platform": "Hugging Face",
         "id": "google/ncsnpp-ffhq-256",
         "url": "https://huggingface.co/google/ncsnpp-ffhq-256",
-        "downloads": 641
+        "likes": 4,
+        "downloads": 448
       },
       {
         "type": "code",
@@ -279,25 +281,25 @@
     "pdf_url": "https://arxiv.org/pdf/1312.6114",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 49864,
-    "citations_per_year": 3834.3,
-    "recent_citations": 17604,
+    "citation_count": 50041,
+    "citations_per_year": 3843.0,
+    "recent_citations": 17755,
     "influential_citations": 3183,
     "counts_by_year": {
       "2012": 2,
       "2014": 28,
       "2015": 101,
       "2016": 268,
-      "2017": 765,
-      "2018": 1726,
-      "2019": 2909,
-      "2020": 3788,
-      "2021": 4665,
-      "2022": 4805,
-      "2023": 5951,
-      "2024": 7218,
-      "2025": 8807,
-      "2026": 8797
+      "2017": 766,
+      "2018": 1728,
+      "2019": 2910,
+      "2020": 3789,
+      "2021": 4666,
+      "2022": 4808,
+      "2023": 5955,
+      "2024": 7231,
+      "2025": 8821,
+      "2026": 8934
     },
     "momentum": 3.28,
     "importance_score": 6.51,
@@ -309,7 +311,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.76,
-      "velocity": 8.91
+      "velocity": 8.92
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -366,9 +368,9 @@
     "pdf_url": "https://arxiv.org/pdf/1406.2661",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 10316,
-    "citations_per_year": 823.0,
-    "recent_citations": 3076,
+    "citation_count": 10359,
+    "citations_per_year": 825.4,
+    "recent_citations": 3100,
     "influential_citations": 506,
     "counts_by_year": {
       "2012": 3,
@@ -378,25 +380,25 @@
       "2017": 87,
       "2018": 266,
       "2019": 366,
-      "2020": 559,
-      "2021": 1550,
-      "2022": 1460,
-      "2023": 1378,
-      "2024": 1534,
-      "2025": 1698,
-      "2026": 1378
+      "2020": 561,
+      "2021": 1554,
+      "2022": 1468,
+      "2023": 1380,
+      "2024": 1537,
+      "2025": 1701,
+      "2026": 1399
     },
     "momentum": 2.82,
     "importance_score": 6.37,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.7,
+      "citation": 7.71,
       "github_star": 0.0,
       "huggingface_downloads": 7.33,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 7.32
+      "velocity": 7.33
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -414,7 +416,8 @@
         "platform": "Hugging Face",
         "id": "google/electra-large-discriminator",
         "url": "https://huggingface.co/google/electra-large-discriminator",
-        "downloads": 284225
+        "likes": 19,
+        "downloads": 284587
       }
     ]
   },
@@ -445,9 +448,9 @@
     "pdf_url": "https://arxiv.org/pdf/2010.02502",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 16077,
-    "citations_per_year": 2589.1,
-    "recent_citations": 11484,
+    "citation_count": 16203,
+    "citations_per_year": 2602.5,
+    "recent_citations": 11609,
     "influential_citations": 1957,
     "counts_by_year": {
       "2018": 1,
@@ -455,21 +458,21 @@
       "2021": 37,
       "2022": 157,
       "2023": 1227,
-      "2024": 3165,
-      "2025": 5237,
-      "2026": 6247
+      "2024": 3166,
+      "2025": 5240,
+      "2026": 6369
     },
     "momentum": 5.0,
     "importance_score": 6.3,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 8.07,
+      "citation": 8.08,
       "github_star": 0.0,
-      "huggingface_downloads": 3.0,
+      "huggingface_downloads": 2.98,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 8.52
+      "velocity": 8.53
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -487,7 +490,8 @@
         "platform": "Hugging Face",
         "id": "keras-io/denoising-diffusion-implicit-models",
         "url": "https://huggingface.co/keras-io/denoising-diffusion-implicit-models",
-        "downloads": 170
+        "likes": 12,
+        "downloads": 164
       }
     ]
   },
@@ -521,28 +525,28 @@
     "pdf_url": "https://arxiv.org/pdf/2210.02747",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 10584,
-    "citations_per_year": 2513.5,
-    "recent_citations": 10073,
+    "citation_count": 10812,
+    "citations_per_year": 2557.7,
+    "recent_citations": 10301,
     "influential_citations": 1102,
     "counts_by_year": {
       "2021": 1,
       "2023": 76,
       "2024": 429,
-      "2025": 2038,
-      "2026": 8035
+      "2025": 2036,
+      "2026": 8265
     },
     "momentum": 5.0,
-    "importance_score": 6.27,
+    "importance_score": 6.28,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.73,
+      "citation": 7.74,
       "github_star": 0.0,
       "huggingface_downloads": 3.62,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 8.4
+      "velocity": 8.42
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -567,7 +571,7 @@
   {
     "id": "2505.13447",
     "arxiv_id": "2505.13447",
-    "doi": "10.48550/arXiv.2505.13447",
+    "doi": "10.52202/085713-2534",
     "title": "Mean Flows for One-step Generative Modeling",
     "authors": [
       "Zhengyang Geng",
@@ -594,25 +598,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.13447",
     "openreview_url": "https://openreview.net/forum?id=uWj4s7rMnR",
     "openreview_average": null,
-    "citation_count": 934,
-    "citations_per_year": 586.2,
-    "recent_citations": 933,
+    "citation_count": 951,
+    "citations_per_year": 590.7,
+    "recent_citations": 950,
     "influential_citations": 198,
     "counts_by_year": {
-      "2025": 79,
-      "2026": 854
+      "2025": 78,
+      "2026": 872
     },
     "momentum": null,
-    "importance_score": 6.22,
+    "importance_score": 6.23,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.7,
+      "citation": 5.72,
       "github_star": 5.58,
       "huggingface_downloads": 1.21,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.68,
-      "velocity": 6.23
+      "velocity": 6.25
     },
     "tags": [
       "Oral",
@@ -631,6 +635,7 @@
         "platform": "Hugging Face",
         "id": "Peterande/FACM",
         "url": "https://huggingface.co/Peterande/FACM",
+        "likes": 3,
         "downloads": 0
       },
       {
@@ -645,7 +650,7 @@
   {
     "id": "2511.13720",
     "arxiv_id": "2511.13720",
-    "doi": "10.48550/arXiv.2511.13720",
+    "doi": "10.1109/cvpr54509.2026.03370",
     "title": "Back to Basics: Let Denoising Generative Models Denoise",
     "authors": [
       "Tianhong Li",
@@ -667,25 +672,25 @@
     "pdf_url": "https://arxiv.org/pdf/2511.13720",
     "openreview_url": "https://openreview.net/forum?id=r9W1jGRBNd",
     "openreview_average": null,
-    "citation_count": 568,
-    "citations_per_year": 518.7,
-    "recent_citations": 568,
+    "citation_count": 590,
+    "citations_per_year": 530.8,
+    "recent_citations": 590,
     "influential_citations": 124,
     "counts_by_year": {
-      "2025": 9,
-      "2026": 559
+      "2025": 8,
+      "2026": 582
     },
     "momentum": null,
-    "importance_score": 6.17,
+    "importance_score": 6.18,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.29,
+      "citation": 5.32,
       "github_star": 6.8,
       "huggingface_downloads": 2.51,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 5.78
+      "velocity": 5.82
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -703,6 +708,7 @@
         "platform": "Hugging Face",
         "id": "lopho/Nanosaur-250M",
         "url": "https://huggingface.co/lopho/Nanosaur-250M",
+        "likes": 7,
         "downloads": 0
       },
       {
@@ -710,7 +716,7 @@
         "platform": "GitHub",
         "id": "LTH14/JiT",
         "url": "https://github.com/LTH14/JiT",
-        "stars": 2595
+        "stars": 2597
       }
     ]
   },
@@ -751,23 +757,23 @@
     "pdf_url": "https://arxiv.org/pdf/2209.00796",
     "openreview_url": "https://openreview.net/forum?id=zQVM02ZzPN",
     "openreview_average": null,
-    "citation_count": 3539,
-    "citations_per_year": 822.3,
-    "recent_citations": 2352,
+    "citation_count": 3552,
+    "citations_per_year": 822.2,
+    "recent_citations": 2366,
     "influential_citations": 84,
     "counts_by_year": {
       "2022": 17,
       "2023": 293,
       "2024": 874,
       "2025": 1196,
-      "2026": 1156
+      "2026": 1170
     },
     "momentum": 3.03,
     "importance_score": 6.1,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 6.81,
-      "github_star": 7.03,
+      "citation": 6.82,
+      "github_star": 7.02,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
@@ -784,7 +790,7 @@
         "platform": "GitHub",
         "id": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
         "url": "https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
-        "stars": 3369
+        "stars": 3368
       }
     ]
   },
@@ -819,35 +825,35 @@
     "pdf_url": "https://arxiv.org/pdf/1704.00028",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 12967,
-    "citations_per_year": 1333.0,
-    "recent_citations": 3105,
+    "citation_count": 13010,
+    "citations_per_year": 1335.2,
+    "recent_citations": 3135,
     "influential_citations": 1612,
     "counts_by_year": {
       "2012": 1,
       "2016": 1,
       "2017": 99,
-      "2018": 604,
-      "2019": 1162,
-      "2020": 1438,
-      "2021": 1694,
-      "2022": 1599,
-      "2023": 1614,
-      "2024": 1644,
-      "2025": 1574,
-      "2026": 1531
+      "2018": 605,
+      "2019": 1163,
+      "2020": 1440,
+      "2021": 1698,
+      "2022": 1601,
+      "2023": 1613,
+      "2024": 1648,
+      "2025": 1575,
+      "2026": 1560
     },
     "momentum": 1.6,
-    "importance_score": 5.91,
+    "importance_score": 5.93,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.89,
+      "citation": 7.9,
       "github_star": 0.0,
-      "huggingface_downloads": 2.32,
+      "huggingface_downloads": 2.51,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 7.33
+      "velocity": 7.34
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -859,14 +865,15 @@
         "platform": "Hugging Face",
         "id": "keras-io/WGAN-GP",
         "url": "https://huggingface.co/keras-io/WGAN-GP",
-        "downloads": 52
+        "likes": 2,
+        "downloads": 73
       }
     ]
   },
   {
     "id": "2208.09392",
     "arxiv_id": "2208.09392",
-    "doi": "10.48550/arXiv.2208.09392",
+    "doi": "10.52202/075280-1789",
     "title": "Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise",
     "authors": [
       "Arpit Bansal",
@@ -896,16 +903,16 @@
     "pdf_url": "https://arxiv.org/pdf/2208.09392",
     "openreview_url": "https://openreview.net/forum?id=XH3ArccntI",
     "openreview_average": null,
-    "citation_count": 563,
-    "citations_per_year": 129.7,
-    "recent_citations": 351,
+    "citation_count": 565,
+    "citations_per_year": 129.6,
+    "recent_citations": 353,
     "influential_citations": 63,
     "counts_by_year": {
       "2022": 6,
       "2023": 86,
       "2024": 119,
       "2025": 174,
-      "2026": 177
+      "2026": 179
     },
     "momentum": 2.47,
     "importance_score": 5.77,
@@ -917,7 +924,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.76,
-      "velocity": 5.34
+      "velocity": 5.35
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -966,23 +973,23 @@
     "pdf_url": "https://arxiv.org/pdf/1511.06434",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 18274,
-    "citations_per_year": 1647.6,
-    "recent_citations": 2966,
+    "citation_count": 18306,
+    "citations_per_year": 1648.1,
+    "recent_citations": 2987,
     "influential_citations": 1770,
     "counts_by_year": {
       "2012": 1,
       "2016": 135,
       "2017": 673,
       "2018": 1483,
-      "2019": 2139,
+      "2019": 2140,
       "2020": 2338,
-      "2021": 2396,
-      "2022": 2063,
-      "2023": 2112,
-      "2024": 1962,
-      "2025": 1849,
-      "2026": 1117
+      "2021": 2399,
+      "2022": 2065,
+      "2023": 2116,
+      "2024": 1963,
+      "2025": 1850,
+      "2026": 1137
     },
     "momentum": 1.21,
     "importance_score": 5.76,
@@ -1012,6 +1019,7 @@
         "platform": "Hugging Face",
         "id": "opetrova/face-frontalization",
         "url": "https://huggingface.co/opetrova/face-frontalization",
+        "likes": 4,
         "downloads": 0
       }
     ]
@@ -1045,27 +1053,27 @@
     "pdf_url": "https://arxiv.org/pdf/2301.11699",
     "openreview_url": "https://openreview.net/forum?id=IOVYTyoqVz",
     "openreview_average": null,
-    "citation_count": 443,
-    "citations_per_year": 113.5,
-    "recent_citations": 320,
+    "citation_count": 447,
+    "citations_per_year": 114.1,
+    "recent_citations": 324,
     "influential_citations": 48,
     "counts_by_year": {
       "2023": 18,
       "2024": 105,
       "2025": 157,
-      "2026": 163
+      "2026": 167
     },
     "momentum": 2.55,
-    "importance_score": 5.62,
+    "importance_score": 5.63,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.08,
+      "citation": 5.09,
       "github_star": 5.7,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.26
+      "velocity": 5.27
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1083,6 +1091,7 @@
         "platform": "Hugging Face",
         "id": "weblzw/daclip-uir-ViT-B-32-irsde",
         "url": "https://huggingface.co/weblzw/daclip-uir-ViT-B-32-irsde",
+        "likes": 4,
         "downloads": 0
       },
       {
@@ -1119,9 +1128,9 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 9647,
-    "citations_per_year": 508.5,
-    "recent_citations": 1709,
+    "citation_count": 9670,
+    "citations_per_year": 509.2,
+    "recent_citations": 1721,
     "influential_citations": 0,
     "counts_by_year": {
       "2012": 52,
@@ -1129,16 +1138,16 @@
       "2014": 194,
       "2015": 323,
       "2016": 439,
-      "2017": 576,
-      "2018": 733,
-      "2019": 892,
-      "2020": 924,
-      "2021": 961,
+      "2017": 577,
+      "2018": 739,
+      "2019": 893,
+      "2020": 926,
+      "2021": 964,
       "2022": 875,
       "2023": 910,
-      "2024": 844,
-      "2025": 876,
-      "2026": 833
+      "2024": 843,
+      "2025": 877,
+      "2026": 844
     },
     "momentum": 1.45,
     "importance_score": 5.51,
@@ -1160,7 +1169,7 @@
   {
     "id": "2303.01469",
     "arxiv_id": "2303.01469",
-    "doi": "10.1007/978-1-4842-1329-2_9",
+    "doi": "10.48550/arXiv.2303.01469",
     "title": "Consistency Models",
     "authors": [
       "Yang Song",
@@ -1186,28 +1195,28 @@
     "pdf_url": "https://arxiv.org/pdf/2303.01469",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1306,
-    "citations_per_year": 342.9,
-    "recent_citations": 896,
+    "citation_count": 1337,
+    "citations_per_year": 349.6,
+    "recent_citations": 927,
     "influential_citations": 330,
     "counts_by_year": {
       "2022": 2,
       "2023": 72,
       "2024": 335,
-      "2025": 414,
-      "2026": 482
+      "2025": 416,
+      "2026": 511
     },
     "momentum": 3.04,
-    "importance_score": 5.51,
+    "importance_score": 5.53,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.98,
+      "citation": 6.0,
       "github_star": 0.0,
-      "huggingface_downloads": 4.21,
+      "huggingface_downloads": 4.31,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 6.2
+      "velocity": 6.23
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1225,7 +1234,8 @@
         "platform": "Hugging Face",
         "id": "h1t/TCD-SDXL-LoRA",
         "url": "https://huggingface.co/h1t/TCD-SDXL-LoRA",
-        "downloads": 1365
+        "likes": 117,
+        "downloads": 1611
       }
     ]
   },
@@ -1262,25 +1272,25 @@
     "pdf_url": "https://arxiv.org/pdf/2512.02012",
     "openreview_url": "https://openreview.net/forum?id=aVC3VMPUmR",
     "openreview_average": null,
-    "citation_count": 196,
-    "citations_per_year": 185.5,
-    "recent_citations": 196,
+    "citation_count": 199,
+    "citations_per_year": 185.4,
+    "recent_citations": 199,
     "influential_citations": 36,
     "counts_by_year": {
       "2025": 3,
-      "2026": 193
+      "2026": 196
     },
     "momentum": null,
     "importance_score": 5.28,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.4,
+      "citation": 4.42,
       "github_star": 5.13,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 4.82
+      "velocity": 4.83
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1292,6 +1302,7 @@
         "platform": "Hugging Face",
         "id": "BiliSakura/iMF-diffusers",
         "url": "https://huggingface.co/BiliSakura/iMF-diffusers",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -1391,9 +1402,9 @@
     "pdf_url": "https://arxiv.org/pdf/1401.4082",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 5170,
-    "citations_per_year": 399.8,
-    "recent_citations": 875,
+    "citation_count": 5190,
+    "citations_per_year": 400.9,
+    "recent_citations": 885,
     "influential_citations": 15,
     "counts_by_year": {
       "2013": 1,
@@ -1401,18 +1412,18 @@
       "2015": 68,
       "2016": 134,
       "2017": 258,
-      "2018": 477,
-      "2019": 595,
+      "2018": 478,
+      "2019": 596,
       "2020": 668,
-      "2021": 635,
-      "2022": 521,
-      "2023": 484,
-      "2024": 431,
-      "2025": 436,
-      "2026": 439
+      "2021": 636,
+      "2022": 524,
+      "2023": 485,
+      "2024": 434,
+      "2025": 437,
+      "2026": 448
     },
     "momentum": 1.22,
-    "importance_score": 5.27,
+    "importance_score": 5.28,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 7.13,
@@ -1421,7 +1432,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 6.18
+      "velocity": 6.19
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1457,9 +1468,9 @@
     "pdf_url": "https://arxiv.org/pdf/1804.00891",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 571,
-    "citations_per_year": 65.5,
-    "recent_citations": 184,
+    "citation_count": 575,
+    "citations_per_year": 65.8,
+    "recent_citations": 188,
     "influential_citations": 61,
     "counts_by_year": {
       "2016": 1,
@@ -1471,19 +1482,19 @@
       "2023": 78,
       "2024": 59,
       "2025": 73,
-      "2026": 111
+      "2026": 115
     },
     "momentum": 1.51,
-    "importance_score": 5.16,
+    "importance_score": 5.17,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 5.29,
+      "citation": 5.3,
       "github_star": 4.75,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.75,
-      "velocity": 4.76
+      "velocity": 4.78
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1528,25 +1539,25 @@
     "pdf_url": "https://arxiv.org/pdf/2412.15213",
     "openreview_url": "https://openreview.net/forum?id=QUQioCMFMf",
     "openreview_average": null,
-    "citation_count": 62,
-    "citations_per_year": 30.9,
-    "recent_citations": 62,
+    "citation_count": 63,
+    "citations_per_year": 31.1,
+    "recent_citations": 63,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 13,
-      "2026": 49
+      "2026": 50
     },
     "momentum": null,
     "importance_score": 5.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.45,
+      "citation": 3.47,
       "github_star": 5.07,
       "huggingface_downloads": 1.95,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 3.78
+      "velocity": 3.79
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1564,6 +1575,7 @@
         "platform": "Hugging Face",
         "id": "QHL067/CrossFlow",
         "url": "https://huggingface.co/QHL067/CrossFlow",
+        "likes": 2,
         "downloads": 0
       },
       {
@@ -1571,7 +1583,7 @@
         "platform": "GitHub",
         "id": "qihao067/CrossFlow",
         "url": "https://github.com/qihao067/CrossFlow",
-        "stars": 349
+        "stars": 350
       }
     ]
   },
@@ -1603,9 +1615,9 @@
     "pdf_url": "https://arxiv.org/pdf/1701.07875",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 7238,
-    "citations_per_year": 730.9,
-    "recent_citations": 1019,
+    "citation_count": 7252,
+    "citations_per_year": 731.1,
+    "recent_citations": 1029,
     "influential_citations": 800,
     "counts_by_year": {
       "2012": 3,
@@ -1614,25 +1626,25 @@
       "2017": 211,
       "2018": 679,
       "2019": 1002,
-      "2020": 1179,
-      "2021": 1119,
-      "2022": 739,
-      "2023": 658,
-      "2024": 619,
-      "2025": 605,
-      "2026": 414
+      "2020": 1178,
+      "2021": 1120,
+      "2022": 741,
+      "2023": 659,
+      "2024": 620,
+      "2025": 606,
+      "2026": 423
     },
     "momentum": 1.07,
-    "importance_score": 4.99,
+    "importance_score": 5.01,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 7.41,
       "github_star": 0.0,
-      "huggingface_downloads": 2.32,
+      "huggingface_downloads": 2.51,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.77,
-      "velocity": 6.31
+      "velocity": 6.32
     },
     "tags": [
       "Generative Modeling Foundations"
@@ -1650,7 +1662,8 @@
         "platform": "Hugging Face",
         "id": "keras-io/WGAN-GP",
         "url": "https://huggingface.co/keras-io/WGAN-GP",
-        "downloads": 52
+        "likes": 2,
+        "downloads": 73
       }
     ]
   },
@@ -1718,7 +1731,7 @@
   {
     "id": "2505.17638",
     "arxiv_id": "2505.17638",
-    "doi": "10.48550/arXiv.2505.17638",
+    "doi": "10.1088/1742-5468/ae7e6a",
     "title": "Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training",
     "authors": [
       "Tony Bonnaire",
@@ -1744,25 +1757,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.17638",
     "openreview_url": "https://openreview.net/forum?id=BSZqpqgqM0",
     "openreview_average": null,
-    "citation_count": 58,
-    "citations_per_year": 36.7,
-    "recent_citations": 58,
+    "citation_count": 60,
+    "citations_per_year": 37.5,
+    "recent_citations": 60,
     "influential_citations": 18,
     "counts_by_year": {
       "2025": 8,
-      "2026": 50
+      "2026": 52
     },
     "momentum": null,
-    "importance_score": 4.33,
+    "importance_score": 4.34,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 3.4,
+      "citation": 3.43,
       "github_star": 0.0,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.67,
-      "velocity": 3.72
+      "velocity": 3.75
     },
     "tags": [
       "Oral",
@@ -1882,7 +1895,7 @@
     "cis_components": {
       "citation": 2.14,
       "github_star": 4.81,
-      "huggingface_downloads": 4.92,
+      "huggingface_downloads": 5.01,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.57,
@@ -1904,7 +1917,8 @@
         "platform": "Hugging Face",
         "id": "F16/krea2-turbo-sda",
         "url": "https://huggingface.co/F16/krea2-turbo-sda",
-        "downloads": 4569
+        "likes": 119,
+        "downloads": 5320
       },
       {
         "type": "code",
@@ -1944,8 +1958,8 @@
     "pdf_url": "https://arxiv.org/pdf/1306.1091",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 327,
-    "citations_per_year": 24.1,
+    "citation_count": 328,
+    "citations_per_year": 24.2,
     "recent_citations": 15,
     "influential_citations": 31,
     "counts_by_year": {
@@ -1960,7 +1974,7 @@
       "2021": 25,
       "2022": 23,
       "2023": 20,
-      "2024": 19,
+      "2024": 20,
       "2025": 8,
       "2026": 7
     },

@@ -33,31 +33,31 @@
     "pdf_url": "https://arxiv.org/pdf/2307.09288",
     "openreview_url": "https://openreview.net/forum?id=hGtV1kd9BA",
     "openreview_average": null,
-    "citation_count": 25656,
-    "citations_per_year": 7478.7,
-    "recent_citations": 15778,
+    "citation_count": 25793,
+    "citations_per_year": 7482.8,
+    "recent_citations": 15912,
     "influential_citations": 2401,
     "counts_by_year": {
       "2019": 1,
       "2020": 2,
       "2021": 3,
       "2022": 5,
-      "2023": 905,
-      "2024": 8941,
-      "2025": 8913,
-      "2026": 6865
+      "2023": 907,
+      "2024": 8942,
+      "2025": 8929,
+      "2026": 6983
     },
     "momentum": 5.0,
-    "importance_score": 7.66,
+    "importance_score": 7.65,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.46,
+      "citation": 8.47,
       "github_star": 9.51,
-      "huggingface_downloads": 6.9,
+      "huggingface_downloads": 6.79,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.8,
-      "velocity": 8.81
+      "velocity": 8.82
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -75,14 +75,15 @@
         "platform": "Hugging Face",
         "id": "meta-llama/Llama-2-7b-hf",
         "url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
-        "downloads": 136438
+        "likes": 2558,
+        "downloads": 112670
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "facebookresearch/llama",
         "url": "https://github.com/facebookresearch/llama",
-        "stars": 59699
+        "stars": 59721
       }
     ]
   },
@@ -111,9 +112,9 @@
     "pdf_url": "https://arxiv.org/pdf/1810.04805",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 162063,
-    "citations_per_year": 19770.7,
-    "recent_citations": 58198,
+    "citation_count": 162704,
+    "citations_per_year": 19809.2,
+    "recent_citations": 58736,
     "influential_citations": 23825,
     "counts_by_year": {
       "2012": 8,
@@ -123,14 +124,14 @@
       "2016": 5,
       "2017": 12,
       "2018": 59,
-      "2019": 3505,
-      "2020": 9755,
-      "2021": 15883,
-      "2022": 19652,
-      "2023": 25552,
-      "2024": 29293,
-      "2025": 29772,
-      "2026": 28426
+      "2019": 3507,
+      "2020": 9766,
+      "2021": 15902,
+      "2022": 19670,
+      "2023": 25572,
+      "2024": 29326,
+      "2025": 29828,
+      "2026": 28908
     },
     "momentum": 3.73,
     "importance_score": 7.65,
@@ -153,14 +154,15 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/1810.04805",
-        "upvotes": 32
+        "upvotes": 33
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "google-bert/bert-base-uncased",
         "url": "https://huggingface.co/google-bert/bert-base-uncased",
-        "downloads": 27494041
+        "likes": 2856,
+        "downloads": 27994363
       }
     ]
   },
@@ -200,9 +202,9 @@
     "pdf_url": "https://arxiv.org/pdf/2203.15556",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8249,
-    "citations_per_year": 1742.6,
-    "recent_citations": 5787,
+    "citation_count": 8347,
+    "citations_per_year": 1757.2,
+    "recent_citations": 5883,
     "influential_citations": 402,
     "counts_by_year": {
       "2016": 13,
@@ -212,22 +214,22 @@
       "2020": 12,
       "2021": 3,
       "2022": 142,
-      "2023": 744,
+      "2023": 746,
       "2024": 1429,
-      "2025": 2046,
-      "2026": 3741
+      "2025": 2051,
+      "2026": 3832
     },
     "momentum": 5.0,
-    "importance_score": 7.63,
+    "importance_score": 7.64,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.52,
+      "citation": 7.53,
       "github_star": 8.59,
       "huggingface_downloads": 5.83,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 7.9
+      "velocity": 7.91
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -252,7 +254,7 @@
         "platform": "GitHub",
         "id": "karpathy/llama2.c",
         "url": "https://github.com/karpathy/llama2.c",
-        "stars": 20585
+        "stars": 20609
       }
     ]
   },
@@ -290,9 +292,9 @@
     "pdf_url": "https://arxiv.org/pdf/2412.19437",
     "openreview_url": "https://openreview.net/forum?id=flMS0vfo9P",
     "openreview_average": null,
-    "citation_count": 10532,
-    "citations_per_year": 5305.9,
-    "recent_citations": 10471,
+    "citation_count": 10638,
+    "citations_per_year": 5315.4,
+    "recent_citations": 10578,
     "influential_citations": 0,
     "counts_by_year": {
       "2018": 1,
@@ -300,20 +302,20 @@
       "2021": 1,
       "2023": 5,
       "2024": 47,
-      "2025": 3865,
-      "2026": 6606
+      "2025": 3874,
+      "2026": 6704
     },
     "momentum": 5.0,
     "importance_score": 7.63,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.72,
+      "citation": 7.73,
       "github_star": 10.0,
-      "huggingface_downloads": 8.13,
+      "huggingface_downloads": 8.09,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 8.44
+      "velocity": 8.45
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -331,14 +333,15 @@
         "platform": "Hugging Face",
         "id": "deepseek-ai/DeepSeek-V3",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
-        "downloads": 1108229
+        "likes": 4090,
+        "downloads": 1048633
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "deepseek-ai/DeepSeek-V3",
         "url": "https://github.com/deepseek-ai/DeepSeek-V3",
-        "stars": 105051
+        "stars": 105083
       }
     ]
   },
@@ -378,9 +381,9 @@
     "pdf_url": "https://arxiv.org/pdf/2005.14165",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 66765,
-    "citations_per_year": 10165.0,
-    "recent_citations": 36402,
+    "citation_count": 67194,
+    "citations_per_year": 10204.8,
+    "recent_citations": 36795,
     "influential_citations": 5782,
     "counts_by_year": {
       "2012": 2,
@@ -391,24 +394,24 @@
       "2018": 5,
       "2019": 13,
       "2020": 526,
-      "2021": 2464,
-      "2022": 3756,
-      "2023": 8604,
-      "2024": 14864,
-      "2025": 18776,
-      "2026": 17626
+      "2021": 2469,
+      "2022": 3761,
+      "2023": 8616,
+      "2024": 14879,
+      "2025": 18820,
+      "2026": 17975
     },
     "momentum": 5.0,
     "importance_score": 7.24,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 9.26,
+      "citation": 9.27,
       "github_star": 0.0,
       "huggingface_downloads": 8.14,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 9.57
+      "velocity": 9.58
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -469,30 +472,30 @@
     "pdf_url": "https://arxiv.org/pdf/2407.21783",
     "openreview_url": "https://openreview.net/forum?id=6Ill3PYwFO",
     "openreview_average": null,
-    "citation_count": 33531,
-    "citations_per_year": 14012.8,
-    "recent_citations": 32173,
+    "citation_count": 33918,
+    "citations_per_year": 14077.9,
+    "recent_citations": 32560,
     "influential_citations": 4049,
     "counts_by_year": {
       "2015": 2,
       "2019": 1,
       "2022": 2,
-      "2023": 14,
-      "2024": 1324,
-      "2025": 12856,
-      "2026": 19317
+      "2023": 15,
+      "2024": 1323,
+      "2025": 12882,
+      "2026": 19678
     },
     "momentum": 5.0,
     "importance_score": 6.48,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.69,
+      "citation": 8.7,
       "github_star": 0.0,
-      "huggingface_downloads": 7.54,
+      "huggingface_downloads": 7.52,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 9.46
+      "velocity": 9.47
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -510,7 +513,8 @@
         "platform": "Hugging Face",
         "id": "meta-llama/Llama-Guard-4-12B",
         "url": "https://huggingface.co/meta-llama/Llama-Guard-4-12B",
-        "downloads": 404602
+        "likes": 143,
+        "downloads": 394888
       }
     ]
   },
@@ -548,9 +552,9 @@
     "pdf_url": "https://arxiv.org/pdf/2303.08774",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 59702,
-    "citations_per_year": 15824.5,
-    "recent_citations": 41975,
+    "citation_count": 59984,
+    "citations_per_year": 15830.3,
+    "recent_citations": 42248,
     "influential_citations": 3467,
     "counts_by_year": {
       "2013": 2,
@@ -560,11 +564,11 @@
       "2019": 4,
       "2020": 3,
       "2021": 6,
-      "2022": 23,
-      "2023": 3650,
-      "2024": 13969,
-      "2025": 22099,
-      "2026": 19876
+      "2022": 24,
+      "2023": 3658,
+      "2024": 13971,
+      "2025": 22124,
+      "2026": 20124
     },
     "momentum": 5.0,
     "importance_score": 6.4,
@@ -572,11 +576,11 @@
     "cis_components": {
       "citation": 9.17,
       "github_star": 0.0,
-      "huggingface_downloads": 5.41,
+      "huggingface_downloads": 5.39,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 9.7
+      "velocity": 9.71
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -594,7 +598,8 @@
         "platform": "Hugging Face",
         "id": "openchat/openchat-3.5-0106",
         "url": "https://huggingface.co/openchat/openchat-3.5-0106",
-        "downloads": 10526
+        "likes": 356,
+        "downloads": 10203
       }
     ]
   },
@@ -631,9 +636,9 @@
     "pdf_url": "https://arxiv.org/pdf/2302.13971",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 31163,
-    "citations_per_year": 8165.2,
-    "recent_citations": 20002,
+    "citation_count": 31299,
+    "citations_per_year": 8165.7,
+    "recent_citations": 20132,
     "influential_citations": 2345,
     "counts_by_year": {
       "2013": 1,
@@ -641,18 +646,18 @@
       "2020": 1,
       "2021": 2,
       "2022": 13,
-      "2023": 2553,
-      "2024": 8558,
-      "2025": 10993,
-      "2026": 9009
+      "2023": 2556,
+      "2024": 8561,
+      "2025": 11002,
+      "2026": 9130
     },
     "momentum": 5.0,
-    "importance_score": 6.18,
+    "importance_score": 5.92,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 8.63,
       "github_star": 0.0,
-      "huggingface_downloads": 5.62,
+      "huggingface_downloads": 2.96,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.82,
@@ -674,7 +679,8 @@
         "platform": "Hugging Face",
         "id": "Open-Orca/OpenOrca",
         "url": "https://huggingface.co/Open-Orca/OpenOrca",
-        "downloads": 15133
+        "likes": 144,
+        "downloads": 157
       }
     ]
   },
@@ -713,9 +719,9 @@
     "pdf_url": "https://arxiv.org/pdf/2001.08361",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 14384,
-    "citations_per_year": 2080.7,
-    "recent_citations": 10281,
+    "citation_count": 14534,
+    "citations_per_year": 2097.4,
+    "recent_citations": 10424,
     "influential_citations": 688,
     "counts_by_year": {
       "2013": 1,
@@ -725,24 +731,24 @@
       "2018": 23,
       "2019": 52,
       "2020": 90,
-      "2021": 227,
-      "2022": 413,
-      "2023": 1027,
-      "2024": 2141,
-      "2025": 4190,
-      "2026": 6091
+      "2021": 229,
+      "2022": 414,
+      "2023": 1030,
+      "2024": 2142,
+      "2025": 4199,
+      "2026": 6225
     },
     "momentum": 5.0,
     "importance_score": 5.99,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.98,
+      "citation": 7.99,
       "github_star": 0.0,
       "huggingface_downloads": 6.28,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 8.42
+      "velocity": 8.43
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -767,7 +773,7 @@
   {
     "id": "2601.07372",
     "arxiv_id": "2601.07372",
-    "doi": "10.48550/arXiv.2601.07372",
+    "doi": "10.18653/v1/2026.acl-long.226",
     "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
     "authors": [
       "Xin Cheng",
@@ -801,24 +807,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.07372",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 208,
-    "citations_per_year": 220.8,
-    "recent_citations": 208,
+    "citation_count": 218,
+    "citations_per_year": 227.5,
+    "recent_citations": 218,
     "influential_citations": 30,
     "counts_by_year": {
-      "2026": 208
+      "2026": 218
     },
     "momentum": null,
-    "importance_score": 5.89,
+    "importance_score": 5.9,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.45,
+      "citation": 4.49,
       "github_star": 7.35,
-      "huggingface_downloads": 2.42,
+      "huggingface_downloads": 2.34,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 4.87
+      "velocity": 4.91
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -836,14 +842,15 @@
         "platform": "Hugging Face",
         "id": "puwaer/Susono-10B-A1B-Base",
         "url": "https://huggingface.co/puwaer/Susono-10B-A1B-Base",
-        "downloads": 62
+        "likes": 5,
+        "downloads": 42
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "deepseek-ai/Engram",
         "url": "https://github.com/deepseek-ai/Engram",
-        "stars": 4907
+        "stars": 4908
       }
     ]
   },
@@ -881,26 +888,26 @@
     "pdf_url": "https://arxiv.org/pdf/2606.19348",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2146,
-    "citations_per_year": 3265.9,
-    "recent_citations": 2145,
+    "citation_count": 2228,
+    "citations_per_year": 3308.0,
+    "recent_citations": 2227,
     "influential_citations": 143,
     "counts_by_year": {
       "2020": 1,
       "2025": 9,
-      "2026": 2136
+      "2026": 2218
     },
     "momentum": 5.0,
-    "importance_score": 5.55,
+    "importance_score": 5.56,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.4,
+      "citation": 6.43,
       "github_star": 0.0,
       "huggingface_downloads": 7.95,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
-      "velocity": 6.99
+      "velocity": 7.03
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -955,25 +962,25 @@
     "pdf_url": "https://arxiv.org/pdf/2605.10938",
     "openreview_url": "https://openreview.net/forum?id=z3I6Aj563f",
     "openreview_average": null,
-    "citation_count": 100,
-    "citations_per_year": 162.3,
-    "recent_citations": 100,
+    "citation_count": 104,
+    "citations_per_year": 164.4,
+    "recent_citations": 104,
     "influential_citations": 32,
     "counts_by_year": {
       "2025": 1,
-      "2026": 99
+      "2026": 103
     },
     "momentum": null,
-    "importance_score": 5.48,
+    "importance_score": 5.49,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.85,
+      "citation": 3.88,
       "github_star": 6.03,
       "huggingface_downloads": 2.99,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 4.21
+      "velocity": 4.24
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -998,7 +1005,7 @@
         "platform": "GitHub",
         "id": "lillian039/ELF",
         "url": "https://github.com/lillian039/ELF",
-        "stars": 1067
+        "stars": 1070
       }
     ]
   },
@@ -1033,26 +1040,26 @@
     "pdf_url": "https://arxiv.org/pdf/2404.19737",
     "openreview_url": "https://openreview.net/forum?id=pEWAcejiU2",
     "openreview_average": null,
-    "citation_count": 603,
-    "citations_per_year": 228.0,
-    "recent_citations": 563,
+    "citation_count": 617,
+    "citations_per_year": 231.9,
+    "recent_citations": 577,
     "influential_citations": 54,
     "counts_by_year": {
       "2024": 40,
       "2025": 153,
-      "2026": 410
+      "2026": 424
     },
     "momentum": 3.83,
-    "importance_score": 5.28,
+    "importance_score": 5.29,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.34,
+      "citation": 5.36,
       "github_star": 0.0,
-      "huggingface_downloads": 3.83,
+      "huggingface_downloads": 3.89,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 5.77
+      "velocity": 5.8
     },
     "tags": [
       "LLM Foundations & Pretraining"
@@ -1070,7 +1077,8 @@
         "platform": "Hugging Face",
         "id": "albertstarfield/LittleFluffyOwl-58B",
         "url": "https://huggingface.co/albertstarfield/LittleFluffyOwl-58B",
-        "downloads": 709
+        "likes": 2,
+        "downloads": 779
       }
     ]
   },
@@ -1109,24 +1117,24 @@
     "pdf_url": "https://arxiv.org/pdf/2205.05131",
     "openreview_url": "https://openreview.net/forum?id=FcQpsp7yqc",
     "openreview_average": null,
-    "citation_count": 738,
-    "citations_per_year": 159.8,
-    "recent_citations": 289,
+    "citation_count": 739,
+    "citations_per_year": 159.4,
+    "recent_citations": 290,
     "influential_citations": 43,
     "counts_by_year": {
       "2022": 19,
       "2023": 155,
       "2024": 275,
-      "2025": 180,
+      "2025": 181,
       "2026": 109
     },
     "momentum": 1.2,
-    "importance_score": 5.19,
+    "importance_score": 5.18,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 5.51,
       "github_star": 0.0,
-      "huggingface_downloads": 4.15,
+      "huggingface_downloads": 4.04,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
@@ -1148,7 +1156,8 @@
         "platform": "Hugging Face",
         "id": "google/ul2",
         "url": "https://huggingface.co/google/ul2",
-        "downloads": 1228
+        "likes": 182,
+        "downloads": 1006
       }
     ]
   },

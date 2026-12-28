@@ -34,27 +34,27 @@
     "pdf_url": "https://arxiv.org/pdf/2312.10035",
     "openreview_url": "https://openreview.net/forum?id=ygikKTXxAJ",
     "openreview_average": null,
-    "citation_count": 1841,
-    "citations_per_year": 609.6,
-    "recent_citations": 1735,
+    "citation_count": 1867,
+    "citations_per_year": 614.9,
+    "recent_citations": 1761,
     "influential_citations": 186,
     "counts_by_year": {
       "2023": 1,
       "2024": 105,
       "2025": 550,
-      "2026": 1185
+      "2026": 1211
     },
     "momentum": 5.0,
-    "importance_score": 6.64,
+    "importance_score": 6.65,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.27,
+      "citation": 6.28,
       "github_star": 6.59,
-      "huggingface_downloads": 3.61,
+      "huggingface_downloads": 3.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.8
+      "velocity": 6.81
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -72,14 +72,15 @@
         "platform": "Hugging Face",
         "id": "AutowareFoundation/ptv3",
         "url": "https://huggingface.co/AutowareFoundation/ptv3",
-        "downloads": 482
+        "likes": 0,
+        "downloads": 510
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Pointcept/PointTransformerV3",
         "url": "https://github.com/Pointcept/PointTransformerV3",
-        "stars": 2041
+        "stars": 2045
       }
     ]
   },
@@ -110,33 +111,34 @@
     "pdf_url": "https://arxiv.org/pdf/1612.00593",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 11735,
-    "citations_per_year": 1167.3,
-    "recent_citations": 3317,
+    "citation_count": 9406,
+    "citations_per_year": 934.1,
+    "recent_citations": 3252,
     "influential_citations": 3377,
     "counts_by_year": {
-      "2017": 37,
-      "2018": 246,
-      "2019": 719,
-      "2020": 860,
-      "2021": 1349,
-      "2022": 1475,
-      "2023": 1819,
-      "2024": 1908,
-      "2025": 1789,
-      "2026": 1528
+      "2012": 1,
+      "2017": 13,
+      "2018": 121,
+      "2019": 401,
+      "2020": 633,
+      "2021": 1019,
+      "2022": 1112,
+      "2023": 1411,
+      "2024": 1441,
+      "2025": 1601,
+      "2026": 1651
     },
     "momentum": 1.7,
-    "importance_score": 5.96,
+    "importance_score": 5.92,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.81,
+      "citation": 7.63,
       "github_star": 0.0,
-      "huggingface_downloads": 2.82,
+      "huggingface_downloads": 2.81,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 7.39
+      "velocity": 7.37
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -148,14 +150,15 @@
         "platform": "Hugging Face",
         "id": "torch-pointcloud/pointnet.modelnet40.jiawei-ren",
         "url": "https://huggingface.co/torch-pointcloud/pointnet.modelnet40.jiawei-ren",
-        "downloads": 124
+        "likes": 0,
+        "downloads": 123
       }
     ]
   },
   {
     "id": "2210.05666",
     "arxiv_id": "2210.05666",
-    "doi": "10.48550/arXiv.2210.05666",
+    "doi": "10.52202/068431-2415",
     "title": "Point Transformer V2: Grouped Vector Attention and Partition-based Pooling",
     "authors": [
       "Xiaoyang Wu",
@@ -181,27 +184,27 @@
     "pdf_url": "https://arxiv.org/pdf/2210.05666",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1202,
-    "citations_per_year": 286.4,
-    "recent_citations": 907,
+    "citation_count": 1213,
+    "citations_per_year": 287.9,
+    "recent_citations": 918,
     "influential_citations": 79,
     "counts_by_year": {
       "2023": 54,
       "2024": 240,
       "2025": 377,
-      "2026": 530
+      "2026": 541
     },
     "momentum": 2.56,
     "importance_score": 5.88,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.91,
+      "citation": 5.92,
       "github_star": 5.28,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.21
+      "velocity": 6.22
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -213,14 +216,14 @@
         "platform": "GitHub",
         "id": "Gofinge/PointTransformerV2",
         "url": "https://github.com/Gofinge/PointTransformerV2",
-        "stars": 448
+        "stars": 447
       }
     ]
   },
   {
     "id": "2007.10985",
     "arxiv_id": "2007.10985",
-    "doi": "10.48550/arXiv.2007.10985",
+    "doi": "10.1007/978-3-030-58580-8_34",
     "title": "PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding",
     "authors": [
       "Saining Xie",
@@ -247,9 +250,9 @@
     "pdf_url": "https://arxiv.org/pdf/2007.10985",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1021,
-    "citations_per_year": 159.0,
-    "recent_citations": 441,
+    "citation_count": 1024,
+    "citations_per_year": 159.1,
+    "recent_citations": 444,
     "influential_citations": 147,
     "counts_by_year": {
       "2020": 4,
@@ -258,7 +261,7 @@
       "2023": 186,
       "2024": 217,
       "2025": 223,
-      "2026": 218
+      "2026": 221
     },
     "momentum": 1.92,
     "importance_score": 5.76,
@@ -270,7 +273,7 @@
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.6,
-      "velocity": 5.55
+      "velocity": 5.56
     },
     "tags": [
       "Spotlight",
@@ -320,26 +323,26 @@
     "pdf_url": "https://arxiv.org/pdf/2503.16429",
     "openreview_url": "https://openreview.net/forum?id=055TOoFFgw",
     "openreview_average": null,
-    "citation_count": 238,
-    "citations_per_year": 135.4,
-    "recent_citations": 237,
+    "citation_count": 241,
+    "citations_per_year": 135.8,
+    "recent_citations": 240,
     "influential_citations": 43,
     "counts_by_year": {
       "2023": 1,
       "2025": 35,
-      "2026": 202
+      "2026": 205
     },
     "momentum": 5.0,
     "importance_score": 5.75,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.57,
+      "citation": 4.58,
       "github_star": 5.81,
-      "huggingface_downloads": 2.96,
+      "huggingface_downloads": 2.95,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 4.99
+      "velocity": 5.0
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -357,7 +360,8 @@
         "platform": "Hugging Face",
         "id": "torch-pointcloud/sonata-lp.scannet20.fair",
         "url": "https://huggingface.co/torch-pointcloud/sonata-lp.scannet20.fair",
-        "downloads": 159
+        "likes": 0,
+        "downloads": 156
       },
       {
         "type": "code",
@@ -399,29 +403,29 @@
     "pdf_url": "https://arxiv.org/pdf/2012.09164",
     "openreview_url": "https://openreview.net/forum?id=e0kQTW5rnI",
     "openreview_average": null,
-    "citation_count": 3858,
-    "citations_per_year": 641.4,
-    "recent_citations": 2078,
+    "citation_count": 3878,
+    "citations_per_year": 643.0,
+    "recent_citations": 2096,
     "influential_citations": 1,
     "counts_by_year": {
       "2021": 76,
-      "2022": 336,
+      "2022": 337,
       "2023": 592,
-      "2024": 775,
+      "2024": 776,
       "2025": 969,
-      "2026": 1109
+      "2026": 1127
     },
     "momentum": 2.18,
-    "importance_score": 5.72,
+    "importance_score": 5.69,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.88,
+      "citation": 6.89,
       "github_star": 0.0,
-      "huggingface_downloads": 2.92,
+      "huggingface_downloads": 2.66,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.96
+      "velocity": 6.97
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -439,7 +443,8 @@
         "platform": "Hugging Face",
         "id": "torch-pointcloud/point-transformer.s3dis-area5.open3d",
         "url": "https://huggingface.co/torch-pointcloud/point-transformer.s3dis-area5.open3d",
-        "downloads": 147
+        "likes": 0,
+        "downloads": 95
       }
     ]
   },
@@ -476,27 +481,27 @@
     "pdf_url": "https://arxiv.org/pdf/2308.09718",
     "openreview_url": "https://openreview.net/forum?id=qBfkoYjI9H",
     "openreview_average": null,
-    "citation_count": 157,
-    "citations_per_year": 46.9,
-    "recent_citations": 128,
+    "citation_count": 158,
+    "citations_per_year": 47.0,
+    "recent_citations": 129,
     "influential_citations": 16,
     "counts_by_year": {
       "2023": 2,
       "2024": 27,
       "2025": 54,
-      "2026": 74
+      "2026": 75
     },
     "momentum": 3.72,
-    "importance_score": 5.7,
+    "importance_score": 5.71,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.22,
+      "citation": 4.23,
       "github_star": 7.02,
-      "huggingface_downloads": 2.69,
+      "huggingface_downloads": 2.71,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 4.43
+      "velocity": 4.44
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -508,14 +513,15 @@
         "platform": "Hugging Face",
         "id": "torch-pointcloud/ptv3-ppt.scannet20.pointcept",
         "url": "https://huggingface.co/torch-pointcloud/ptv3-ppt.scannet20.pointcept",
-        "downloads": 100
+        "likes": 0,
+        "downloads": 102
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Pointcept/Pointcept",
         "url": "https://github.com/Pointcept/Pointcept",
-        "stars": 3346
+        "stars": 3351
       }
     ]
   },
@@ -551,27 +557,27 @@
     "pdf_url": "https://arxiv.org/pdf/2310.06773",
     "openreview_url": "https://openreview.net/forum?id=wcaE4Dfgt8",
     "openreview_average": null,
-    "citation_count": 354,
-    "citations_per_year": 110.6,
-    "recent_citations": 305,
+    "citation_count": 359,
+    "citations_per_year": 111.6,
+    "recent_citations": 310,
     "influential_citations": 49,
     "counts_by_year": {
       "2023": 3,
       "2024": 46,
       "2025": 110,
-      "2026": 195
+      "2026": 200
     },
     "momentum": 4.49,
     "importance_score": 5.63,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 4.9,
+      "citation": 4.91,
       "github_star": 5.66,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.61,
-      "velocity": 5.22
+      "velocity": 5.23
     },
     "tags": [
       "Spotlight",
@@ -615,27 +621,27 @@
     "pdf_url": "https://arxiv.org/pdf/2303.14191",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 103,
-    "citations_per_year": 27.5,
-    "recent_citations": 78,
+    "citation_count": 104,
+    "citations_per_year": 27.6,
+    "recent_citations": 79,
     "influential_citations": 10,
     "counts_by_year": {
       "2023": 4,
       "2024": 21,
       "2025": 27,
-      "2026": 51
+      "2026": 52
     },
     "momentum": 2.16,
     "importance_score": 5.28,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.87,
+      "citation": 3.88,
       "github_star": 7.02,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 3.98
+      "velocity": 3.99
     },
     "tags": [
       "Point Clouds & 3D Representation"
@@ -647,14 +653,14 @@
         "platform": "GitHub",
         "id": "Pointcept/Pointcept",
         "url": "https://github.com/Pointcept/Pointcept",
-        "stars": 3346
+        "stars": 3351
       }
     ]
   },
   {
     "id": "2511.05449",
     "arxiv_id": "2511.05449",
-    "doi": "10.48550/arXiv.2511.05449",
+    "doi": "10.52202/085713-0454",
     "title": "How Many Tokens Do 3D Point Cloud Transformer Architectures Really Need?",
     "authors": [
       "Tuan Anh Tran",

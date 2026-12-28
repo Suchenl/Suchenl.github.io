@@ -30,30 +30,30 @@
     "pdf_url": "https://arxiv.org/pdf/2003.08685",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1477,
-    "citations_per_year": 218.5,
-    "recent_citations": 971,
+    "citation_count": 1487,
+    "citations_per_year": 219.4,
+    "recent_citations": 980,
     "influential_citations": 110,
     "counts_by_year": {
       "2020": 9,
       "2021": 53,
       "2022": 92,
       "2023": 138,
-      "2024": 214,
+      "2024": 215,
       "2025": 349,
-      "2026": 622
+      "2026": 631
     },
     "momentum": 3.45,
-    "importance_score": 6.12,
+    "importance_score": 6.14,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.08,
+      "citation": 6.09,
       "github_star": 4.6,
-      "huggingface_downloads": 3.03,
+      "huggingface_downloads": 3.15,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.27
+      "velocity": 6.28
     },
     "tags": [
       "Deepfake Detection & Forensics"
@@ -65,7 +65,8 @@
         "platform": "Hugging Face",
         "id": "SadraCoding/SDXL-Deepfake-Detector",
         "url": "https://huggingface.co/SadraCoding/SDXL-Deepfake-Detector",
-        "downloads": 179
+        "likes": 3,
+        "downloads": 219
       },
       {
         "type": "code",
@@ -79,7 +80,7 @@
   {
     "id": "2403.07240",
     "arxiv_id": "2403.07240",
-    "doi": "10.48550/arXiv.2403.07240",
+    "doi": "10.1609/aaai.v38i5.28310",
     "title": "Frequency-Aware Deepfake Detection: Improving Generalizability through Frequency Space Learning",
     "authors": [
       "Chuangchuang Tan",
@@ -96,7 +97,7 @@
       "Institute of High Performance Computing"
     ],
     "published": "2024-03-12",
-    "venue": "",
+    "venue": "AAAI 2024",
     "categories": [
       "cs.CV"
     ],
@@ -108,26 +109,26 @@
     "pdf_url": "https://arxiv.org/pdf/2403.07240",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 608,
-    "citations_per_year": 218.8,
-    "recent_citations": 591,
+    "citation_count": 613,
+    "citations_per_year": 219.3,
+    "recent_citations": 596,
     "influential_citations": 6,
     "counts_by_year": {
       "2024": 17,
       "2025": 186,
-      "2026": 405
+      "2026": 410
     },
     "momentum": 5.0,
-    "importance_score": 4.97,
-    "venue_score": 1.0,
+    "importance_score": 5.57,
+    "venue_score": 7.0,
     "cis_components": {
       "citation": 5.35,
       "github_star": 4.38,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 5.82
+      "velocity": 5.83
     },
     "tags": [
       "Deepfake Detection & Forensics"
@@ -173,25 +174,25 @@
     "pdf_url": "https://arxiv.org/pdf/2412.03283",
     "openreview_url": "https://openreview.net/forum?id=zacru301cX",
     "openreview_average": null,
-    "citation_count": 99,
-    "citations_per_year": 48.3,
-    "recent_citations": 99,
+    "citation_count": 102,
+    "citations_per_year": 49.4,
+    "recent_citations": 102,
     "influential_citations": 12,
     "counts_by_year": {
       "2025": 16,
-      "2026": 83
+      "2026": 86
     },
     "momentum": null,
-    "importance_score": 4.28,
+    "importance_score": 4.29,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.84,
+      "citation": 3.86,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 4.2
+      "velocity": 4.22
     },
     "tags": [
       "Deepfake Detection & Forensics"
@@ -229,8 +230,8 @@
     "pdf_url": "",
     "openreview_url": "https://openreview.net/forum?id=D969j33VyX",
     "openreview_average": null,
-    "citation_count": 26,
-    "citations_per_year": 12.1,
+    "citation_count": 30,
+    "citations_per_year": 13.9,
     "recent_citations": 29,
     "influential_citations": 0,
     "counts_by_year": {
@@ -239,10 +240,10 @@
       "2026": 24
     },
     "momentum": 5.0,
-    "importance_score": 3.84,
+    "importance_score": 3.85,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.75,
+      "citation": 2.86,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
@@ -281,8 +282,8 @@
     "pdf_url": "",
     "openreview_url": "https://openreview.net/forum?id=jClgf0PXKC",
     "openreview_average": null,
-    "citation_count": 4,
-    "citations_per_year": 2.0,
+    "citation_count": 6,
+    "citations_per_year": 3.0,
     "recent_citations": 6,
     "influential_citations": 0,
     "counts_by_year": {
@@ -290,10 +291,10 @@
       "2026": 4
     },
     "momentum": null,
-    "importance_score": 2.9,
+    "importance_score": 2.94,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 1.34,
+      "citation": 1.62,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,

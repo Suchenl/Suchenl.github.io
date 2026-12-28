@@ -32,27 +32,27 @@
     "pdf_url": "https://arxiv.org/pdf/2303.04137",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3232,
-    "citations_per_year": 851.7,
-    "recent_citations": 2859,
+    "citation_count": 3479,
+    "citations_per_year": 912.9,
+    "recent_citations": 3433,
     "influential_citations": 1045,
     "counts_by_year": {
-      "2023": 62,
-      "2024": 310,
-      "2025": 795,
-      "2026": 2064
+      "2023": 2,
+      "2024": 43,
+      "2025": 812,
+      "2026": 2621
     },
     "momentum": 4.27,
-    "importance_score": 6.78,
+    "importance_score": 6.83,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 6.74,
+      "citation": 6.8,
       "github_star": 7.33,
       "huggingface_downloads": 6.1,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.65,
-      "velocity": 7.25
+      "velocity": 7.42
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -77,14 +77,14 @@
         "platform": "GitHub",
         "id": "real-stanford/diffusion_policy",
         "url": "https://github.com/real-stanford/diffusion_policy",
-        "stars": 4787
+        "stars": 4794
       }
     ]
   },
   {
     "id": "2304.13705",
     "arxiv_id": "2304.13705",
-    "doi": "10.48550/arXiv.2304.13705",
+    "doi": "10.15607/rss.2023.xix.016",
     "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
     "authors": [
       "Tony Z. Zhao",
@@ -110,28 +110,28 @@
     "pdf_url": "https://arxiv.org/pdf/2304.13705",
     "openreview_url": "https://openreview.net/forum?id=e8Eu1lqLaf",
     "openreview_average": null,
-    "citation_count": 3792,
-    "citations_per_year": 1034.4,
-    "recent_citations": 3568,
+    "citation_count": 3878,
+    "citations_per_year": 1053.1,
+    "recent_citations": 3654,
     "influential_citations": 463,
     "counts_by_year": {
       "2021": 1,
       "2023": 25,
       "2024": 197,
-      "2025": 836,
-      "2026": 2732
+      "2025": 835,
+      "2026": 2819
     },
     "momentum": 5.0,
-    "importance_score": 5.74,
+    "importance_score": 5.75,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 6.87,
+      "citation": 6.89,
       "github_star": 0.0,
       "huggingface_downloads": 5.86,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.74,
-      "velocity": 7.46
+      "velocity": 7.48
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -181,9 +181,9 @@
     "pdf_url": "https://arxiv.org/pdf/1011.0686",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 5180,
-    "citations_per_year": 321.0,
-    "recent_citations": 2669,
+    "citation_count": 5263,
+    "citations_per_year": 325.8,
+    "recent_citations": 2750,
     "influential_citations": 624,
     "counts_by_year": {
       "2012": 11,
@@ -196,23 +196,23 @@
       "2019": 252,
       "2020": 269,
       "2021": 368,
-      "2022": 344,
-      "2023": 430,
-      "2024": 455,
-      "2025": 620,
-      "2026": 2049
+      "2022": 345,
+      "2023": 431,
+      "2024": 456,
+      "2025": 621,
+      "2026": 2129
     },
     "momentum": 3.22,
-    "importance_score": 5.62,
+    "importance_score": 5.63,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 7.13,
+      "citation": 7.14,
       "github_star": 0.0,
       "huggingface_downloads": 2.96,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.72,
-      "velocity": 7.19
+      "velocity": 7.22
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -259,31 +259,31 @@
     "pdf_url": "https://arxiv.org/pdf/1906.05838",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 287,
-    "citations_per_year": 38.1,
-    "recent_citations": 98,
+    "citation_count": 290,
+    "citations_per_year": 38.4,
+    "recent_citations": 100,
     "influential_citations": 26,
     "counts_by_year": {
       "2019": 3,
       "2020": 18,
-      "2021": 36,
+      "2021": 37,
       "2022": 38,
       "2023": 39,
       "2024": 55,
       "2025": 57,
-      "2026": 41
+      "2026": 43
     },
     "momentum": 1.81,
-    "importance_score": 5.02,
+    "importance_score": 5.03,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.72,
+      "citation": 4.73,
       "github_star": 3.76,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 4.19
+      "velocity": 4.21
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -331,27 +331,27 @@
     "pdf_url": "https://arxiv.org/pdf/2306.17237",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 119,
-    "citations_per_year": 34.2,
-    "recent_citations": 102,
+    "citation_count": 121,
+    "citations_per_year": 34.6,
+    "recent_citations": 104,
     "influential_citations": 13,
     "counts_by_year": {
       "2023": 1,
       "2024": 16,
       "2025": 39,
-      "2026": 63
+      "2026": 65
     },
     "momentum": 4.59,
-    "importance_score": 4.34,
+    "importance_score": 4.35,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 3.99,
+      "citation": 4.0,
       "github_star": 0.0,
       "huggingface_downloads": 4.35,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.67,
-      "velocity": 4.22
+      "velocity": 4.24
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -370,7 +370,7 @@
   {
     "id": "2510.12392",
     "arxiv_id": "2510.12392",
-    "doi": "10.48550/arXiv.2510.12392",
+    "doi": "10.52202/085713-2830",
     "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
     "authors": [
       "Junhyuk So",
@@ -458,27 +458,27 @@
     "pdf_url": "https://arxiv.org/pdf/2307.14326",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 123,
-    "citations_per_year": 36.1,
-    "recent_citations": 99,
+    "citation_count": 127,
+    "citations_per_year": 37.1,
+    "recent_citations": 103,
     "influential_citations": 11,
     "counts_by_year": {
       "2023": 1,
       "2024": 23,
       "2025": 51,
-      "2026": 48
+      "2026": 52
     },
     "momentum": 4.25,
-    "importance_score": 3.91,
+    "importance_score": 3.92,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 4.02,
+      "citation": 4.04,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.72,
-      "velocity": 4.2
+      "velocity": 4.23
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -488,7 +488,7 @@
   {
     "id": "2603.15600",
     "arxiv_id": "2603.15600",
-    "doi": "10.48550/arXiv.2603.15600",
+    "doi": "10.1007/978-3-032-37383-0_33",
     "title": "From Passive Observer to Active Critic: Reinforcement Learning Elicits Process Reasoning for Robotic Manipulation",
     "authors": [
       "Yibin Liu",
@@ -522,24 +522,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.15600",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 9,
-    "citations_per_year": 11.7,
-    "recent_citations": 9,
+    "citation_count": 10,
+    "citations_per_year": 12.7,
+    "recent_citations": 10,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 9
+      "2026": 10
     },
     "momentum": null,
-    "importance_score": 3.91,
+    "importance_score": 3.94,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 1.92,
+      "citation": 2.0,
       "github_star": 0.0,
       "huggingface_downloads": 4.5,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.62,
-      "velocity": 2.1
+      "velocity": 2.19
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -591,24 +591,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.00537",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 29,
-    "citations_per_year": 51.4,
-    "recent_citations": 29,
+    "citation_count": 33,
+    "citations_per_year": 56.9,
+    "recent_citations": 33,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 29
+      "2026": 33
     },
     "momentum": null,
-    "importance_score": 3.85,
+    "importance_score": 3.9,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.84,
+      "citation": 2.94,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 3.1
+      "velocity": 3.21
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -702,24 +702,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.23408",
     "openreview_url": "https://openreview.net/forum?id=8OoW6Nd7ZX",
     "openreview_average": null,
-    "citation_count": 21,
-    "citations_per_year": 25.7,
-    "recent_citations": 21,
+    "citation_count": 22,
+    "citations_per_year": 26.3,
+    "recent_citations": 22,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 21
+      "2026": 22
     },
     "momentum": null,
-    "importance_score": 3.81,
+    "importance_score": 3.82,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.58,
+      "citation": 2.61,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.68,
-      "velocity": 2.82
+      "velocity": 2.86
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -776,11 +776,11 @@
       "2026": 5
     },
     "momentum": null,
-    "importance_score": 3.73,
+    "importance_score": 3.74,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 1.49,
-      "github_star": 2.67,
+      "github_star": 2.71,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
@@ -803,7 +803,7 @@
         "platform": "GitHub",
         "id": "Lorenzo-Mazza/VersatIL",
         "url": "https://github.com/Lorenzo-Mazza/VersatIL",
-        "stars": 21
+        "stars": 22
       }
     ]
   },
@@ -1023,7 +1023,7 @@
       "Carnegie Mellon University"
     ],
     "published": "2025-07-11",
-    "venue": "",
+    "venue": "ICLR 2026",
     "categories": [
       "cs.LG",
       "eess.SY",
@@ -1037,25 +1037,25 @@
     "pdf_url": "https://arxiv.org/pdf/2507.09061",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 33,
-    "citations_per_year": 22.8,
-    "recent_citations": 33,
+    "citation_count": 35,
+    "citations_per_year": 23.9,
+    "recent_citations": 35,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 1,
-      "2026": 32
+      "2026": 34
     },
     "momentum": null,
-    "importance_score": 3.31,
-    "venue_score": 1.0,
+    "importance_score": 3.93,
+    "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.94,
+      "citation": 2.99,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 7.0,
       "novelty": 9.74,
-      "velocity": 3.21
+      "velocity": 3.27
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -1089,25 +1089,25 @@
     "pdf_url": "https://arxiv.org/pdf/2510.14467",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 6,
-    "citations_per_year": 5.1,
-    "recent_citations": 6,
+    "citation_count": 7,
+    "citations_per_year": 5.8,
+    "recent_citations": 7,
     "influential_citations": 1,
     "counts_by_year": {
       "2025": 1,
-      "2026": 5
+      "2026": 6
     },
     "momentum": null,
-    "importance_score": 3.14,
+    "importance_score": 3.19,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 1.62,
+      "citation": 1.73,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.67,
-      "velocity": 1.77
+      "velocity": 1.9
     },
     "tags": [
       "Manipulation & Imitation Learning"
@@ -1249,24 +1249,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.11427",
     "openreview_url": "https://openreview.net/forum?id=FJeRIKhMpU",
     "openreview_average": null,
-    "citation_count": 1,
-    "citations_per_year": 2.0,
-    "recent_citations": 1,
+    "citation_count": 2,
+    "citations_per_year": 4.0,
+    "recent_citations": 2,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 1
+      "2026": 2
     },
     "momentum": null,
-    "importance_score": 2.3,
+    "importance_score": 2.44,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 0.58,
+      "citation": 0.92,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.68,
-      "velocity": 0.63
+      "velocity": 1.0
     },
     "tags": [
       "Manipulation & Imitation Learning"

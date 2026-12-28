@@ -33,9 +33,9 @@
     "pdf_url": "https://arxiv.org/pdf/2106.09685",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 43915,
-    "citations_per_year": 7964.2,
-    "recent_citations": 35038,
+    "citation_count": 44525,
+    "citations_per_year": 8050.9,
+    "recent_citations": 35641,
     "influential_citations": 3852,
     "counts_by_year": {
       "2012": 1,
@@ -44,22 +44,22 @@
       "2020": 4,
       "2021": 5,
       "2022": 143,
-      "2023": 1458,
-      "2024": 7235,
-      "2025": 13052,
-      "2026": 21986
+      "2023": 1461,
+      "2024": 7238,
+      "2025": 13058,
+      "2026": 22583
     },
     "momentum": 5.0,
     "importance_score": 8.29,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 8.91,
+      "citation": 8.92,
       "github_star": 8.26,
       "huggingface_downloads": 6.72,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 9.54
+      "velocity": 9.55
     },
     "tags": [
       "Efficient Training & Compression"
@@ -84,7 +84,7 @@
         "platform": "GitHub",
         "id": "microsoft/LoRA",
         "url": "https://github.com/microsoft/LoRA",
-        "stars": 13981
+        "stars": 13993
       }
     ]
   },
@@ -116,37 +116,37 @@
     "pdf_url": "https://arxiv.org/pdf/1503.02531",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 33054,
-    "citations_per_year": 2803.8,
-    "recent_citations": 13801,
+    "citation_count": 33273,
+    "citations_per_year": 2818.4,
+    "recent_citations": 14005,
     "influential_citations": 3079,
     "counts_by_year": {
       "2013": 1,
       "2014": 8,
       "2015": 53,
       "2016": 141,
-      "2017": 316,
-      "2018": 634,
+      "2017": 317,
+      "2018": 633,
       "2019": 1150,
-      "2020": 1997,
-      "2021": 2857,
-      "2022": 3234,
-      "2023": 4165,
-      "2024": 4673,
-      "2025": 5583,
-      "2026": 8218
+      "2020": 2000,
+      "2021": 2858,
+      "2022": 3237,
+      "2023": 4167,
+      "2024": 4677,
+      "2025": 5592,
+      "2026": 8413
     },
     "momentum": 3.48,
     "importance_score": 6.34,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.67,
+      "citation": 8.68,
       "github_star": 0.0,
-      "huggingface_downloads": 8.23,
+      "huggingface_downloads": 8.24,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.62,
-      "velocity": 8.69
+      "velocity": 8.7
     },
     "tags": [
       "Efficient Training & Compression"
@@ -164,7 +164,8 @@
         "platform": "Hugging Face",
         "id": "distilbert/distilgpt2",
         "url": "https://huggingface.co/distilbert/distilgpt2",
-        "downloads": 1334877
+        "likes": 659,
+        "downloads": 1342187
       }
     ]
   },
@@ -197,9 +198,9 @@
     "pdf_url": "https://arxiv.org/pdf/1909.08053",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 4312,
-    "citations_per_year": 593.7,
-    "recent_citations": 2550,
+    "citation_count": 4334,
+    "citations_per_year": 595.3,
+    "recent_citations": 2571,
     "influential_citations": 446,
     "counts_by_year": {
       "2017": 1,
@@ -208,9 +209,9 @@
       "2021": 212,
       "2022": 253,
       "2023": 428,
-      "2024": 716,
+      "2024": 717,
       "2025": 1029,
-      "2026": 1521
+      "2026": 1542
     },
     "momentum": 4.1,
     "importance_score": 5.65,
@@ -218,11 +219,11 @@
     "cis_components": {
       "citation": 6.98,
       "github_star": 0.0,
-      "huggingface_downloads": 7.58,
+      "huggingface_downloads": 7.59,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 7.15
+      "velocity": 7.16
     },
     "tags": [
       "Efficient Training & Compression"
@@ -240,7 +241,8 @@
         "platform": "Hugging Face",
         "id": "bigscience/bloom-560m",
         "url": "https://huggingface.co/bigscience/bloom-560m",
-        "downloads": 433199
+        "likes": 373,
+        "downloads": 440131
       }
     ]
   },
@@ -272,25 +274,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.06105",
     "openreview_url": "https://openreview.net/forum?id=zWskCdu3QA",
     "openreview_average": null,
-    "citation_count": 137,
-    "citations_per_year": 88.7,
-    "recent_citations": 137,
+    "citation_count": 145,
+    "citations_per_year": 92.9,
+    "recent_citations": 145,
     "influential_citations": 14,
     "counts_by_year": {
       "2025": 6,
-      "2026": 131
+      "2026": 139
     },
     "momentum": null,
-    "importance_score": 5.56,
+    "importance_score": 5.58,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.11,
+      "citation": 4.15,
       "github_star": 6.24,
       "huggingface_downloads": 2.35,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 4.49
+      "velocity": 4.54
     },
     "tags": [
       "Efficient Training & Compression"
@@ -315,14 +317,14 @@
         "platform": "GitHub",
         "id": "SakanaAI/text-to-lora",
         "url": "https://github.com/SakanaAI/text-to-lora",
-        "stars": 1351
+        "stars": 1355
       }
     ]
   },
   {
     "id": "2502.11089",
     "arxiv_id": "2502.11089",
-    "doi": "10.48550/arXiv.2502.11089",
+    "doi": "10.18653/v1/2025.acl-long.1126",
     "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
     "authors": [
       "Jingyang Yuan",
@@ -358,25 +360,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.11089",
     "openreview_url": "https://openreview.net/forum?id=hCGiywUfgW",
     "openreview_average": null,
-    "citation_count": 829,
-    "citations_per_year": 449.2,
-    "recent_citations": 829,
+    "citation_count": 848,
+    "citations_per_year": 455.5,
+    "recent_citations": 848,
     "influential_citations": 59,
     "counts_by_year": {
-      "2025": 181,
-      "2026": 648
+      "2025": 180,
+      "2026": 668
     },
     "momentum": null,
-    "importance_score": 5.47,
+    "importance_score": 5.48,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.6,
+      "citation": 5.62,
       "github_star": 0.0,
       "huggingface_downloads": 4.52,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.13
+      "velocity": 6.15
     },
     "tags": [
       "Efficient Training & Compression"
@@ -431,24 +433,24 @@
     "pdf_url": "https://arxiv.org/pdf/2609.19969",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 506,
-    "citations_per_year": 1012.0,
-    "recent_citations": 506,
+    "citation_count": 555,
+    "citations_per_year": 1110.0,
+    "recent_citations": 555,
     "influential_citations": 35,
     "counts_by_year": {
-      "2026": 506
+      "2026": 555
     },
     "momentum": null,
-    "importance_score": 5.05,
+    "importance_score": 5.08,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.19,
+      "citation": 5.27,
       "github_star": 0.0,
-      "huggingface_downloads": 8.03,
+      "huggingface_downloads": 7.95,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.67,
-      "velocity": 5.68
+      "velocity": 5.76
     },
     "tags": [
       "Efficient Training & Compression"
@@ -459,21 +461,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2609.19969",
-        "upvotes": 220
+        "upvotes": 224
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-        "downloads": 934142
+        "likes": 5250,
+        "downloads": 821457
       }
     ]
   },
   {
     "id": "2309.14509",
     "arxiv_id": "2309.14509",
-    "doi": "10.48550/arXiv.2309.14509",
+    "doi": "10.1145/3662158.3662806",
     "title": "DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
     "authors": [
       "Sam Ade Jacobs",
@@ -502,26 +505,26 @@
     "pdf_url": "https://arxiv.org/pdf/2309.14509",
     "openreview_url": "https://openreview.net/forum?id=jvR5TqkGlW",
     "openreview_average": null,
-    "citation_count": 439,
-    "citations_per_year": 135.4,
-    "recent_citations": 402,
+    "citation_count": 444,
+    "citations_per_year": 136.3,
+    "recent_citations": 407,
     "influential_citations": 43,
     "counts_by_year": {
       "2024": 37,
-      "2025": 144,
-      "2026": 258
+      "2025": 143,
+      "2026": 264
     },
     "momentum": 3.89,
     "importance_score": 4.87,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.07,
+      "citation": 5.08,
       "github_star": 0.0,
-      "huggingface_downloads": 6.87,
+      "huggingface_downloads": 6.79,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 5.47
+      "velocity": 5.48
     },
     "tags": [
       "Efficient Training & Compression"
@@ -539,14 +542,15 @@
         "platform": "Hugging Face",
         "id": "Wan-AI/Wan2.1-VACE-14B",
         "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
-        "downloads": 129003
+        "likes": 526,
+        "downloads": 112300
       }
     ]
   },
   {
     "id": "2406.12335",
     "arxiv_id": "2406.12335",
-    "doi": "10.48550/arXiv.2406.12335",
+    "doi": "10.18653/v1/2024.emnlp-main.1178",
     "title": "Attention Score is not All You Need for Token Importance Indicator in KV Cache Reduction: Value Also Matters",
     "authors": [
       "Zhiyu Guo",
@@ -570,26 +574,26 @@
     "pdf_url": "https://arxiv.org/pdf/2406.12335",
     "openreview_url": "https://openreview.net/forum?id=HQxHdZomUp",
     "openreview_average": null,
-    "citation_count": 100,
-    "citations_per_year": 39.8,
-    "recent_citations": 96,
+    "citation_count": 103,
+    "citations_per_year": 40.8,
+    "recent_citations": 99,
     "influential_citations": 3,
     "counts_by_year": {
       "2024": 4,
       "2025": 27,
-      "2026": 69
+      "2026": 72
     },
     "momentum": 5.0,
-    "importance_score": 4.67,
+    "importance_score": 4.68,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.85,
+      "citation": 3.87,
       "github_star": 2.34,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 4.17
+      "velocity": 4.2
     },
     "tags": [
       "Efficient Training & Compression"
@@ -640,25 +644,25 @@
     "pdf_url": "https://arxiv.org/pdf/1904.10631",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 122,
-    "citations_per_year": 15.9,
+    "citation_count": 123,
+    "citations_per_year": 16.0,
     "recent_citations": 27,
     "influential_citations": 8,
     "counts_by_year": {
       "2019": 4,
       "2020": 14,
       "2021": 17,
-      "2022": 15,
+      "2022": 16,
       "2023": 27,
       "2024": 18,
       "2025": 21,
       "2026": 6
     },
     "momentum": 1.33,
-    "importance_score": 3.41,
+    "importance_score": 3.42,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.01,
+      "citation": 4.02,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,

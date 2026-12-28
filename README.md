@@ -40,6 +40,17 @@ which builds `web/` (including formula and navigation checks via `scripts/check-
 
 Research content is browsed at `/research/` and maintained as Markdown under `knowledge/`. The deprecated `/reading/` URL redirects to the unified Research page.
 
+## Literature data refresh
+
+`/literature/` data lives in `web/src/data/literature/`. The weekly schedule and manual `Deploy Astro site` dispatch run `web/scripts/refresh-literature.py` before building to update:
+
+- GitHub code stars via GraphQL (using the workflow token)
+- Hugging Face daily-paper upvotes, model/dataset downloads and likes
+- OpenAlex citation counts / by-year counts, arXiv→published DOI upgrades, and venues for empty or `Technical Report YYYY` entries
+- arXiv comments for fallback venue and `Oral` / `Spotlight` / `Highlight` tags
+
+Only changed topic files and `index.json` are rewritten; failed lookups keep existing values. Preview changes locally with `GITHUB_TOKEN=$(gh auth token) python3 web/scripts/refresh-literature.py --dry-run --verbose` (drop `--dry-run` to write). Optional repository secrets `OPENALEX_API_KEY` and `HF_TOKEN` raise API rate limits but are not required. Trigger manually via Actions → Deploy Astro site → Run workflow.
+
 > The previous Jekyll (academicpages) site is preserved on the `legacy-jekyll` branch.
 
 

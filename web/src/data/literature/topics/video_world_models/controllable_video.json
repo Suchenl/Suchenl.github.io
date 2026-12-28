@@ -28,26 +28,26 @@
     "pdf_url": "https://arxiv.org/pdf/2503.07598",
     "openreview_url": "https://openreview.net/forum?id=YvldEQNmTn",
     "openreview_average": null,
-    "citation_count": 803,
-    "citations_per_year": 449.8,
-    "recent_citations": 802,
+    "citation_count": 824,
+    "citations_per_year": 457.4,
+    "recent_citations": 823,
     "influential_citations": 210,
     "counts_by_year": {
       "2024": 1,
       "2025": 88,
-      "2026": 714
+      "2026": 735
     },
     "momentum": 5.0,
-    "importance_score": 6.76,
+    "importance_score": 6.77,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.58,
+      "citation": 5.6,
       "github_star": 7.2,
-      "huggingface_downloads": 6.87,
+      "huggingface_downloads": 6.79,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.58,
-      "velocity": 6.1
+      "velocity": 6.12
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -65,14 +65,15 @@
         "platform": "Hugging Face",
         "id": "Wan-AI/Wan2.1-VACE-14B",
         "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
-        "downloads": 129003
+        "likes": 526,
+        "downloads": 112300
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "ali-vilab/VACE",
         "url": "https://github.com/ali-vilab/VACE",
-        "stars": 4105
+        "stars": 4111
       }
     ]
   },
@@ -109,25 +110,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.11079",
     "openreview_url": "https://openreview.net/forum?id=zRPIHNVbgH",
     "openreview_average": null,
-    "citation_count": 202,
-    "citations_per_year": 109.5,
-    "recent_citations": 202,
+    "citation_count": 205,
+    "citations_per_year": 110.1,
+    "recent_citations": 205,
     "influential_citations": 37,
     "counts_by_year": {
       "2025": 31,
-      "2026": 171
+      "2026": 174
     },
     "momentum": null,
-    "importance_score": 5.97,
+    "importance_score": 5.86,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.43,
+      "citation": 4.44,
       "github_star": 6.35,
-      "huggingface_downloads": 4.93,
+      "huggingface_downloads": 3.72,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 4.84
+      "velocity": 4.86
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -145,14 +146,15 @@
         "platform": "Hugging Face",
         "id": "vantagewithai/BindWeave-GGUF",
         "url": "https://huggingface.co/vantagewithai/BindWeave-GGUF",
-        "downloads": 4617
+        "likes": 5,
+        "downloads": 587
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Phantom-video/Phantom",
         "url": "https://github.com/Phantom-video/Phantom",
-        "stars": 1539
+        "stars": 1540
       }
     ]
   },
@@ -205,7 +207,7 @@
     "venue_score": 7.0,
     "cis_components": {
       "citation": 4.2,
-      "github_star": 5.75,
+      "github_star": 5.79,
       "huggingface_downloads": 2.17,
       "openreview": 5.0,
       "venue": 7.0,
@@ -228,7 +230,7 @@
         "platform": "GitHub",
         "id": "bujiazi/motionclone",
         "url": "https://github.com/bujiazi/motionclone",
-        "stars": 772
+        "stars": 803
       }
     ]
   },
@@ -267,25 +269,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.03140",
     "openreview_url": "https://openreview.net/forum?id=aCdrFqnN4w",
     "openreview_average": null,
-    "citation_count": 65,
-    "citations_per_year": 41.9,
-    "recent_citations": 65,
+    "citation_count": 67,
+    "citations_per_year": 42.7,
+    "recent_citations": 67,
     "influential_citations": 10,
     "counts_by_year": {
       "2025": 2,
-      "2026": 63
+      "2026": 65
     },
     "momentum": null,
-    "importance_score": 5.18,
+    "importance_score": 5.19,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.49,
+      "citation": 3.52,
       "github_star": 4.42,
       "huggingface_downloads": 3.9,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 3.82
+      "velocity": 3.85
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -346,24 +348,24 @@
     "pdf_url": "https://arxiv.org/pdf/2510.20888",
     "openreview_url": "https://openreview.net/forum?id=8FihPljvWf",
     "openreview_average": null,
-    "citation_count": 32,
-    "citations_per_year": 27.5,
-    "recent_citations": 32,
+    "citation_count": 33,
+    "citations_per_year": 28.0,
+    "recent_citations": 33,
     "influential_citations": 4,
     "counts_by_year": {
-      "2026": 32
+      "2026": 33
     },
     "momentum": null,
-    "importance_score": 5.15,
+    "importance_score": 5.16,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.91,
+      "citation": 2.94,
       "github_star": 5.32,
       "huggingface_downloads": 4.69,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.19
+      "velocity": 3.21
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -429,26 +431,26 @@
     "pdf_url": "https://arxiv.org/pdf/2401.15977",
     "openreview_url": "https://openreview.net/forum?id=O579klEwgZ",
     "openreview_average": null,
-    "citation_count": 305,
-    "citations_per_year": 105.3,
-    "recent_citations": 276,
+    "citation_count": 310,
+    "citations_per_year": 106.4,
+    "recent_citations": 281,
     "influential_citations": 15,
     "counts_by_year": {
       "2024": 29,
       "2025": 120,
-      "2026": 156
+      "2026": 161
     },
     "momentum": 4.14,
-    "importance_score": 4.86,
+    "importance_score": 4.87,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.77,
+      "citation": 4.78,
       "github_star": 0.0,
       "huggingface_downloads": 2.15,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.13
+      "velocity": 5.14
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -649,25 +651,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.17627",
     "openreview_url": "https://openreview.net/forum?id=nT5pbnUltu",
     "openreview_average": null,
-    "citation_count": 14,
-    "citations_per_year": 11.2,
-    "recent_citations": 14,
+    "citation_count": 15,
+    "citations_per_year": 11.9,
+    "recent_citations": 15,
     "influential_citations": 1,
     "counts_by_year": {
       "2025": 1,
-      "2026": 13
+      "2026": 14
     },
     "momentum": null,
-    "importance_score": 4.5,
+    "importance_score": 4.52,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.26,
+      "citation": 2.31,
       "github_star": 4.41,
       "huggingface_downloads": 2.45,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 2.47
+      "velocity": 2.53
     },
     "tags": [
       "Findings",
@@ -723,25 +725,25 @@
     "pdf_url": "https://arxiv.org/pdf/2412.05263",
     "openreview_url": "https://openreview.net/forum?id=9FMqwBb4vL",
     "openreview_average": null,
-    "citation_count": 71,
-    "citations_per_year": 34.8,
-    "recent_citations": 71,
+    "citation_count": 73,
+    "citations_per_year": 35.5,
+    "recent_citations": 73,
     "influential_citations": 2,
     "counts_by_year": {
       "2025": 19,
-      "2026": 52
+      "2026": 54
     },
     "momentum": null,
     "importance_score": 4.3,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.57,
+      "citation": 3.59,
       "github_star": 0.0,
       "huggingface_downloads": 1.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 3.9
+      "velocity": 3.92
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -829,7 +831,7 @@
   {
     "id": "2601.01425",
     "arxiv_id": "2601.01425",
-    "doi": "10.48550/arXiv.2601.01425",
+    "doi": "10.1007/978-3-032-37553-7_29",
     "title": "DreamID-V:Bridging the Image-to-Video Gap for High-Fidelity Face Swapping via Diffusion Transformer",
     "authors": [
       "Xu Guo",
@@ -895,6 +897,7 @@
         "platform": "Hugging Face",
         "id": "XuGuo699/DreamID-V",
         "url": "https://huggingface.co/XuGuo699/DreamID-V",
+        "likes": 67,
         "downloads": 0
       },
       {
@@ -902,7 +905,7 @@
         "platform": "GitHub",
         "id": "bytedance/DreamID-V",
         "url": "https://github.com/bytedance/DreamID-V",
-        "stars": 709
+        "stars": 714
       }
     ]
   },
@@ -935,24 +938,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.08068",
     "openreview_url": "https://openreview.net/forum?id=Lg8yWxgaIA",
     "openreview_average": null,
-    "citation_count": 32,
-    "citations_per_year": 36.9,
-    "recent_citations": 32,
+    "citation_count": 34,
+    "citations_per_year": 38.4,
+    "recent_citations": 34,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 32
+      "2026": 34
     },
     "momentum": null,
-    "importance_score": 3.87,
+    "importance_score": 3.89,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.91,
+      "citation": 2.96,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
-      "velocity": 3.19
+      "velocity": 3.24
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -1026,7 +1029,7 @@
   {
     "id": "2601.07833",
     "arxiv_id": "2601.07833",
-    "doi": "10.48550/arXiv.2601.07833",
+    "doi": "10.1007/978-3-032-37167-6_37",
     "title": "Tuning-free Visual Effect Transfer across Videos",
     "authors": [
       "Maxwell Jones",
@@ -1054,24 +1057,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.07833",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8,
-    "citations_per_year": 8.5,
-    "recent_citations": 8,
+    "citation_count": 9,
+    "citations_per_year": 9.4,
+    "recent_citations": 9,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 8
+      "2026": 9
     },
     "momentum": null,
-    "importance_score": 3.79,
+    "importance_score": 3.83,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 1.83,
+      "citation": 1.92,
       "github_star": 0.0,
       "huggingface_downloads": 3.82,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.56,
-      "velocity": 2.0
+      "velocity": 2.1
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -1127,24 +1130,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.14250",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 7,
-    "citations_per_year": 7.6,
-    "recent_citations": 7,
+    "citation_count": 8,
+    "citations_per_year": 8.5,
+    "recent_citations": 8,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 7
+      "2026": 8
     },
     "momentum": null,
-    "importance_score": 3.71,
+    "importance_score": 3.75,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.73,
-      "github_star": 4.73,
+      "citation": 1.83,
+      "github_star": 4.74,
       "huggingface_downloads": 2.27,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 1.9
+      "velocity": 2.0
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -1162,14 +1165,14 @@
         "platform": "GitHub",
         "id": "PangzeCheung/OmniTransfer",
         "url": "https://github.com/PangzeCheung/OmniTransfer",
-        "stars": 237
+        "stars": 238
       }
     ]
   },
   {
     "id": "2607.24591",
     "arxiv_id": "2607.24591",
-    "doi": "10.48550/arXiv.2607.24591",
+    "doi": "10.1007/978-3-032-37450-9_4",
     "title": "CameraAnything: Refilming Videos with Arbitrary Camera Control",
     "authors": [
       "Yixuan Li",
@@ -1204,24 +1207,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.24591",
     "openreview_url": "https://openreview.net/forum?id=KKFDkF2c5t",
     "openreview_average": null,
-    "citation_count": 16,
-    "citations_per_year": 32.0,
-    "recent_citations": 16,
+    "citation_count": 18,
+    "citations_per_year": 36.0,
+    "recent_citations": 18,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 16
+      "2026": 18
     },
     "momentum": null,
-    "importance_score": 3.65,
+    "importance_score": 3.69,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.36,
+      "citation": 2.45,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 2.58
+      "velocity": 2.68
     },
     "tags": [
       "Controllable Video Generation & Editing"
@@ -1259,24 +1262,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.27345",
     "openreview_url": "https://openreview.net/forum?id=XqhqthjC3r",
     "openreview_average": null,
-    "citation_count": 27,
-    "citations_per_year": 54.0,
-    "recent_citations": 27,
+    "citation_count": 29,
+    "citations_per_year": 56.9,
+    "recent_citations": 29,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 27
+      "2026": 29
     },
     "momentum": null,
-    "importance_score": 3.62,
+    "importance_score": 3.65,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.78,
+      "citation": 2.84,
       "github_star": 0.0,
       "huggingface_downloads": 3.86,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.74,
-      "velocity": 3.04
+      "velocity": 3.1
     },
     "tags": [
       "Controllable Video Generation & Editing"

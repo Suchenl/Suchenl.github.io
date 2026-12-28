@@ -37,9 +37,9 @@
     "pdf_url": "https://arxiv.org/pdf/2010.11929",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 74604,
-    "citations_per_year": 12100.0,
-    "recent_citations": 38434,
+    "citation_count": 74897,
+    "citations_per_year": 12115.2,
+    "recent_citations": 38709,
     "influential_citations": 8139,
     "counts_by_year": {
       "2012": 3,
@@ -50,24 +50,24 @@
       "2018": 1,
       "2019": 2,
       "2020": 24,
-      "2021": 1275,
-      "2022": 5545,
-      "2023": 11692,
-      "2024": 17594,
-      "2025": 21046,
-      "2026": 17388
+      "2021": 1277,
+      "2022": 5547,
+      "2023": 11701,
+      "2024": 17600,
+      "2025": 21052,
+      "2026": 17657
     },
     "momentum": 5.0,
-    "importance_score": 8.56,
+    "importance_score": 8.55,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 9.35,
+      "citation": 9.36,
       "github_star": 8.18,
-      "huggingface_downloads": 8.82,
+      "huggingface_downloads": 8.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 9.62
+      "velocity": 9.63
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -85,14 +85,15 @@
         "platform": "Hugging Face",
         "id": "google/vit-base-patch16-224",
         "url": "https://huggingface.co/google/vit-base-patch16-224",
-        "downloads": 3612510
+        "likes": 1043,
+        "downloads": 2659555
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "google-research/vision_transformer",
         "url": "https://github.com/google-research/vision_transformer",
-        "stars": 12799
+        "stars": 12801
       }
     ]
   },
@@ -130,9 +131,9 @@
     "pdf_url": "https://arxiv.org/pdf/1706.03762",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 136912,
-    "citations_per_year": 14369.9,
-    "recent_citations": 56763,
+    "citation_count": 137862,
+    "citations_per_year": 14444.7,
+    "recent_citations": 57639,
     "influential_citations": 22070,
     "counts_by_year": {
       "2012": 1,
@@ -143,25 +144,25 @@
       "2017": 92,
       "2018": 430,
       "2019": 1930,
-      "2020": 4092,
-      "2021": 8913,
-      "2022": 13482,
-      "2023": 21673,
-      "2024": 29389,
-      "2025": 30802,
-      "2026": 25961
+      "2020": 4097,
+      "2021": 8923,
+      "2022": 13504,
+      "2023": 21688,
+      "2024": 29411,
+      "2025": 30858,
+      "2026": 26781
     },
     "momentum": 5.0,
-    "importance_score": 7.34,
+    "importance_score": 7.35,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 9.86,
+      "citation": 9.87,
       "github_star": 0.0,
-      "huggingface_downloads": 7.23,
+      "huggingface_downloads": 7.2,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 9.98
+      "velocity": 9.99
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -172,14 +173,15 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/1706.03762",
-        "upvotes": 154
+        "upvotes": 155
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "nvidia/canary-1b-v2",
         "url": "https://huggingface.co/nvidia/canary-1b-v2",
-        "downloads": 237205
+        "likes": 448,
+        "downloads": 226907
       }
     ]
   },
@@ -213,27 +215,27 @@
     "pdf_url": "https://arxiv.org/pdf/2309.16588",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1672,
-    "citations_per_year": 517.1,
-    "recent_citations": 1476,
+    "citation_count": 1699,
+    "citations_per_year": 522.8,
+    "recent_citations": 1503,
     "influential_citations": 169,
     "counts_by_year": {
       "2023": 4,
       "2024": 192,
       "2025": 484,
-      "2026": 992
+      "2026": 1019
     },
     "momentum": 4.94,
     "importance_score": 7.29,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.19,
+      "citation": 6.2,
       "github_star": 8.24,
-      "huggingface_downloads": 8.14,
+      "huggingface_downloads": 8.11,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 6.65
+      "velocity": 6.67
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -244,21 +246,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2309.16588",
-        "upvotes": 82
+        "upvotes": 83
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "timm/vit_base_patch14_reg4_dinov2.lvd142m",
         "url": "https://huggingface.co/timm/vit_base_patch14_reg4_dinov2.lvd142m",
-        "downloads": 1134826
+        "likes": 16,
+        "downloads": 1074976
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "facebookresearch/dinov2",
         "url": "https://github.com/facebookresearch/dinov2",
-        "stars": 13652
+        "stars": 13672
       }
     ]
   },
@@ -289,37 +292,38 @@
     "pdf_url": "https://arxiv.org/pdf/1512.03385",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 18740,
-    "citations_per_year": 1698.5,
-    "recent_citations": 5301,
+    "citation_count": 299489,
+    "citations_per_year": 27103.2,
+    "recent_citations": 92429,
     "influential_citations": 33791,
     "counts_by_year": {
-      "2012": 1,
-      "2013": 1,
+      "2012": 14,
+      "2013": 4,
+      "2014": 12,
       "2015": 10,
-      "2016": 466,
-      "2017": 945,
-      "2018": 1156,
-      "2019": 1382,
-      "2020": 1539,
-      "2021": 1704,
-      "2022": 1651,
-      "2023": 2177,
-      "2024": 2384,
-      "2025": 2777,
-      "2026": 2524
+      "2016": 494,
+      "2017": 3370,
+      "2018": 9054,
+      "2019": 17003,
+      "2020": 23148,
+      "2021": 31830,
+      "2022": 36643,
+      "2023": 41376,
+      "2024": 43981,
+      "2025": 45791,
+      "2026": 46638
     },
     "momentum": 2.48,
-    "importance_score": 6.66,
+    "importance_score": 7.47,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 8.2,
+      "citation": 10.0,
       "github_star": 0.0,
-      "huggingface_downloads": 8.32,
+      "huggingface_downloads": 8.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 7.82
+      "velocity": 10.0
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -337,7 +341,8 @@
         "platform": "Hugging Face",
         "id": "timm/resnet50.a1_in1k",
         "url": "https://huggingface.co/timm/resnet50.a1_in1k",
-        "downloads": 1552737
+        "likes": 43,
+        "downloads": 1456458
       }
     ]
   },
@@ -433,9 +438,9 @@
     "pdf_url": "https://arxiv.org/pdf/2012.12877",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 6101,
-    "citations_per_year": 1017.5,
-    "recent_citations": 2254,
+    "citation_count": 6122,
+    "citations_per_year": 1018.2,
+    "recent_citations": 2274,
     "influential_citations": 1335,
     "counts_by_year": {
       "2013": 1,
@@ -445,21 +450,21 @@
       "2021": 330,
       "2022": 788,
       "2023": 1360,
-      "2024": 1363,
-      "2025": 1346,
-      "2026": 908
+      "2024": 1364,
+      "2025": 1348,
+      "2026": 926
     },
     "momentum": 2.8,
-    "importance_score": 6.15,
+    "importance_score": 6.13,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 7.27,
       "github_star": 0.0,
-      "huggingface_downloads": 6.64,
+      "huggingface_downloads": 6.42,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.59,
-      "velocity": 7.04
+      "velocity": 7.05
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -477,7 +482,8 @@
         "platform": "Hugging Face",
         "id": "facebook/deit-tiny-patch16-224",
         "url": "https://huggingface.co/facebook/deit-tiny-patch16-224",
-        "downloads": 87705
+        "likes": 16,
+        "downloads": 60043
       }
     ]
   },
@@ -507,35 +513,35 @@
     "pdf_url": "https://arxiv.org/pdf/1505.04597",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 19898,
-    "citations_per_year": 1715.7,
-    "recent_citations": 10665,
+    "citation_count": 20029,
+    "citations_per_year": 1724.6,
+    "recent_citations": 10781,
     "influential_citations": 12179,
     "counts_by_year": {
       "2012": 2,
       "2016": 14,
-      "2017": 71,
+      "2017": 73,
       "2018": 331,
       "2019": 669,
-      "2020": 1005,
-      "2021": 1327,
-      "2022": 1740,
-      "2023": 2029,
-      "2024": 2036,
-      "2025": 3922,
-      "2026": 6743
+      "2020": 1009,
+      "2021": 1326,
+      "2022": 1743,
+      "2023": 2030,
+      "2024": 2042,
+      "2025": 3927,
+      "2026": 6854
     },
     "momentum": 4.25,
     "importance_score": 5.92,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 8.25,
+      "citation": 8.26,
       "github_star": 0.0,
-      "huggingface_downloads": 3.0,
+      "huggingface_downloads": 2.98,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.76,
-      "velocity": 8.45
+      "velocity": 8.46
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -553,7 +559,8 @@
         "platform": "Hugging Face",
         "id": "keras-io/denoising-diffusion-implicit-models",
         "url": "https://huggingface.co/keras-io/denoising-diffusion-implicit-models",
-        "downloads": 170
+        "likes": 12,
+        "downloads": 164
       }
     ]
   },
@@ -589,9 +596,9 @@
     "pdf_url": "https://arxiv.org/pdf/1409.5185",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1704,
-    "citations_per_year": 139.0,
-    "recent_citations": 221,
+    "citation_count": 1721,
+    "citations_per_year": 140.2,
+    "recent_citations": 237,
     "influential_citations": 186,
     "counts_by_year": {
       "2014": 7,
@@ -599,26 +606,26 @@
       "2016": 97,
       "2017": 151,
       "2018": 147,
-      "2019": 189,
+      "2019": 190,
       "2020": 161,
       "2021": 172,
-      "2022": 156,
-      "2023": 182,
+      "2022": 157,
+      "2023": 181,
       "2024": 159,
       "2025": 105,
-      "2026": 116
+      "2026": 132
     },
     "momentum": 0.78,
-    "importance_score": 5.61,
+    "importance_score": 5.63,
     "venue_score": 5.0,
     "cis_components": {
-      "citation": 6.2,
+      "citation": 6.21,
       "github_star": 6.67,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 5.0,
       "novelty": 9.66,
-      "velocity": 4.92
+      "velocity": 4.99
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -630,7 +637,7 @@
         "platform": "GitHub",
         "id": "ellisdg/3DUnetCNN",
         "url": "https://github.com/ellisdg/3DUnetCNN",
-        "stars": 2242
+        "stars": 2243
       }
     ]
   },
@@ -661,18 +668,18 @@
     "pdf_url": "https://arxiv.org/pdf/2103.03404",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 711,
-    "citations_per_year": 122.6,
-    "recent_citations": 400,
+    "citation_count": 716,
+    "citations_per_year": 123.1,
+    "recent_citations": 404,
     "influential_citations": 67,
     "counts_by_year": {
       "2020": 1,
       "2021": 28,
       "2022": 66,
-      "2023": 95,
+      "2023": 96,
       "2024": 121,
       "2025": 139,
-      "2026": 261
+      "2026": 265
     },
     "momentum": 2.23,
     "importance_score": 5.58,
@@ -684,7 +691,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 5.46
+      "velocity": 5.47
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -739,25 +746,25 @@
     "pdf_url": "https://arxiv.org/pdf/2603.15031",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 209,
-    "citations_per_year": 271.7,
-    "recent_citations": 209,
+    "citation_count": 212,
+    "citations_per_year": 269.8,
+    "recent_citations": 212,
     "influential_citations": 32,
     "counts_by_year": {
       "2025": 2,
-      "2026": 207
+      "2026": 210
     },
     "momentum": null,
-    "importance_score": 5.48,
+    "importance_score": 5.49,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.46,
+      "citation": 4.47,
       "github_star": 7.08,
-      "huggingface_downloads": 4.8,
+      "huggingface_downloads": 4.83,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.69,
-      "velocity": 4.87
+      "velocity": 4.89
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -768,21 +775,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2603.15031",
-        "upvotes": 202
+        "upvotes": 201
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "MinimaLabs/KLM-1.6-Chat",
         "url": "https://huggingface.co/MinimaLabs/KLM-1.6-Chat",
-        "downloads": 3736
+        "likes": 173,
+        "downloads": 3926
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "MoonshotAI/Attention-Residuals",
         "url": "https://github.com/MoonshotAI/Attention-Residuals",
-        "stars": 3592
+        "stars": 3596
       }
     ]
   },
@@ -821,25 +829,25 @@
     "pdf_url": "https://arxiv.org/pdf/2411.04996",
     "openreview_url": "https://openreview.net/forum?id=Nu6N69i8SB",
     "openreview_average": null,
-    "citation_count": 313,
-    "citations_per_year": 147.5,
-    "recent_citations": 313,
+    "citation_count": 321,
+    "citations_per_year": 150.1,
+    "recent_citations": 321,
     "influential_citations": 43,
     "counts_by_year": {
       "2025": 19,
-      "2026": 294
+      "2026": 302
     },
     "momentum": null,
-    "importance_score": 5.45,
+    "importance_score": 5.46,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 4.79,
+      "citation": 4.81,
       "github_star": 6.35,
       "huggingface_downloads": 2.26,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.6,
-      "velocity": 5.24
+      "velocity": 5.26
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -857,7 +865,7 @@
         "platform": "GitHub",
         "id": "allenzren/open-pi-zero",
         "url": "https://github.com/allenzren/open-pi-zero",
-        "stars": 1542
+        "stars": 1541
       }
     ]
   },
@@ -950,9 +958,9 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 8415,
-    "citations_per_year": 234.5,
-    "recent_citations": 3398,
+    "citation_count": 8467,
+    "citations_per_year": 235.8,
+    "recent_citations": 3447,
     "influential_citations": 0,
     "counts_by_year": {
       "2012": 134,
@@ -964,24 +972,24 @@
       "2018": 172,
       "2019": 211,
       "2020": 215,
-      "2021": 282,
-      "2022": 275,
+      "2021": 283,
+      "2022": 276,
       "2023": 339,
-      "2024": 578,
+      "2024": 579,
       "2025": 1173,
-      "2026": 2225
+      "2026": 2274
     },
     "momentum": 5.0,
-    "importance_score": 5.28,
+    "importance_score": 5.29,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 7.53,
+      "citation": 7.54,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 10.0,
-      "velocity": 7.41
+      "velocity": 7.42
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1016,38 +1024,38 @@
     "pdf_url": "https://arxiv.org/pdf/1312.4400",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 4903,
-    "citations_per_year": 376.7,
-    "recent_citations": 766,
+    "citation_count": 4922,
+    "citations_per_year": 377.7,
+    "recent_citations": 773,
     "influential_citations": 620,
     "counts_by_year": {
       "2012": 2,
       "2013": 1,
       "2014": 23,
       "2015": 73,
-      "2016": 154,
+      "2016": 155,
       "2017": 262,
-      "2018": 424,
-      "2019": 512,
-      "2020": 494,
-      "2021": 589,
-      "2022": 554,
-      "2023": 559,
-      "2024": 486,
+      "2018": 423,
+      "2019": 514,
+      "2020": 497,
+      "2021": 590,
+      "2022": 557,
+      "2023": 561,
+      "2024": 487,
       "2025": 379,
-      "2026": 387
+      "2026": 394
     },
     "momentum": 1.19,
     "importance_score": 5.28,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 7.08,
+      "citation": 7.09,
       "github_star": 0.0,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.75,
-      "velocity": 6.05
+      "velocity": 6.06
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1093,9 +1101,9 @@
     "pdf_url": "https://arxiv.org/pdf/1810.00825",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1976,
-    "citations_per_year": 240.3,
-    "recent_citations": 1041,
+    "citation_count": 2011,
+    "citations_per_year": 244.0,
+    "recent_citations": 1076,
     "influential_citations": 51,
     "counts_by_year": {
       "2019": 25,
@@ -1105,19 +1113,19 @@
       "2023": 233,
       "2024": 259,
       "2025": 316,
-      "2026": 725
+      "2026": 760
     },
     "momentum": 2.03,
-    "importance_score": 5.21,
+    "importance_score": 5.22,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.33,
+      "citation": 6.34,
       "github_star": 0.0,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 6.33
+      "velocity": 6.36
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1135,6 +1143,7 @@
         "platform": "Hugging Face",
         "id": "mrjackspade/s2srec2-booru-tags",
         "url": "https://huggingface.co/mrjackspade/s2srec2-booru-tags",
+        "likes": 3,
         "downloads": 0
       }
     ]
@@ -1142,7 +1151,7 @@
   {
     "id": "2307.06304",
     "arxiv_id": "2307.06304",
-    "doi": "10.48550/arXiv.2307.06304",
+    "doi": "10.52202/075280-0106",
     "title": "Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution",
     "authors": [
       "Mostafa Dehghani",
@@ -1176,27 +1185,27 @@
     "pdf_url": "https://arxiv.org/pdf/2307.06304",
     "openreview_url": "https://openreview.net/forum?id=VpGFHmI7e5",
     "openreview_average": null,
-    "citation_count": 377,
-    "citations_per_year": 109.4,
-    "recent_citations": 320,
+    "citation_count": 381,
+    "citations_per_year": 110.0,
+    "recent_citations": 324,
     "influential_citations": 21,
     "counts_by_year": {
       "2023": 2,
       "2024": 55,
       "2025": 123,
-      "2026": 197
+      "2026": 201
     },
     "momentum": 4.32,
     "importance_score": 5.19,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.95,
+      "citation": 4.96,
       "github_star": 0.0,
-      "huggingface_downloads": 4.81,
+      "huggingface_downloads": 4.78,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 5.26
+      "velocity": 5.27
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1214,7 +1223,8 @@
         "platform": "Hugging Face",
         "id": "HuggingFaceM4/idefics2-8b",
         "url": "https://huggingface.co/HuggingFaceM4/idefics2-8b",
-        "downloads": 3776
+        "likes": 629,
+        "downloads": 3627
       }
     ]
   },
@@ -1263,26 +1273,26 @@
     "pdf_url": "https://arxiv.org/pdf/2512.24880",
     "openreview_url": "https://openreview.net/forum?id=mDhyxu8WRb",
     "openreview_average": null,
-    "citation_count": 249,
-    "citations_per_year": 255.5,
-    "recent_citations": 247,
+    "citation_count": 253,
+    "citations_per_year": 255.3,
+    "recent_citations": 251,
     "influential_citations": 30,
     "counts_by_year": {
       "2021": 1,
       "2025": 1,
-      "2026": 246
+      "2026": 250
     },
     "momentum": 1.0,
-    "importance_score": 5.12,
+    "importance_score": 5.06,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 4.6,
+      "citation": 4.62,
       "github_star": 0.0,
-      "huggingface_downloads": 4.02,
+      "huggingface_downloads": 3.39,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.78,
-      "velocity": 5.03
+      "velocity": 5.04
     },
     "tags": [
       "Spotlight",
@@ -1294,7 +1304,7 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2512.24880",
-        "upvotes": 335
+        "upvotes": 334
       }
     ]
   },
@@ -1324,34 +1334,34 @@
     "pdf_url": "https://arxiv.org/pdf/1609.09106",
     "openreview_url": "https://openreview.net/forum?id=dCXD9BnVcC",
     "openreview_average": null,
-    "citation_count": 1666,
-    "citations_per_year": 162.8,
-    "recent_citations": 533,
+    "citation_count": 1672,
+    "citations_per_year": 163.1,
+    "recent_citations": 536,
     "influential_citations": 185,
     "counts_by_year": {
       "2016": 11,
       "2017": 37,
       "2018": 69,
       "2019": 78,
-      "2020": 107,
-      "2021": 159,
-      "2022": 168,
+      "2020": 108,
+      "2021": 160,
+      "2022": 169,
       "2023": 276,
       "2024": 226,
       "2025": 228,
-      "2026": 305
+      "2026": 308
     },
     "momentum": 1.81,
     "importance_score": 5.05,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.18,
+      "citation": 6.19,
       "github_star": 0.0,
       "huggingface_downloads": 0.4,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 5.72
+      "velocity": 5.73
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1369,6 +1379,7 @@
         "platform": "Hugging Face",
         "id": "LatentWraith/Puppet-166M",
         "url": "https://huggingface.co/LatentWraith/Puppet-166M",
+        "likes": 2,
         "downloads": 0
       }
     ]
@@ -1376,7 +1387,7 @@
   {
     "id": "2203.09795",
     "arxiv_id": "2203.09795",
-    "doi": "10.48550/arXiv.2203.09795",
+    "doi": "10.1007/978-3-031-20053-3_29",
     "title": "Three things everyone should know about Vision Transformers",
     "authors": [
       "Hugo Touvron",
@@ -1402,16 +1413,16 @@
     "pdf_url": "https://arxiv.org/pdf/2203.09795",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 236,
-    "citations_per_year": 49.5,
-    "recent_citations": 120,
+    "citation_count": 237,
+    "citations_per_year": 49.6,
+    "recent_citations": 121,
     "influential_citations": 13,
     "counts_by_year": {
       "2022": 8,
       "2023": 51,
       "2024": 57,
       "2025": 68,
-      "2026": 52
+      "2026": 53
     },
     "momentum": 1.76,
     "importance_score": 4.72,
@@ -1419,11 +1430,11 @@
     "cis_components": {
       "citation": 4.56,
       "github_star": 0.0,
-      "huggingface_downloads": 2.93,
+      "huggingface_downloads": 2.96,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.64,
-      "velocity": 4.37
+      "velocity": 4.38
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1441,14 +1452,15 @@
         "platform": "Hugging Face",
         "id": "birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
         "url": "https://huggingface.co/birder-project/vit_parallel_s16_18x2_ls_avg_data2vec-intermediate-eu-common",
-        "downloads": 151
+        "likes": 0,
+        "downloads": 157
       }
     ]
   },
   {
     "id": "2004.10102",
     "arxiv_id": "2004.10102",
-    "doi": "10.48550/arXiv.2004.10102",
+    "doi": "10.18653/v1/2020.emnlp-main.574",
     "title": "Attention is Not Only a Weight: Analyzing Transformers with Vector Norms",
     "authors": [
       "Goro Kobayashi",
@@ -1470,9 +1482,9 @@
     "pdf_url": "https://arxiv.org/pdf/2004.10102",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 415,
-    "citations_per_year": 62.2,
-    "recent_citations": 191,
+    "citation_count": 418,
+    "citations_per_year": 62.5,
+    "recent_citations": 194,
     "influential_citations": 0,
     "counts_by_year": {
       "2020": 5,
@@ -1481,7 +1493,7 @@
       "2023": 55,
       "2024": 65,
       "2025": 63,
-      "2026": 128
+      "2026": 131
     },
     "momentum": 1.41,
     "importance_score": 4.62,
@@ -1493,7 +1505,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.77,
-      "velocity": 4.79
+      "velocity": 4.81
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1545,7 +1557,7 @@
     "venue_score": 7.0,
     "cis_components": {
       "citation": 1.92,
-      "github_star": 5.14,
+      "github_star": 5.15,
       "huggingface_downloads": 2.73,
       "openreview": 5.0,
       "venue": 7.0,
@@ -1575,14 +1587,14 @@
         "platform": "GitHub",
         "id": "programasweights/programasweights-python",
         "url": "https://github.com/programasweights/programasweights-python",
-        "stars": 382
+        "stars": 386
       }
     ]
   },
   {
     "id": "2506.05340",
     "arxiv_id": "2506.05340",
-    "doi": "10.48550/arXiv.2506.05340",
+    "doi": "10.52202/085713-0603",
     "title": "Exploring Diffusion Transformer Designs via Grafting",
     "authors": [
       "Keshigeyan Chandrasegaran",
@@ -1656,7 +1668,7 @@
   {
     "id": "2309.01826",
     "arxiv_id": "2309.01826",
-    "doi": "10.48550/arXiv.2309.01826",
+    "doi": "10.18653/v1/2023.wmt-1.98",
     "title": "One Wide Feedforward is All You Need",
     "authors": [
       "Telmo Pessoa Pires",
@@ -1719,7 +1731,7 @@
   {
     "id": "2601.15275",
     "arxiv_id": "2601.15275",
-    "doi": "10.48550/arXiv.2601.15275",
+    "doi": "10.1007/978-3-032-37556-8_11",
     "title": "RayRoPE: Projective Ray Positional Encoding for Multi-view Attention",
     "authors": [
       "Yu Wu",
@@ -1746,24 +1758,24 @@
     "pdf_url": "https://arxiv.org/pdf/2601.15275",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 41,
-    "citations_per_year": 44.7,
-    "recent_citations": 41,
+    "citation_count": 45,
+    "citations_per_year": 48.2,
+    "recent_citations": 45,
     "influential_citations": 10,
     "counts_by_year": {
-      "2026": 41
+      "2026": 45
     },
     "momentum": null,
-    "importance_score": 3.98,
+    "importance_score": 4.01,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.12,
+      "citation": 3.19,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 3.41
+      "velocity": 3.49
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1775,6 +1787,7 @@
         "platform": "Hugging Face",
         "id": "Lucas7W7/RayRoPE",
         "url": "https://huggingface.co/Lucas7W7/RayRoPE",
+        "likes": 1,
         "downloads": 0
       }
     ]
@@ -1861,24 +1874,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.27102",
     "openreview_url": "https://openreview.net/forum?id=Ei6W7EmO05",
     "openreview_average": null,
-    "citation_count": 6,
-    "citations_per_year": 10.4,
-    "recent_citations": 6,
+    "citation_count": 7,
+    "citations_per_year": 11.8,
+    "recent_citations": 7,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 6
+      "2026": 7
     },
     "momentum": null,
-    "importance_score": 3.46,
+    "importance_score": 3.51,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.62,
+      "citation": 1.73,
       "github_star": 3.43,
       "huggingface_downloads": 1.97,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.75,
-      "velocity": 1.77
+      "velocity": 1.9
     },
     "tags": [
       "Transformer & Attention Architectures"
@@ -1896,6 +1909,7 @@
         "platform": "Hugging Face",
         "id": "BiliSakura/JLT-diffusers",
         "url": "https://huggingface.co/BiliSakura/JLT-diffusers",
+        "likes": 1,
         "downloads": 0
       },
       {
@@ -1941,12 +1955,12 @@
       "2026": 2
     },
     "momentum": null,
-    "importance_score": 2.99,
+    "importance_score": 3.01,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 0.92,
       "github_star": 2.75,
-      "huggingface_downloads": 1.45,
+      "huggingface_downloads": 1.69,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.61,
@@ -1968,7 +1982,8 @@
         "platform": "Hugging Face",
         "id": "RuizeHe/weightformer-t",
         "url": "https://huggingface.co/RuizeHe/weightformer-t",
-        "downloads": 11
+        "likes": 0,
+        "downloads": 17
       },
       {
         "type": "code",

@@ -2,7 +2,7 @@
   {
     "id": "2505.05470",
     "arxiv_id": "2505.05470",
-    "doi": "10.48550/arXiv.2505.05470",
+    "doi": "10.52202/085713-1362",
     "title": "Flow-GRPO: Training Flow Matching Models via Online RL",
     "authors": [
       "Jie Liu",
@@ -35,25 +35,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.05470",
     "openreview_url": "https://openreview.net/forum?id=oCBKGw5HNf",
     "openreview_average": null,
-    "citation_count": 985,
-    "citations_per_year": 606.7,
-    "recent_citations": 985,
+    "citation_count": 1002,
+    "citations_per_year": 611.0,
+    "recent_citations": 1002,
     "influential_citations": 223,
     "counts_by_year": {
-      "2025": 86,
-      "2026": 899
+      "2025": 85,
+      "2026": 917
     },
     "momentum": null,
-    "importance_score": 6.44,
+    "importance_score": 6.45,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.75,
+      "citation": 5.76,
       "github_star": 6.81,
-      "huggingface_downloads": 3.4,
+      "huggingface_downloads": 3.44,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.28
+      "velocity": 6.3
     },
     "tags": [
       "Generative Post-Training & Alignment"
@@ -71,21 +71,22 @@
         "platform": "Hugging Face",
         "id": "jieliu/SD3.5M-FlowGRPO-Text",
         "url": "https://huggingface.co/jieliu/SD3.5M-FlowGRPO-Text",
-        "downloads": 337
+        "likes": 3,
+        "downloads": 359
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "yifan123/flow_grpo",
         "url": "https://github.com/yifan123/flow_grpo",
-        "stars": 2623
+        "stars": 2626
       }
     ]
   },
   {
     "id": "2501.13918",
     "arxiv_id": "2501.13918",
-    "doi": "10.48550/arXiv.2501.13918",
+    "doi": "10.52202/085713-2750",
     "title": "Improving Video Generation with Human Feedback",
     "authors": [
       "Jie Liu",
@@ -123,25 +124,25 @@
     "pdf_url": "https://arxiv.org/pdf/2501.13918",
     "openreview_url": "https://openreview.net/forum?id=nHkg4yc7SP",
     "openreview_average": null,
-    "citation_count": 418,
-    "citations_per_year": 218.7,
-    "recent_citations": 418,
+    "citation_count": 428,
+    "citations_per_year": 222.1,
+    "recent_citations": 428,
     "influential_citations": 72,
     "counts_by_year": {
       "2025": 58,
-      "2026": 360
+      "2026": 370
     },
     "momentum": null,
-    "importance_score": 6.11,
+    "importance_score": 6.12,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.03,
+      "citation": 5.05,
       "github_star": 5.44,
       "huggingface_downloads": 5.15,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 5.5
+      "velocity": 5.53
     },
     "tags": [
       "Generative Post-Training & Alignment"
@@ -166,7 +167,7 @@
         "platform": "GitHub",
         "id": "KwaiVGI/VideoAlign",
         "url": "https://github.com/KwaiVGI/VideoAlign",
-        "stars": 536
+        "stars": 538
       }
     ]
   },
@@ -201,13 +202,13 @@
     "pdf_url": "https://arxiv.org/pdf/2508.03789",
     "openreview_url": "https://openreview.net/forum?id=MoB3r8UnsX",
     "openreview_average": null,
-    "citation_count": 372,
-    "citations_per_year": 269.6,
-    "recent_citations": 372,
+    "citation_count": 374,
+    "citations_per_year": 267.8,
+    "recent_citations": 374,
     "influential_citations": 65,
     "counts_by_year": {
       "2025": 18,
-      "2026": 354
+      "2026": 356
     },
     "momentum": null,
     "importance_score": 5.96,
@@ -244,7 +245,7 @@
         "platform": "GitHub",
         "id": "MizzenAI/HPSv3",
         "url": "https://github.com/MizzenAI/HPSv3",
-        "stars": 379
+        "stars": 380
       }
     ]
   },
@@ -283,25 +284,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.07818",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 602,
-    "citations_per_year": 373.3,
-    "recent_citations": 602,
+    "citation_count": 607,
+    "citations_per_year": 372.6,
+    "recent_citations": 607,
     "influential_citations": 89,
     "counts_by_year": {
       "2025": 75,
-      "2026": 527
+      "2026": 532
     },
     "momentum": null,
     "importance_score": 5.57,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 5.34,
-      "github_star": 6.41,
+      "github_star": 6.42,
       "huggingface_downloads": 3.06,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 5.83
+      "velocity": 5.84
     },
     "tags": [
       "Generative Post-Training & Alignment"
@@ -326,14 +327,14 @@
         "platform": "GitHub",
         "id": "XueZeyue/DanceGRPO",
         "url": "https://github.com/XueZeyue/DanceGRPO",
-        "stars": 1663
+        "stars": 1665
       }
     ]
   },
   {
     "id": "2505.10446",
     "arxiv_id": "2505.10446",
-    "doi": "10.48550/arXiv.2505.10446",
+    "doi": "10.52202/085713-5105",
     "title": "Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models",
     "authors": [
       "Zemin Huang",
@@ -374,7 +375,7 @@
     "cis_components": {
       "citation": 3.69,
       "github_star": 3.84,
-      "huggingface_downloads": 1.69,
+      "huggingface_downloads": 1.75,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
@@ -390,7 +391,8 @@
         "platform": "Hugging Face",
         "id": "maple-research-lab/LLaDOU-v0-Math",
         "url": "https://huggingface.co/maple-research-lab/LLaDOU-v0-Math",
-        "downloads": 17
+        "likes": 3,
+        "downloads": 19
       },
       {
         "type": "code",
@@ -435,25 +437,25 @@
     "pdf_url": "https://arxiv.org/pdf/2412.14167",
     "openreview_url": "https://openreview.net/forum?id=DO6ubMbqeH",
     "openreview_average": null,
-    "citation_count": 166,
-    "citations_per_year": 82.6,
-    "recent_citations": 166,
+    "citation_count": 168,
+    "citations_per_year": 82.9,
+    "recent_citations": 168,
     "influential_citations": 19,
     "counts_by_year": {
       "2025": 45,
-      "2026": 121
+      "2026": 123
     },
     "momentum": null,
     "importance_score": 4.93,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.27,
+      "citation": 4.28,
       "github_star": 0.0,
       "huggingface_downloads": 4.81,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 4.66
+      "velocity": 4.68
     },
     "tags": [
       "Generative Post-Training & Alignment"
@@ -513,24 +515,24 @@
     "pdf_url": "https://arxiv.org/pdf/2605.08063",
     "openreview_url": "https://openreview.net/forum?id=Zh2CiN2hxc",
     "openreview_average": null,
-    "citation_count": 80,
-    "citations_per_year": 128.2,
-    "recent_citations": 80,
+    "citation_count": 82,
+    "citations_per_year": 128.0,
+    "recent_citations": 82,
     "influential_citations": 19,
     "counts_by_year": {
-      "2026": 80
+      "2026": 82
     },
     "momentum": null,
-    "importance_score": 4.58,
+    "importance_score": 4.59,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.66,
+      "citation": 3.68,
       "github_star": 4.98,
       "huggingface_downloads": 2.42,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.61,
-      "velocity": 4.01
+      "velocity": 4.03
     },
     "tags": [
       "Generative Post-Training & Alignment"
@@ -548,14 +550,15 @@
         "platform": "Hugging Face",
         "id": "CostaliyA/Flow-OPD",
         "url": "https://huggingface.co/CostaliyA/Flow-OPD",
-        "downloads": 32
+        "likes": 1,
+        "downloads": 22
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "CostaliyA/Flow-OPD",
         "url": "https://github.com/CostaliyA/Flow-OPD",
-        "stars": 315
+        "stars": 316
       }
     ]
   },
@@ -589,25 +592,25 @@
     "pdf_url": "https://arxiv.org/pdf/2512.00425",
     "openreview_url": "https://openreview.net/forum?id=CvIbQVmzvd",
     "openreview_average": null,
-    "citation_count": 39,
-    "citations_per_year": 36.7,
-    "recent_citations": 39,
+    "citation_count": 40,
+    "citations_per_year": 37.1,
+    "recent_citations": 40,
     "influential_citations": 0,
     "counts_by_year": {
       "2025": 1,
-      "2026": 38
+      "2026": 39
     },
     "momentum": null,
     "importance_score": 3.97,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.08,
+      "citation": 3.1,
       "github_star": 2.5,
       "huggingface_downloads": 2.31,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 3.36
+      "velocity": 3.38
     },
     "tags": [
       "Generative Post-Training & Alignment"

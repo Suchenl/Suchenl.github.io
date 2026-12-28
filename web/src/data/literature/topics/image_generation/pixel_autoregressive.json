@@ -2,7 +2,7 @@
   {
     "id": "2404.02905",
     "arxiv_id": "2404.02905",
-    "doi": "10.48550/arXiv.2404.02905",
+    "doi": "10.52202/079017-2694",
     "title": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
     "authors": [
       "Keyu Tian",
@@ -29,27 +29,27 @@
     "pdf_url": "https://arxiv.org/pdf/2404.02905",
     "openreview_url": "https://openreview.net/forum?id=gojL67CfS8",
     "openreview_average": null,
-    "citation_count": 1490,
-    "citations_per_year": 548.1,
-    "recent_citations": 1421,
+    "citation_count": 1502,
+    "citations_per_year": 549.2,
+    "recent_citations": 1433,
     "influential_citations": 215,
     "counts_by_year": {
       "2023": 1,
       "2024": 67,
       "2025": 515,
-      "2026": 906
+      "2026": 918
     },
     "momentum": 5.0,
-    "importance_score": 6.97,
+    "importance_score": 6.84,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 6.09,
+      "citation": 6.1,
       "github_star": 7.85,
-      "huggingface_downloads": 3.8,
+      "huggingface_downloads": 2.51,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.62,
-      "velocity": 6.62
+      "velocity": 6.63
     },
     "tags": [
       "Oral",
@@ -68,7 +68,8 @@
         "platform": "Hugging Face",
         "id": "slz1/wxy_var",
         "url": "https://huggingface.co/slz1/wxy_var",
-        "downloads": 665
+        "likes": 0,
+        "downloads": 0
       },
       {
         "type": "code",
@@ -82,7 +83,7 @@
   {
     "id": "2406.11838",
     "arxiv_id": "2406.11838",
-    "doi": "10.48550/arXiv.2406.11838",
+    "doi": "10.52202/079017-1797",
     "title": "Autoregressive Image Generation without Vector Quantization",
     "authors": [
       "Tianhong Li",
@@ -109,26 +110,26 @@
     "pdf_url": "https://arxiv.org/pdf/2406.11838",
     "openreview_url": "https://openreview.net/forum?id=VNBIF0gmkb",
     "openreview_average": null,
-    "citation_count": 954,
-    "citations_per_year": 379.6,
-    "recent_citations": 928,
+    "citation_count": 960,
+    "citations_per_year": 379.5,
+    "recent_citations": 934,
     "influential_citations": 159,
     "counts_by_year": {
       "2024": 26,
       "2025": 368,
-      "2026": 560
+      "2026": 566
     },
     "momentum": 5.0,
-    "importance_score": 6.6,
+    "importance_score": 6.62,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 5.72,
+      "citation": 5.73,
       "github_star": 6.56,
-      "huggingface_downloads": 4.51,
+      "huggingface_downloads": 4.64,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.66,
-      "velocity": 6.23
+      "velocity": 6.24
     },
     "tags": [
       "Spotlight",
@@ -147,14 +148,15 @@
         "platform": "Hugging Face",
         "id": "jadechoghari/mar",
         "url": "https://huggingface.co/jadechoghari/mar",
-        "downloads": 2269
+        "likes": 18,
+        "downloads": 2845
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "LTH14/mar",
         "url": "https://github.com/LTH14/mar",
-        "stars": 1960
+        "stars": 1961
       }
     ]
   },
@@ -191,27 +193,27 @@
     "pdf_url": "https://arxiv.org/pdf/2410.06940",
     "openreview_url": "https://openreview.net/forum?id=DJSZGGZYVi",
     "openreview_average": null,
-    "citation_count": 1065,
-    "citations_per_year": 483.8,
-    "recent_citations": 1058,
+    "citation_count": 1086,
+    "citations_per_year": 489.7,
+    "recent_citations": 1079,
     "influential_citations": 199,
     "counts_by_year": {
       "2023": 1,
       "2024": 6,
-      "2025": 191,
-      "2026": 867
+      "2025": 190,
+      "2026": 889
     },
     "momentum": 5.0,
-    "importance_score": 6.42,
+    "importance_score": 6.43,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.81,
+      "citation": 5.83,
       "github_star": 6.46,
       "huggingface_downloads": 1.58,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.59,
-      "velocity": 6.35
+      "velocity": 6.37
     },
     "tags": [
       "Oral",
@@ -230,6 +232,7 @@
         "platform": "Hugging Face",
         "id": "cpral/HomeIMG-641M-epoch15",
         "url": "https://huggingface.co/cpral/HomeIMG-641M-epoch15",
+        "likes": 1,
         "downloads": 11
       },
       {
@@ -237,7 +240,7 @@
         "platform": "GitHub",
         "id": "sihyun-yu/REPA",
         "url": "https://github.com/sihyun-yu/REPA",
-        "stars": 1749
+        "stars": 1750
       }
     ]
   },
@@ -271,25 +274,24 @@
     "pdf_url": "https://arxiv.org/pdf/2511.20645",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 150,
-    "citations_per_year": 139.8,
-    "recent_citations": 150,
+    "citation_count": 156,
+    "citations_per_year": 143.2,
+    "recent_citations": 156,
     "influential_citations": 23,
     "counts_by_year": {
-      "2025": 1,
-      "2026": 149
+      "2026": 156
     },
     "momentum": null,
-    "importance_score": 5.61,
+    "importance_score": 5.63,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.18,
+      "citation": 4.22,
       "github_star": 6.01,
-      "huggingface_downloads": 3.02,
+      "huggingface_downloads": 3.07,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
-      "velocity": 4.57
+      "velocity": 4.61
     },
     "tags": [
       "Autoregressive & Pixel-Space Generation"
@@ -307,14 +309,15 @@
         "platform": "Hugging Face",
         "id": "nvidia/PixelDiT-1300M-1024px",
         "url": "https://huggingface.co/nvidia/PixelDiT-1300M-1024px",
-        "downloads": 174
+        "likes": 57,
+        "downloads": 190
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "NVlabs/PixelDiT",
         "url": "https://github.com/NVlabs/PixelDiT",
-        "stars": 1036
+        "stars": 1038
       }
     ]
   },
@@ -356,11 +359,11 @@
       "2026": 70
     },
     "momentum": null,
-    "importance_score": 5.38,
+    "importance_score": 5.39,
     "venue_score": 9.0,
     "cis_components": {
       "citation": 3.55,
-      "github_star": 5.51,
+      "github_star": 5.52,
       "huggingface_downloads": 1.99,
       "openreview": 5.0,
       "venue": 9.0,
@@ -384,6 +387,7 @@
         "platform": "Hugging Face",
         "id": "jjiaweiyang/FD-Loss",
         "url": "https://huggingface.co/jjiaweiyang/FD-Loss",
+        "likes": 9,
         "downloads": 0
       },
       {
@@ -391,14 +395,14 @@
         "platform": "GitHub",
         "id": "Jiawei-Yang/FD-loss",
         "url": "https://github.com/Jiawei-Yang/FD-loss",
-        "stars": 585
+        "stars": 587
       }
     ]
   },
   {
     "id": "2507.01467",
     "arxiv_id": "2507.01467",
-    "doi": "10.48550/arXiv.2507.01467",
+    "doi": "10.52202/085713-0264",
     "title": "Representation Entanglement for Generation: Training Diffusion Transformers Is Much Easier Than You Think",
     "authors": [
       "Ge Wu",
@@ -433,13 +437,13 @@
     "pdf_url": "https://arxiv.org/pdf/2507.01467",
     "openreview_url": "https://openreview.net/forum?id=koEALFNBj1",
     "openreview_average": null,
-    "citation_count": 144,
-    "citations_per_year": 97.8,
-    "recent_citations": 144,
+    "citation_count": 145,
+    "citations_per_year": 97.4,
+    "recent_citations": 145,
     "influential_citations": 16,
     "counts_by_year": {
       "2025": 9,
-      "2026": 135
+      "2026": 136
     },
     "momentum": null,
     "importance_score": 5.33,
@@ -464,6 +468,7 @@
         "platform": "Hugging Face",
         "id": "Savoxism/p22-coreg-vreg-routing",
         "url": "https://huggingface.co/Savoxism/p22-coreg-vreg-routing",
+        "likes": 0,
         "downloads": 0
       },
       {
@@ -511,25 +516,25 @@
     "pdf_url": "https://arxiv.org/pdf/2512.10794",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 134,
-    "citations_per_year": 130.2,
-    "recent_citations": 134,
+    "citation_count": 136,
+    "citations_per_year": 130.0,
+    "recent_citations": 136,
     "influential_citations": 22,
     "counts_by_year": {
       "2025": 2,
-      "2026": 132
+      "2026": 134
     },
     "momentum": null,
     "importance_score": 5.25,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.09,
-      "github_star": 4.86,
+      "citation": 4.1,
+      "github_star": 4.87,
       "huggingface_downloads": 1.45,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 4.47
+      "velocity": 4.48
     },
     "tags": [
       "Autoregressive & Pixel-Space Generation"
@@ -547,6 +552,7 @@
         "platform": "Hugging Face",
         "id": "cpral/HomeIMG-641M-epoch15",
         "url": "https://huggingface.co/cpral/HomeIMG-641M-epoch15",
+        "likes": 1,
         "downloads": 11
       },
       {
@@ -554,7 +560,7 @@
         "platform": "GitHub",
         "id": "end2end-diffusion/irepa",
         "url": "https://github.com/end2end-diffusion/irepa",
-        "stars": 276
+        "stars": 277
       }
     ]
   },
@@ -586,22 +592,22 @@
     "pdf_url": "https://arxiv.org/pdf/1601.06759",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2648,
-    "citations_per_year": 242.8,
-    "recent_citations": 499,
+    "citation_count": 2660,
+    "citations_per_year": 243.5,
+    "recent_citations": 503,
     "influential_citations": 358,
     "counts_by_year": {
       "2016": 61,
-      "2017": 171,
+      "2017": 172,
       "2018": 256,
       "2019": 314,
-      "2020": 334,
-      "2021": 300,
-      "2022": 243,
+      "2020": 335,
+      "2021": 302,
+      "2022": 248,
       "2023": 250,
-      "2024": 215,
+      "2024": 214,
       "2025": 225,
-      "2026": 274
+      "2026": 278
     },
     "momentum": 0.94,
     "importance_score": 5.05,
@@ -613,7 +619,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 5.66
+      "velocity": 5.67
     },
     "tags": [
       "Autoregressive & Pixel-Space Generation"
@@ -625,6 +631,7 @@
         "platform": "Hugging Face",
         "id": "Mubashir-2000/gated-pixelcnn-cifar10",
         "url": "https://huggingface.co/Mubashir-2000/gated-pixelcnn-cifar10",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -654,25 +661,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.02493",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 70,
-    "citations_per_year": 79.2,
-    "recent_citations": 70,
+    "citation_count": 73,
+    "citations_per_year": 81.0,
+    "recent_citations": 73,
     "influential_citations": 7,
     "counts_by_year": {
-      "2025": 1,
-      "2026": 69
+      "2026": 73
     },
     "momentum": null,
-    "importance_score": 4.51,
+    "importance_score": 4.52,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.55,
+      "citation": 3.59,
       "github_star": 4.9,
       "huggingface_downloads": 2.26,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
-      "velocity": 3.89
+      "velocity": 3.92
     },
     "tags": [
       "Autoregressive & Pixel-Space Generation"
@@ -690,7 +696,8 @@
         "platform": "Hugging Face",
         "id": "linxin02/pixel_gen",
         "url": "https://huggingface.co/linxin02/pixel_gen",
-        "downloads": 2
+        "likes": 0,
+        "downloads": 3
       },
       {
         "type": "code",
@@ -733,24 +740,24 @@
     "pdf_url": "https://arxiv.org/pdf/2602.11401",
     "openreview_url": "https://openreview.net/forum?id=LFUaHUCO1a",
     "openreview_average": null,
-    "citation_count": 53,
-    "citations_per_year": 61.7,
-    "recent_citations": 53,
+    "citation_count": 54,
+    "citations_per_year": 61.6,
+    "recent_citations": 54,
     "influential_citations": 9,
     "counts_by_year": {
-      "2026": 53
+      "2026": 54
     },
     "momentum": null,
-    "importance_score": 4.05,
+    "importance_score": 4.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.33,
+      "citation": 3.34,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.64
+      "velocity": 3.65
     },
     "tags": [
       "Autoregressive & Pixel-Space Generation"

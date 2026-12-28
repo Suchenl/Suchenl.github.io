@@ -35,9 +35,9 @@
     "pdf_url": "https://arxiv.org/pdf/2103.00020",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 69249,
-    "citations_per_year": 11902.7,
-    "recent_citations": 46899,
+    "citation_count": 69834,
+    "citations_per_year": 11969.4,
+    "recent_citations": 47472,
     "influential_citations": 11361,
     "counts_by_year": {
       "2013": 1,
@@ -46,24 +46,24 @@
       "2018": 8,
       "2019": 17,
       "2020": 24,
-      "2021": 405,
-      "2022": 2033,
-      "2023": 6454,
-      "2024": 13363,
-      "2025": 20659,
-      "2026": 26240
+      "2021": 407,
+      "2022": 2032,
+      "2023": 6457,
+      "2024": 13370,
+      "2025": 20667,
+      "2026": 26805
     },
     "momentum": 5.0,
     "importance_score": 8.73,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 9.29,
+      "citation": 9.3,
       "github_star": 9.04,
-      "huggingface_downloads": 8.97,
+      "huggingface_downloads": 8.95,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.56,
-      "velocity": 9.8
+      "velocity": 9.82
     },
     "tags": [
       "Vision-Language Models"
@@ -81,14 +81,15 @@
         "platform": "Hugging Face",
         "id": "openai/clip-vit-large-patch14",
         "url": "https://huggingface.co/openai/clip-vit-large-patch14",
-        "downloads": 4728869
+        "likes": 2061,
+        "downloads": 4520229
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "OpenAI/CLIP",
         "url": "https://github.com/OpenAI/CLIP",
-        "stars": 34749
+        "stars": 34760
       }
     ]
   },
@@ -126,27 +127,27 @@
     "pdf_url": "https://arxiv.org/pdf/2502.13923",
     "openreview_url": "https://openreview.net/forum?id=9YK1IundBE",
     "openreview_average": null,
-    "citation_count": 11706,
-    "citations_per_year": 6372.0,
-    "recent_citations": 11683,
+    "citation_count": 11867,
+    "citations_per_year": 6402.4,
+    "recent_citations": 11844,
     "influential_citations": 1587,
     "counts_by_year": {
       "2023": 2,
       "2024": 20,
-      "2025": 2662,
-      "2026": 9021
+      "2025": 2657,
+      "2026": 9187
     },
     "momentum": 5.0,
     "importance_score": 7.5,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.81,
+      "citation": 7.82,
       "github_star": 8.58,
-      "huggingface_downloads": 8.66,
+      "huggingface_downloads": 8.54,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.63,
-      "velocity": 8.54
+      "velocity": 8.55
     },
     "tags": [
       "Vision-Language Models"
@@ -164,14 +165,15 @@
         "platform": "Hugging Face",
         "id": "Qwen/Qwen3-VL-8B-Instruct",
         "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
-        "downloads": 2748929
+        "likes": 1269,
+        "downloads": 2265268
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "QwenLM/Qwen2.5-VL",
         "url": "https://github.com/QwenLM/Qwen2.5-VL",
-        "stars": 20358
+        "stars": 20379
       }
     ]
   },
@@ -212,28 +214,28 @@
     "pdf_url": "https://arxiv.org/pdf/2409.12191",
     "openreview_url": "https://openreview.net/forum?id=0BVdsoRCcr",
     "openreview_average": null,
-    "citation_count": 6806,
-    "citations_per_year": 3013.2,
-    "recent_citations": 6687,
+    "citation_count": 6864,
+    "citations_per_year": 3016.9,
+    "recent_citations": 6745,
     "influential_citations": 741,
     "counts_by_year": {
       "2019": 1,
       "2023": 2,
       "2024": 115,
-      "2025": 2674,
-      "2026": 4013
+      "2025": 2673,
+      "2026": 4072
     },
     "momentum": 5.0,
-    "importance_score": 7.3,
+    "importance_score": 7.29,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 7.36,
       "github_star": 8.58,
-      "huggingface_downloads": 8.66,
+      "huggingface_downloads": 8.54,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 8.03
+      "velocity": 8.04
     },
     "tags": [
       "Vision-Language Models"
@@ -251,14 +253,15 @@
         "platform": "Hugging Face",
         "id": "Qwen/Qwen3-VL-8B-Instruct",
         "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
-        "downloads": 2748929
+        "likes": 1269,
+        "downloads": 2265268
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "QwenLM/Qwen2-VL",
         "url": "https://github.com/QwenLM/Qwen2-VL",
-        "stars": 20358
+        "stars": 20379
       }
     ]
   },
@@ -295,27 +298,27 @@
     "pdf_url": "https://arxiv.org/pdf/2308.12966",
     "openreview_url": "https://openreview.net/forum?id=qrGjFJVl3m",
     "openreview_average": null,
-    "citation_count": 5697,
-    "citations_per_year": 1711.2,
-    "recent_citations": 4715,
+    "citation_count": 5740,
+    "citations_per_year": 1715.7,
+    "recent_citations": 4757,
     "influential_citations": 362,
     "counts_by_year": {
       "2023": 53,
-      "2024": 929,
-      "2025": 2273,
-      "2026": 2442
+      "2024": 930,
+      "2025": 2272,
+      "2026": 2485
     },
     "momentum": 4.63,
-    "importance_score": 7.07,
+    "importance_score": 7.06,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.21,
+      "citation": 7.22,
       "github_star": 7.62,
-      "huggingface_downloads": 8.66,
+      "huggingface_downloads": 8.54,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.69,
-      "velocity": 7.71
+      "velocity": 7.72
     },
     "tags": [
       "Vision-Language Models"
@@ -326,21 +329,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2308.12966",
-        "upvotes": 13
+        "upvotes": 12
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "Qwen/Qwen3-VL-8B-Instruct",
         "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
-        "downloads": 2748929
+        "likes": 1269,
+        "downloads": 2265268
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "QwenLM/Qwen-VL",
         "url": "https://github.com/QwenLM/Qwen-VL",
-        "stars": 6731
+        "stars": 6732
       }
     ]
   },
@@ -378,27 +382,27 @@
     "pdf_url": "https://arxiv.org/pdf/2511.21631",
     "openreview_url": "https://openreview.net/forum?id=bZwSHFf7zs",
     "openreview_average": null,
-    "citation_count": 7363,
-    "citations_per_year": 6878.1,
-    "recent_citations": 7359,
+    "citation_count": 7545,
+    "citations_per_year": 6941.6,
+    "recent_citations": 7540,
     "influential_citations": 847,
     "counts_by_year": {
       "2023": 1,
       "2024": 2,
       "2025": 86,
-      "2026": 7273
+      "2026": 7454
     },
     "momentum": 5.0,
-    "importance_score": 6.98,
+    "importance_score": 6.99,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.42,
+      "citation": 7.44,
       "github_star": 8.58,
       "huggingface_downloads": 5.01,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 8.12
+      "velocity": 8.14
     },
     "tags": [
       "Vision-Language Models"
@@ -423,14 +427,14 @@
         "platform": "GitHub",
         "id": "QwenLM/Qwen3-VL",
         "url": "https://github.com/QwenLM/Qwen3-VL",
-        "stars": 20358
+        "stars": 20379
       }
     ]
   },
   {
     "id": "2311.10122",
     "arxiv_id": "2311.10122",
-    "doi": "10.48550/arXiv.2311.10122",
+    "doi": "10.18653/v1/2024.emnlp-main.342",
     "title": "Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
     "authors": [
       "Bin Lin",
@@ -457,23 +461,23 @@
     "pdf_url": "https://arxiv.org/pdf/2311.10122",
     "openreview_url": "https://openreview.net/forum?id=miF13SNGpI",
     "openreview_average": null,
-    "citation_count": 2300,
+    "citation_count": 2312,
     "citations_per_year": 742.1,
-    "recent_citations": 2061,
+    "recent_citations": 2073,
     "influential_citations": 238,
     "counts_by_year": {
       "2023": 3,
       "2024": 236,
       "2025": 857,
-      "2026": 1204
+      "2026": 1216
     },
     "momentum": 5.0,
     "importance_score": 6.93,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.45,
+      "citation": 6.46,
       "github_star": 7.06,
-      "huggingface_downloads": 5.28,
+      "huggingface_downloads": 5.23,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
@@ -495,21 +499,22 @@
         "platform": "Hugging Face",
         "id": "LanguageBind/Video-LLaVA-7B-hf",
         "url": "https://huggingface.co/LanguageBind/Video-LLaVA-7B-hf",
-        "downloads": 8462
+        "likes": 53,
+        "downloads": 7798
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "PKU-YuanGroup/Video-LLaVA",
         "url": "https://github.com/PKU-YuanGroup/Video-LLaVA",
-        "stars": 3507
+        "stars": 3508
       }
     ]
   },
   {
     "id": "2311.03079",
     "arxiv_id": "2311.03079",
-    "doi": "10.48550/arXiv.2311.03079",
+    "doi": "10.52202/079017-3860",
     "title": "CogVLM: Visual Expert for Pretrained Language Models",
     "authors": [
       "Weihan Wang",
@@ -542,15 +547,15 @@
     "pdf_url": "https://arxiv.org/pdf/2311.03079",
     "openreview_url": "https://openreview.net/forum?id=6dYBP3BIwx",
     "openreview_average": null,
-    "citation_count": 1538,
-    "citations_per_year": 491.9,
-    "recent_citations": 1155,
+    "citation_count": 1547,
+    "citations_per_year": 492.2,
+    "recent_citations": 1164,
     "influential_citations": 66,
     "counts_by_year": {
       "2023": 10,
       "2024": 373,
-      "2025": 696,
-      "2026": 459
+      "2025": 697,
+      "2026": 467
     },
     "momentum": 3.63,
     "importance_score": 6.86,
@@ -558,11 +563,11 @@
     "cis_components": {
       "citation": 6.12,
       "github_star": 7.62,
-      "huggingface_downloads": 5.4,
+      "huggingface_downloads": 5.37,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.71,
-      "velocity": 6.43
+      "velocity": 6.44
     },
     "tags": [
       "Vision-Language Models"
@@ -580,14 +585,15 @@
         "platform": "Hugging Face",
         "id": "zai-org/glm-4v-9b",
         "url": "https://huggingface.co/zai-org/glm-4v-9b",
-        "downloads": 10417
+        "likes": 269,
+        "downloads": 9868
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "THUDM/CogVLM",
         "url": "https://github.com/THUDM/CogVLM",
-        "stars": 6736
+        "stars": 6737
       }
     ]
   },
@@ -625,27 +631,27 @@
     "pdf_url": "https://arxiv.org/pdf/2502.14786",
     "openreview_url": "https://openreview.net/forum?id=UMYki5QwMj",
     "openreview_average": null,
-    "citation_count": 2310,
-    "citations_per_year": 1259.3,
-    "recent_citations": 2304,
+    "citation_count": 2360,
+    "citations_per_year": 1275.1,
+    "recent_citations": 2353,
     "influential_citations": 271,
     "counts_by_year": {
       "2023": 1,
       "2024": 4,
       "2025": 343,
-      "2026": 1961
+      "2026": 2010
     },
     "momentum": 5.0,
     "importance_score": 6.66,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.46,
+      "citation": 6.47,
       "github_star": 7.08,
-      "huggingface_downloads": 8.29,
+      "huggingface_downloads": 8.22,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 7.06
+      "velocity": 7.08
     },
     "tags": [
       "Vision-Language Models"
@@ -663,14 +669,15 @@
         "platform": "Hugging Face",
         "id": "google/siglip2-base-patch16-224",
         "url": "https://huggingface.co/google/siglip2-base-patch16-224",
-        "downloads": 1475146
+        "likes": 170,
+        "downloads": 1297456
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "google-research/big_vision",
         "url": "https://github.com/google-research/big_vision",
-        "stars": 3590
+        "stars": 3593
       }
     ]
   },
@@ -704,29 +711,30 @@
     "pdf_url": "https://arxiv.org/pdf/2310.03744",
     "openreview_url": "https://openreview.net/forum?id=FA0vQYfmr4",
     "openreview_average": null,
-    "citation_count": 7504,
-    "citations_per_year": 2334.6,
-    "recent_citations": 6242,
+    "citation_count": 7562,
+    "citations_per_year": 2340.7,
+    "recent_citations": 6300,
     "influential_citations": 1044,
     "counts_by_year": {
       "2023": 52,
       "2024": 1209,
-      "2025": 2811,
-      "2026": 3431
+      "2025": 2809,
+      "2026": 3491
     },
     "momentum": 4.46,
-    "importance_score": 6.46,
-    "venue_score": 7.0,
+    "importance_score": 6.55,
+    "venue_score": 8.0,
     "cis_components": {
-      "citation": 7.44,
+      "citation": 7.45,
       "github_star": 0.0,
-      "huggingface_downloads": 6.88,
+      "huggingface_downloads": 6.8,
       "openreview": 5.0,
-      "venue": 7.0,
+      "venue": 8.0,
       "novelty": 9.75,
       "velocity": 7.97
     },
     "tags": [
+      "Highlight",
       "Vision-Language Models"
     ],
     "note_href": null,
@@ -735,21 +743,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2310.03744",
-        "upvotes": 39
+        "upvotes": 38
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "llava-hf/llava-v1.6-mistral-7b-hf",
         "url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf",
-        "downloads": 130821
+        "likes": 314,
+        "downloads": 114810
       }
     ]
   },
   {
     "id": "2311.17043",
     "arxiv_id": "2311.17043",
-    "doi": "10.48550/arXiv.2311.17043",
+    "doi": "10.1007/978-3-031-72952-2_19",
     "title": "LLaMA-VID: An Image is Worth 2 Tokens in Large Language Models",
     "authors": [
       "Yanwei Li",
@@ -773,27 +782,27 @@
     "pdf_url": "https://arxiv.org/pdf/2311.17043",
     "openreview_url": "https://openreview.net/forum?id=6GLzpViiuG",
     "openreview_average": null,
-    "citation_count": 990,
-    "citations_per_year": 322.9,
-    "recent_citations": 881,
+    "citation_count": 995,
+    "citations_per_year": 322.8,
+    "recent_citations": 885,
     "influential_citations": 68,
     "counts_by_year": {
       "2023": 1,
-      "2024": 108,
+      "2024": 109,
       "2025": 399,
-      "2026": 482
+      "2026": 486
     },
     "momentum": 5.0,
     "importance_score": 6.18,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.75,
+      "citation": 5.76,
       "github_star": 5.85,
-      "huggingface_downloads": 2.41,
+      "huggingface_downloads": 2.39,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.18
+      "velocity": 6.19
     },
     "tags": [
       "Vision-Language Models"
@@ -805,7 +814,8 @@
         "platform": "Hugging Face",
         "id": "YanweiLi/llama-vid-7b-full-224-video-fps-1",
         "url": "https://huggingface.co/YanweiLi/llama-vid-7b-full-224-video-fps-1",
-        "downloads": 61
+        "likes": 9,
+        "downloads": 59
       },
       {
         "type": "code",
@@ -819,7 +829,7 @@
   {
     "id": "2203.12119",
     "arxiv_id": "2203.12119",
-    "doi": "10.48550/arXiv.2203.12119",
+    "doi": "10.1007/978-3-031-19827-4_41",
     "title": "Visual Prompt Tuning",
     "authors": [
       "Menglin Jia",
@@ -848,28 +858,28 @@
     "pdf_url": "https://arxiv.org/pdf/2203.12119",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3953,
-    "citations_per_year": 832.2,
-    "recent_citations": 2670,
+    "citation_count": 3972,
+    "citations_per_year": 833.3,
+    "recent_citations": 2689,
     "influential_citations": 454,
     "counts_by_year": {
       "2022": 33,
       "2023": 356,
       "2024": 892,
-      "2025": 1237,
-      "2026": 1433
+      "2025": 1236,
+      "2026": 1453
     },
     "momentum": 2.9,
-    "importance_score": 5.63,
+    "importance_score": 5.64,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.9,
+      "citation": 6.91,
       "github_star": 0.0,
-      "huggingface_downloads": 1.45,
+      "huggingface_downloads": 1.5,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 7.19
+      "velocity": 7.2
     },
     "tags": [
       "Vision-Language Models"
@@ -887,7 +897,8 @@
         "platform": "Hugging Face",
         "id": "zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
         "url": "https://huggingface.co/zer0int/CLIP-ViT-L-14-Universal-VPT-ReadNull-Token",
-        "downloads": 11
+        "likes": 0,
+        "downloads": 12
       }
     ]
   },
@@ -922,28 +933,28 @@
     "pdf_url": "https://arxiv.org/pdf/2205.01917",
     "openreview_url": "https://openreview.net/forum?id=Ee277P3AYC",
     "openreview_average": null,
-    "citation_count": 2451,
-    "citations_per_year": 528.8,
-    "recent_citations": 1238,
+    "citation_count": 2464,
+    "citations_per_year": 529.7,
+    "recent_citations": 1250,
     "influential_citations": 155,
     "counts_by_year": {
       "2022": 89,
       "2023": 488,
-      "2024": 636,
-      "2025": 679,
-      "2026": 559
+      "2024": 637,
+      "2025": 680,
+      "2026": 570
     },
     "momentum": 1.68,
-    "importance_score": 5.47,
+    "importance_score": 5.48,
     "venue_score": 3.0,
     "cis_components": {
       "citation": 6.51,
       "github_star": 0.0,
-      "huggingface_downloads": 6.28,
+      "huggingface_downloads": 6.33,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.63,
-      "velocity": 6.49
+      "velocity": 6.5
     },
     "tags": [
       "Vision-Language Models"
@@ -961,7 +972,8 @@
         "platform": "Hugging Face",
         "id": "google/magenta-realtime-2",
         "url": "https://huggingface.co/google/magenta-realtime-2",
-        "downloads": 46619
+        "likes": 286,
+        "downloads": 51549
       }
     ]
   },
@@ -997,25 +1009,25 @@
     "pdf_url": "https://arxiv.org/pdf/2506.23825",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 185,
-    "citations_per_year": 125.1,
-    "recent_citations": 185,
+    "citation_count": 196,
+    "citations_per_year": 131.1,
+    "recent_citations": 196,
     "influential_citations": 12,
     "counts_by_year": {
       "2025": 6,
-      "2026": 179
+      "2026": 190
     },
     "momentum": null,
-    "importance_score": 5.47,
+    "importance_score": 5.48,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 4.36,
+      "citation": 4.4,
       "github_star": 4.92,
-      "huggingface_downloads": 2.47,
+      "huggingface_downloads": 2.41,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.58,
-      "velocity": 4.76
+      "velocity": 4.82
     },
     "tags": [
       "Vision-Language Models"
@@ -1027,7 +1039,8 @@
         "platform": "Hugging Face",
         "id": "zhang9302002/Flash-VStream-Qwen-7b",
         "url": "https://huggingface.co/zhang9302002/Flash-VStream-Qwen-7b",
-        "downloads": 68
+        "likes": 1,
+        "downloads": 61
       },
       {
         "type": "code",
@@ -1041,7 +1054,7 @@
   {
     "id": "2401.13601",
     "arxiv_id": "2401.13601",
-    "doi": "10.48550/arXiv.2401.13601",
+    "doi": "10.18653/v1/2024.findings-acl.738",
     "title": "MM-LLMs: Recent Advances in MultiModal Large Language Models",
     "authors": [
       "Duzhen Zhang",
@@ -1070,15 +1083,15 @@
     "pdf_url": "https://arxiv.org/pdf/2401.13601",
     "openreview_url": "https://openreview.net/forum?id=2Hmm9Wx5oS",
     "openreview_average": null,
-    "citation_count": 862,
-    "citations_per_year": 296.2,
-    "recent_citations": 724,
+    "citation_count": 865,
+    "citations_per_year": 295.5,
+    "recent_citations": 727,
     "influential_citations": 8,
     "counts_by_year": {
       "2023": 2,
       "2024": 136,
       "2025": 379,
-      "2026": 345
+      "2026": 348
     },
     "momentum": 5.0,
     "importance_score": 5.23,
@@ -1090,7 +1103,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.72,
-      "velocity": 6.0
+      "velocity": 6.01
     },
     "tags": [
       "Findings",
@@ -1136,28 +1149,28 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1925,
-    "citations_per_year": 913.1,
-    "recent_citations": 2280,
+    "citation_count": 2734,
+    "citations_per_year": 1286.8,
+    "recent_citations": 2299,
     "influential_citations": 64,
     "counts_by_year": {
       "2020": 1,
       "2023": 50,
-      "2024": 384,
-      "2025": 910,
-      "2026": 1370
+      "2024": 383,
+      "2025": 911,
+      "2026": 1388
     },
     "momentum": 5.0,
-    "importance_score": 4.95,
+    "importance_score": 5.0,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 6.3,
+      "citation": 6.6,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.64,
-      "velocity": 7.05
+      "velocity": 7.06
     },
     "tags": [
       "Vision-Language Models"
@@ -1167,7 +1180,7 @@
   {
     "id": "2603.12255",
     "arxiv_id": "2603.12255",
-    "doi": "10.48550/arXiv.2603.12255",
+    "doi": "10.1007/978-3-032-36839-3_19",
     "title": "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training",
     "authors": [
       "Fangfu Liu",
@@ -1200,24 +1213,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.12255",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 26,
-    "citations_per_year": 33.3,
-    "recent_citations": 26,
+    "citation_count": 27,
+    "citations_per_year": 33.9,
+    "recent_citations": 27,
     "influential_citations": 2,
     "counts_by_year": {
-      "2026": 26
+      "2026": 27
     },
     "momentum": null,
-    "importance_score": 4.88,
+    "importance_score": 4.9,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.75,
+      "citation": 2.78,
       "github_star": 4.9,
       "huggingface_downloads": 3.42,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.0
+      "velocity": 3.04
     },
     "tags": [
       "Vision-Language Models"
@@ -1242,7 +1255,7 @@
         "platform": "GitHub",
         "id": "THU-SI/Spatial-TTT",
         "url": "https://github.com/THU-SI/Spatial-TTT",
-        "stars": 287
+        "stars": 288
       }
     ]
   },
@@ -1285,24 +1298,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.16870",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 31,
-    "citations_per_year": 40.4,
-    "recent_citations": 31,
+    "citation_count": 32,
+    "citations_per_year": 40.9,
+    "recent_citations": 32,
     "influential_citations": 3,
     "counts_by_year": {
-      "2026": 31
+      "2026": 32
     },
     "momentum": null,
-    "importance_score": 4.65,
+    "importance_score": 4.66,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 2.89,
+      "citation": 2.91,
       "github_star": 3.4,
       "huggingface_downloads": 2.69,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.16
+      "velocity": 3.19
     },
     "tags": [
       "Vision-Language Models"
@@ -1327,7 +1340,7 @@
   {
     "id": "2505.19536",
     "arxiv_id": "2505.19536",
-    "doi": "10.48550/arXiv.2505.19536",
+    "doi": "10.52202/085713-3174",
     "title": "FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models",
     "authors": [
       "Jintao Tong",
@@ -1360,25 +1373,25 @@
     "pdf_url": "https://arxiv.org/pdf/2505.19536",
     "openreview_url": "https://openreview.net/forum?id=M6zQNbCaLl",
     "openreview_average": null,
-    "citation_count": 47,
-    "citations_per_year": 29.9,
-    "recent_citations": 47,
+    "citation_count": 48,
+    "citations_per_year": 30.2,
+    "recent_citations": 48,
     "influential_citations": 7,
     "counts_by_year": {
       "2025": 4,
-      "2026": 43
+      "2026": 44
     },
     "momentum": null,
     "importance_score": 4.61,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.23,
+      "citation": 3.24,
       "github_star": 3.07,
       "huggingface_downloads": 1.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 3.53
+      "velocity": 3.55
     },
     "tags": [
       "Vision-Language Models"
@@ -1390,6 +1403,7 @@
         "platform": "Hugging Face",
         "id": "JosephTong/llava-v1.5-7b-flowcut192",
         "url": "https://huggingface.co/JosephTong/llava-v1.5-7b-flowcut192",
+        "likes": 1,
         "downloads": 8
       },
       {
@@ -1434,26 +1448,26 @@
     "pdf_url": "https://arxiv.org/pdf/2403.16997",
     "openreview_url": "https://openreview.net/forum?id=belI4GHeIZ",
     "openreview_average": null,
-    "citation_count": 53,
-    "citations_per_year": 19.3,
-    "recent_citations": 51,
+    "citation_count": 54,
+    "citations_per_year": 19.6,
+    "recent_citations": 52,
     "influential_citations": 6,
     "counts_by_year": {
       "2024": 2,
       "2025": 19,
-      "2026": 32
+      "2026": 33
     },
     "momentum": 5.0,
     "importance_score": 4.59,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.33,
+      "citation": 3.34,
       "github_star": 3.58,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 3.6
+      "velocity": 3.62
     },
     "tags": [
       "Vision-Language Models"
@@ -1501,24 +1515,24 @@
     "pdf_url": "https://arxiv.org/pdf/2603.22387",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 29,
-    "citations_per_year": 38.7,
-    "recent_citations": 29,
+    "citation_count": 30,
+    "citations_per_year": 39.1,
+    "recent_citations": 30,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 29
+      "2026": 30
     },
     "momentum": null,
-    "importance_score": 4.55,
+    "importance_score": 4.57,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.84,
+      "citation": 2.86,
       "github_star": 5.72,
       "huggingface_downloads": 4.48,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.66,
-      "velocity": 3.1
+      "velocity": 3.13
     },
     "tags": [
       "Vision-Language Models"
@@ -1543,14 +1557,14 @@
         "platform": "GitHub",
         "id": "facebookresearch/EUPE",
         "url": "https://github.com/facebookresearch/EUPE",
-        "stars": 742
+        "stars": 743
       }
     ]
   },
   {
     "id": "2405.20339",
     "arxiv_id": "2405.20339",
-    "doi": "10.48550/arXiv.2405.20339",
+    "doi": "10.52202/079017-0898",
     "title": "Visual Perception by Large Language Model's Weights",
     "authors": [
       "Feipeng Ma",
@@ -1650,20 +1664,20 @@
     "pdf_url": "https://arxiv.org/pdf/2406.08085",
     "openreview_url": "https://openreview.net/forum?id=x4bukqpcsL",
     "openreview_average": null,
-    "citation_count": 226,
-    "citations_per_year": 89.4,
-    "recent_citations": 220,
+    "citation_count": 227,
+    "citations_per_year": 89.2,
+    "recent_citations": 221,
     "influential_citations": 23,
     "counts_by_year": {
       "2024": 6,
       "2025": 65,
-      "2026": 155
+      "2026": 156
     },
     "momentum": 5.0,
-    "importance_score": 4.32,
+    "importance_score": 4.33,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.52,
+      "citation": 4.53,
       "github_star": 0.0,
       "huggingface_downloads": 3.73,
       "openreview": 5.0,
@@ -1694,7 +1708,7 @@
   {
     "id": "2410.00741",
     "arxiv_id": "2410.00741",
-    "doi": "10.48550/arXiv.2410.00741",
+    "doi": "10.18653/v1/2024.emnlp-main.898",
     "title": "VideoCLIP-XL: Advancing Long Description Understanding for Video CLIP Models",
     "authors": [
       "Jiapeng Wang",
@@ -1722,26 +1736,26 @@
     "pdf_url": "https://arxiv.org/pdf/2410.00741",
     "openreview_url": "https://openreview.net/forum?id=CfwstvEWBw",
     "openreview_average": null,
-    "citation_count": 71,
-    "citations_per_year": 31.9,
-    "recent_citations": 70,
+    "citation_count": 72,
+    "citations_per_year": 32.1,
+    "recent_citations": 71,
     "influential_citations": 7,
     "counts_by_year": {
       "2024": 1,
       "2025": 23,
-      "2026": 47
+      "2026": 48
     },
     "momentum": 5.0,
     "importance_score": 4.22,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.57,
+      "citation": 3.58,
       "github_star": 0.0,
       "huggingface_downloads": 0.64,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.63,
-      "velocity": 3.89
+      "velocity": 3.9
     },
     "tags": [
       "Vision-Language Models"
@@ -1759,6 +1773,7 @@
         "platform": "Hugging Face",
         "id": "alibaba-pai/VideoCLIP-XL",
         "url": "https://huggingface.co/alibaba-pai/VideoCLIP-XL",
+        "likes": 27,
         "downloads": 0
       }
     ]
@@ -1766,7 +1781,7 @@
   {
     "id": "2403.19596",
     "arxiv_id": "2403.19596",
-    "doi": "10.48550/arXiv.2403.19596",
+    "doi": "10.52202/079017-3695",
     "title": "LocCa: Visual Pretraining with Location-aware Captioners",
     "authors": [
       "Bo Wan",
@@ -1798,26 +1813,26 @@
     "pdf_url": "https://arxiv.org/pdf/2403.19596",
     "openreview_url": "https://openreview.net/forum?id=jfHkAEgKwH",
     "openreview_average": null,
-    "citation_count": 51,
-    "citations_per_year": 18.6,
-    "recent_citations": 48,
+    "citation_count": 52,
+    "citations_per_year": 18.9,
+    "recent_citations": 49,
     "influential_citations": 1,
     "counts_by_year": {
       "2024": 3,
       "2025": 15,
-      "2026": 33
+      "2026": 34
     },
     "momentum": 5.0,
-    "importance_score": 4.04,
+    "importance_score": 4.05,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.29,
+      "citation": 3.31,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.73,
-      "velocity": 3.55
+      "velocity": 3.57
     },
     "tags": [
       "Vision-Language Models"
@@ -1872,12 +1887,12 @@
       "2026": 4
     },
     "momentum": null,
-    "importance_score": 3.46,
+    "importance_score": 3.5,
     "venue_score": 1.0,
     "cis_components": {
       "citation": 1.34,
       "github_star": 4.08,
-      "huggingface_downloads": 2.39,
+      "huggingface_downloads": 2.79,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
@@ -1899,7 +1914,8 @@
         "platform": "Hugging Face",
         "id": "YanFang/VisionWeave-Qwen3.5-4B-BF16",
         "url": "https://huggingface.co/YanFang/VisionWeave-Qwen3.5-4B-BF16",
-        "downloads": 3
+        "likes": 4,
+        "downloads": 119
       },
       {
         "type": "code",

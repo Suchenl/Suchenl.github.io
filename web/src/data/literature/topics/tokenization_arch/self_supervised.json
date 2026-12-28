@@ -28,33 +28,33 @@
     "pdf_url": "https://arxiv.org/pdf/2002.05709",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 17794,
-    "citations_per_year": 2595.6,
-    "recent_citations": 6810,
+    "citation_count": 17857,
+    "citations_per_year": 2598.5,
+    "recent_citations": 6864,
     "influential_citations": 4381,
     "counts_by_year": {
       "2016": 1,
       "2018": 2,
       "2019": 2,
       "2020": 390,
-      "2021": 1571,
-      "2022": 2383,
+      "2021": 1575,
+      "2022": 2385,
       "2023": 3365,
-      "2024": 3265,
+      "2024": 3268,
       "2025": 3437,
-      "2026": 3373
+      "2026": 3427
     },
     "momentum": 2.5,
-    "importance_score": 7.6,
+    "importance_score": 7.61,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 8.16,
       "github_star": 7.28,
-      "huggingface_downloads": 6.22,
+      "huggingface_downloads": 6.28,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 8.04
+      "velocity": 8.05
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -72,14 +72,15 @@
         "platform": "Hugging Face",
         "id": "microsoft/BiomedVLP-CXR-BERT-specialized",
         "url": "https://huggingface.co/microsoft/BiomedVLP-CXR-BERT-specialized",
-        "downloads": 42154
+        "likes": 40,
+        "downloads": 47186
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "google-research/simclr",
         "url": "https://github.com/google-research/simclr",
-        "stars": 4502
+        "stars": 4503
       }
     ]
   },
@@ -137,7 +138,7 @@
     "cis_components": {
       "citation": 6.89,
       "github_star": 8.12,
-      "huggingface_downloads": 7.76,
+      "huggingface_downloads": 7.74,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.56,
@@ -152,28 +153,29 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2508.10104",
-        "upvotes": 334
+        "upvotes": 336
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
         "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m",
-        "downloads": 588893
+        "likes": 4076,
+        "downloads": 571187
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "facebookresearch/dinov3",
         "url": "https://github.com/facebookresearch/dinov3",
-        "stars": 11959
+        "stars": 12002
       }
     ]
   },
   {
     "id": "2203.12602",
     "arxiv_id": "2203.12602",
-    "doi": "10.48550/arXiv.2203.12602",
+    "doi": "10.52202/068431-0732",
     "title": "VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training",
     "authors": [
       "Zhan Tong",
@@ -200,29 +202,29 @@
     "pdf_url": "https://arxiv.org/pdf/2203.12602",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 3056,
-    "citations_per_year": 643.3,
-    "recent_citations": 2127,
+    "citation_count": 3087,
+    "citations_per_year": 647.6,
+    "recent_citations": 2156,
     "influential_citations": 375,
     "counts_by_year": {
       "2021": 1,
       "2022": 45,
       "2023": 303,
-      "2024": 577,
-      "2025": 798,
-      "2026": 1329
+      "2024": 579,
+      "2025": 797,
+      "2026": 1359
     },
     "momentum": 3.45,
-    "importance_score": 7.05,
+    "importance_score": 7.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.69,
+      "citation": 6.7,
       "github_star": 6.49,
-      "huggingface_downloads": 6.8,
+      "huggingface_downloads": 6.78,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.98
+      "velocity": 7.0
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -240,14 +242,15 @@
         "platform": "Hugging Face",
         "id": "MCG-NJU/videomae-base-finetuned-kinetics",
         "url": "https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics",
-        "downloads": 114597
+        "likes": 55,
+        "downloads": 110600
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "MCG-NJU/VideoMAE",
         "url": "https://github.com/MCG-NJU/VideoMAE",
-        "stars": 1824
+        "stars": 1823
       }
     ]
   },
@@ -284,19 +287,19 @@
     "pdf_url": "https://arxiv.org/pdf/2104.14294",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 13500,
-    "citations_per_year": 2390.1,
-    "recent_citations": 8526,
+    "citation_count": 13606,
+    "citations_per_year": 2401.9,
+    "recent_citations": 8625,
     "influential_citations": 1857,
     "counts_by_year": {
       "2017": 1,
       "2020": 1,
-      "2021": 132,
+      "2021": 133,
       "2022": 691,
-      "2023": 1549,
-      "2024": 2591,
-      "2025": 3517,
-      "2026": 5009
+      "2023": 1551,
+      "2024": 2595,
+      "2025": 3519,
+      "2026": 5106
     },
     "momentum": 4.25,
     "importance_score": 6.69,
@@ -304,11 +307,11 @@
     "cis_components": {
       "citation": 7.93,
       "github_star": 0.0,
-      "huggingface_downloads": 7.92,
+      "huggingface_downloads": 7.89,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.66,
-      "velocity": 8.25
+      "velocity": 8.26
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -326,7 +329,8 @@
         "platform": "Hugging Face",
         "id": "facebook/dino-vitb16",
         "url": "https://huggingface.co/facebook/dino-vitb16",
-        "downloads": 779594
+        "likes": 112,
+        "downloads": 742398
       }
     ]
   },
@@ -359,19 +363,19 @@
     "pdf_url": "https://arxiv.org/pdf/2111.06377",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 17587,
-    "citations_per_year": 3440.6,
-    "recent_citations": 10653,
+    "citation_count": 17707,
+    "citations_per_year": 3453.0,
+    "recent_citations": 10771,
     "influential_citations": 2264,
     "counts_by_year": {
       "2013": 1,
       "2019": 1,
       "2021": 20,
-      "2022": 742,
-      "2023": 2411,
-      "2024": 3749,
-      "2025": 4663,
-      "2026": 5990
+      "2022": 741,
+      "2023": 2416,
+      "2024": 3747,
+      "2025": 4662,
+      "2026": 6109
     },
     "momentum": 4.04,
     "importance_score": 6.66,
@@ -379,11 +383,11 @@
     "cis_components": {
       "citation": 8.15,
       "github_star": 0.0,
-      "huggingface_downloads": 6.8,
+      "huggingface_downloads": 6.78,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.61,
-      "velocity": 8.45
+      "velocity": 8.46
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -401,7 +405,8 @@
         "platform": "Hugging Face",
         "id": "MCG-NJU/videomae-base-finetuned-kinetics",
         "url": "https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics",
-        "downloads": 114597
+        "likes": 55,
+        "downloads": 110600
       }
     ]
   },
@@ -440,27 +445,27 @@
     "pdf_url": "https://arxiv.org/pdf/2303.16727",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1246,
-    "citations_per_year": 333.7,
-    "recent_citations": 940,
+    "citation_count": 1268,
+    "citations_per_year": 338.1,
+    "recent_citations": 961,
     "influential_citations": 134,
     "counts_by_year": {
       "2023": 48,
-      "2024": 256,
-      "2025": 344,
-      "2026": 596
+      "2024": 257,
+      "2025": 345,
+      "2026": 616
     },
     "momentum": 2.26,
-    "importance_score": 6.53,
+    "importance_score": 6.54,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.94,
+      "citation": 5.96,
       "github_star": 5.83,
-      "huggingface_downloads": 5.63,
+      "huggingface_downloads": 5.62,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.6,
-      "velocity": 6.24
+      "velocity": 6.26
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -478,14 +483,15 @@
         "platform": "Hugging Face",
         "id": "OpenGVLab/VideoMAEv2-Base",
         "url": "https://huggingface.co/OpenGVLab/VideoMAEv2-Base",
-        "downloads": 15324
+        "likes": 19,
+        "downloads": 15124
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "OpenGVLab/VideoMAEv2",
         "url": "https://github.com/OpenGVLab/VideoMAEv2",
-        "stars": 842
+        "stars": 843
       }
     ]
   },
@@ -527,30 +533,30 @@
     "pdf_url": "https://arxiv.org/pdf/2304.07193",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 16651,
-    "citations_per_year": 4511.7,
-    "recent_citations": 14620,
+    "citation_count": 16930,
+    "citations_per_year": 4567.0,
+    "recent_citations": 14898,
     "influential_citations": 1936,
     "counts_by_year": {
       "2013": 2,
       "2019": 1,
       "2022": 2,
       "2023": 266,
-      "2024": 1754,
-      "2025": 4608,
-      "2026": 10012
+      "2024": 1755,
+      "2025": 4607,
+      "2026": 10291
     },
     "momentum": 5.0,
-    "importance_score": 6.53,
+    "importance_score": 6.54,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 8.1,
+      "citation": 8.12,
       "github_star": 0.0,
-      "huggingface_downloads": 8.97,
+      "huggingface_downloads": 8.94,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.58,
-      "velocity": 8.74
+      "velocity": 8.76
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -568,7 +574,8 @@
         "platform": "Hugging Face",
         "id": "facebook/dinov2-base",
         "url": "https://huggingface.co/facebook/dinov2-base",
-        "downloads": 4671882
+        "likes": 219,
+        "downloads": 4469094
       }
     ]
   },
@@ -611,27 +618,27 @@
     "pdf_url": "https://arxiv.org/pdf/2506.09985",
     "openreview_url": "https://openreview.net/forum?id=XUF1MscCf7",
     "openreview_average": null,
-    "citation_count": 1900,
-    "citations_per_year": 1241.5,
-    "recent_citations": 1895,
+    "citation_count": 1969,
+    "citations_per_year": 1272.9,
+    "recent_citations": 1963,
     "influential_citations": 212,
     "counts_by_year": {
       "2018": 1,
       "2024": 2,
-      "2025": 118,
-      "2026": 1777
+      "2025": 117,
+      "2026": 1846
     },
     "momentum": 5.0,
-    "importance_score": 6.37,
+    "importance_score": 6.38,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.29,
+      "citation": 6.32,
       "github_star": 7.38,
       "huggingface_downloads": 5.55,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.62,
-      "velocity": 6.88
+      "velocity": 6.91
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -642,7 +649,7 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2506.09985",
-        "upvotes": 37
+        "upvotes": 38
       },
       {
         "type": "model",
@@ -656,7 +663,7 @@
         "platform": "GitHub",
         "id": "facebookresearch/vjepa2",
         "url": "https://github.com/facebookresearch/vjepa2",
-        "stars": 5049
+        "stars": 5101
       }
     ]
   },
@@ -687,9 +694,9 @@
     "pdf_url": "https://arxiv.org/pdf/1807.03748",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 18732,
-    "citations_per_year": 2216.3,
-    "recent_citations": 8585,
+    "citation_count": 18842,
+    "citations_per_year": 2225.0,
+    "recent_citations": 8690,
     "influential_citations": 1678,
     "counts_by_year": {
       "2016": 1,
@@ -697,24 +704,24 @@
       "2018": 21,
       "2019": 103,
       "2020": 480,
-      "2021": 1337,
-      "2022": 2141,
-      "2023": 2866,
-      "2024": 3187,
-      "2025": 3681,
-      "2026": 4904
+      "2021": 1340,
+      "2022": 2143,
+      "2023": 2865,
+      "2024": 3189,
+      "2025": 3684,
+      "2026": 5006
     },
     "momentum": 3.27,
-    "importance_score": 5.72,
+    "importance_score": 5.71,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.2,
+      "citation": 8.21,
       "github_star": 0.0,
-      "huggingface_downloads": 3.75,
+      "huggingface_downloads": 3.62,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 8.26
+      "velocity": 8.27
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -732,7 +739,8 @@
         "platform": "Hugging Face",
         "id": "ytu-ce-cosmos/modernbert-tr-embed",
         "url": "https://huggingface.co/ytu-ce-cosmos/modernbert-tr-embed",
-        "downloads": 612
+        "likes": 9,
+        "downloads": 488
       }
     ]
   },
@@ -769,29 +777,29 @@
     "pdf_url": "https://arxiv.org/pdf/2111.07832",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1581,
-    "citations_per_year": 310.0,
-    "recent_citations": 941,
+    "citation_count": 1594,
+    "citations_per_year": 311.5,
+    "recent_citations": 954,
     "influential_citations": 168,
     "counts_by_year": {
       "2021": 3,
       "2022": 77,
       "2023": 245,
       "2024": 315,
-      "2025": 388,
-      "2026": 553
+      "2025": 387,
+      "2026": 567
     },
     "momentum": 2.42,
     "importance_score": 5.72,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.14,
+      "citation": 6.15,
       "github_star": 5.76,
-      "huggingface_downloads": 3.16,
+      "huggingface_downloads": 3.14,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 6.24
+      "velocity": 6.25
     },
     "tags": [
       "Self-Supervised Representation Learning"
@@ -803,14 +811,15 @@
         "platform": "Hugging Face",
         "id": "birder-project/rdnet_t_ibot-bioscan5m",
         "url": "https://huggingface.co/birder-project/rdnet_t_ibot-bioscan5m",
-        "downloads": 225
+        "likes": 1,
+        "downloads": 216
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "bytedance/ibot",
         "url": "https://github.com/bytedance/ibot",
-        "stars": 776
+        "stars": 777
       }
     ]
   },
@@ -913,31 +922,31 @@
     "pdf_url": "https://arxiv.org/pdf/1904.07846",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 431,
-    "citations_per_year": 56.1,
-    "recent_citations": 148,
+    "citation_count": 437,
+    "citations_per_year": 56.7,
+    "recent_citations": 153,
     "influential_citations": 60,
     "counts_by_year": {
       "2019": 4,
       "2020": 46,
       "2021": 70,
-      "2022": 55,
+      "2022": 56,
       "2023": 53,
       "2024": 55,
       "2025": 53,
-      "2026": 95
+      "2026": 100
     },
     "momentum": 1.12,
-    "importance_score": 4.75,
+    "importance_score": 4.76,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 5.06,
+      "citation": 5.07,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.68,
-      "velocity": 4.56
+      "velocity": 4.59
     },
     "tags": [
       "Oral",
@@ -971,9 +980,9 @@
     "pdf_url": "https://arxiv.org/pdf/2105.05217",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 95,
-    "citations_per_year": 16.9,
-    "recent_citations": 38,
+    "citation_count": 96,
+    "citations_per_year": 17.0,
+    "recent_citations": 39,
     "influential_citations": 10,
     "counts_by_year": {
       "2021": 2,
@@ -981,19 +990,19 @@
       "2023": 21,
       "2024": 21,
       "2025": 11,
-      "2026": 27
+      "2026": 28
     },
     "momentum": 0.77,
     "importance_score": 4.06,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.8,
+      "citation": 3.81,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
-      "velocity": 3.34
+      "velocity": 3.36
     },
     "tags": [
       "Self-Supervised Representation Learning"

@@ -31,22 +31,24 @@
     "pdf_url": "https://arxiv.org/pdf/2611.22287",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 0,
-    "citations_per_year": 0.0,
-    "recent_citations": 0,
+    "citation_count": 2,
+    "citations_per_year": 4.0,
+    "recent_citations": 2,
     "influential_citations": 0,
-    "counts_by_year": {},
+    "counts_by_year": {
+      "2026": 2
+    },
     "momentum": null,
-    "importance_score": 2.74,
+    "importance_score": 3.13,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 0.0,
+      "citation": 0.92,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.6,
-      "velocity": 0.0
+      "velocity": 1.0
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -167,27 +169,27 @@
     "pdf_url": "https://arxiv.org/pdf/2307.04725",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1958,
-    "citations_per_year": 567.1,
-    "recent_citations": 1568,
+    "citation_count": 1975,
+    "citations_per_year": 569.4,
+    "recent_citations": 1584,
     "influential_citations": 247,
     "counts_by_year": {
       "2023": 20,
-      "2024": 369,
-      "2025": 762,
-      "2026": 806
+      "2024": 370,
+      "2025": 763,
+      "2026": 821
     },
     "momentum": 3.92,
-    "importance_score": 7.24,
+    "importance_score": 7.25,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 6.32,
+      "citation": 6.33,
       "github_star": 8.15,
-      "huggingface_downloads": 7.47,
+      "huggingface_downloads": 7.53,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.65,
-      "velocity": 6.71
+      "velocity": 6.72
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -205,14 +207,15 @@
         "platform": "Hugging Face",
         "id": "ByteDance/LatentSync-1.5",
         "url": "https://huggingface.co/ByteDance/LatentSync-1.5",
-        "downloads": 361797
+        "likes": 96,
+        "downloads": 398050
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "guoyww/AnimateDiff",
         "url": "https://github.com/guoyww/AnimateDiff",
-        "stars": 12347
+        "stars": 12369
       }
     ]
   },
@@ -249,26 +252,26 @@
     "pdf_url": "https://arxiv.org/pdf/2503.20314",
     "openreview_url": "https://openreview.net/forum?id=adLgNoYFaX",
     "openreview_average": null,
-    "citation_count": 4658,
-    "citations_per_year": 2675.1,
-    "recent_citations": 4655,
+    "citation_count": 4760,
+    "citations_per_year": 2708.1,
+    "recent_citations": 4757,
     "influential_citations": 1093,
     "counts_by_year": {
       "2024": 3,
-      "2025": 540,
-      "2026": 4115
+      "2025": 538,
+      "2026": 4219
     },
     "momentum": 5.0,
-    "importance_score": 6.97,
+    "importance_score": 6.98,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 7.04,
-      "github_star": 8.46,
-      "huggingface_downloads": 6.86,
+      "citation": 7.06,
+      "github_star": 8.47,
+      "huggingface_downloads": 6.91,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.56,
-      "velocity": 7.7
+      "velocity": 7.72
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -286,14 +289,15 @@
         "platform": "Hugging Face",
         "id": "Wan-AI/Wan2.2-Animate-14B",
         "url": "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B",
-        "downloads": 126727
+        "likes": 1347,
+        "downloads": 137132
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Wan-Video/Wan2.1",
         "url": "https://github.com/Wan-Video/Wan2.1",
-        "stars": 17776
+        "stars": 17842
       }
     ]
   },
@@ -330,26 +334,26 @@
     "pdf_url": "https://arxiv.org/pdf/2412.03603",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 2373,
-    "citations_per_year": 1157.2,
-    "recent_citations": 2366,
+    "citation_count": 2412,
+    "citations_per_year": 1166.9,
+    "recent_citations": 2405,
     "influential_citations": 299,
     "counts_by_year": {
       "2024": 7,
-      "2025": 577,
-      "2026": 1789
+      "2025": 575,
+      "2026": 1830
     },
     "momentum": 5.0,
-    "importance_score": 6.56,
+    "importance_score": 6.6,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 6.48,
+      "citation": 6.49,
       "github_star": 8.19,
-      "huggingface_downloads": 5.42,
+      "huggingface_downloads": 5.72,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.64,
-      "velocity": 7.08
+      "velocity": 7.1
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -367,21 +371,22 @@
         "platform": "Hugging Face",
         "id": "tencent/HunyuanVideo",
         "url": "https://huggingface.co/tencent/HunyuanVideo",
-        "downloads": 10809
+        "likes": 2387,
+        "downloads": 18018
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Tencent/HunyuanVideo",
         "url": "https://github.com/Tencent/HunyuanVideo",
-        "stars": 12959
+        "stars": 12997
       }
     ]
   },
   {
     "id": "2405.01434",
     "arxiv_id": "2405.01434",
-    "doi": "10.48550/arXiv.2405.01434",
+    "doi": "10.52202/079017-3501",
     "title": "StoryDiffusion: Consistent Self-Attention for Long-Range Image and Video Generation",
     "authors": [
       "Yupeng Zhou",
@@ -407,26 +412,26 @@
     "pdf_url": "https://arxiv.org/pdf/2405.01434",
     "openreview_url": "https://openreview.net/forum?id=VFqzxhINFU",
     "openreview_average": null,
-    "citation_count": 378,
-    "citations_per_year": 143.2,
-    "recent_citations": 356,
+    "citation_count": 385,
+    "citations_per_year": 145.0,
+    "recent_citations": 363,
     "influential_citations": 49,
     "counts_by_year": {
       "2024": 22,
       "2025": 138,
-      "2026": 218
+      "2026": 225
     },
     "momentum": 5.0,
     "importance_score": 6.2,
     "venue_score": 8.0,
     "cis_components": {
-      "citation": 4.95,
+      "citation": 4.96,
       "github_star": 7.6,
       "huggingface_downloads": 2.32,
       "openreview": 5.0,
       "venue": 8.0,
       "novelty": 9.62,
-      "velocity": 5.36
+      "velocity": 5.38
     },
     "tags": [
       "Spotlight",
@@ -445,14 +450,15 @@
         "platform": "Hugging Face",
         "id": "remyxai/story-diffusion-flux-modular",
         "url": "https://huggingface.co/remyxai/story-diffusion-flux-modular",
-        "downloads": 21
+        "likes": 0,
+        "downloads": 17
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "HVision-NKU/StoryDiffusion",
         "url": "https://github.com/HVision-NKU/StoryDiffusion",
-        "stars": 6532
+        "stars": 6543
       }
     ]
   },
@@ -493,14 +499,14 @@
     "pdf_url": "https://arxiv.org/pdf/2410.05954",
     "openreview_url": "https://openreview.net/forum?id=66NzcRQuOq",
     "openreview_average": null,
-    "citation_count": 486,
-    "citations_per_year": 220.5,
-    "recent_citations": 482,
+    "citation_count": 487,
+    "citations_per_year": 219.3,
+    "recent_citations": 483,
     "influential_citations": 48,
     "counts_by_year": {
       "2024": 4,
       "2025": 153,
-      "2026": 329
+      "2026": 330
     },
     "momentum": 5.0,
     "importance_score": 6.1,
@@ -512,7 +518,7 @@
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 5.63
+      "velocity": 5.64
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -530,6 +536,7 @@
         "platform": "Hugging Face",
         "id": "rain1011/pyramid-flow-sd3",
         "url": "https://huggingface.co/rain1011/pyramid-flow-sd3",
+        "likes": 838,
         "downloads": 0
       },
       {
@@ -537,7 +544,7 @@
         "platform": "GitHub",
         "id": "jy0205/Pyramid-Flow",
         "url": "https://github.com/jy0205/Pyramid-Flow",
-        "stars": 3217
+        "stars": 3218
       }
     ]
   },
@@ -588,7 +595,7 @@
     "cis_components": {
       "citation": 3.86,
       "github_star": 7.35,
-      "huggingface_downloads": 6.81,
+      "huggingface_downloads": 6.84,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.69,
@@ -610,14 +617,15 @@
         "platform": "Hugging Face",
         "id": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
         "url": "https://huggingface.co/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
-        "downloads": 116022
+        "likes": 76,
+        "downloads": 122447
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "hao-ai-lab/FastVideo",
         "url": "https://github.com/hao-ai-lab/FastVideo",
-        "stars": 4899
+        "stars": 4926
       }
     ]
   },
@@ -655,25 +663,25 @@
     "pdf_url": "https://arxiv.org/pdf/2503.09642",
     "openreview_url": "https://openreview.net/forum?id=tsKk1H1DvG",
     "openreview_average": null,
-    "citation_count": 249,
-    "citations_per_year": 139.9,
-    "recent_citations": 249,
+    "citation_count": 254,
+    "citations_per_year": 141.4,
+    "recent_citations": 254,
     "influential_citations": 31,
     "counts_by_year": {
-      "2025": 47,
-      "2026": 202
+      "2025": 46,
+      "2026": 208
     },
     "momentum": null,
-    "importance_score": 5.87,
+    "importance_score": 5.86,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.6,
+      "citation": 4.62,
       "github_star": 8.92,
-      "huggingface_downloads": 5.27,
+      "huggingface_downloads": 5.11,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.7,
-      "velocity": 5.03
+      "velocity": 5.05
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -691,14 +699,15 @@
         "platform": "Hugging Face",
         "id": "hpcai-tech/Open-Sora-v2",
         "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2",
-        "downloads": 8298
+        "likes": 193,
+        "downloads": 6334
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "hpcaitech/Open-Sora",
         "url": "https://github.com/hpcaitech/Open-Sora",
-        "stars": 30004
+        "stars": 30015
       }
     ]
   },
@@ -735,25 +744,25 @@
     "pdf_url": "https://arxiv.org/pdf/2511.18870",
     "openreview_url": "https://openreview.net/forum?id=t9rlqAgJtt",
     "openreview_average": null,
-    "citation_count": 333,
-    "citations_per_year": 309.5,
-    "recent_citations": 333,
+    "citation_count": 338,
+    "citations_per_year": 309.4,
+    "recent_citations": 338,
     "influential_citations": 35,
     "counts_by_year": {
       "2025": 5,
-      "2026": 328
+      "2026": 333
     },
     "momentum": null,
-    "importance_score": 5.63,
+    "importance_score": 5.64,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 4.84,
-      "github_star": 7.3,
-      "huggingface_downloads": 4.46,
+      "citation": 4.86,
+      "github_star": 7.31,
+      "huggingface_downloads": 4.49,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 5.3
+      "velocity": 5.31
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -771,14 +780,15 @@
         "platform": "Hugging Face",
         "id": "tencent/HunyuanVideo-1.5",
         "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
-        "downloads": 2067
+        "likes": 696,
+        "downloads": 2185
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "Tencent-Hunyuan/HunyuanVideo-1.5",
         "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
-        "stars": 4642
+        "stars": 4657
       }
     ]
   },
@@ -827,8 +837,8 @@
     "venue_score": 1.0,
     "cis_components": {
       "citation": 4.23,
-      "github_star": 7.96,
-      "huggingface_downloads": 5.3,
+      "github_star": 7.97,
+      "huggingface_downloads": 5.28,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.58,
@@ -850,14 +860,15 @@
         "platform": "Hugging Face",
         "id": "meituan-longcat/LongCat-Video",
         "url": "https://huggingface.co/meituan-longcat/LongCat-Video",
-        "downloads": 8835
+        "likes": 620,
+        "downloads": 8434
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "meituan-longcat/LongCat-Video",
         "url": "https://github.com/meituan-longcat/LongCat-Video",
-        "stars": 9979
+        "stars": 10000
       }
     ]
   },
@@ -899,27 +910,27 @@
     "pdf_url": "https://arxiv.org/pdf/2402.17177",
     "openreview_url": "https://openreview.net/forum?id=iquwLuJePV",
     "openreview_average": null,
-    "citation_count": 947,
-    "citations_per_year": 336.1,
-    "recent_citations": 766,
+    "citation_count": 953,
+    "citations_per_year": 336.3,
+    "recent_citations": 771,
     "influential_citations": 35,
     "counts_by_year": {
       "2023": 7,
-      "2024": 172,
+      "2024": 173,
       "2025": 386,
-      "2026": 380
+      "2026": 385
     },
     "momentum": 4.31,
     "importance_score": 5.51,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 5.71,
+      "citation": 5.72,
       "github_star": 5.38,
       "huggingface_downloads": 2.61,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.78,
-      "velocity": 6.05
+      "velocity": 6.06
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -973,25 +984,25 @@
     "pdf_url": "https://arxiv.org/pdf/2502.02492",
     "openreview_url": "https://openreview.net/forum?id=yMJcHWcb2Z",
     "openreview_average": null,
-    "citation_count": 156,
-    "citations_per_year": 83.1,
-    "recent_citations": 156,
+    "citation_count": 161,
+    "citations_per_year": 85.0,
+    "recent_citations": 161,
     "influential_citations": 14,
     "counts_by_year": {
       "2025": 35,
-      "2026": 121
+      "2026": 126
     },
     "momentum": null,
-    "importance_score": 4.88,
+    "importance_score": 4.89,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 4.22,
+      "citation": 4.24,
       "github_star": 0.0,
       "huggingface_downloads": 2.45,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.65,
-      "velocity": 4.61
+      "velocity": 4.64
     },
     "tags": [
       "Oral",
@@ -1043,26 +1054,26 @@
     "pdf_url": "",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 101,
-    "citations_per_year": 41.4,
-    "recent_citations": 118,
+    "citation_count": 136,
+    "citations_per_year": 55.3,
+    "recent_citations": 122,
     "influential_citations": 4,
     "counts_by_year": {
       "2024": 14,
       "2025": 69,
-      "2026": 49
+      "2026": 53
     },
     "momentum": 4.93,
-    "importance_score": 4.32,
+    "importance_score": 4.36,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.86,
+      "citation": 4.1,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 4.36
+      "velocity": 4.39
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -1102,12 +1113,12 @@
     "pdf_url": "https://arxiv.org/pdf/2512.16776",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 172,
-    "citations_per_year": 170.3,
-    "recent_citations": 172,
+    "citation_count": 173,
+    "citations_per_year": 168.5,
+    "recent_citations": 173,
     "influential_citations": 16,
     "counts_by_year": {
-      "2026": 172
+      "2026": 173
     },
     "momentum": null,
     "importance_score": 4.16,
@@ -1164,24 +1175,24 @@
     "pdf_url": "https://arxiv.org/pdf/2607.14088",
     "openreview_url": "https://openreview.net/forum?id=81bbXpQzvh",
     "openreview_average": null,
-    "citation_count": 14,
-    "citations_per_year": 28.0,
-    "recent_citations": 14,
+    "citation_count": 15,
+    "citations_per_year": 30.0,
+    "recent_citations": 15,
     "influential_citations": 1,
     "counts_by_year": {
-      "2026": 14
+      "2026": 15
     },
     "momentum": null,
-    "importance_score": 3.74,
+    "importance_score": 3.76,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 2.26,
+      "citation": 2.31,
       "github_star": 4.08,
       "huggingface_downloads": 1.34,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.59,
-      "velocity": 2.47
+      "velocity": 2.53
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -1235,24 +1246,24 @@
     "pdf_url": "https://arxiv.org/pdf/2606.07649",
     "openreview_url": "https://openreview.net/forum?id=M1dh1wkpqb",
     "openreview_average": null,
-    "citation_count": 44,
-    "citations_per_year": 79.2,
-    "recent_citations": 44,
+    "citation_count": 47,
+    "citations_per_year": 82.1,
+    "recent_citations": 47,
     "influential_citations": 11,
     "counts_by_year": {
-      "2026": 44
+      "2026": 47
     },
     "momentum": null,
-    "importance_score": 3.4,
+    "importance_score": 3.43,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.17,
+      "citation": 3.23,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.73,
-      "velocity": 3.47
+      "velocity": 3.53
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -1262,7 +1273,7 @@
   {
     "id": "2601.20504",
     "arxiv_id": "2601.20504",
-    "doi": "10.48550/arXiv.2601.20504",
+    "doi": "10.1109/icassp55912.2026.11460490",
     "title": "Latent Temporal Discrepancy as Motion Prior: A Loss-Weighting Strategy for Dynamic Fidelity in T2V",
     "authors": [
       "Meiqi Wu",
@@ -1352,24 +1363,24 @@
     "pdf_url": "https://arxiv.org/pdf/2512.21252",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 7,
-    "citations_per_year": 7.0,
-    "recent_citations": 7,
+    "citation_count": 8,
+    "citations_per_year": 7.9,
+    "recent_citations": 8,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 7
+      "2026": 8
     },
     "momentum": null,
-    "importance_score": 2.99,
+    "importance_score": 3.03,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.73,
+      "citation": 1.83,
       "github_star": 0.0,
       "huggingface_downloads": 2.09,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.64,
-      "velocity": 1.9
+      "velocity": 2.0
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -1399,7 +1410,7 @@
       "Zhejiang University"
     ],
     "published": "2026-01-14",
-    "venue": "",
+    "venue": "ICME 2026",
     "categories": [
       "cs.CV"
     ],
@@ -1419,14 +1430,14 @@
       "2026": 8
     },
     "momentum": null,
-    "importance_score": 2.9,
-    "venue_score": 1.0,
+    "importance_score": 3.3,
+    "venue_score": 5.0,
     "cis_components": {
       "citation": 1.83,
       "github_star": 0.0,
       "huggingface_downloads": 0.81,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 5.0,
       "novelty": 9.64,
       "velocity": 2.0
     },
@@ -1534,24 +1545,24 @@
     "pdf_url": "https://arxiv.org/pdf/2504.14535",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1,
-    "citations_per_year": 0.6,
-    "recent_citations": 1,
+    "citation_count": 2,
+    "citations_per_year": 1.2,
+    "recent_citations": 2,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 1
+      "2026": 2
     },
     "momentum": null,
-    "importance_score": 2.5,
+    "importance_score": 2.64,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 0.58,
+      "citation": 0.92,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.71,
-      "velocity": 0.63
+      "velocity": 1.0
     },
     "tags": [
       "Video Generation Foundation Models"
@@ -1595,7 +1606,7 @@
     "cis_components": {
       "citation": 0.0,
       "github_star": 0.0,
-      "huggingface_downloads": 0.0,
+      "huggingface_downloads": 1.05,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.4,
@@ -1610,7 +1621,7 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2612.10446",
-        "upvotes": 4
+        "upvotes": 5
       },
       {
         "type": "project",
@@ -1657,22 +1668,24 @@
     "pdf_url": "https://arxiv.org/pdf/2611.17336",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 0,
-    "citations_per_year": 0.0,
-    "recent_citations": 0,
+    "citation_count": 2,
+    "citations_per_year": 4.0,
+    "recent_citations": 2,
     "influential_citations": 0,
-    "counts_by_year": {},
+    "counts_by_year": {
+      "2026": 2
+    },
     "momentum": null,
     "importance_score": 3.4,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 0.0,
+      "citation": 0.92,
       "github_star": 2.8,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.5,
-      "velocity": 0.0
+      "velocity": 1.0
     },
     "tags": [
       "Video Generation Foundation Models"

@@ -39,9 +39,9 @@
     "pdf_url": "https://arxiv.org/pdf/2501.12948",
     "openreview_url": "https://openreview.net/forum?id=AtAeSKdHr3",
     "openreview_average": null,
-    "citation_count": 21100,
-    "citations_per_year": 11025.4,
-    "recent_citations": 20935,
+    "citation_count": 21322,
+    "citations_per_year": 11046.6,
+    "recent_citations": 21158,
     "influential_citations": 1072,
     "counts_by_year": {
       "2015": 1,
@@ -53,20 +53,20 @@
       "2022": 1,
       "2023": 6,
       "2024": 74,
-      "2025": 6554,
-      "2026": 14381
+      "2025": 6556,
+      "2026": 14602
     },
     "momentum": 5.0,
-    "importance_score": 8.11,
+    "importance_score": 8.12,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 8.3,
+      "citation": 8.31,
       "github_star": 9.89,
-      "huggingface_downloads": 8.56,
+      "huggingface_downloads": 8.58,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.73,
-      "velocity": 9.07
+      "velocity": 9.08
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -77,21 +77,22 @@
         "type": "daily_paper",
         "platform": "Hugging Face",
         "url": "https://huggingface.co/papers/2501.12948",
-        "upvotes": 458
+        "upvotes": 459
       },
       {
         "type": "model",
         "platform": "Hugging Face",
         "id": "deepseek-ai/DeepSeek-R1",
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-        "downloads": 2325523
+        "likes": 13746,
+        "downloads": 2426784
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "deepseek-ai/deepseek-r1",
         "url": "https://github.com/deepseek-ai/deepseek-r1",
-        "stars": 92108
+        "stars": 92111
       }
     ]
   },
@@ -133,27 +134,27 @@
     "pdf_url": "https://arxiv.org/pdf/2402.03300",
     "openreview_url": "https://openreview.net/forum?id=UTsCnrhVSB",
     "openreview_average": null,
-    "citation_count": 14684,
-    "citations_per_year": 5103.1,
-    "recent_citations": 14527,
+    "citation_count": 14919,
+    "citations_per_year": 5155.3,
+    "recent_citations": 14762,
     "influential_citations": 3506,
     "counts_by_year": {
       "2023": 2,
       "2024": 151,
-      "2025": 2766,
-      "2026": 11761
+      "2025": 2763,
+      "2026": 11999
     },
     "momentum": 5.0,
-    "importance_score": 6.95,
+    "importance_score": 6.96,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.0,
-      "github_star": 7.06,
-      "huggingface_downloads": 4.46,
+      "citation": 8.01,
+      "github_star": 7.07,
+      "huggingface_downloads": 4.45,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.75,
-      "velocity": 8.74
+      "velocity": 8.75
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -171,14 +172,15 @@
         "platform": "Hugging Face",
         "id": "deepseek-ai/deepseek-math-7b-instruct",
         "url": "https://huggingface.co/deepseek-ai/deepseek-math-7b-instruct",
-        "downloads": 2093
+        "likes": 157,
+        "downloads": 2034
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "deepseek-ai/deepseek-math",
         "url": "https://github.com/deepseek-ai/deepseek-math",
-        "stars": 3525
+        "stars": 3529
       }
     ]
   },
@@ -214,29 +216,29 @@
     "pdf_url": "https://arxiv.org/pdf/2305.18290",
     "openreview_url": "https://openreview.net/forum?id=HPuSIXJaa9",
     "openreview_average": null,
-    "citation_count": 13748,
-    "citations_per_year": 3853.8,
-    "recent_citations": 12009,
+    "citation_count": 13898,
+    "citations_per_year": 3878.0,
+    "recent_citations": 12159,
     "influential_citations": 2471,
     "counts_by_year": {
       "2017": 1,
       "2021": 1,
       "2023": 99,
       "2024": 1617,
-      "2025": 4421,
-      "2026": 7588
+      "2025": 4425,
+      "2026": 7734
     },
     "momentum": 5.0,
     "importance_score": 6.81,
     "venue_score": 9.0,
     "cis_components": {
-      "citation": 7.94,
+      "citation": 7.95,
       "github_star": 0.0,
-      "huggingface_downloads": 6.29,
+      "huggingface_downloads": 6.26,
       "openreview": 5.0,
       "venue": 9.0,
       "novelty": 9.64,
-      "velocity": 8.56
+      "velocity": 8.57
     },
     "tags": [
       "Oral",
@@ -255,7 +257,8 @@
         "platform": "Hugging Face",
         "id": "HuggingFaceH4/zephyr-7b-beta",
         "url": "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
-        "downloads": 47630
+        "likes": 1867,
+        "downloads": 45244
       }
     ]
   },
@@ -287,9 +290,9 @@
     "pdf_url": "https://arxiv.org/pdf/1707.06347",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 44587,
-    "citations_per_year": 4731.4,
-    "recent_citations": 25539,
+    "citation_count": 44949,
+    "citations_per_year": 4761.5,
+    "recent_citations": 25885,
     "influential_citations": 5598,
     "counts_by_year": {
       "2012": 1,
@@ -297,26 +300,26 @@
       "2016": 2,
       "2017": 37,
       "2018": 371,
-      "2019": 978,
+      "2019": 979,
       "2020": 1701,
-      "2021": 2323,
-      "2022": 3064,
-      "2023": 4460,
-      "2024": 6084,
-      "2025": 9565,
-      "2026": 15974
+      "2021": 2326,
+      "2022": 3066,
+      "2023": 4463,
+      "2024": 6091,
+      "2025": 9578,
+      "2026": 16307
     },
     "momentum": 5.0,
     "importance_score": 6.27,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 8.92,
+      "citation": 8.93,
       "github_star": 0.0,
       "huggingface_downloads": 5.59,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.72,
-      "velocity": 9.25
+      "velocity": 9.26
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -375,26 +378,26 @@
     "pdf_url": "https://arxiv.org/pdf/2501.17161",
     "openreview_url": "https://openreview.net/forum?id=dYur3yabMj",
     "openreview_average": null,
-    "citation_count": 996,
-    "citations_per_year": 524.9,
-    "recent_citations": 993,
+    "citation_count": 1010,
+    "citations_per_year": 527.8,
+    "recent_citations": 1007,
     "influential_citations": 108,
     "counts_by_year": {
       "2024": 3,
       "2025": 306,
-      "2026": 687
+      "2026": 701
     },
     "momentum": 5.0,
-    "importance_score": 6.12,
+    "importance_score": 6.13,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 5.76,
-      "github_star": 5.03,
+      "citation": 5.77,
+      "github_star": 5.04,
       "huggingface_downloads": 2.81,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.67,
-      "velocity": 6.29
+      "velocity": 6.3
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -419,7 +422,7 @@
         "platform": "GitHub",
         "id": "LeslieTrue/SFTvsRL",
         "url": "https://github.com/LeslieTrue/SFTvsRL",
-        "stars": 336
+        "stars": 338
       }
     ]
   },
@@ -462,24 +465,24 @@
     "pdf_url": "https://arxiv.org/pdf/2604.13016",
     "openreview_url": "https://openreview.net/forum?id=IiwJEHxlA1",
     "openreview_average": null,
-    "citation_count": 426,
-    "citations_per_year": 617.4,
-    "recent_citations": 426,
+    "citation_count": 436,
+    "citations_per_year": 617.2,
+    "recent_citations": 436,
     "influential_citations": 57,
     "counts_by_year": {
-      "2026": 426
+      "2026": 436
     },
     "momentum": null,
-    "importance_score": 6.03,
+    "importance_score": 6.04,
     "venue_score": 3.0,
     "cis_components": {
-      "citation": 5.05,
+      "citation": 5.07,
       "github_star": 6.05,
-      "huggingface_downloads": 7.26,
+      "huggingface_downloads": 7.29,
       "openreview": 5.0,
       "venue": 3.0,
       "novelty": 9.71,
-      "velocity": 5.52
+      "velocity": 5.54
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -497,14 +500,15 @@
         "platform": "Hugging Face",
         "id": "openbmb/MiniCPM5-1B",
         "url": "https://huggingface.co/openbmb/MiniCPM5-1B",
-        "downloads": 253063
+        "likes": 981,
+        "downloads": 263229
       },
       {
         "type": "code",
         "platform": "GitHub",
         "id": "thunlp/OPD",
         "url": "https://github.com/thunlp/OPD",
-        "stars": 1088
+        "stars": 1090
       }
     ]
   },
@@ -536,9 +540,9 @@
     "pdf_url": "https://arxiv.org/pdf/2012.13255",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1381,
-    "citations_per_year": 230.2,
-    "recent_citations": 951,
+    "citation_count": 1387,
+    "citations_per_year": 230.6,
+    "recent_citations": 957,
     "influential_citations": 58,
     "counts_by_year": {
       "2016": 1,
@@ -546,20 +550,20 @@
       "2022": 39,
       "2023": 115,
       "2024": 264,
-      "2025": 344,
-      "2026": 607
+      "2025": 343,
+      "2026": 614
     },
     "momentum": 4.02,
-    "importance_score": 5.35,
+    "importance_score": 5.37,
     "venue_score": 7.0,
     "cis_components": {
       "citation": 6.03,
       "github_star": 0.6,
-      "huggingface_downloads": 1.4,
+      "huggingface_downloads": 1.54,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 6.25
+      "velocity": 6.26
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -577,7 +581,8 @@
         "platform": "Hugging Face",
         "id": "thomas-schweich/pawn-large-legacy",
         "url": "https://huggingface.co/thomas-schweich/pawn-large-legacy",
-        "downloads": 10
+        "likes": 0,
+        "downloads": 13
       },
       {
         "type": "code",
@@ -625,25 +630,25 @@
     "pdf_url": "https://arxiv.org/pdf/2509.25123",
     "openreview_url": "https://openreview.net/forum?id=jt7oCtYqHE",
     "openreview_average": null,
-    "citation_count": 73,
-    "citations_per_year": 59.4,
-    "recent_citations": 73,
+    "citation_count": 75,
+    "citations_per_year": 60.2,
+    "recent_citations": 75,
     "influential_citations": 12,
     "counts_by_year": {
       "2025": 5,
-      "2026": 68
+      "2026": 70
     },
     "momentum": null,
-    "importance_score": 4.99,
+    "importance_score": 5.0,
     "venue_score": 7.0,
     "cis_components": {
-      "citation": 3.59,
+      "citation": 3.61,
       "github_star": 3.73,
       "huggingface_downloads": 2.54,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.7,
-      "velocity": 3.92
+      "velocity": 3.95
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -675,7 +680,7 @@
   {
     "id": "2509.04664",
     "arxiv_id": "2509.04664",
-    "doi": "10.48550/arXiv.2509.04664",
+    "doi": "10.1038/s41586-026-10549-w",
     "title": "Why Language Models Hallucinate",
     "authors": [
       "Adam Tauman Kalai",
@@ -688,7 +693,7 @@
       "Georgia Institute of Technology"
     ],
     "published": "2025-09-04",
-    "venue": "",
+    "venue": "Nature 2026",
     "categories": [
       "cs.CL"
     ],
@@ -700,26 +705,26 @@
     "pdf_url": "https://arxiv.org/pdf/2509.04664",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 1096,
-    "citations_per_year": 844.5,
-    "recent_citations": 1087,
+    "citation_count": 1129,
+    "citations_per_year": 859.1,
+    "recent_citations": 1120,
     "influential_citations": 23,
     "counts_by_year": {
       "2023": 1,
-      "2025": 130,
-      "2026": 957
+      "2025": 131,
+      "2026": 989
     },
     "momentum": 5.0,
-    "importance_score": 4.85,
-    "venue_score": 1.0,
+    "importance_score": 5.06,
+    "venue_score": 3.0,
     "cis_components": {
-      "citation": 5.84,
+      "citation": 5.86,
       "github_star": 0.0,
       "huggingface_downloads": 3.1,
       "openreview": 5.0,
-      "venue": 1.0,
+      "venue": 3.0,
       "novelty": 9.79,
-      "velocity": 6.37
+      "velocity": 6.4
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -744,7 +749,7 @@
   {
     "id": "2604.10079",
     "arxiv_id": "2604.10079",
-    "doi": "10.48550/arXiv.2604.10079",
+    "doi": "10.18653/v1/2026.acl-long.1393",
     "title": "Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models",
     "authors": [
       "Chao Xue",
@@ -897,24 +902,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.02076",
     "openreview_url": "https://openreview.net/forum?id=vKQv7IWyC3",
     "openreview_average": null,
-    "citation_count": 63,
-    "citations_per_year": 126.0,
-    "recent_citations": 63,
+    "citation_count": 66,
+    "citations_per_year": 132.0,
+    "recent_citations": 66,
     "influential_citations": 6,
     "counts_by_year": {
-      "2026": 63
+      "2026": 66
     },
     "momentum": null,
-    "importance_score": 3.79,
+    "importance_score": 3.8,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 3.47,
+      "citation": 3.51,
       "github_star": 0.0,
-      "huggingface_downloads": 2.78,
+      "huggingface_downloads": 2.72,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.65,
-      "velocity": 3.79
+      "velocity": 3.83
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -932,7 +937,8 @@
         "platform": "Hugging Face",
         "id": "Athekunal/ultrabert-jev-380m-sigmoid-norm",
         "url": "https://huggingface.co/Athekunal/ultrabert-jev-380m-sigmoid-norm",
-        "downloads": 115
+        "likes": 1,
+        "downloads": 105
       }
     ]
   },
@@ -995,6 +1001,7 @@
         "platform": "Hugging Face",
         "id": "Aansh123/beneficial-trait-rl",
         "url": "https://huggingface.co/Aansh123/beneficial-trait-rl",
+        "likes": 0,
         "downloads": 0
       }
     ]
@@ -1031,24 +1038,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.11291",
     "openreview_url": "https://openreview.net/forum?id=mQdSEGvYYk",
     "openreview_average": null,
-    "citation_count": 7,
-    "citations_per_year": 14.0,
-    "recent_citations": 7,
+    "citation_count": 8,
+    "citations_per_year": 16.0,
+    "recent_citations": 8,
     "influential_citations": 0,
     "counts_by_year": {
-      "2026": 7
+      "2026": 8
     },
     "momentum": null,
-    "importance_score": 2.98,
+    "importance_score": 3.02,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 1.73,
+      "citation": 1.83,
       "github_star": 0.0,
       "huggingface_downloads": 1.9,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.71,
-      "velocity": 1.9
+      "velocity": 2.0
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
@@ -1165,22 +1172,24 @@
     "pdf_url": "https://arxiv.org/pdf/2610.21182",
     "openreview_url": null,
     "openreview_average": null,
-    "citation_count": 0,
-    "citations_per_year": 0.0,
-    "recent_citations": 0,
+    "citation_count": 5,
+    "citations_per_year": 10.0,
+    "recent_citations": 5,
     "influential_citations": 0,
-    "counts_by_year": {},
+    "counts_by_year": {
+      "2026": 5
+    },
     "momentum": null,
     "importance_score": 2.72,
     "venue_score": 1.0,
     "cis_components": {
-      "citation": 0.0,
+      "citation": 1.49,
       "github_star": 0.0,
       "huggingface_downloads": 0.0,
       "openreview": 5.0,
       "venue": 1.0,
       "novelty": 9.6,
-      "velocity": 0.0
+      "velocity": 1.63
     },
     "tags": [
       "LLM Post-Training & Reinforcement Learning"
