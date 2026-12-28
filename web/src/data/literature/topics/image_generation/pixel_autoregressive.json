@@ -287,7 +287,7 @@
     "cis_components": {
       "citation": 4.22,
       "github_star": 6.01,
-      "huggingface_downloads": 3.07,
+      "huggingface_downloads": 3.06,
       "openreview": 5.0,
       "venue": 7.0,
       "novelty": 9.57,
@@ -310,7 +310,7 @@
         "id": "nvidia/PixelDiT-1300M-1024px",
         "url": "https://huggingface.co/nvidia/PixelDiT-1300M-1024px",
         "likes": 57,
-        "downloads": 190
+        "downloads": 188
       },
       {
         "type": "code",

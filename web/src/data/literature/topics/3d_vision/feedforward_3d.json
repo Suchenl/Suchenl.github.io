@@ -556,7 +556,7 @@
         "platform": "Hugging Face",
         "id": "microsoft/TRELLIS.2-4B",
         "url": "https://huggingface.co/microsoft/TRELLIS.2-4B",
-        "likes": 1725,
+        "likes": 1726,
         "downloads": 2787320
       },
       {
@@ -564,7 +564,7 @@
         "platform": "GitHub",
         "id": "microsoft/TRELLIS.2",
         "url": "https://github.com/microsoft/TRELLIS.2",
-        "stars": 14104
+        "stars": 14105
       }
     ]
   },

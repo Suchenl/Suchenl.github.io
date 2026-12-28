@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "accumulateSince": "2026-08-13T00:00:00+08:00",
   "accumulateSinceLabel": "2026-08-13",
-  "updatedAt": "2026-12-27T20:15:51.920Z",
+  "updatedAt": "2026-12-28T11:13:41.224Z",
   "site": {
     "pageviews": 2052,
     "visits": 857
@@ -2514,7 +2514,7 @@
     },
     {
       "id": "20261227",
-      "fetchedAt": "2026-12-27T20:15:51.919Z",
+      "fetchedAt": "2026-12-28T11:13:41.223Z",
       "since": "2026-12-20T16:00:00Z",
       "until": "2026-12-27T16:00:00Z",
       "site": {
@@ -2758,19 +2758,19 @@
           "pageviews": 1,
           "visits": 1
         },
-        "/blog/hello-world": {
-          "pageviews": 1,
-          "visits": 1
-        },
-        "/blog/hello-world/": {
-          "pageviews": 1,
-          "visits": 1
-        },
         "/blog/why-i-study-robotics": {
           "pageviews": 1,
           "visits": 1
         },
         "/blog/why-i-study-robotics/": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/blog/hello-world": {
+          "pageviews": 1,
+          "visits": 1
+        },
+        "/blog/hello-world/": {
           "pageviews": 1,
           "visits": 1
         },
