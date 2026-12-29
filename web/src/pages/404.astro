@@ -17,7 +17,7 @@ import Bi from '../components/Bi.astro';
         return;
       }
       const normalized = path.replace(/\s+/g, '');
-      if (/^\/manyworlds\/?$/i.test(normalized)) {
+      if (/^\/many[-_]*worlds\/?$/i.test(normalized)) {
         location.replace(canonical + search + hash);
       }
     })();

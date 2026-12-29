@@ -17,15 +17,16 @@ export default defineConfig({
       name: 'manyworlds-aliases',
       hooks: {
         async 'astro:build:done'({ dir }) {
-          // Keep existing URLs and the display name available without JavaScript.
-          // The 404 page normalizes all other variations in case and whitespace.
-          const title = 'Many Worlds';
-          const [first, last] = title.split(' ');
+          // Serve common spellings without JavaScript. The 404 page handles other variants.
+          const [first, last] = ['Many', 'Worlds'];
           const redirect = await readFile(new URL('manyworlds/index.html', dir));
-          const aliases = [
-            title, title.toLowerCase(), title.toUpperCase(),
+          const aliases = [' ', '-', '_'].flatMap(separator => {
+            const name = first + separator + last;
+            return [name, name.toLowerCase(), name.toUpperCase()];
+          });
+          aliases.push(
             first.toLowerCase() + last, first + last.toLowerCase(), (first + last).toUpperCase(),
-          ];
+          );
           for (const alias of aliases) {
             const folder = new URL(alias + '/', dir);
             const file = new URL('index.html', folder);
