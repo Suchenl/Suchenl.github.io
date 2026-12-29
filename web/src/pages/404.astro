@@ -1,25 +1,29 @@
 ---
+import { siteProjects } from '../../scripts/project-links.mjs';
 import Base from '../layouts/Base.astro';
 import Bi from '../components/Bi.astro';
+
+const projects = siteProjects();
 ---
 
 <Base title="404" noindex={true}>
-  <script is:inline slot="head">
-    // Pages matches paths exactly. Recover only the project root, before rendering the 404.
+  <script is:inline slot="head" define:vars={{ projects }}>
+    // Only recover unambiguous project roots. Never redirect nested paths or assets.
     (() => {
       const { pathname, search, hash } = location;
-      const canonical = '/ManyWorlds/';
-      if (pathname === canonical) return;
       let path;
       try {
         path = decodeURIComponent(pathname);
       } catch {
         return;
       }
-      const normalized = path.replace(/\s+/g, '');
-      if (/^\/many[-_]*worlds\/?$/i.test(normalized)) {
-        location.replace(canonical + search + hash);
-      }
+      const root = /^\/([a-zA-Z0-9.\s_-]+)\/?$/.exec(path);
+      if (!root) return;
+      const key = root[1].replace(/[\s_-]/g, '').toLowerCase();
+      const name = new Map(projects).get(key);
+      if (!name) return;
+      const canonical = '/' + name + '/';
+      if (pathname !== canonical) location.replace(canonical + search + hash);
     })();
   </script>
   <section class="nf">

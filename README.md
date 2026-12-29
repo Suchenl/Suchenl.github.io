@@ -38,6 +38,14 @@ Pushing to `main` (changes under `web/**`) triggers
 [`.github/workflows/deploy-astro.yml`](./.github/workflows/deploy-astro.yml),
 which builds `web/` (including formula and navigation checks via `scripts/check-research-render.mjs`) and publishes to GitHub Pages.
 
+### Project links
+
+Public repositories owned by Suchenl with GitHub Pages enabled get aliases on this site. Keep using the exact repository URL in publications. The site also picks up standalone pages at `web/public/<project>/index.html`. No changes are required in the individual projects.
+
+Each deployment regenerates `public/project-pages.json` from the paginated public GitHub repository list. The hourly check at minute 23 UTC only requests a new build when that list changes. GitHub can delay scheduled jobs. Weekly analytics and literature updates remain on their original schedule. The committed snapshot supports offline builds. To refresh a local checkout, run `cd web && node scripts/discover-projects.mjs && npm run build` with GitHub CLI available. Discovery failures stop deployment and leave the existing site up.
+
+Common spellings get static redirect pages. Other capitalizations and combinations of whitespace, hyphens and underscores use a small script on the custom 404 page, so the first request can still return HTTP 404. Matching applies only to the project root. The browser keeps the query and fragment and makes no GitHub API calls. Ambiguous names and reserved routes are excluded. Run `node scripts/check-project-links.mjs` from `web/` to retest a built site.
+
 Research content is browsed at `/research/` and maintained as Markdown under `knowledge/`. The deprecated `/reading/` URL redirects to the unified Research page.
 
 ## Literature data refresh
