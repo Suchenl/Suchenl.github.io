@@ -17,10 +17,16 @@ export default defineConfig({
       name: 'manyworlds-aliases',
       hooks: {
         async 'astro:build:done'({ dir }) {
-          // Pages distinguishes case. Keep one source file for case-insensitive checkouts.
-          // /ManyWorlds/ itself belongs to the project repository.
+          // Keep existing URLs and the display name available without JavaScript.
+          // The 404 page normalizes all other variations in case and whitespace.
+          const title = 'Many Worlds';
+          const [first, last] = title.split(' ');
           const redirect = await readFile(new URL('manyworlds/index.html', dir));
-          for (const alias of ['manyWorlds', 'Manyworlds', 'MANYWORLDS']) {
+          const aliases = [
+            title, title.toLowerCase(), title.toUpperCase(),
+            first.toLowerCase() + last, first + last.toLowerCase(), (first + last).toUpperCase(),
+          ];
+          for (const alias of aliases) {
             const folder = new URL(alias + '/', dir);
             const file = new URL('index.html', folder);
             if (await mkdir(folder, { recursive: true })) {

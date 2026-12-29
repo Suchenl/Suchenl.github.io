@@ -4,6 +4,24 @@ import Bi from '../components/Bi.astro';
 ---
 
 <Base title="404" noindex={true}>
+  <script is:inline slot="head">
+    // Pages matches paths exactly. Recover only the project root, before rendering the 404.
+    (() => {
+      const { pathname, search, hash } = location;
+      const canonical = '/ManyWorlds/';
+      if (pathname === canonical) return;
+      let path;
+      try {
+        path = decodeURIComponent(pathname);
+      } catch {
+        return;
+      }
+      const normalized = path.replace(/\s+/g, '');
+      if (/^\/manyworlds\/?$/i.test(normalized)) {
+        location.replace(canonical + search + hash);
+      }
+    })();
+  </script>
   <section class="nf">
     <p class="nf-code">404</p>
     <h1 class="nf-title"><Bi zh="页面走丢了" en="Page not found" /></h1>
