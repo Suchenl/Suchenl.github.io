@@ -25,7 +25,7 @@ try {
    if(width<=390){assert.equal(await page.locator('#primary-navigation').isVisible(),false,'Mobile nav should start collapsed');assert.equal(await page.locator('#mobile-menu-toggle').getAttribute('aria-expanded'),'false');}assert(await page.getByText('精选研究产出').count()>0);
    assert((await page.locator('.chips .tag-chip').count())===5,'Original research tags must remain');
    assert((await page.locator('.hero-interests').textContent()).includes('多模态生成'),'Original interests must remain');
-   const selected=page.locator('.featured-paper').filter({hasText:'One Trajectory, Many Worlds'});
+   const selected=page.locator('.featured-paper').filter({has:page.locator('a[href="https://arxiv.org/abs/2612.43752"]')});
    assert.equal(await selected.count(),1,'ManyWorlds appears in selected research');
    assert.equal(await selected.locator('a[href="https://suchenl.github.io/ManyWorlds/"]').count(),1,'ManyWorlds project link in selected research');});
   await check('Experience navigation and unpublished Expertise '+width,async()=>{

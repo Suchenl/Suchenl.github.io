@@ -88,13 +88,13 @@ const socials = [
     <div class="featured-grid">
       {featured.map(p => (
         <article class="featured-paper card">
-          {p.image && <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={'查看论文：' + p.titleEn}>
-            <img class:list={p.imageAlt && 'wide-teaser'} src={p.thumbnail || p.image} loading="lazy" decoding="async" width={p.imageAlt ? 1000 : 480} height={p.imageAlt ? 428 : 270} alt={p.imageAlt ? `${p.imageAlt.en} / ${p.imageAlt.zh}` : '方法示意：' + p.titleEn} />
+          {p.image && <a class="featured-paper-figure" href={p.url} target="_blank" rel="noopener noreferrer" aria-label={'查看论文：' + p.titleEn}>
+            <img src={p.thumbnail || p.image} loading="lazy" decoding="async" width="720" height="360" alt={p.imageAlt ? `${p.imageAlt.en} / ${p.imageAlt.zh}` : '论文示意图：' + p.titleEn} />
           </a>}
           <div class="featured-paper-body">
             <span class="featured-venue">{p.venue}</span>
-            <h3><a href={p.url} target="_blank" rel="noopener noreferrer">{p.titleEn}</a></h3>
-            <p><span data-l="zh">{p.titleZh}</span><span data-l="en">{p.titleEn}</span></p>
+            <h3><a href={p.url} target="_blank" rel="noopener noreferrer"><span data-l="zh">{p.titleZh}</span><span data-l="en">{p.titleEn}</span></a></h3>
+            {p.brief && <p class="featured-takeaway"><span data-l="zh">{p.brief.takeawayZh}</span><span data-l="en">{p.brief.takeawayEn}</span></p>}
             <div class="featured-actions">
               <a href={p.url} target="_blank" rel="noopener noreferrer"><Bi zh="阅读论文 ↗" en="Read paper ↗" /></a>
               {p.code && <a href={'https://github.com/' + p.code} target="_blank" rel="noopener noreferrer"><Bi zh="源代码 ↗" en="Code ↗" /></a>}
@@ -298,16 +298,17 @@ const socials = [
   .featured-head>a {font-size:.9rem;font-weight:700;}
   .featured-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
   .featured-paper {overflow:hidden;padding:0;display:flex;flex-direction:column;}
-  .featured-paper img {display:block;width:100%;height:192px;aspect-ratio:16/9;object-fit:contain;background:transparent;padding:0;}
+  .featured-paper-figure {display:block;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .featured-paper img {display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;padding:0;}
   .featured-paper-body {padding:1rem 1.25rem 1.15rem;display:flex;flex-direction:column;flex:1;}
   .featured-venue {font-size:.72rem;font-weight:780;color:var(--accent-ink);}
-  .featured-paper h3 {font-size:1rem;line-height:1.45;margin:.4rem 0;}
+  .featured-paper h3 {font-size:1rem;line-height:1.45;margin:.4rem 0 .35rem;}
   .featured-paper h3 a {color:var(--fg);}
-  .featured-paper p {font-size:.81rem;color:var(--fg-muted);line-height:1.55;margin:.2rem 0 .8rem;}
+  .featured-takeaway {font-size:.84rem;color:var(--fg-muted);line-height:1.65;margin:0 0 .9rem;}
   .featured-actions {display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:auto;font-size:.83rem;font-weight:700;}
   .home-hub {margin-top:2.4rem;}
   .home-hub>h2 {font-size:1.32rem;margin-bottom:1.1rem;}
-  @media(max-width:720px){.featured-grid{grid-template-columns:1fr;}.featured-paper img{height:auto;max-height:230px;aspect-ratio:16/9;}}
+  @media(max-width:720px){.featured-grid{grid-template-columns:1fr;}.featured-paper img{aspect-ratio:16/9;max-height:240px;}}
 </style>
 
 <style>
