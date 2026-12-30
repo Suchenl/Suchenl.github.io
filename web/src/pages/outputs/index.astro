@@ -6,7 +6,7 @@ import { PUB_GROUPS } from '../../data';
 import { PROJECTS } from '../../data/projects';
 import { SITE } from '../../config';
 const publicPapers = PUB_GROUPS.flatMap(group => group.papers);
-const featured = publicPapers.filter(p => ['Suchenl/VMem-Bench','Suchenl/LAMIC','Suchenl/TAG-WM'].includes(p.code || ''));
+const featured = publicPapers.filter(p => ['Suchenl/ManyWorlds','Suchenl/VMem-Bench','Suchenl/LAMIC','Suchenl/TAG-WM'].includes(p.code || ''));
 const tools = PROJECTS.slice(0, 4);
 ---
 <Base title="产出" description="已公开的学术论文、研究项目、开源工具与科研资产。">

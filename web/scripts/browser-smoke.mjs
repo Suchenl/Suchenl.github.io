@@ -24,7 +24,10 @@ try {
   await check('Home '+width,async()=>{await navigate(page,'/');await noOverflow(page);
    if(width<=390){assert.equal(await page.locator('#primary-navigation').isVisible(),false,'Mobile nav should start collapsed');assert.equal(await page.locator('#mobile-menu-toggle').getAttribute('aria-expanded'),'false');}assert(await page.getByText('精选研究产出').count()>0);
    assert((await page.locator('.chips .tag-chip').count())===5,'Original research tags must remain');
-   assert((await page.locator('.hero-interests').textContent()).includes('多模态生成'),'Original interests must remain');});
+   assert((await page.locator('.hero-interests').textContent()).includes('多模态生成'),'Original interests must remain');
+   const selected=page.locator('.featured-paper').filter({hasText:'One Trajectory, Many Worlds'});
+   assert.equal(await selected.count(),1,'ManyWorlds appears in selected research');
+   assert.equal(await selected.locator('a[href="https://suchenl.github.io/ManyWorlds/"]').count(),1,'ManyWorlds project link in selected research');});
   await check('Experience navigation and unpublished Expertise '+width,async()=>{
    const nav=page.locator('#primary-navigation');
    const experience=nav.locator('a[href="/work/"]');
@@ -178,6 +181,12 @@ try {
    assert.equal(await newPaper.count(),1,'VMem-Bench preprint should be listed once');
    assert.equal(await newPaper.locator('h3 a[href="https://arxiv.org/abs/2610.35001"]').count(),1,'arXiv paper title link should be present');
    assert.equal(await newPaper.locator('.paper-links a.repo-link[href="https://github.com/Suchenl/VMem-Bench"]').count(),1,'GitHub code link should be present');
+   const manyWorlds=page.locator('.paper-entry').filter({hasText:'One Trajectory, Many Worlds'});
+   assert.equal(await manyWorlds.count(),1,'ManyWorlds preprint should be listed once');
+   assert.equal(await manyWorlds.locator('h3 a[href="https://arxiv.org/abs/2612.43752"]').count(),1,'ManyWorlds arXiv title link should be present');
+   assert.equal(await manyWorlds.locator('.paper-links a.repo-link[href="https://github.com/Suchenl/ManyWorlds"]').count(),1,'ManyWorlds GitHub code link should be present');
+   assert.equal(await manyWorlds.locator('.paper-links a[href="https://suchenl.github.io/ManyWorlds/"]').count(),1,'ManyWorlds project page link should be present');
+   assert.equal(await manyWorlds.locator('.paper-links a[href="https://huggingface.co/datasets/Suchenl/ManyWorlds-81K"]').count(),1,'ManyWorlds dataset link should be present');
    assert.equal(await page.locator('.paper-entry').count(),await page.locator('.pub-abstract').count(),'Every paper gets the same summary control');
    assert.equal(await page.locator('.paper-takeaway').count(),await page.locator('.paper-entry').count(),'All papers show a concise takeaway');
    assert((await page.locator('.paper-takeaway').first().innerText()).length>25,'Takeaway must provide substance at first glance');

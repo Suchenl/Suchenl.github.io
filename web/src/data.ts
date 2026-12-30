@@ -31,6 +31,33 @@ export const PUB_GROUPS: PubGroup[] = [
     papers: [
       {
         venue: 'Preprint',
+        image: '/images/frameworks/ManyWorlds.jpg',
+        thumbnail: '/images/frameworks/ManyWorlds-thumb.jpg',
+        titleZh: '一条轨迹，万千世界：用质量感知生成式重渲染扩展机器人视频-动作数据',
+        titleEn: 'One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering',
+        url: 'https://arxiv.org/abs/2612.43752',
+        authorsHtml: `${ME}, Xinyu Wang, Huafeng Shi, Haoqin Hong, Jiahang Tu, Yucheng Wang, Shujuan Li, Zhiyuan Song, Teng Xi, Guoxin Zhang, Zehua Ma, Weiming Zhang`,
+        code: 'Suchenl/ManyWorlds',
+        projectPage: 'https://suchenl.github.io/ManyWorlds/',
+        dataset: 'https://huggingface.co/datasets/Suchenl/ManyWorlds-81K',
+        video: 'https://suchenl.github.io/ManyWorlds/assets/video/manyworlds_promo.mp4',
+        releasedYear: 2026,
+        briefSource: { url: 'https://arxiv.org/abs/2612.43752', labelZh: 'arXiv 预印本摘要（2026-12-27）', labelEn: 'arXiv preprint abstract (Dec 27, 2026)' },
+        brief: {
+          takeawayZh: '一条看起来真实的机器人视频不一定能当作示范：ManyWorlds 保留原始动作作为标签，只发布既完成编辑、又与源视频动作兼容的重渲染结果。',
+          takeawayEn: 'A realistic robot video is not automatically a usable demonstration: ManyWorlds keeps the recorded actions as labels and releases a re-rendering only when the edit is complete and action-compatible with its source.',
+          motivationZh: '一条真实示范只记录一个场景、光照和外观。视频生成模型可以把它改写进新的世界，但也可能移动相机、改变动作时机、画出不存在的机械臂，或根本没有完成编辑；仅看画面是否真实，无法判断动作标签是否仍然成立。',
+          motivationEn: 'A recorded demonstration captures one scene, lighting, and appearance. A video generator can re-render it into another world, but it may also move the camera, change motion timing, draw nonexistent robot parts, or leave the edit undone. Visual realism alone does not tell us whether the recorded action labels remain valid.',
+          methodZh: 'ManyWorlds 用冻结的通用视频模型沿场景、光照、材质、干扰物、机器人外观和被操作物体六类编辑重渲染示范，并沿用源动作作为标签。证据提取器记录机器人与物体轨迹和可见性，提议器选择合法编辑，验证器检查编辑是否完成，并在对应时间比较源视频与重渲染中的机器人关键点、相机、运动、物体和起始状态；不合格候选会重试或丢弃。',
+          methodEn: 'ManyWorlds re-renders demonstrations with a frozen general-purpose video model along six edit families—scene, lighting, material, distractors, robot appearance, and manipulated object—while keeping the source actions as labels. An evidence extractor records robot and object tracks and visibility; a proposer selects admissible edits; a verifier checks edit completion and compares visible robot keypoints, camera, motion, object tracks, and start state at corresponding times in source and edited videos, retrying or discarding failures.',
+          resultZh: '人工审核中，筛选把估计的动作不兼容视频占比从 23.9% 降到 3.3%。作者据此构建 ManyWorlds-Dataset-81K：25 种本体、80,894 个经核验的视频-动作对。在每条示范变体数相同的 RoboTwin 设置下，筛选把平均成功率从随机选择的 29.2% 提升到 38.3%，并在四项任务中的两项上优于最强 2D 增强；在真实 Franka FR3 的新光照、干扰物和背景变化下，平均成功率从 35.6% 提升到 45.0%。',
+          resultEn: 'In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. This yields ManyWorlds-Dataset-81K: 80,894 verified video–action pairs across 25 embodiments. With equal numbers of variants per demonstration on RoboTwin, screening raises mean success from 29.2% with random selection to 38.3% and outperforms the strongest 2D augmentation on two of four tasks; on a real Franka FR3 under new lighting, distractors, and backgrounds, mean success rises from 35.6% to 45.0%.',
+          boundaryZh: '这些结果依赖冻结的视频生成模型、源演示分布、六类编辑与验证器规则，不表示任意重渲染都物理可信或适用于所有机器人任务。真实机器人实验覆盖三种受控视觉变化，仍需在更多硬件、任务和真实部署条件下验证。',
+          boundaryEn: 'The results depend on the frozen video generator, source demonstrations, six edit families, and verifier rules; they do not establish that arbitrary re-renderings are physically valid or transfer to every robot task. The real-robot evaluation covers three controlled visual shifts and still needs validation across more hardware, tasks, and deployment conditions.',
+        },
+      },
+      {
+        venue: 'Preprint',
         image: '/images/frameworks/VMem-Bench.png',
         thumbnail: '/images/frameworks/VMem-Bench-thumb.jpg',
         imageAlt: {

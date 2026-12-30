@@ -60,7 +60,7 @@ for (const filename of ['temporal-evidence-search.svg','reference-assessment-vs-
 }
 const pubs=page('publications');
 check((pubs.match(/class="paper-takeaway"/g)||[]).length === (pubs.match(/class="paper-entry/g)||[]).length,
-  'all seven publications have reader-first visible takeaways');
+  'all publications have reader-first visible takeaways');
 check(pubs.includes('Group Isolation Attention') && pubs.includes('256 bits') && pubs.includes('85.24%') &&
       pubs.includes('0.968'),
   'paper summaries explain mechanism and grounded findings across research areas');
@@ -80,6 +80,16 @@ check(projects.includes('VMem-Bench') &&
       'VMem-Bench research repository and paper are included under projects');
 check(home.includes('VMem-Bench') && home.includes('2026.10.26'),
       'new video-memory preprint appears in homepage highlights and news');
+check(pubs.includes('One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering') &&
+      pubs.includes('https://arxiv.org/abs/2612.43752') && pubs.includes('https://github.com/Suchenl/ManyWorlds') &&
+      pubs.includes('https://suchenl.github.io/ManyWorlds/') &&
+      pubs.includes('https://huggingface.co/datasets/Suchenl/ManyWorlds-81K') &&
+      pubs.includes('23.9%') && pubs.includes('3.3%') && pubs.includes('80,894') && pubs.includes('35.6%') && pubs.includes('45.0%'),
+      'ManyWorlds preprint, links, dataset and source-grounded findings are listed in publications');
+check(home.includes('ManyWorlds') && home.includes('https://arxiv.org/abs/2612.43752') &&
+      home.includes('https://suchenl.github.io/ManyWorlds/') &&
+      (home.match(/class="featured-paper card"/g)||[]).length === 4,
+      'ManyWorlds appears in homepage selected research');
 const research=page('research');
 const compare=page('research/compare');
 const steps=page('research/paths/agent-post-training');
