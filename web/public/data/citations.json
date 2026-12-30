@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T09:36:35.395Z",
+  "generatedAt": "2026-12-30T09:36:38.581Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-29T09:06:36.916Z",
+    "fetchedAt": "2026-12-30T09:36:38.564Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,23 +25,23 @@
     }
   },
   "metrics": {
-    "citations": 143,
+    "citations": 144,
     "hIndex": 6,
     "i10Index": 5,
-    "paperCount": 16,
+    "paperCount": 17,
     "breakdown": {
       "scholar": 134,
-      "semanticscholar": 42,
+      "semanticscholar": 43,
       "shared": 25,
       "scholarOnly": 99,
-      "semanticscholarOnly": 7,
+      "semanticscholarOnly": 8,
       "complete": false
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 7
+    "citationDelta": 8
   },
   "papers": [
     {
@@ -96,8 +96,8 @@
     {
       "id": "s:2b57e1982fbe3e995f0edb6ad38820b3164bd0c5",
       "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
-      "citations": 1,
-      "delta": 0,
+      "citations": 2,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AYsMSGLbcyi4C"
     },
     {
@@ -120,6 +120,13 @@
       "citations": 0,
       "delta": 0,
       "url": "https://www.semanticscholar.org/paper/10015d0d678c315d3055aff0c0a7a2e12b19db13"
+    },
+    {
+      "id": "s:4e3395c28489656b4246b8e1f4023eeda64d25a2",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "citations": 0,
+      "delta": null,
+      "url": "https://www.semanticscholar.org/paper/4e3395c28489656b4246b8e1f4023eeda64d25a2"
     },
     {
       "id": "s:bef62aa4240932c0d4df9b6c3ea41d15e0648a14",
@@ -189,6 +196,10 @@
     {
       "at": "2026-12-27T04:06:43.801Z",
       "citations": 143
+    },
+    {
+      "at": "2026-12-29T21:36:36.787Z",
+      "citations": 144
     }
   ]
 }
