@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:36:38.581Z",
+  "generatedAt": "2026-12-31T09:36:43.551Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-30T09:36:38.564Z",
+    "fetchedAt": "2026-12-31T09:36:43.539Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,23 +25,23 @@
     }
   },
   "metrics": {
-    "citations": 144,
+    "citations": 146,
     "hIndex": 6,
     "i10Index": 5,
     "paperCount": 17,
     "breakdown": {
       "scholar": 134,
-      "semanticscholar": 43,
-      "shared": 25,
-      "scholarOnly": 99,
-      "semanticscholarOnly": 8,
-      "complete": false
+      "semanticscholar": 44,
+      "shared": 32,
+      "scholarOnly": 102,
+      "semanticscholarOnly": 12,
+      "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 8
+    "citationDelta": 10
   },
   "papers": [
     {
@@ -75,8 +75,8 @@
     {
       "id": "s:9d9d209a6bdcd8d45411aa37fb4723e0ead0e24b",
       "title": "Lamic: Layout-aware multi-image composition via scalability of multimodal diffusion transformer",
-      "citations": 12,
-      "delta": 2,
+      "citations": 14,
+      "delta": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3Ad1gkVwhDpl0C"
     },
     {
@@ -154,7 +154,7 @@
       "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
       "citations": 0,
       "delta": null,
-      "url": "https://www.semanticscholar.org/paper/e12f7fcfad6f10bac4efa50eceb0c4df58ac6ddb"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AeQOLeE2rZwMC"
     },
     {
       "id": "s:e7ec17a09d2117ce0f77690bf276d3be3585bc47",
@@ -200,6 +200,14 @@
     {
       "at": "2026-12-29T21:36:36.787Z",
       "citations": 144
+    },
+    {
+      "at": "2026-12-30T13:44:26.344Z",
+      "citations": 145
+    },
+    {
+      "at": "2026-12-31T08:26:41.597Z",
+      "citations": 146
     }
   ]
 }
