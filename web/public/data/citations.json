@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:36:43.551Z",
+  "generatedAt": "2027-01-01T10:06:37.782Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2026-12-31T09:36:43.539Z",
+    "fetchedAt": "2027-01-01T10:06:37.748Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,23 +25,23 @@
     }
   },
   "metrics": {
-    "citations": 146,
+    "citations": 147,
     "hIndex": 6,
     "i10Index": 5,
     "paperCount": 17,
     "breakdown": {
       "scholar": 134,
-      "semanticscholar": 44,
+      "semanticscholar": 45,
       "shared": 32,
       "scholarOnly": 102,
-      "semanticscholarOnly": 12,
+      "semanticscholarOnly": 13,
       "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 10
+    "citationDelta": 11
   },
   "papers": [
     {
@@ -108,6 +108,13 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AzYLM7Y9cAGgC"
     },
     {
+      "id": "s:dc4b6e0a69c855caf22fc7fbb869370bbc618d79",
+      "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
+      "citations": 1,
+      "delta": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AY0pCki6q_DkC"
+    },
+    {
       "id": "s:0edb93edf0d58ac03aabc916c9f14fbe7577741a",
       "title": "Arbiter: Preventing Destructive Escalation in Visual Grounding via Preservation-First Selection",
       "citations": 0,
@@ -126,7 +133,7 @@
       "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
       "citations": 0,
       "delta": null,
-      "url": "https://www.semanticscholar.org/paper/4e3395c28489656b4246b8e1f4023eeda64d25a2"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AWF5omc3nYNoC"
     },
     {
       "id": "s:bef62aa4240932c0d4df9b6c3ea41d15e0648a14",
@@ -141,13 +148,6 @@
       "citations": 0,
       "delta": 0,
       "url": "https://www.semanticscholar.org/paper/daa3b2bb0eaafb197741fe0c1ce04f1bee5b38d7"
-    },
-    {
-      "id": "s:dc4b6e0a69c855caf22fc7fbb869370bbc618d79",
-      "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
-      "citations": 0,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3AY0pCki6q_DkC"
     },
     {
       "id": "s:e12f7fcfad6f10bac4efa50eceb0c4df58ac6ddb",
@@ -208,6 +208,10 @@
     {
       "at": "2026-12-31T08:26:41.597Z",
       "citations": 146
+    },
+    {
+      "at": "2026-12-31T21:06:37.693Z",
+      "citations": 147
     }
   ]
 }
