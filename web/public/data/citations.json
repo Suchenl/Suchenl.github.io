@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:06:37.782Z",
+  "generatedAt": "2027-01-02T10:06:38.437Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "combined",
     "authorId": "x63XNe0AAAAJ|2371084980",
     "profileUrl": "https://scholar.google.com/citations?user=x63XNe0AAAAJ",
-    "fetchedAt": "2027-01-01T10:06:37.748Z",
+    "fetchedAt": "2027-01-02T10:06:38.415Z",
     "sources": [
       "scholar",
       "semanticscholar"
@@ -25,30 +25,30 @@
     }
   },
   "metrics": {
-    "citations": 147,
+    "citations": 148,
     "hIndex": 6,
     "i10Index": 5,
     "paperCount": 17,
     "breakdown": {
       "scholar": 134,
-      "semanticscholar": 45,
+      "semanticscholar": 46,
       "shared": 32,
       "scholarOnly": 102,
-      "semanticscholarOnly": 13,
+      "semanticscholarOnly": 14,
       "complete": true
     }
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-21T07:36:37.378Z",
-    "citationDelta": 11
+    "citationDelta": 12
   },
   "papers": [
     {
       "id": "s:ab01015c810d7e019d8060aba937980fa9a74c59",
       "title": "TAG-WM: tamper-aware generative image watermarking via diffusion inversion sensitivity",
-      "citations": 31,
-      "delta": 1,
+      "citations": 32,
+      "delta": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x63XNe0AAAAJ&citation_for_view=x63XNe0AAAAJ%3A9yKSN-GCB0IC"
     },
     {
@@ -212,6 +212,10 @@
     {
       "at": "2026-12-31T21:06:37.693Z",
       "citations": 147
+    },
+    {
+      "at": "2027-01-01T11:26:51.501Z",
+      "citations": 148
     }
   ]
 }
